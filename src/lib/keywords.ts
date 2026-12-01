@@ -462,6 +462,8 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
       "Alipay 200 RMB 3% fee rule explained",
       "Alipay TourCard vs direct foreign credit card",
       "你好中国 tour card",
+      "wechat account blocked tourist",
+      "wechat scan qr code verification",
     ],
     zh: [
       "2026 支付宝微信绑定外国信用卡教程",
@@ -503,6 +505,8 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
       "Railway 12306 vs Trip.com best way for foreigners to book China bullet trains",
       "China bullet train passport e-gate boarding",
       "China high speed train refund fee rules",
+      "china high speed train 28 inch suitcase",
+      "sf express luggage delivery china",
     ],
     zh: [
       "12306 vs trip.com",
@@ -673,6 +677,7 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
       "Apple Maps AMap Global English China",
       "DiDi in Alipay without +86 number",
       "China subway tap foreign Visa Mastercard",
+      "didi premier vs express",
     ],
     zh: ["2026 中国城市出行攻略", "高德地图英文版设置", "上海交通卡 Shanghai Pass", "支付宝内免+86叫滴滴", "中国地铁拍境外外卡城市", "中国地铁安检规定"],
     ja: [
@@ -767,6 +772,8 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
       "Trip.com vs Booking.com China hotels",
       "China hotel 24 hour police passport registration",
       "Atour Ji Hotel China foreigners check in",
+      "china hotel hard mattress",
+      "china hotel air conditioning locked",
     ],
     zh: [
       "2026 外国人在中国订酒店指南",
@@ -921,6 +928,56 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
     ko: [
       "홍콩에서 중국 본토 가는법 선전 광저우 고속철 2026",
       "홍콩공항 서커우 페리 무비자 입국",
+    ],
+  },
+  "/guides/china-travel-scams": {
+    en: [
+      "China travel scams to avoid 2026",
+      "Beijing Shanghai tea house scam tourists",
+      "China airport black taxi scam overcharge",
+      "art student gallery scam Beijing Shanghai",
+      "how to avoid tourist traps in China",
+    ],
+    zh: [
+      "2026 中国旅游防骗避坑指南外国人",
+      "北京上海茶托酒托骗局防范",
+      "中国机场黑车拉客与景区防坑攻略",
+      "外国游客中国自由行常见骗局",
+    ],
+    ja: [
+      "中国旅行 詐欺 ぼったくり 対策 2026",
+      "上海 北京 お茶詐欺 偽タクシー 注意点",
+      "中国 観光 トラブル 回避 ガイド",
+    ],
+    ko: [
+      "중국 여행 사기 바가지 피하는 법 2026",
+      "상하이 베이징 찻집 사기 불법 택시 주의",
+      "중국 자유여행 사기 유형 대처법",
+    ],
+  },
+  "/guides/what-to-pack-for-china": {
+    en: [
+      "what to pack for China 2026 checklist",
+      "China travel packing list foreigners essentials",
+      "China 220V plug adapter power bank 3C rule",
+      "China squat toilet tissues hand sanitizer packing",
+      "packing for China winter summer weather",
+    ],
+    zh: [
+      "2026 去中国旅游必带物品清单",
+      "外国人来华行李打包攻略与插头电压",
+      "中国旅游充电宝 3C 认证与日常必备品",
+      "中国四季穿衣与防坑打包指南",
+    ],
+    ja: [
+      "中国旅行 持ち物 リスト 2026 必需品",
+      "中国 プラグ 電圧 モバイルバッテリー 3C",
+      "中国旅行 パッキング 服装 ティッシュ",
+    ],
+    ko: [
+      "중국 여행 준비물 체크리스트 2026 필수품",
+      "중국 여행 어댑터 전압 보조배터리 3C 규정",
+      "중국 계절별 옷차림 짐 싸기 가이드",
     ],
   },
   "/cities/beijing": {

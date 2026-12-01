@@ -62,6 +62,8 @@ const GUIDE_TOOLS: Record<string, [ToolId, ToolId]> = {
   "daily-realities-culture-shock": ["phrasebook", "rescue-cards"],
   "solo-travel-china": ["budget-estimator", "crowd-calendar"],
   "hong-kong-to-mainland": ["visa-checker", "china-metro-maps"],
+  "china-travel-scams": ["rescue-cards", "phrasebook"],
+  "what-to-pack-for-china": ["packing-checklist", "powerbank-airport"],
 };
 
 const RECOMMENDED_TOOLS_TITLE = t4(

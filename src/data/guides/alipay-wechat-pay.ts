@@ -397,6 +397,48 @@ const guide: Guide = {
       ],
     },
     {
+      id: "wechat-blocked-qr",
+      heading: t2(
+        "WeChat Account Blocked & the Friend QR Verification Nightmare",
+        "微信新号突然被封与“好友扫码辅助验证”噩梦"
+      ),
+      blocks: [
+        t2p(
+          "One of the most stressful surprises for first-time visitors is registering a brand-new WeChat account from abroad and getting hit with an immediate 'Account Restricted / Unusual Activity' lock—sometimes right after linking a credit card or scanning a few QR codes.",
+          "首次来华游客最崩溃的经历之一，就是在海外刚注册全新微信账号，结果一绑外卡、加几个联系人或连续扫码就被提示「账号存在异常/限制登录」。"
+        ),
+        {
+          type: "list",
+          items: [
+            t2(
+              "Why brand-new foreign accounts get restricted: WeChat's automated anti-spam system flags overseas phone numbers that immediately add multiple contacts, join groups, scan QR codes rapidly, or link a foreign card within minutes of sign-up.",
+              "为什么海外新号容易被风控：刚用境外手机号注册就立刻密集加好友、进群、快速连续扫码或马上绑卡，极易触发微信自动反垃圾/风控拦截。"
+            ),
+            t2(
+              "The Friend QR Scan Catch-22: to unlock a restricted new account, WeChat often demands that an existing verified WeChat user (account active 6+ months, no recent violations) scan your verification QR code. Strangers on Reddit or travel forums almost always refuse—because vouching for an unknown account puts THEIR own WeChat account at risk of restriction or ban.",
+              "好友扫码辅助验证的死循环：解封常要求一名注册满 6 个月且无违规的老用户扫你的验证二维码担保。网上的陌生人几乎都会拒绝——因为帮陌生账号担保一旦再次触发风控，担保人自己的微信也会被连坐限权甚至封号。"
+            ),
+            t2(
+              "Self-unfreeze steps & 24-hour vs. 30-day lock reality: first, check the restriction screen for a self-service SMS verification or passport ID upload option (often available for mild risk flags and clears within 24 hours). Avoid repeatedly retrying logins or uninstalling/reinstalling. If the system issues a strict new-account security lock without self-unfreeze, automated holds can last 30 days (or remain permanent without a friend scan)—and WeChat customer support rarely overrides it for tourists.",
+              "自助解封步骤与 24 小时 vs 30 天锁定期真相：先看弹窗是否有「短信自助解封」或「上传护照核验」入口（轻度风控通常 24 小时内恢复），切勿反复卸载重装或高频尝试登录。若触发严格新号保护且无自助入口，系统自动冻结可能长达 30 天甚至必须老友扫码，客服极少为游客人工破例。"
+            ),
+          ],
+        },
+        {
+          type: "callout",
+          tone: "warn",
+          title: t2(
+            "Essential redundancy: Alipay + WeChat + TenPayGo + ¥300–¥500 cash BEFORE flying",
+            "出发前必备四重兜底：支付宝 + 微信 + TenPayGo + ¥300–¥500 现金"
+          ),
+          text: t2(
+            "Register WeChat 1–2 weeks before your trip, add your passport verification gently, and do NOT spam contacts or QR scans. Most importantly, NEVER rely on WeChat alone: set up Alipay (much more tourist-friendly for new foreign accounts), keep Tencent's TenPayGo / backup wallet ready, and carry ¥300–¥500 in RMB cash so a WeChat lock can never ruin your trip.",
+            "务必提前 1–2 周注册微信并循序渐进完成护照认证，别一口气加人或狂扫码。最关键的是绝不单押微信：同时开通支付宝（对海外新号宽容得多）、备好腾讯 TenPayGo 等备用通道，并随身携带 ¥300–¥500 人民币现金，就算微信临时受限也完全不耽误出行。"
+          ),
+        },
+      ],
+    },
+    {
       id: "bug-personal-qr",
       heading: t2("Bug 2: You can't pay personal QR codes, transfer money or send red packets", "Bug 2：无法扫个人收款码、转账或发红包"),
       blocks: [
@@ -500,6 +542,20 @@ const guide: Guide = {
         "可以，而且强烈建议在起飞前 2–3 天就在中国境外把这两款中国支付 App 装好。用本国手机号注册支付宝和微信，在 App 内完成护照实名认证并绑定外国 Visa、Mastercard、JCB 或 Discover 卡。注意：绑定的外卡仅限在中国大陆境内商户（以及部分大陆线上小程序）使用，因此在海外本地商店无法试刷，落地中国机场后再进行第一笔小额消费即可。",
         "はい、出発2〜3日前に海外で両方の中国決済アプリを設定しておくべきです。自国の電話番号で登録し、アプリ内でパスポート認証と海外クレジットカード（Visa/Mastercard/JCB/Discover）の紐付けを済ませましょう。なお、紐付けた海外カードは中国本土の加盟店のみ対応するため、海外の店舗ではテスト決済できません。中国到着後に空港で少額決済をして確認します。",
         "네, 출발 2~3일 전에 해외에서 두 중국 결제 앱을 미리 설정해 두어야 합니다. 본인 국가 전화번호로 가입하고 앱에서 여권 인증 및 해외 카드(Visa/Mastercard/JCB/Discover)를 연결하세요. 연결된 해외 카드는 중국 본토 가맹점에서만 결제되므로 출발 전 해외 매장에서 테스트할 수 없으며, 중국 공항 도착 후 소액 결제로 첫 사용을 확인하면 됩니다."
+      ),
+    },
+    {
+      q: t4(
+        "My brand-new WeChat account was blocked and asks for Friend QR code verification — what should I do?",
+        "我刚注册的微信新号被封了，提示要“好友扫二维码辅助验证”怎么办？",
+        "新規作成したWeChatアカウントが凍結され「友人のQRコード認証」を求められました。どうすればいい？",
+        "새로 만든 위챗 계정이 차단되어 '친구 QR 코드 인증'을 요구합니다. 어떻게 해결하나요?"
+      ),
+      a: t4(
+        "First check the lock screen for self-service SMS or passport upload appeal (mild flags often clear in 24 hours). Do NOT ask random strangers online to scan your QR code—vouching risks their own account, so most refuse (and paid unlock services are scams). Only ask a real friend, colleague, or your hotel/tour contact in China. If it stays locked (automated holds can last up to 30 days), rely on Alipay + TenPayGo + ¥300–¥500 cash: Alipay covers 99% of tourist payments in China on its own.",
+        "先查看限制页面是否有短信验证或上传护照自助解封入口（轻度风控常在 24 小时内解除）。切勿找网上陌生人扫码或买付费解封（担保会连坐对方账号，付费服务多为骗局），只能找现实中的朋友或酒店/向导协助。若进入 30 天系统冻结期，直接使用支付宝 + TenPayGo + ¥300–¥500 现金即可——仅靠支付宝就能覆盖中国 99% 的旅游消费场景。",
+        "まず画面にSMS認証やパスポート提出によるセルフ解除があるか確認してください（軽度な制限は24時間ほどで解除されることがあります）。ネット上の見知らぬ人にQRスキャンを頼むのは避けましょう（相手アカウントにも制限リスクがあり、有料解除業者は詐欺です）。リアルな知人や現地のホテル等に頼めない場合、自動ロックは最大30日続くこともありますが、アリペイ＋TenPayGo＋現金300〜500元があれば中国旅行の支払いの99%は問題なく完結します。",
+        "먼저 차단 화면에 SMS 인증이나 여권 업로드 셀프 해제 옵션이 있는지 확인하세요(경미한 제한은 24시간 내 풀리기도 합니다). 온라인 모르는 사람에게 QR 스캔을 부탁하지 마세요(보증인 계정도 정지 위험이 있어 대부분 거절하며, 유료 해제 업체는 사기입니다). 실제 지인이나 현지 호텔의 도움을 받기 어렵고 최대 30일 자동 잠금이 걸렸다면, 알리페이 + TenPayGo + 현금 300~500위안으로 충분히 여행 결제의 99%를 해결할 수 있습니다."
       ),
     },
     {

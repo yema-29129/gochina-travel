@@ -252,16 +252,46 @@ const guide: Guide = {
       ],
     },
     {
-      id: "luggage",
-      heading: t2("Luggage rules", "行李规定"),
+      id: "luggage-sf-express",
+      heading: t2(
+        "Luggage Reality (28-Inch Suitcases) & the SF Express Forwarding Hack",
+        "高铁行李真相（28 寸大箱子）与顺丰寄行李神技"
+      ),
       blocks: [
+        t2b(
+          "p",
+          "Official China Railway rules state 20 kg per adult and 130 cm total linear dimensions (length + width + height) on bullet trains—which on paper sounds smaller than a standard 28-inch checked suitcase. Here is what actually happens on the ground:",
+          "中国铁路官方规定动车组每名成人免费携带 20 kg、长宽高之和不超过 130 cm——光看字面比标准 28 寸托运箱还小。但现场真实情况完全不同："
+        ),
         {
           type: "list",
           items: [
-            t2("Each adult may carry 20 kg free, with length + width + height up to 130 cm (on bullet trains).", "每名成人免费携带 20 kg，长宽高之和不超过 130 cm（动车组列车）。"),
-            t2("In practice, normal 24–28 inch suitcases are fine: security does not weigh or measure bags.", "实际上普通 24–28 寸行李箱都没问题：安检不称重也不量尺寸。"),
-            t2("Put big suitcases in the Large Luggage Rack at each end of the carriage. Never lift a heavy 28-inch case onto the overhead rack: it can fall and hurt someone.", "大行李箱放在每节车厢首尾的大件行李存放处。千万不要把很重的 28 寸箱子举到头顶行李架上，以免掉下砸伤人。"),
+            t2(
+              "Official rule vs. reality: station security and gate staff almost NEVER weigh or measure standard rolling luggage like airlines do. Regular 26–28 inch suitcases board high-speed trains every single day without issue.",
+              "纸面规定 vs 现实：火车站安检和检票员几乎从不象航空公司那样称重或卡尺寸，普通 26–28 寸大行李箱每天都顺利正常上高铁。"
+            ),
+            t2(
+              "Where big bags go (board early!): large suitcases go in the dedicated Large Luggage Racks at the front and back ends of each carriage. Those racks fill up fast on popular routes, so line up when the gate opens (~15 min before departure). Carry-ons (20–22 in) fit in the overhead rack, and a slim case can also tuck behind the very last row of seats or between back-to-back seats. Never hoist a heavy 28-inch bag overhead.",
+              "大箱子放哪儿（早点排队上车！）：大行李箱放在每节车厢首尾的大件行李架。热门车次很快摆满，建议检票口一开放（发车前约 15 分钟）就尽快登车占位置；20–22 寸登机箱放头顶行李架，较薄的箱子也可放在每节车厢最后一排座椅背后或背靠背座椅夹缝中。切勿把沉重的 28 寸箱举到头顶架上。"
+            ),
+            t2(
+              "Bring smooth 4-wheel spinners: Chinese high-speed rail stations are airport-sized hubs with long walks between security, waiting halls, and platforms—sturdy spinner wheels save your arms.",
+              "务必选顺滑万向轮箱：中国高铁站规模堪比机场，安检、候车厅到站台步行距离长，顺滑的四轮万向箱会省力太多。"
+            ),
+            t2(
+              "SF Express (顺丰速运) Luggage Forwarding Hack: tired of hauling a 28-inch suitcase through stations and subways? Ship it ahead to your next hotel via SF Express (China's gold-standard courier) for roughly ¥40–¥80 ($6–$11) with 1–2 day door-to-door delivery. Drop off at SF Express counters inside major train stations/airports, or simply ask your hotel front desk to summon an SF courier to pick it up from the lobby—and notify your next hotel to hold it at reception.",
+              "顺丰速运（SF Express）寄行李神技：不想拖着 28 寸大箱挤地铁赶高铁？直接用顺丰把大箱子提前寄到下一站酒店，跨城约 ¥40–¥80、1–2 天直达前台。各大高铁站和机场内都有顺丰寄件柜台，或者直接请当前酒店前台帮忙叫顺丰上门取件，再提前告知下一家酒店前台代收即可，轻装坐高铁爽到飞起！"
+            ),
           ],
+        },
+        {
+          type: "show",
+          zh: "你好！请问可以帮我叫顺丰速运（SF Express）把这件行李箱寄到我下一个城市的酒店吗？这是收件酒店的中文地址和电话，谢谢！",
+          pinyin: "Nǐ hǎo! Qǐng wèn kě yǐ bāng wǒ jiào Shùn fēng sù yùn bǎ zhè jiàn xíng lǐ xiāng jì dào wǒ xià yī gè chéng shì de jiǔ diàn ma? Zhè shì shōu jiàn jiǔ diàn de zhōng wén dì zhǐ hé diàn huà, xiè xie!",
+          meaning: t2(
+            "Hello! Could you help me arrange SF Express to ship this suitcase to my hotel in the next city? Here is the destination hotel's Chinese address and phone number. Thank you!",
+            "请酒店前台帮忙叫顺丰寄行李到下一家酒店的沟通卡（点击可全屏展示）"
+          ),
         },
         { type: "ad" },
       ],
@@ -371,6 +401,13 @@ const guide: Guide = {
     {
       q: t2("What does a refund cost?", "退票要多少手续费？"),
       a: t2("Free 8+ days before departure, 5% from 48 hours to 8 days, 10% from 24 to 48 hours, 20% under 24 hours. No refund after departure, only a same-day change.", "距发车 8 天以上免费，48 小时至 8 天扣 5%，24 至 48 小时扣 10%，不足 24 小时扣 20%。发车后不可退票，只能改签当日车次。"),
+    },
+    {
+      q: t2("Can I bring a 28-inch suitcase on a China high-speed train, or can I ship luggage ahead?", "28 寸大行李箱能带上中国高铁吗？能提前寄行李吗？"),
+      a: t2(
+        "Yes—although the official limit is 20 kg / 130 cm, station staff almost never measure or weigh standard 26–28 inch suitcases. Board early to grab space in the car-end large luggage rack. If you want to travel hands-free, ship big bags to your next hotel via SF Express (顺丰速运) for about ¥40–¥80 (1–2 days transit) from train station counters or via your hotel front desk.",
+        "可以。虽然官方纸面标准是 20 kg / 130 cm，但车站几乎不会称重或量尺寸，普通 26–28 寸行李箱都能顺利上车，早点登车放车厢两端大件行李架即可。想彻底轻装出行，可用顺丰速运（SF Express）直接从车站柜台或请酒店前台帮忙寄到下一站酒店，约 ¥40–¥80，1–2 天送达。"
+      ),
     },
     {
       q: t2("Do babies and toddlers need a train ticket?", "婴幼儿需要买火车票吗？"),

@@ -31,6 +31,8 @@ import medicationsCustomsLostPhone from "./medications-customs-lost-phone";
 import noChinesePhoneNumber from "./no-chinese-phone-number";
 import dailyRealitiesCultureShock from "./daily-realities-culture-shock";
 import soloTravelChina from "./solo-travel-china";
+import chinaTravelScams from "./china-travel-scams";
+import whatToPackForChina from "./what-to-pack-for-china";
 import attractionTickets from "./attraction-tickets";
 import whenToGo from "./when-to-go";
 import safetyHealth from "./safety-health";
@@ -62,6 +64,8 @@ export const GUIDES: Guide[] = [
   noChinesePhoneNumber,
   dailyRealitiesCultureShock,
   soloTravelChina,
+  chinaTravelScams,
+  whatToPackForChina,
   attractionTickets,
   whenToGo,
   safetyHealth,

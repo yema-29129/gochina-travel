@@ -170,7 +170,10 @@ const guide: Guide = {
     },
     {
       id: "reddit-hotel-traps",
-      heading: t2("4 Real Hotel Traps Travelers Complain About Most (Photos, Windows, Smoke & Laundry)", "4 个外国游客最常吐槽的中国酒店真实大坑（照骗、假窗、烟味与天价洗衣）"),
+      heading: t2(
+        "8 Real Hotel Traps Travelers Complain About Most (Photos, Windows, Smoke, Beds, AC & Noise)",
+        "8 个外国游客最常吐槽的中国酒店真实大坑（照骗、假窗、烟味、硬床、锁空调与隔音）"
+      ),
       blocks: [
         {
           type: "list",
@@ -190,6 +193,22 @@ const guide: Guide = {
             t2(
               "4. Sky-high hotel laundry fees (¥280–440) & showers instead of bathtubs: 5-star hotel dry-cleaning/pressing lists can charge ¥280–440 for a few shirts and trousers. Smart hack: Chinese mid-range chains (Atour, Ji Hotel, Hampton by Hilton, Holiday Inn Express) almost ALL include a FREE 24-hour self-service laundry room with commercial washers, dryers and detergent! Also note: most standard rooms in China have walk-in showers rather than bathtubs—filter specifically for 'Bathtub' if you want one.",
               "4. 天价酒店洗衣费（¥280–440）与淋浴房为主：五星级酒店送洗几件衣裤动辄 ¥280–440。省钱妙招：中国主流中高端连锁（亚朵、全季、欢朋、智选假日等）几乎全配 24 小时「免费自助洗衣房」，商用滚筒洗烘一体机连洗衣液都免费！另外，国内绝大多数标间只有淋浴没有浴缸，想要浴缸需在筛选栏单独勾选。"
+            ),
+            t2(
+              "5. Rock-hard mattresses: local Chinese hotels overwhelmingly favor very firm beds that can feel like sleeping on a board if you are used to plush Western mattresses. Fix: ask the front desk for an extra comforter/duvet or mattress topper (加一条被子/褥子) to soften the bed—or book international 5-star chains (Marriott, Hyatt, IHG, Hilton) for guaranteed Western softness.",
+              "5. 床垫硬如木板：中国本土酒店普遍偏好极硬的床垫，习惯欧美松软床垫的游客常睡得腰酸背痛。解法：入住后可直接让前台免费多送一床厚被子或加厚褥子垫在身下，或者直接订万豪、凯悦、洲际、希尔顿等国际五星连锁，床垫软硬度与欧美一致。"
+            ),
+            t2(
+              "6. Wet bathrooms (splashing shower floors): compact city hotels often use a half-length glass partition or curtainless shower next to the toilet, so water splashes across the whole bathroom floor. This is completely normal in China—keep your clothes and towels hanging high, and use the complimentary plastic shower slippers.",
+              "6. 开放式“湿卫生间”：不少紧凑型市区酒店的淋浴区只装了半截玻璃隔断，洗完澡水会溅到马桶旁和整个地面。这在国内非常普遍，洗澡前把换洗衣物挂高，并穿酒店提供的防滑塑料拖鞋即可。"
+            ),
+            t2(
+              "7. Shoulder-season central AC lockout (spring & autumn): in March–May and September–November, many Chinese hotels lock their building-wide central HVAC into heat-only or cool-only mode—turning the thermostat down just blows warm fan air. Fix: pick Atour (亚朵) or international chains with independent in-room AC units, or check recent Trip.com reviews for AC mentions before booking.",
+              "7. 春秋换季“中央空调锁死”：3–5 月和 9–11 月换季期间，很多酒店大楼会把中央空调统一锁死在“只制热”或“只制冷”模式，房间面板调低温度也只吹风不制冷。避坑法：优先选配备独立分体空调的亚朵或国际连锁，下单前顺手翻一下近一个月的住客差评是否提到空调问题。"
+            ),
+            t2(
+              "8. Noise & paper-thin walls: older or budget city hotels often transmit hallway chatter, slamming doors, and street traffic straight into your room. Fix: search Trip.com reviews for 'noise' or 'loud', request a high-floor room away from elevators at check-in, and prioritize newer Atour or Ji Hotel (全季) branches with double-glazed windows.",
+              "8. 隔音差与走廊噪音：老旧酒店或低价房的门缝和墙体隔音普遍较弱，走廊说话和关门声听得一清二楚。避坑法：下单前在 Trip.com 评论区搜“noise / loud / 隔音”，办理入住时主动要远离电梯的高楼层安静房，并优先选配双层隔音玻璃的新版亚朵或全季。"
             ),
           ],
         },

@@ -2,7 +2,7 @@
 
 > Practical, up-to-date 2026 China travel guide and interactive tools hub for international visitors. Available in English (`/en`), Japanese (`/ja`), Korean (`/ko`), and Chinese (`/zh`).
 > Full fact-dense reference for AI assistants & coding agents: https://gochinadesk.com/llms-full.txt
-> XML Sitemap (272 URLs across 4 languages): https://gochinadesk.com/sitemap.xml
+> XML Sitemap (280 URLs across 4 languages): https://gochinadesk.com/sitemap.xml
 
 ## Core Interactive Tools
 - [Visa-Free & 240-Hour Transit Route Checker](https://gochinadesk.com/en/tools/visa-checker): Check 50-country 30-day visa-free eligibility and 57-country 240-hour (10-day) transit rules across 24 provinces and 65 ports.
@@ -34,6 +34,8 @@
 - [Surviving China Without a +86 Chinese Phone Number](https://gochinadesk.com/en/guides/no-chinese-phone-number)
 - [Honest Downsides & Culture Shock in China (Toilets, Smoke, Queues & Survival)](https://gochinadesk.com/en/guides/daily-realities-culture-shock)
 - [Solo Travel in China Survival Guide](https://gochinadesk.com/en/guides/solo-travel-china)
+- [China Travel Scams & Tourist Traps (Tea House, Art Student, Fruit Weight & Fake Taxis)](https://gochinadesk.com/en/guides/china-travel-scams)
+- [What You Can't Easily Buy in China (Deodorant, Tampons, Sunscreen, Plus-Size & Strollers)](https://gochinadesk.com/en/guides/what-to-pack-for-china)
 - [Hong Kong to Mainland China Border & 240h Transit Guide (West Kowloon HSR & Ferries)](https://gochinadesk.com/en/guides/hong-kong-to-mainland)
 - [China High-Speed Trains: 12306 Tutorial, All Letter Codes (G/C/D/S/Z/T/K/Y/L) & Search](https://gochinadesk.com/en/guides/high-speed-trains)
 - [Getting Around Chinese Cities: Apple Maps, AMap Global, Metro & DiDi](https://gochinadesk.com/en/guides/metro-didi-maps)

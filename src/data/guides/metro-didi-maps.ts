@@ -133,6 +133,18 @@ const guide: Guide = {
             "对不起我是外国人，中文不好，请直接按定位来接，我站在大门口。"
           ),
         },
+        {
+          type: "callout",
+          tone: "tip",
+          title: t2(
+            "Upgrade to DiDi Premier (专车) or Select (优享) for just ¥10–¥20 (~$1.50–$3) more",
+            "多花 ¥10–¥20 升级滴滴「专车」或「优享」，体验天差地别"
+          ),
+          text: t2(
+            "Budget DiDi Express (快车) drivers sometimes drive aggressively (heavy EV regenerative braking that causes motion sickness) or turn off the air conditioning in summer to save EV battery. Selecting DiDi Select (优享) or Premier (专车) usually adds only ¥10–¥20 (~$1.50–$3) per ride and guarantees working AC, a cleaner quiet cabin, and much smoother driving.",
+            "最便宜的滴滴「快车」偶尔会遇到猛踩油门/电车强动能回收导致晕车，或者夏天司机为了省电不开空调的情况。勾选「优享」或「专车」单程通常只贵 ¥10–¥20（约 $1.50–$3），却能稳定享受足量空调、安静整洁的车厢和更平稳的驾驶体验。"
+          ),
+        },
       ],
     },
     {
