@@ -48,7 +48,7 @@ export default async function ToolPage({ params }: P) {
             url: absUrl(lang, `/tools/${id}`),
             applicationCategory: "TravelApplication",
             operatingSystem: "Any (web browser)",
-            inLanguage: lang === "zh" ? "zh-CN" : "en",
+            inLanguage: lang === "zh" ? "zh-Hans" : lang,
             offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
           },
           breadcrumbLd(lang, [

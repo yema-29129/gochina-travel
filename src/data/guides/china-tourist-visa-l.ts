@@ -14,16 +14,16 @@ const guide: Guide = {
   seoTitle: t4(
     "How to Apply for a China Tourist Visa (L) in 2026: US Citizens, 10-Year Visa & COVA Steps",
     "2026 中国 L 字旅游签证申请攻略：美国公民 10 年多次签、COVA 表单与加急费用",
-    "中国Lビザ（観光ビザ）申請方法（2026）：COVAフォーム・指紋免除・必要書類と費用",
+    "中国Lビザ（観光ビザ）申請方法・必要書類・費用まとめ（2026）：COVA入力と30日超滞在",
     "중국 관광비자(L비자) 발급 방법 (2026): COVA 신청서·지문 면제·서류 및 수수료"
   ),
   summary: t4(
     "Step-by-step 2026 China Tourist (L) Visa guide for US, Indian, Mexican, Filipino and long-stay travelers: COVA online form, document checklist, 10-year multiple-entry visa rules, fees, and L Visa vs 240-hour transit.",
     "专为美国、印度、墨西哥、菲律宾公民及计划停留超 30 天游客整理的 2026 中国 L 字旅游签证实操指南：COVA 网申填表、材料清单、美国 10 年多次签规则、费用与 240h 过境对比。",
-    "30日を超えて中国に滞在する方やビザ免除対象外の方のための2026年中国L（観光）ビザ申請手順。COVA入力、必要書類、ビザセンター予約、費用と所要日数を徹底解説。",
+    "中国Lビザ（観光ビザ）の2026年最新申請ガイド。30日超の長期滞在やビザ免除対象外の方に向け、COVAオンライン申請書の入力手順、必要書類、指紋免除、中国ビザセンター予約・料金・所要日数（通常4営業日）をわかりやすく解説します。",
     "30일 이상 장기 체류자 및 무비자 제외 국가 여권 소지자를 위한 2026 중국 관광(L) 비자 신청 가이드. COVA 작성, 준비 서류, 비자센터 예약 및 소요 기간 정리."
   ),
-  updated: "2026-11-26",
+  updated: "2026-12-01",
   readMin: 10,
   keyPoints: [
     t4(

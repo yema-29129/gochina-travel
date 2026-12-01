@@ -23,7 +23,7 @@ export function SearchBoxClient({ lang, index }: { lang: Lang; index: Item[] }) 
     const s = q.trim().toLowerCase();
     if (!s) return [];
     const words = s.split(/\s+/);
-    return index.filter((i) => words.every((w) => i.hay.toLowerCase().includes(w))).slice(0, 8);
+    return index.filter((i) => words.every((w) => `${i.title} ${i.hay}`.toLowerCase().includes(w))).slice(0, 8);
   }, [q, index]);
 
   const popular = [

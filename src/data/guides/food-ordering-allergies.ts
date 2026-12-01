@@ -14,7 +14,7 @@ const guide: Guide = {
     "Why generic translation apps fail for peanut oil and gluten in soy sauce, plus 13 chef-proof Chinese allergy and diet cards and QR table ordering tips.",
     "为什么普通翻译软件对花生油和酱油麸质不管用，附 13 条主厨级中文过敏与忌口对照表、全屏闪卡及扫码点餐技巧。"
   ),
-  updated: "2026-11-24",
+  updated: "2026-12-01",
   readMin: 8,
   keyPoints: [
     t2(
@@ -228,6 +228,38 @@ const guide: Guide = {
             "在四川和重庆，本地人的“微辣”对外国游客来说可能依然很辣。建议直接要“完全免辣”，或吃火锅时点一半清汤的“鸳鸯锅”。"
           ),
         },
+      ],
+    },
+    {
+      id: "real-world-dining-quirks",
+      heading: t2("5 Real-World Chinese Restaurant Quirks & Menu Traps (Wall Menus, Veggie Broth, Solo Dining & Sparkling Water)", "5 个外国游客最常碰到的中国点餐与饮食真相（手写墙面菜单、隐形肉汤、一人食与气泡水）"),
+      blocks: [
+        {
+          type: "list",
+          items: [
+            t2(
+              "1. Handwritten wall menus at local hole-in-the-wall shops: many beloved noodle or dumpling joints have no QR menu or paper menu—just a faded board or handwritten characters on the wall. Fix: scan the wall with WeChat/Alipay camera translate, OR simply glance at what locals at nearby tables are eating and politely point ('这个，一份' — zhège, yī fèn).",
+              "1. 苍蝇馆子的手写墙面菜单：很多超好吃的街边面馆、饺子馆没有二维码也没有纸质菜单，只在墙上挂着一块手写价目牌。破解法：用微信/支付宝拍照翻译，或者直接观察邻桌本地人吃得最香的菜，礼貌指一指说「这个，一份」。"
+            ),
+            t2(
+              "2. Hilarious literal menu translations (and WeChat vs Alipay conflicts): machine translation turns 'Rolling Donkey' (驴打滚 — sweet glutinous rice rolls with red bean & soybean flour, zero donkey!) and 'Lion's Head' (狮子头 — giant braised pork meatballs, zero lion!) into bizarre names, and often mixes up beef tendon balls (牛筋丸) vs regular beef balls (牛肉丸). Even worse, WeChat and Alipay translators sometimes translate the exact same dish completely differently! Use our Chinese Dish Decoder tool or check dish photos inside the mini-program.",
+              "2. 离谱的直译菜名（且微信与支付宝翻译经常打架）：机翻会把「驴打滚（糯米红豆甜点，根本没有驴）」和「狮子头（红烧大肉丸，根本没有狮子）」翻得莫名其妙，也常分不清「牛筋丸」和「牛肉丸」，甚至微信和支付宝对同一道菜会翻出完全不同的意思！建议直接看小程序配图，或用本站「中餐菜名解码器」核对。"
+            ),
+            t2(
+              "3. The Vegetarian 'Hidden Meat Broth' Trap: in regular Chinese restaurants, mushroom hotpot (菌汤锅), vegetable soup and stir-fried greens routinely use chicken stock (鸡汤), pork bone broth (骨汤), chicken bouillon (鸡精) or pork lard (猪油). Strict vegetarians & vegans should look for Qing Shi (轻食 — healthy grain/salad bowl cafes), Buddhist temple vegetarian restaurants (素食馆 / 斋饭), or 7-Eleven / FamilyMart / Lawson fresh salads.",
+              "3. 素食者的「隐形肉汤」大坑：普通中餐馆的菌汤火锅、蔬菜汤和清炒时蔬，后厨常默认用鸡汤、猪骨高汤、鸡精甚至猪油提鲜。严格素食者建议直接搜索「轻食（Qing Shi，健康沙拉碗/谷物碗）」、「佛教素食馆/寺庙斋饭」，或去 7-Eleven/全家/罗森买现成新鲜沙拉。"
+            ),
+            t2(
+              "4. Solo dining portions & QR-only ordering (even at coffee shops): Chinese family-style stir-fry dishes are huge—solo travelers should stick to noodle shops, malatang (weigh-your-own hotpot), dumpling houses, or mall food courts. Also note: many modern coffee/tea chains (Luckin, Cotti, Heytea) will NOT take counter orders—you must order via their WeChat/Alipay mini-program, where member coupons also slash counter prices by 30–50%.",
+              "4. 一人食分量太大 & 连咖啡店都只认小程序点单：中餐炒菜默认分享大份，独行游客建议优先选面馆、麻辣烫（按克称重）、饺子馆或商场美食广场。另外，瑞幸、库迪、喜茶等连锁饮品店几乎不接受柜台人工点单，必须扫微信/支付宝小程序下单——而且小程序里的会员券往往比原价便宜 30–50%。"
+            ),
+            t2(
+              "5. How to find Sparkling Water in China: still water is the default everywhere, and asking for 'sparkling water' in English draws blank stares. Look in convenience stores (7-Eleven, FamilyMart, Lawson) for the Chinese characters 苏打水 (sūdǎshuǐ) or 气泡水 (qìpàoshuǐ)—popular zero-sugar brands include Genki Forest (元气森林), Watson's (屈臣氏苏打水), and Paris Water / Perrier in upscale supermarkets.",
+              "5. 在中国怎么找气泡水（Sparkling Water）：国内餐厅默认只提供白开水或常温矿泉水。去便利店（7-Eleven/全家/罗森）直接找瓶身写着「苏打水」或「气泡水」的饮料——最常见好买的品牌是元气森林（Genki Forest）和屈臣氏苏打水（Watson's），高端超市也能买到巴黎水。"
+            ),
+          ],
+        },
+        { type: "tool", tool: "chinese-dish-decoder" },
       ],
     },
   ],

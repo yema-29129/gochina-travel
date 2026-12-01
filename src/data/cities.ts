@@ -1,4 +1,4 @@
-import { t2 } from "@/lib/i18n";
+import { t2, t4 } from "@/lib/i18n";
 import type { City } from "@/data/types";
 
 /**
@@ -766,6 +766,405 @@ export const CITIES: City[] = [
       { q: t2("How do I get from Kunming to Dali and Lijiang?", "怎么从昆明去大理和丽江？"), a: t2("Take a taxi from the airport to Kunming Station or Kunming South, then the high-speed train: about 2 h to Dali and 3.5 h to Lijiang.", "从机场打车去昆明站或昆明南站，再坐高铁：到大理约 2 小时，到丽江约 3.5 小时。") },
       { q: t2("Will I get altitude sickness?", "会有高原反应吗？"), a: t2("Kunming is about 1,890 m, Lijiang higher and Jade Dragon Snow Mountain 4,500 m. Take the first day easy and don't run.", "昆明海拔约 1,890 米，丽江更高，玉龙雪山 4,500 米。第一天放轻松，别奔跑。") },
       { q: t2("Can I enter Yunnan by train from Laos?", "可以从老挝坐火车进入云南吗？"), a: t2("Yes. The Mohan railway port on the China–Laos Railway is a 240-hour transit entry/exit port.", "可以。中老铁路的磨憨铁路口岸是 240 小时过境免签适用出入境口岸。") },
+    ],
+  },
+
+  /* ------------------------------------------------------------------ GUANGZHOU */
+  {
+    id: "guangzhou",
+    name: t4("Guangzhou", "广州", "広州", "광저우"),
+    zh: "广州",
+    province: t2("Guangdong", "广东"),
+    image: "https://images.unsplash.com/photo-1568904536453-763a39512530?auto=format&fit=crop&w=1400&q=80",
+    summary: t4(
+      "Birthplace of Cantonese dim sum and home to the Canton Fair: Canton Tower, Shamian Island, Baiyun Airport (CAN), and tap-to-ride foreign credit cards on the metro.",
+      "粤式早茶发源地与广交会主场：广州塔、沙面岛、白云机场（CAN），地铁闸机支持直接拍境外信用卡过闸。",
+      "広東飲茶の本場かつ広州交易会の開催地。広州タワー、沙面島、白雲空港（CAN）、地下鉄は海外クレカのタッチ乗車に対応。",
+      "광둥식 딤섬의 본고장이자 캔톤페어 개최지: 광저우 타워, 사몐섬, 바이윈 공항(CAN), 해외 신용카드 지하철 태그 탑승 지원."
+    ),
+    seoTitle: t4(
+      "Guangzhou First-Timer Survival Guide (2026): Canton Fair, Baiyun Airport (CAN) & Metro",
+      "广州首访生存指南（2026）：广交会、白云机场（CAN）、早茶与地铁",
+      "広州観光・出張サバイバルガイド（2026）：広州交易会・白雲空港（CAN）・地下鉄",
+      "광저우 여행·출장 가이드 (2026): 캔톤페어·바이윈 공항(CAN)·딤섬·지하철"
+    ),
+    bestTime: t2("Oct–Mar", "10 月–次年 3 月"),
+    days: t2("2–3 days", "2–3 天"),
+    budget: t2("¥450–800 / day", "每天 ¥450–800"),
+    difficulty: 1,
+    tapCardOnMetro: true,
+    airports: [
+      {
+        code: "CAN",
+        name: t2("Guangzhou Baiyun International Airport", "广州白云国际机场"),
+        distance: t2("About 35 km (40–55 min)", "约 35 公里（40–55 分钟）"),
+        transfer: t2(
+          "Metro Line 3 direct from Airport South (T1) or Airport North (T2) to Tiyu Xilu / Zhujiang New Town (about 45 min, ¥7–8; tap a foreign Visa/Mastercard at the gate). Taxi or Didi to Zhujiang New Town costs about ¥110–150.",
+          "地铁 3 号线从机场南（T1）或机场北（T2）直达体育西路/珠江新城（约 45 分钟，¥7–8；闸机可直接拍境外 Visa/Mastercard）。打车或滴滴到珠江新城约 ¥110–150。"
+        ),
+        trap: t2(
+          "Metro Line 3 is famously packed during weekday rush hours (08:00–09:30 & 17:30–19:30)—if you have big suitcases, take Didi or book an airport pickup. During the Canton Fair (mid-April to early May & mid-October to early November), hotel prices triple—book 2+ months ahead.",
+          "地铁 3 号线工作日早晚高峰（08:00–09:30、17:30–19:30）极其拥挤——带大箱子建议打滴滴或订接机。广交会期间（4 月中–5 月初、10 月中–11 月初）酒店价格暴涨两三倍，务必提前 2 个月以上预订。"
+        ),
+      },
+    ],
+    neighborhoods: [
+      { name: t2("Zhujiang New Town / Tianhe", "珠江新城 / 天河"), zh: "珠江新城", goodFor: t2("Modern skyline, international 5-star hotels, Canton Tower views and instant tax-refund malls (IGC / K11).", "现代天际线、国际五星酒店、广州塔景观及即买即退商场（天汇 IGC / K11）。") },
+      { name: t2("Shamian Island / Liwan", "沙面岛 / 荔湾"), zh: "沙面岛", goodFor: t2("Historic European-style riverside concession, traditional dim sum teahouses and Yongqing Fang.", "历史欧式江边建筑群、老字号早茶楼与永庆坊。") },
+      { name: t2("Pazhou (Haizhu)", "琶洲（海珠）"), zh: "琶洲", goodFor: t2("Walking distance to the Canton Fair Complex; best for trade-fair buyers.", "步行可达广交会展馆，商务采购客首选。") },
+    ],
+    attractions: [
+      {
+        name: t2("Canton Tower & Pearl River Night Cruise", "广州塔与珠江夜游"),
+        zh: "广州塔",
+        ticket: t2("Tower ¥150–298; cruise ¥98–168", "登塔 ¥150–298；游船 ¥98–168"),
+        booking: t2("Book a sunset time slot 1–3 days ahead on Trip.com.", "建议提前 1–3 天在 Trip.com 预订日落时段。"),
+        time: t2("2–3 h", "2–3 小时"),
+        tip: t2("The Bubble Tram at 455 m is the signature experience. For free skyline photos, walk along Haixinsha Asian Games Park or Huacheng Square across the river.", "455 米摩天轮（横球舱）是招牌体验。想免费拍全景，去江对岸的海心沙亚运公园或花城广场。") ,
+      },
+      {
+        name: t2("Shamian Island & Yongqing Fang", "沙面岛与永庆坊"),
+        zh: "沙面岛 · 永庆坊",
+        ticket: t2("Free", "免费"),
+        booking: t2("No booking needed.", "无需预约。"),
+        time: t2("Half day", "半天"),
+        tip: t2("Tree-lined 19th-century mansions on Shamian Island pair well with a 15-minute walk to Yongqing Fang (Cantonese opera museum & Bruce Lee's ancestral home).", "沙面岛林荫欧式老建筑逛完后，步行 15 分钟即可到永庆坊（粤剧艺术博物馆与李小龙祖居）。"),
+      },
+      {
+        name: t2("Chen Clan Ancestral Hall", "陈家祠"),
+        zh: "陈家祠",
+        ticket: t2("¥10", "¥10"),
+        booking: t2("Book 1–3 days ahead online with passport; closed Tuesdays.", "凭护照提前 1–3 天网上预约；每周二闭馆。"),
+        time: t2("1.5 h", "1.5 小时"),
+        tip: t2("Guangzhou's finest Lingnan wood, brick and ceramic carvings—right outside Metro Line 1 Chen Clan Academy station.", "岭南木雕、砖雕与陶塑艺术巅峰，地铁 1 号线陈家祠站出站即达。"),
+      },
+      {
+        name: t2("Canton Fair Complex (Pazhou)", "广交会展馆（琶洲）"),
+        zh: "广交会展馆",
+        ticket: t2("Free pre-registered overseas buyer badge", "境外采购商提前注册免费领证"),
+        booking: t2("Pre-register online on the official Canton Fair portal to skip the on-site badge queue.", "提前在广交会官网预注册，现场凭护照快速领证免排长队。"),
+        time: t2("1–3 days", "1–3 天"),
+        tip: t2("Take Metro Line 8 to Xingangdong or Pazhou station—taxis crawl during fair closing hours (17:00–18:30).", "坐地铁 8 号线到新港东或琶洲站——闭馆高峰（17:00–18:30）打车极其拥堵。"),
+      },
+    ],
+    food: [
+      { name: t2("Cantonese Dim Sum (Yum Cha)", "广式早茶"), zh: "广式早茶（虾饺/肠粉/红米肠）", pinyin: "Guǎngshì zǎochá", price: "¥80–150", note: t2("Try har gow (shrimp dumplings), siu mai, and red-rice crispy shrimp rolls at Tao Tao Ju (陶陶居) or Dian Dou De (点都德).", "必点虾饺、烧卖和金莎红米肠，推荐陶陶居或点都德。") },
+      { name: t2("Cantonese Roast Goose", "广式烧鹅"), zh: "烧鹅", pinyin: "Shāo'é", price: "¥60–120", note: t2("Crispy skin, served with sweet plum sauce.", "外皮酥脆，蘸酸梅酱解腻。") },
+      { name: t2("Wonton Noodles & Double-Skin Milk", "竹升云吞面与双皮奶"), zh: "云吞面 · 双皮奶", pinyin: "Yúntūn miàn · Shuāngpínǎi", price: "¥20–35", note: t2("Springy bamboo-kneaded egg noodles and warm/chilled ginger-milk custard.", "弹牙竹升面配顺德双皮奶，老西关必吃。") },
+    ],
+    gettingAround: [
+      t2("Guangzhou Metro accepts direct contactless tap with foreign Visa, Mastercard, JCB and Amex cards at every station gate—or use the Alipay Transport QR code.", "广州地铁全线网闸机支持直接拍境外 Visa、Mastercard、JCB、Amex 实体卡过闸，也可用支付宝乘车码。"),
+      t2("High-speed trains from Guangzhou South (广州南站) or Guangzhou East (广州东站) reach Hong Kong West Kowloon in 45–60 min and Shenzhen in 30 min.", "从广州南站或广州东站坐高铁，45–60 分钟直达香港西九龙，30 分钟到深圳。"),
+      t2("Summers (May–Sep) are hot, humid and rainy—carry a compact umbrella.", "夏季（5–9 月）湿热多阵雨，随身带把折叠伞。"),
+    ],
+    transit240: t2(
+      "Guangdong: the whole province is allowed on 240-hour visa-free transit (combine Guangzhou, Shenzhen, Zhuhai and Foshan freely). Entry/exit ports include Guangzhou Baiyun (CAN), Shenzhen Bao'an (SZX), and major seaports/ferry terminals.",
+      "广东：240 小时过境免签全省可活动（可自由串联广州、深圳、珠海、佛山）。适用口岸包含广州白云机场（CAN）、深圳宝安机场（SZX）及主要海港/客运码头。"
+    ),
+    nearby: t2("Shenzhen (30 min by train), Hong Kong (45–60 min), Foshan (30 min by metro), Guilin (2.5 h)", "深圳（高铁 30 分钟）、香港（45–60 分钟）、佛山（地铁 30 分钟）、桂林（2.5 小时）"),
+    faq: [
+      { q: t2("Can I tap my foreign credit card on the Guangzhou Metro?", "广州地铁可以直接拍外国信用卡吗？"), a: t2("Yes. Tap a contactless Visa, Mastercard, JCB or Amex card directly at the metro gates, or scan with Alipay Transport.", "可以。直接用支持感应的境外 Visa、Mastercard、JCB 或 Amex 卡拍闸机，或用支付宝乘车码。") },
+      { q: t2("When is the Canton Fair held?", "广交会每年什么时候举办？"), a: t2("Twice a year: Spring Session (mid-April to early May) and Autumn Session (mid-October to early November), split into 3 phases. Book hotels months early.", "每年春秋两届：春季（4 月中旬至 5 月初）和秋季（10 月中旬至 11 月初），各分三期。务必提前数月订酒店。") },
+      { q: t2("How do I get from Guangzhou to Hong Kong?", "从广州怎么去香港最方便？"), a: t2("Take the high-speed train from Guangzhou East (central city) or Guangzhou South directly to Hong Kong West Kowloon Station in 45–60 minutes, with both mainland and HK immigration completed inside West Kowloon.", "从市区广州东站或广州南站坐高铁 45–60 分钟直达香港西九龙站，在西九龙站“一地两检”完成出入境。") },
+    ],
+  },
+
+  /* ------------------------------------------------------------------ SHENZHEN */
+  {
+    id: "shenzhen",
+    name: t4("Shenzhen", "深圳", "深圳", "선전"),
+    zh: "深圳",
+    province: t2("Guangdong", "广东"),
+    image: "https://images.unsplash.com/photo-1634647626782-f5fffa9fd9b1?auto=format&fit=crop&w=1400&q=80",
+    summary: t4(
+      "China's Silicon Valley right across the Hong Kong border: Huaqiangbei electronics market, Futian/Luohu/Shekou border crossings, SZX airport, drone delivery and tap-card metro.",
+      "紧邻香港的中国硅谷：华强北硬核电子市场、福田/罗湖/蛇口三大口岸、宝安机场（SZX）、无人机外卖，全线地铁支持拍外卡。",
+      "香港国境すぐ隣の中国のシリコンバレー。華強北（電脳街）、福田・羅湖・蛇口ボーダー、宝安空港（SZX）、海外クレカ対応地下鉄。",
+      "홍콩 국경 바로 옆 중국의 실리콘밸리: 화창베이 전자상가, 푸톈·뤄후·서커우 국경, 바오안 공항(SZX), 해외카드 지하철 태그 탑승."
+    ),
+    seoTitle: t4(
+      "Shenzhen First-Timer Survival Guide (2026): Huaqiangbei, HK Border Crossings & SZX Airport",
+      "深圳首访生存指南（2026）：华强北、深港口岸过关、宝安机场（SZX）与地铁",
+      "深圳サバイバルガイド（2026）：華強北・香港国境越え（福田/羅湖/蛇口）・宝安空港",
+      "선전 여행·비즈니스 가이드 (2026): 화창베이·홍콩 국경(푸톈/뤄후/서커우)·공항"
+    ),
+    bestTime: t2("Oct–Mar", "10 月–次年 3 月"),
+    days: t2("2–3 days", "2–3 天"),
+    budget: t2("¥450–850 / day", "每天 ¥450–850"),
+    difficulty: 1,
+    tapCardOnMetro: true,
+    airports: [
+      {
+        code: "SZX",
+        name: t2("Shenzhen Bao'an International Airport", "深圳宝安国际机场"),
+        distance: t2("About 35 km (35–50 min)", "约 35 公里（35–50 分钟）"),
+        transfer: t2(
+          "Metro Line 11 Express reaches Futian CBD in ~30 min (¥7–10; tap a foreign Visa/Mastercard at the gate). Didi/taxi to Nanshan or Futian costs ¥90–140.",
+          "地铁 11 号线快线约 30 分钟直达福田中心区（¥7–10；闸机支持拍境外 Visa/Mastercard）。打车或滴滴到南山/福田约 ¥90–140。"
+        ),
+        trap: t2(
+          "Arriving from Hong Kong International Airport (HKG)? You can take a direct 30-minute ferry from HKG SkyPier straight to Shenzhen Shekou Cruise Home Port without even entering Hong Kong immigration.",
+          "如果你飞抵香港国际机场（HKG），可直接在海天中转大楼坐 30 分钟快船直达深圳蛇口邮轮母港，连香港入境手续都不用办。"
+        ),
+      },
+    ],
+    neighborhoods: [
+      { name: t2("Futian CBD", "福田中心区"), zh: "福田", goodFor: t2("14-minute bullet train to Hong Kong West Kowloon, Ping An Finance Centre, Coco Park and easy metro to Huaqiangbei.", "14 分钟高铁直达香港西九龙、平安金融中心、购物公园，坐地铁去华强北极近。") },
+      { name: t2("Nanshan / Shekou", "南山 / 蛇口"), zh: "南山 · 蛇口", goodFor: t2("Tech HQs (Tencent/DJI), Sea World dining, MixC World mall and ferries to Hong Kong & Macau.", "科技大厂总部（腾讯/大疆）、海上世界餐饮、万象天地及直达港澳的蛇口码头。") },
+      { name: t2("Luohu", "罗湖"), zh: "罗湖", goodFor: t2("Direct foot-crossing to Hong Kong MTR East Rail Line, tailor markets and budget hotels.", "步行直连香港港铁东铁线、老牌商业城与高性价比酒店。") },
+    ],
+    attractions: [
+      {
+        name: t2("Huaqiangbei Electronics Market", "华强北电子市场"),
+        zh: "华强北",
+        ticket: t2("Free", "免费"),
+        booking: t2("No booking needed. Best visited 11:00–18:00.", "无需预约，建议 11:00–18:00 逛。"),
+        time: t2("2–4 h", "2–4 小时"),
+        tip: t2("The world's largest hardware & gadget maze: start at SEG Plaza (赛格广场) for components and HQ-Mart for accessories/drones. Check power banks for the 3C logo before buying if you plan to fly domestically.", "全球最大电子硬件迷宫：逛赛格广场看芯片元件，逛华强电子世界看数码配件。如果还要坐中国国内航班，买充电宝务必认准 3C 认证标识。"),
+      },
+      {
+        name: t2("Hong Kong Border Crossings (Futian / Luohu / Shekou)", "深港三大过关口岸（福田 / 罗湖 / 蛇口）"),
+        zh: "福田口岸 · 罗湖口岸 · 蛇口邮轮母港",
+        ticket: t2("MTR / Ferry fare only", "仅需地铁或船票费用"),
+        booking: t2("Check your visa/entry eligibility BEFORE crossing—240h visa-free transit does NOT apply to walk-in land borders like Futian/Luohu (only air/sea/West Kowloon rail rules apply).", "过关前务必核对签证规则——福田/罗湖等步行陆路口岸不适用 240 小时过境免签（仅支持免签护照、有效签证或口岸 5 天深圳特区旅游签证）。"),
+        time: t2("20–45 min", "20–45 分钟"),
+        tip: t2("Fastest way from HK: 14-min bullet train from HK West Kowloon to Futian. Budget way: HK MTR East Rail to Lok Ma Chau (Futian Port) or Lo Wu (Luohu Port). Most scenic: ferry to Shekou.", "从香港进深圳最快：西九龙高铁 14 分钟到福田。最省钱：港铁东铁线到落马洲（福田口岸）或罗湖口岸。最舒适：蛇口快船。"),
+      },
+      {
+        name: t2("Talent Park & Drone Food Delivery", "深圳人才公园与无人机外卖体验"),
+        zh: "深圳人才公园",
+        ticket: t2("Free (order food on Meituan drone kiosk)", "免费（美团无人机点餐按餐费计）"),
+        booking: t2("No booking needed; drone flights operate roughly 10:00–18:00 in good weather.", "无需预约；无人机通常在晴天 10:00–18:00 运行。"),
+        time: t2("1.5 h", "1.5 小时"),
+        tip: t2("Watch autonomous drones drop coffee and bubble tea into pickup lockers against the Houhai skyline—pure cyberpunk Shenzhen.", "以后海摩天大楼天际线为背景，看全自动无人机把咖啡和奶茶空投进取餐柜——最具赛博朋克感的深圳名场面。"),
+      },
+      {
+        name: t2("Ping An Finance Centre & Civic Center Light Show", "平安金融中心与市民中心灯光秀"),
+        zh: "平安金融中心 · 市民中心",
+        ticket: t2("Observation deck ¥200; light show free", "观光层 ¥200；灯光秀免费"),
+        booking: t2("Light show runs Fri/Sat nights (typically 19:30 / 20:30 / 21:30)—view from Lianhuashan Park.", "灯光秀通常周五、周六晚（19:30/20:30/21:30）上演，莲花山顶视野最佳。"),
+        time: t2("2 h", "2 小时"),
+        tip: t2("547 m Free Sky observation deck offers panoramic views all the way to Hong Kong's New Territories.", "547 米云际观光层可一眼望穿深港两地天际线。"),
+      },
+    ],
+    food: [
+      { name: t2("Coconut Chicken Hotpot", "椰子鸡火锅"), zh: "椰子鸡", pinyin: "Yēzi jī", price: "¥100–150", note: t2("Shenzhen's signature mild hotpot: sweet fresh coconut water broth with tender Wenchang chicken and lime-soy dip.", "深圳标志性清甜火锅：纯鲜椰青水煮文昌鸡，蘸沙姜青桔酱油，完全不辣。") },
+      { name: t2("Chaoshan Beef Hotpot", "潮汕牛肉火锅"), zh: "潮汕牛肉火锅", pinyin: "Cháoshàn niúròu huǒguō", price: "¥90–140", note: t2("Hand-sliced fresh beef cooked for 8 seconds in clear bone broth with shacha sauce.", "现切鲜牛肉在清汤里涮 8 秒蘸沙茶酱，鲜嫩无比。") },
+      { name: t2("Cantonese Roast Meats & Dim Sum", "烧腊与早茶"), zh: "烧腊 · 早茶", pinyin: "Shāolà · Zǎochá", price: "¥40–100", note: t2("Available everywhere from malls to late-night street diners.", "从商场到宵夜大排档随处可见。") },
+    ],
+    gettingAround: [
+      t2("Shenzhen Metro accepts direct contactless tap with foreign Visa, Mastercard, JCB and Amex cards at every gate—plus Alipay/WeChat Transport QR codes.", "深圳地铁全线网支持直接拍境外 Visa、Mastercard、JCB、Amex 实体卡进站，也支持支付宝/微信乘车码。"),
+      t2("All Shenzhen taxis and city buses are 100% electric—quiet, clean and cheap via Didi.", "深圳出租车和公交已 100% 电动化，安静整洁，用滴滴叫车很方便。"),
+      t2("Instant tax refund (即买即退) is available at MixC (万象城), MixC World (万象天地) and major DJI/Huawei flagships.", "深圳万象城、万象天地及大疆/华为旗舰店支持离境退税即买即退。"),
+    ],
+    transit240: t2(
+      "Guangdong: the whole province is allowed on 240-hour visa-free transit when entering via an eligible port such as Shenzhen Bao'an Airport (SZX) or Shekou Cruise Home Port. Important: walk-in land crossings (Futian / Luohu) are NOT 240-hour transit entry ports (though eligible passports can apply for a 5-day Shenzhen Port Visa on arrival at Luohu/Huanggang/Shekou).",
+      "广东：经深圳宝安机场（SZX）或蛇口邮轮母港等适用口岸入境，240 小时过境免签可在广东全省活动。注意：福田/罗湖步行陆路口岸不可办 240 小时过境免签（符合条件护照可在罗湖/皇岗/蛇口口岸办理 5 天深圳特区旅游签证）。"
+    ),
+    nearby: t2("Hong Kong (14 min by bullet train), Guangzhou (30 min), Macau (1 h ferry from Shekou)", "香港（高铁 14 分钟）、广州（30 分钟）、澳门（蛇口快船 1 小时）"),
+    faq: [
+      { q: t2("Can I cross from Hong Kong to Shenzhen for a day trip?", "可以从香港去深圳一日游吗？"), a: t2("Yes! If your passport has 30-day visa-free entry or a Chinese visa, take the 14-minute bullet train from West Kowloon to Futian or MTR to Lok Ma Chau/Lo Wu. Without a visa, eligible nationalities can get a 5-day Shenzhen Port Visa at Luohu, Huanggang or Shekou.", "可以！持 30 天免签护照或中国签证可直接坐 14 分钟高铁从西九龙到福田，或坐港铁到福田/罗湖口岸。无签证的符合条件国籍可在罗湖、皇岗或蛇口办 5 天深圳特区口岸签证。") },
+      { q: t2("Can I tap my Visa/Mastercard on the Shenzhen Metro?", "深圳地铁可以直接刷境外 Visa/Mastercard 吗？"), a: t2("Yes, every Shenzhen Metro gate supports contactless foreign credit/debit cards as well as Alipay/WeChat QR codes.", "可以，深圳地铁全线闸机支持直接拍境外信用卡/借记卡，也支持支付宝/微信乘车码。") },
+      { q: t2("Is Huaqiangbei still worth visiting in 2026?", "2026 年华强北还值得逛吗？"), a: t2("Yes—it is the epicenter of consumer gadgets, drone parts, custom keyboards, phone accessories and tech prototyping. Go between 11:00 and 18:00 when stalls are open.", "非常值得——这里依然是全球数码配件、无人机零件、客制化键盘与硬件原型中心，建议 11:00–18:00 前往。") },
+    ],
+  },
+
+  /* ------------------------------------------------------------------ HANGZHOU */
+  {
+    id: "hangzhou",
+    name: t4("Hangzhou", "杭州", "杭州", "항저우"),
+    zh: "杭州",
+    province: t2("Zhejiang", "浙江"),
+    image: "https://images.unsplash.com/photo-1731152603302-60bf370dd1f9?auto=format&fit=crop&w=1400&q=80",
+    summary: t4(
+      "Misty West Lake, emerald Longjing tea hills and ancient Lingyin Temple—just a 45-minute bullet train from Shanghai. Served by Xiaoshan Airport (HGH); use Alipay QR on the metro.",
+      "烟雨西湖、龙井茶山与千年灵隐寺——距上海仅 45 分钟高铁。配套萧山机场（HGH），地铁使用支付宝乘车码最顺滑。",
+      "霧に包まれた西湖・龍井茶村・霊隠寺へ、上海から新幹線わずか45分。蕭山空港（HGH）利用、地下鉄はアリペイQRが必須。",
+      "안개 낀 서호(시후), 룽징 녹차 마을, 영은사—상하이에서 고속열차로 단 45분! 샤오산 공항(HGH) 이용, 지하철은 알리페이 QR 추천."
+    ),
+    seoTitle: t4(
+      "Hangzhou First-Timer Survival Guide (2026): West Lake, Shanghai Bullet Train & HGH Airport",
+      "杭州首访生存指南（2026）：西湖、龙井茶村、上海 45 分钟高铁与萧山机场（HGH）",
+      "杭州観光サバイバルガイド（2026）：西湖・龍井茶村・上海から新幹線45分・蕭山空港",
+      "항저우 여행 완벽 가이드 (2026): 서호·룽징 차밭·상하이 고속열차 45분·샤오산 공항"
+    ),
+    bestTime: t2("Mar–May, Sep–Nov", "3–5 月、9–11 月"),
+    days: t2("2–3 days", "2–3 天"),
+    budget: t2("¥450–800 / day", "每天 ¥450–800"),
+    difficulty: 1,
+    tapCardOnMetro: false,
+    airports: [
+      {
+        code: "HGH",
+        name: t2("Hangzhou Xiaoshan International Airport", "杭州萧山国际机场"),
+        distance: t2("About 30 km (40–50 min)", "约 30 公里（40–50 分钟）"),
+        transfer: t2(
+          "Metro Line 19 (Airport Express) takes ~30 min to Hangzhou East Railway Station and ~40 min to downtown (¥7–9; use Alipay Transport QR code). Didi/taxi to West Lake costs about ¥90–130.",
+          "地铁 19 号线（机场快线）约 30 分钟到杭州东站、40 分钟进市区（¥7–9；用支付宝出行乘车码）。打车或滴滴到西湖边约 ¥90–130。"
+        ),
+        trap: t2(
+          "Hangzhou has two major bullet-train hubs: Hangzhou East (杭州东站, fastest connections to Shanghai Hongqiao in 45 min) and Hangzhou Station (杭州站, right next to West Lake). Double-check which station is on your ticket.",
+          "杭州有两个常用高铁站：杭州东站（车次最多，45 分钟直达上海虹桥）和杭州站/城站（紧邻西湖）。看清车票站名别跑错。"
+        ),
+      },
+    ],
+    neighborhoods: [
+      { name: t2("Hubin / East Bank of West Lake", "湖滨 / 西湖东岸"), zh: "湖滨", goodFor: t2("First-timers: step straight onto West Lake promenade, Metro Line 1 (Longxiangqiao), musical fountain and restaurants.", "首次来访者：出门即西湖步道，地铁 1 号线龙翔桥站，近音乐喷泉和餐饮。") },
+      { name: t2("Hefang Street / Southern Song Imperial Street", "河坊街 / 南宋御街"), zh: "河坊街", goodFor: t2("Traditional timber architecture, evening snacks and boutique hotels.", "传统古建街区、夜间小吃与特色精品酒店。") },
+      { name: t2("Manjuelong / Tea Hills", "满觉陇 / 茶山民宿区"), zh: "满觉陇", goodFor: t2("Quiet hillside boutique stays surrounded by osmanthus trees and Longjing tea terraces.", "桂花树与龙井茶园环绕的静谧山景民宿。") },
+    ],
+    attractions: [
+      {
+        name: t2("West Lake (Xi Hu)", "西湖"),
+        zh: "西湖",
+        ticket: t2("Free (boat to Three Pools Mirroring the Moon ¥55–70)", "免费（乘船登三潭印月岛 ¥55–70）"),
+        booking: t2("No booking needed.", "无需预约。"),
+        time: t2("Half to full day", "半天至一天"),
+        tip: t2("Walk or cycle Su Causeway (苏堤) before 08:30 to beat tour groups. Take a hand-rowed wooden boat for the iconic view printed on China's ¥1 banknote.", "早上 8:30 前漫步或骑行苏堤避开人潮。乘摇橹船打卡 1 元人民币背面实景“三潭印月”。"),
+      },
+      {
+        name: t2("Longjing Tea Village & Nine Creeks (Jiuxi)", "龙井村与九溪十八涧"),
+        zh: "龙井村 · 九溪烟树",
+        ticket: t2("Free", "免费"),
+        booking: t2("No booking needed.", "无需预约。"),
+        time: t2("3–4 h", "3–4 小时"),
+        tip: t2("Take Didi to Longjing Village, sip fresh Dragon Well green tea overlooking terraced hills, then hike 4 km downhill along the shaded streams of Nine Creeks.", "打滴滴到龙井村品一杯明前龙井茶看梯田茶山，再沿林荫溪流徒步 4 公里下山穿过九溪十八涧。"),
+      },
+      {
+        name: t2("Lingyin Temple & Feilai Feng", "灵隐寺与飞来峰"),
+        zh: "灵隐寺",
+        ticket: t2("Feilai Feng ¥45 + Lingyin Temple ¥30", "飞来峰 ¥45 + 灵隐寺 ¥30"),
+        booking: t2("Buy on the day or 1 day ahead online; arrive before 08:30 on weekends.", "当天或提前 1 天网上购票；周末务必 8:30 前抵达。"),
+        time: t2("2–3 h", "2–3 小时"),
+        tip: t2("Centuries-old Buddhist cliff carvings and incense-filled halls—plus a famous vegetarian noodle hall inside the temple.", "千年摩崖石刻与古刹禅意，寺内十方苑素面非常值得一试。"),
+      },
+      {
+        name: t2("Wuzhen Water Town (Day Trip)", "乌镇西栅（顺游一日游）"),
+        zh: "乌镇西栅",
+        ticket: t2("¥150", "¥150"),
+        booking: t2("Buy online or at the gate.", "网上或现场购票。"),
+        time: t2("Full day", "一整天"),
+        tip: t2("About 1.5 h by direct bus or train+taxi from Hangzhou—stay until sunset when lantern-lit canals glow.", "距杭州约 1.5 小时车程，务必留到日落看灯笼倒映运河的夜景。"),
+      },
+    ],
+    food: [
+      { name: t2("Dongpo Pork", "东坡肉"), zh: "东坡肉", pinyin: "Dōngpō ròu", price: "¥30–60", note: t2("Slow-braised glazed pork belly in Shaoxing wine—melts in the mouth.", "绍兴黄酒慢炖的酱香五花肉，入口即化。") },
+      { name: t2("Longjing Tea Shrimp", "龙井虾仁"), zh: "龙井虾仁", pinyin: "Lóngjǐng xiārén", price: "¥68–120", note: t2("Delicate river shrimp stir-fried with fragrant Dragon Well green tea leaves—completely non-spicy.", "嫩滑河虾仁配清香龙井茶叶，完全不辣。") },
+      { name: t2("Pian'erchuan Noodles", "片儿川"), zh: "片儿川", pinyin: "Piàn'érchuān", price: "¥18–30", note: t2("Hangzhou's beloved noodle soup with bamboo shoots, pickled greens and sliced pork.", "杭州招牌面：冬笋、雪菜配瘦肉片，汤鲜爽口。") },
+    ],
+    gettingAround: [
+      t2("Hangzhou is Alipay's hometown—open Alipay → Transport → Hangzhou Metro QR code to ride every metro line and bus (foreign credit cards cannot be tapped directly at gates).", "杭州是支付宝大本营——打开支付宝 → 出行 → 杭州地铁乘车码即可刷遍地铁公交（闸机暂不支持直接拍境外实体信用卡）。"),
+      t2("45-minute bullet trains run every 15–20 minutes between Shanghai Hongqiao and Hangzhou East—an effortless day trip or 2-night stop.", "上海虹桥 ↔ 杭州东每 15–20 分钟一班高铁，最快 45 分钟直达，一日游或住两晚都极顺滑。"),
+      t2("Weekend traffic around West Lake is heavily restricted—use the metro + shared bikes instead of taxis.", "周末西湖景区单双号限行且极堵，坐地铁配共享单车比打车快得多。"),
+    ],
+    transit240: t2(
+      "Zhejiang: the whole province is allowed on 240-hour visa-free transit (Hangzhou, Wuzhen, Ningbo, Yiwu), and it connects seamlessly with Shanghai and Jiangsu. Entry/exit ports include Hangzhou Xiaoshan (HGH), Ningbo (NGB) and Wenzhou (WNZ).",
+      "浙江：240 小时过境免签全省可活动（含杭州、乌镇、宁波、义乌），并可与上海、江苏无缝串联。适用口岸含杭州萧山（HGH）、宁波（NGB）、温州（WNZ）。"
+    ),
+    nearby: t2("Shanghai (45 min by bullet train), Suzhou (1.5 h), Wuzhen (1.5 h), Huangshan (1.5 h by train)", "上海（高铁 45 分钟）、苏州（1.5 小时）、乌镇（1.5 小时）、黄山（高铁 1.5 小时）"),
+    faq: [
+      { q: t2("Can I visit Hangzhou as a day trip from Shanghai?", "可以从上海去杭州一日游吗？"), a: t2("Yes! High-speed trains from Shanghai Hongqiao reach Hangzhou East in 45 minutes. Leave by 08:00 to fit West Lake, Longjing Tea Village and dinner before the evening train back.", "完全可以！上海虹桥到杭州东高铁仅 45 分钟。早上 8 点出发，一天足够逛西湖、龙井村并吃晚饭再坐高铁回上海。") },
+      { q: t2("Can I tap my foreign Visa/Mastercard on the Hangzhou Metro?", "杭州地铁能直接拍外国信用卡吗？"), a: t2("No—use the Hangzhou Metro QR code inside Alipay → Transport (takes 30 seconds to activate) or buy a single-ride token at the station machine.", "暂不支持——请在支付宝 → 出行里开通杭州地铁乘车码（30 秒搞定），或在车站售票机买单程票。") },
+      { q: t2("What is the best season to visit West Lake?", "什么季节去西湖最美？"), a: t2("Spring (Mar–May, willow blossoms and fresh Longjing tea harvest) and autumn (Sep–Nov, golden osmanthus scent and cool breezes). Summers (Jul–Aug) can be very hot.", "春季（3–5 月，桃红柳绿与明前龙井采摘）和秋季（9–11 月，满城桂花香且凉爽）。7–8 月较闷热。") },
+    ],
+  },
+
+  /* ------------------------------------------------------------------ HARBIN */
+  {
+    id: "harbin",
+    name: t4("Harbin", "哈尔滨", "ハルビン", "하얼빈"),
+    zh: "哈尔滨",
+    province: t2("Heilongjiang", "黑龙江"),
+    image: "https://images.unsplash.com/photo-1517299321609-52687d1bc55a?auto=format&fit=crop&w=1400&q=80",
+    summary: t4(
+      "China's Ice City: giant glowing castles at Harbin Ice & Snow World, Russian-era Central Street and Saint Sophia Cathedral. Read our -25°C survival tips for phone batteries & layering.",
+      "中国冰城：哈尔滨冰雪大世界巨型发光冰城堡、俄式风情中央大街与圣索菲亚教堂。必看 -25°C 极寒生存指南：防冻手机贴暖宝宝与三层穿衣法。",
+      "中国の氷都ハルビン：氷雪大世界の巨大氷城、中央大街、聖ソフィア大聖堂。-25℃対策（スマホ背面のカイロ・防寒レイヤリング）も完全収録。",
+      "중국의 얼음 도시 하얼빈: 빙설대세계 초대형 얼음성, 중앙대가, 성 소피아 성당. 영하 25도 스마트폰 배터리 방전 방지(핫팩) 및 방한 생존 팁 포함."
+    ),
+    seoTitle: t4(
+      "Harbin Ice Festival Survival Guide (2026): -25°C Gear, Ice & Snow World & HRB Airport",
+      "哈尔滨冰雪大世界首访生存指南（2026）：-25°C 极寒防冻装备、中央大街与机场（HRB）",
+      "ハルビン氷祭りサバイバルガイド（2026）：-25℃防寒対策・氷雪大世界・ハルビン空港",
+      "하얼빈 빙등제·빙설대세계 가이드 (2026): 영하 25도 방한 준비물·중앙대가·공항"
+    ),
+    bestTime: t2("Late Dec – mid Feb (Ice Festival peak)", "12 月下旬–2 月中旬（冰雪季盛期）"),
+    days: t2("2–3 days", "2–3 天"),
+    budget: t2("¥450–850 / day", "每天 ¥450–850"),
+    difficulty: 2,
+    tapCardOnMetro: false,
+    airports: [
+      {
+        code: "HRB",
+        name: t2("Harbin Taiping International Airport", "哈尔滨太平国际机场"),
+        distance: t2("About 38 km (45–60 min)", "约 38 公里（45–60 分钟）"),
+        transfer: t2(
+          "Airport Bus Line 3 goes directly to Central Street (¥20, ~55 min). Didi/taxi to Daoli / Central Street costs ¥100–140.",
+          "机场大巴 3 号线直达中央大街（¥20，约 55 分钟）。打车或滴滴到道里区/中央大街约 ¥100–140。"
+        ),
+        trap: t2(
+          "There is NO metro to HRB airport yet. In winter, put your parka, beanie and gloves in your carry-on bag so you can gear up BEFORE stepping outside the terminal into -20°C air.",
+          "哈尔滨机场目前尚未通地铁。冬季务必把羽绒服、帽子和手套放在随身登机包里，走出航站楼面对 -20°C 寒风前先穿戴好。"
+        ),
+      },
+    ],
+    neighborhoods: [
+      { name: t2("Central Street (Zhongyang Dajie) / Daoli", "中央大街 / 道里区"), zh: "中央大街", goodFor: t2("First-timers: walk to Saint Sophia Cathedral, Songhua River and Metro Line 2 straight to Ice & Snow World.", "首次来访者：步行可达圣索菲亚教堂、松花江，坐地铁 2 号线直达冰雪大世界。") },
+      { name: t2("Sun Island / Songbei", "太阳岛 / 松北区"), zh: "松北区", goodFor: t2("Closest to Ice & Snow World and Snow Expo; newer resort hotels.", "紧邻冰雪大世界和雪博会，较新的度假酒店多。") },
+    ],
+    attractions: [
+      {
+        name: t2("Harbin Ice & Snow World", "哈尔滨冰雪大世界"),
+        zh: "哈尔滨冰雪大世界",
+        ticket: t2("About ¥328", "约 ¥328"),
+        booking: t2("Book 3–7 days ahead on Trip.com (passport required). Runs roughly late Dec to mid-Feb depending on weather.", "凭护照提前 3–7 天在 Trip.com 购票。通常 12 月下旬至次年 2 月中旬开放（视气温而定）。"),
+        time: t2("3–4 h", "3–4 小时"),
+        tip: t2("Enter around 14:30 to see the crystal ice castles in daylight AND stay past 16:00 when every tower lights up at dusk. Take Metro Line 2 directly to Ice & Snow World station to skip freezing taxi queues.", "下午 14:30 左右入园，既能拍蓝天冰雕，又能看 16:00 亮灯的魔幻夜景。坐地铁 2 号线直达冰雪大世界站，避免寒风中苦等出租车。"),
+      },
+      {
+        name: t2("Central Street (Zhongyang Dajie)", "中央大街"),
+        zh: "中央大街",
+        ticket: t2("Free", "免费"),
+        booking: t2("No booking needed.", "无需预约。"),
+        time: t2("2 h", "2 小时"),
+        tip: t2("1.4 km cobblestone pedestrian street lined with 1900s Russian Baroque buildings. Eat a ¥5 Modern Popsicle (马迭尔冰棍) outdoors in -20°C—a Harbin rite of passage.", "1.4 公里百年面包石步行街，满街俄式巴洛克建筑。在 -20°C 室外啃一根 ¥5 的马迭尔冰棍是哈尔滨必做仪式。"),
+      },
+      {
+        name: t2("Saint Sophia Cathedral", "圣索菲亚教堂"),
+        zh: "圣索菲亚教堂",
+        ticket: t2("Square free; interior ¥20", "广场免费；入内参观 ¥20"),
+        booking: t2("Buy on the day.", "当天购票。"),
+        time: t2("1 h", "1 小时"),
+        tip: t2("Neo-Byzantine green onion-dome cathedral—magical when lit up during snowfall at night.", "新拜占庭风格绿色洋葱头穹顶教堂，雪夜亮灯时宛如童话。"),
+      },
+      {
+        name: t2("Siberian Tiger Park & Sun Island Snow Expo", "东北虎林园与太阳岛雪博会"),
+        zh: "东北虎林园 · 太阳岛",
+        ticket: t2("Tiger Park ~¥130; Snow Expo ~¥198", "虎林园约 ¥130；雪博会约 ¥198"),
+        booking: t2("Buy online or at the gate.", "网上或现场购票。"),
+        time: t2("Half day", "半天"),
+        tip: t2("Pair daytime giant snow sculptures at Sun Island with Ice & Snow World in the late afternoon.", "上午看太阳岛巨型雪雕，下午顺路直奔冰雪大世界。"),
+      },
+    ],
+    food: [
+      { name: t2("Guo Bao Rou (Crispy Sweet-and-Sour Pork)", "锅包肉"), zh: "锅包肉", pinyin: "Guōbāoròu", price: "¥45–68", note: t2("Harbin's iconic dish: paper-thin pork fried twice until shatteringly crisp, tossed in golden tangy-sweet sauce.", "哈尔滨头号名菜：外酥里嫩的炸猪里脊裹酸甜金黄芡汁，不辣且老少皆宜。") },
+      { name: t2("Iron-Pot Stew (Tieguo Dun)", "东北铁锅炖"), zh: "铁锅炖（排骨/大鹅）", pinyin: "Tiěguō dùn", price: "¥100–180", note: t2("Hearty wood-fired stew of pork ribs or goose with cornmeal flatbreads baked right on the pot rim—ultimate -25°C warmer.", "柴火大铁锅炖排骨或大鹅，锅边贴玉米饼子，-25°C 极寒最爽暖身硬菜。") },
+      { name: t2("Harbin Russian Cuisine & Modern Popsicle", "俄式西餐与马迭尔冰棍"), zh: "俄式红菜汤 · 马迭尔冰棍", pinyin: "Éshì xīcān · Mǎdié'ěr bīnggùn", price: "¥5–120", note: t2("Try borscht and braised beef in bread bowls at Huamei (华梅西餐厅) or Portman.", "在华梅或波特曼尝地道俄式红菜汤和罐焖牛肉。") },
+    ],
+    gettingAround: [
+      t2("-25°C Winter Survival #1 — Phone Battery Rescue: iPhones and Android phones shut down in 10 minutes at -20°C. Stick a disposable adhesive heat pack (暖宝宝, ¥2 at any convenience store) directly onto the BACK of your phone case, and keep a 3C-certified power bank in your inner coat pocket.", "-25°C 极寒生存铁律 1 — 救活手机电量：零下 20 度时 iPhone/安卓手机 10 分钟就可能直接冻关机！去便利店买 2 元一片的“暖宝宝”直接贴在手机壳背面，并把带 3C 标识的充电宝揣在羽绒服内袋保温。"),
+      t2("-25°C Winter Survival #2 — Touchscreen Gloves & Thermal Layering: wear 3 layers (merino/Heattech thermal base + fleece mid-layer + long windproof down parka), fleece-lined windproof pants, wool socks + anti-slip snow boots, ear-covering hat, and touchscreen gloves (plus a thick mitten shell over them—never pull bare fingers out for more than 20 seconds).", "-25°C 极寒生存铁律 2 — 触屏手套与三层穿衣法：遵循三层叠穿（保暖速干内衣 + 抓绒中层 + 长款防风羽绒服）、加绒防风裤、羊毛袜配防滑雪地靴、护耳雷锋帽，以及触屏手套（外加防风滑雪并指手套——光手掏出超过 20 秒就可能冻僵）。"),
+      t2("Use Metro Line 2 (Alipay Transport QR code; foreign cards cannot be tapped directly) to reach Ice & Snow World and Sun Island—it is warm, fast, and avoids winter taxi shortages.", "坐地铁 2 号线（用支付宝出行乘车码；暂不支持直接拍境外实体卡）直达冰雪大世界和太阳岛——暖和准时，避开严寒打不到车的窘境。"),
+    ],
+    transit240: t2(
+      "Heilongjiang: Harbin city administrative area only on 240-hour visa-free transit. Entry/exit port: Harbin Taiping International Airport (HRB). You can combine Harbin with Beijing (4.5 h bullet train) or Shanghai during your 240 hours.",
+      "黑龙江：240 小时过境免签仅限哈尔滨市行政区域内活动。适用出入境口岸：哈尔滨太平国际机场（HRB）。240 小时内可乘高铁（4.5 小时）与北京或其他允许省市串联。"
+    ),
+    nearby: t2("Beijing (4.5 h by high-speed train), Yabuli Ski Resort (1.5 h by train — check 240h boundary), Snow Town / Xuexiang (5 h by road — outside 240h zone)", "北京（高铁 4.5 小时）、亚布力滑雪场（高铁 1.5 小时）、雪乡（车程 5 小时——不在 240 小时范围内）"),
+    faq: [
+      { q: t2("Why did my iPhone die at 70% battery in Harbin?", "为什么我的 iPhone 在哈尔滨 70% 电量突然关机？"), a: t2("Lithium-ion batteries lose voltage rapidly below -15°C. Stick an adhesive heat pack (暖宝宝) onto the back of your phone case and keep your phone in an inner jacket pocket between photos.", "锂电池在 -15°C 以下电压会骤降。把一片暖宝宝直接贴在手机壳背面，不拍照时放进羽绒服内兜保温即可解决。") },
+      { q: t2("What should I wear for Harbin Ice & Snow World?", "去哈尔滨冰雪大世界该怎么穿？"), a: t2("Three-layer thermal system: merino/thermal base + fleece + long down parka, fleece-lined pants, wool socks with toe warmers inside anti-slip boots, ear-covering hat, scarf, and touchscreen gloves under thick mittens. Indoor restaurants and hotels are heated to 22–25°C, so wear layers you can peel off easily.", "三层穿衣法：保暖内衣 + 抓绒 + 长款羽绒服、加绒防风裤、羊毛袜配足贴与防滑靴、护耳帽、围巾和触屏手套套滑雪手套。室内暖气高达 22–25°C，穿方便穿脱的叠层最舒服。") },
+      { q: t2("When is Harbin Ice & Snow World open?", "哈尔滨冰雪大世界每年什么时候开放？"), a: t2("Usually from around December 20 to mid-February each winter, depending on temperatures. Check exact opening dates before booking flights.", "通常每年 12 月 20 日前后至次年 2 月中旬开放（视当年气温而定），订机票前请确认当季开园日期。") },
     ],
   },
 ];

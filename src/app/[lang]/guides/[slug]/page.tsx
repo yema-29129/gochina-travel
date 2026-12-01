@@ -5,6 +5,8 @@ import { CheckCircle2, Clock, ArrowRight } from "lucide-react";
 import { href, isLang, LANGS, t4, tx } from "@/lib/i18n";
 import { buildMetadata, articleLd, breadcrumbLd, faqLd } from "@/lib/seo";
 import { GUIDES, getGuide } from "@/data/guides";
+import { getTool } from "@/data/tools";
+import type { ToolId } from "@/data/types";
 import { UI } from "@/data/ui";
 import { PageHeader } from "@/components/PageHeader";
 import { Blocks } from "@/components/Blocks";
@@ -13,6 +15,7 @@ import { IconBox } from "@/components/IconBox";
 import { JsonLd } from "@/components/JsonLd";
 import { AdSlot } from "@/components/AdSlot";
 import { HelpContactCard } from "@/components/HelpContactCard";
+import { PreTripJourneyBar, stepForGuide } from "@/components/PreTripJourneyBar";
 
 type P = { params: Promise<{ lang: string; slug: string }> };
 
@@ -28,6 +31,45 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
 }
 
 const HUB: Record<string, string> = { visa: "/visa", money: "/money", food: "/money", transport: "/transport", practical: "/guides" };
+
+const GUIDE_TOOLS: Record<string, [ToolId, ToolId]> = {
+  "visa-free-countries": ["visa-checker", "packing-checklist"],
+  "240-hour-transit": ["visa-checker", "powerbank-airport"],
+  "china-tourist-visa-l": ["visa-checker", "packing-checklist"],
+  "special-visa-free": ["visa-checker", "crowd-calendar"],
+  "online-arrival-card": ["visa-checker", "packing-checklist"],
+  "arrival-immigration": ["visa-checker", "rescue-cards"],
+  "alipay-wechat-pay": ["payment-fee-calculator", "currency-converter"],
+  "atm-cash-dcc": ["currency-converter", "payment-fee-calculator"],
+  "internet-esim": ["app-checker", "esim-calculator"],
+  "essential-apps": ["app-checker", "esim-calculator"],
+  "high-speed-trains": ["china-metro-maps", "ticket-alarm"],
+  "metro-didi-maps": ["china-metro-maps", "taxi-card"],
+  "domestic-flights": ["powerbank-airport", "packing-checklist"],
+  "airports": ["powerbank-airport", "taxi-card"],
+  "shared-bikes": ["china-metro-maps", "payment-fee-calculator"],
+  "driving-in-china": ["taxi-card", "rescue-cards"],
+  "food-ordering-allergies": ["chinese-dish-decoder", "allergy-card"],
+  "bubble-tea-coffee": ["chinese-dish-decoder", "phrasebook"],
+  "food-delivery-luggage": ["chinese-dish-decoder", "taxi-card"],
+  "shopping-tax-refund": ["tax-refund-calculator", "currency-converter"],
+  "hotels-in-china": ["taxi-card", "budget-estimator"],
+  "medications-customs-lost-phone": ["rescue-cards", "packing-checklist"],
+  "attraction-tickets": ["ticket-alarm", "crowd-calendar"],
+  "when-to-go": ["crowd-calendar", "budget-estimator"],
+  "safety-health": ["rescue-cards", "phrasebook"],
+  "no-chinese-phone-number": ["app-checker", "esim-calculator"],
+  "daily-realities-culture-shock": ["phrasebook", "rescue-cards"],
+  "solo-travel-china": ["budget-estimator", "crowd-calendar"],
+  "hong-kong-to-mainland": ["visa-checker", "china-metro-maps"],
+};
+
+const RECOMMENDED_TOOLS_TITLE = t4(
+  "Interactive Tools for This Step",
+  "本步配套交互工具（强烈推荐）",
+  "このステップで役立つ無料ツール",
+  "이 단계에 꼭 필요한 무료 도구"
+);
 
 export default async function GuidePage({ params }: P) {
   const { lang, slug } = await params;
@@ -178,6 +220,7 @@ export default async function GuidePage({ params }: P) {
 
       <div className="mx-auto grid max-w-7xl gap-8 px-4 py-10 sm:px-6 lg:grid-cols-[1fr_300px]">
         <article className="min-w-0">
+          <PreTripJourneyBar currentStep={stepForGuide(slug, guide.category)} lang={lang} />
           <div className="rounded-xl border border-slate-200 border-l-4 border-l-emerald-600 bg-white p-5 shadow-xs">
             <h2 className="mb-3 text-sm font-bold uppercase tracking-wide text-emerald-800">{t.keyPoints}</h2>
             <ul className="space-y-2.5 text-sm">
@@ -203,6 +246,33 @@ export default async function GuidePage({ params }: P) {
               <Faq items={guide.faq} lang={lang} />
             </section>
           )}
+
+          {(() => {
+            const pair = GUIDE_TOOLS[slug] ?? ["visa-checker", "payment-fee-calculator"];
+            const toolCards = pair.map(getTool).filter((x): x is NonNullable<typeof x> => !!x);
+            if (!toolCards.length) return null;
+            return (
+              <section className="no-print mt-12">
+                <h2 className="mb-4 text-xl font-bold text-slate-900">{tx(RECOMMENDED_TOOLS_TITLE, lang)}</h2>
+                <div className="grid gap-3 sm:grid-cols-2">
+                  {toolCards.map((tool) => (
+                    <Link
+                      key={tool.id}
+                      href={href(lang, `/tools/${tool.id}`)}
+                      className="group flex items-start gap-3 rounded-xl border border-red-100 bg-red-50/40 p-4 transition hover:border-red-300 hover:bg-white hover:shadow-sm"
+                    >
+                      <IconBox name={tool.icon} size="sm" />
+                      <div className="min-w-0 flex-1">
+                        <div className="font-semibold text-slate-900 group-hover:text-red-600">{tx(tool.title, lang)}</div>
+                        <p className="mt-1 line-clamp-2 text-xs text-slate-600">{tx(tool.desc, lang)}</p>
+                      </div>
+                      <ArrowRight className="mt-1 h-4 w-4 shrink-0 text-red-500" />
+                    </Link>
+                  ))}
+                </div>
+              </section>
+            );
+          })()}
 
           {related.length > 0 && (
             <section className="mt-12">

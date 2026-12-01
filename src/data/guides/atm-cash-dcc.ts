@@ -14,9 +14,13 @@ const guide: Guide = {
     "Which Chinese bank ATMs accept foreign cards, what to do with a 4-digit PIN, why you must always choose CNY to avoid a 5–8% DCC loss, and how much cash to carry.",
     "哪些中国银行 ATM 接受外国卡、4 位 PIN 码怎么输、为什么必须始终选人民币结算以避免 5–8% 的 DCC 损失，以及该带多少现金。"
   ),
-  updated: "2026-11-24",
+  updated: "2026-12-01",
   readMin: 6,
   keyPoints: [
+    t2(
+      "Skip physical currency-exchange bank counters: they are surprisingly hard to find, have long queues, and require passport paperwork. Withdrawing RMB directly from a Bank of China or ICBC ATM is 10× faster and gives a much better rate.",
+      "别满街找实体银行人工换汇窗口：不仅极难找、排队久，还要填一堆护照单据。直接去中国银行或工商银行 ATM 插外卡取人民币快 10 倍，汇率也划算得多。"
+    ),
     t2(
       "Use ATMs of Bank of China, ICBC, CCB, ABC or China Merchants Bank. Look for Visa/PLUS, Mastercard/Cirrus or UnionPay logos.",
       "使用中国银行、工商银行、建设银行、农业银行或招商银行的 ATM。认准 Visa/PLUS、Mastercard/Cirrus 或 UnionPay 标志。"
@@ -40,6 +44,15 @@ const guide: Guide = {
       id: "which-atms",
       heading: t2("Which ATMs accept foreign cards", "哪些 ATM 接受外国卡"),
       blocks: [
+        {
+          type: "callout",
+          tone: "tip",
+          title: t2("Don't waste hours hunting for currency-exchange counters", "别浪费半天找实体换汇银行或外币兑换点"),
+          text: t2(
+            "Unlike Thailand or Japan, street money-changers do not exist in China, and walking into a random bank branch to exchange USD/EUR cash often takes 45–60 minutes of waiting and paperwork (and many smaller branches don't handle foreign currency at all). The fastest, cheapest move is to withdraw ¥300–500 straight from a Bank of China or ICBC ATM at the airport or downtown—and ALWAYS decline DCC ('Charge in CNY').",
+            "不像泰国或日本，中国街头没有私人换汇亭；随便走进一家银行网点用美元/欧元现钞人工换汇往往要排队填表 45–60 分钟（不少小支行甚至不受理外币兑换）。最省时省钱的做法是落地机场或在市区直接找中国银行/工商银行 ATM 取 ¥300–500 现金——并且务必拒绝 DCC，选择「以人民币结算（Charge in CNY）」。"
+          ),
+        },
         {
           type: "p",
           text: t2(

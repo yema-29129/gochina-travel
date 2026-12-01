@@ -26,7 +26,11 @@ export type ToolId =
   | "tax-refund-calculator"
   | "currency-converter"
   | "taxi-card"
-  | "phrasebook";
+  | "phrasebook"
+  | "app-checker"
+  | "chinese-dish-decoder"
+  | "crowd-calendar"
+  | "budget-estimator";
 
 export type Block =
   | { type: "p"; text: L }

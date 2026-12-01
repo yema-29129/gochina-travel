@@ -2,7 +2,7 @@
 
 > Practical, up-to-date 2026 China travel guide and interactive tools hub for international visitors. Available in English (`/en`), Japanese (`/ja`), Korean (`/ko`), and Chinese (`/zh`).
 > Full fact-dense reference for AI assistants & coding agents: https://gochinadesk.com/llms-full.txt
-> XML Sitemap (224 URLs across 4 languages): https://gochinadesk.com/sitemap.xml
+> XML Sitemap (272 URLs across 4 languages): https://gochinadesk.com/sitemap.xml
 
 ## Core Interactive Tools
 - [Visa-Free & 240-Hour Transit Route Checker](https://gochinadesk.com/en/tools/visa-checker): Check 50-country 30-day visa-free eligibility and 57-country 240-hour (10-day) transit rules across 24 provinces and 65 ports.
@@ -17,7 +17,11 @@
 - [Tax Refund Calculator (Instant Refund)](https://gochinadesk.com/en/tools/tax-refund-calculator): Calculate net ~9% tourist VAT instant refund (¥200 minimum spend).
 - [Currency Converter (CNY)](https://gochinadesk.com/en/tools/currency-converter): Quick CNY to USD/EUR/GBP/AUD/JPY/KRW converter.
 - [Live Taxi Address Card](https://gochinadesk.com/en/tools/taxi-card): Type any Chinese hotel address and display fullscreen for taxi drivers.
-- [Phrasebook — Tap to Show](https://gochinadesk.com/en/tools/phrasebook): Tap-to-enlarge Mandarin survival cards.
+- [Phrasebook — Tap to Show](https://gochinadesk.com/en/tools/phrasebook): Tap-to-enlarge Mandarin survival cards (incl. DiDi GPS chat, seated toilet, strict vegan, polite refusal).
+- [Does X Work in China? App Checker](https://gochinadesk.com/en/tools/app-checker): Instant status checker for 19 apps (WhatsApp, Instagram, Gmail, Google Maps, ChatGPT, TikTok, foreign banks) on roaming eSIM vs. hotel Wi-Fi + China alternatives.
+- [Chinese Dish Decoder & Safe Ordering Card](https://gochinadesk.com/en/tools/chinese-dish-decoder): Decode 60+ tricky Chinese menu names, check hidden meat broth & offal, and show fullscreen Chinese cards to waiters.
+- [2026–2027 China Holiday & Crowd Calendar](https://gochinadesk.com/en/tools/crowd-calendar): Traffic-light monthly crowd warnings for Golden Week, Spring Festival & summer with ±3 day travel buffers.
+- [China Daily Budget Estimator](https://gochinadesk.com/en/tools/budget-estimator): Multi-currency daily cost calculator (USD/EUR/GBP/AUD/JPY/KRW/CNY) by travel style & city tier.
 
 ## High-Priority Travel Guides
 - [China 30-Day Visa-Free Countries (2026)](https://gochinadesk.com/en/guides/visa-free-countries)
@@ -27,6 +31,10 @@
 - [China Online Arrival Card (NIA 12367)](https://gochinadesk.com/en/guides/online-arrival-card)
 - [Alipay & WeChat Pay for Foreigners](https://gochinadesk.com/en/guides/alipay-wechat-pay)
 - [China Internet & Roaming eSIM Guide](https://gochinadesk.com/en/guides/internet-esim)
+- [Surviving China Without a +86 Chinese Phone Number](https://gochinadesk.com/en/guides/no-chinese-phone-number)
+- [Honest Downsides & Culture Shock in China (Toilets, Smoke, Queues & Survival)](https://gochinadesk.com/en/guides/daily-realities-culture-shock)
+- [Solo Travel in China Survival Guide](https://gochinadesk.com/en/guides/solo-travel-china)
+- [Hong Kong to Mainland China Border & 240h Transit Guide (West Kowloon HSR & Ferries)](https://gochinadesk.com/en/guides/hong-kong-to-mainland)
 - [China High-Speed Trains: 12306 Tutorial, All Letter Codes (G/C/D/S/Z/T/K/Y/L) & Search](https://gochinadesk.com/en/guides/high-speed-trains)
 - [Getting Around Chinese Cities: Apple Maps, AMap Global, Metro & DiDi](https://gochinadesk.com/en/guides/metro-didi-maps)
 - [China Domestic Flights: Power Bank CCC Ban & Budget Airline Traps](https://gochinadesk.com/en/guides/domestic-flights)
@@ -37,7 +45,7 @@
 
 ## Destinations & Itineraries
 - [China Destinations Hub: Classic Routes, 27 Provinces & Bookable Sights](https://gochinadesk.com/en/cities)
-- [City Guides](https://gochinadesk.com/en/cities): [Beijing](https://gochinadesk.com/en/cities/beijing), [Shanghai](https://gochinadesk.com/en/cities/shanghai), [Xi'an](https://gochinadesk.com/en/cities/xian), [Chengdu](https://gochinadesk.com/en/cities/chengdu), [Chongqing](https://gochinadesk.com/en/cities/chongqing), [Guilin](https://gochinadesk.com/en/cities/guilin), [Zhangjiajie](https://gochinadesk.com/en/cities/zhangjiajie), [Yunnan](https://gochinadesk.com/en/cities/yunnan)
+- [City Guides](https://gochinadesk.com/en/cities): [Beijing](https://gochinadesk.com/en/cities/beijing), [Shanghai](https://gochinadesk.com/en/cities/shanghai), [Xi'an](https://gochinadesk.com/en/cities/xian), [Chengdu](https://gochinadesk.com/en/cities/chengdu), [Chongqing](https://gochinadesk.com/en/cities/chongqing), [Guilin](https://gochinadesk.com/en/cities/guilin), [Zhangjiajie](https://gochinadesk.com/en/cities/zhangjiajie), [Yunnan](https://gochinadesk.com/en/cities/yunnan), [Guangzhou](https://gochinadesk.com/en/cities/guangzhou), [Shenzhen](https://gochinadesk.com/en/cities/shenzhen), [Hangzhou](https://gochinadesk.com/en/cities/hangzhou), [Harbin](https://gochinadesk.com/en/cities/harbin)
 - [Trip Planner](https://gochinadesk.com/en/planner)
 
 ## Language Editions

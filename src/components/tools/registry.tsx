@@ -23,6 +23,10 @@ export const TOOL_COMPONENTS: Record<ToolId, ComponentType<P>> = {
   "currency-converter": dynamic<P>(() => import("./CurrencyConverter"), { loading }),
   "taxi-card": dynamic<P>(() => import("./TaxiCard"), { loading }),
   phrasebook: dynamic<P>(() => import("./Phrasebook"), { loading }),
+  "app-checker": dynamic<P>(() => import("./AppChecker"), { loading }),
+  "chinese-dish-decoder": dynamic<P>(() => import("./ChineseDishDecoder"), { loading }),
+  "crowd-calendar": dynamic<P>(() => import("./CrowdCalendar"), { loading }),
+  "budget-estimator": dynamic<P>(() => import("./BudgetEstimator"), { loading }),
 };
 
 export function ToolRenderer({ id, lang }: { id: ToolId; lang: Lang }) {

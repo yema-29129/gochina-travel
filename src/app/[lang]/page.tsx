@@ -53,7 +53,7 @@ const U = {
     "ビザ免除確認、アリペイ・ウィーチャットペイ設定、eSIM容量計算、新幹線予約、全国地下鉄マップ、チケット手配までこれ1つで完結。",
     "무비자 확인, 알리페이·위챗페이 결제, 로밍 eSIM 계산기, 고속철도, 전국 지하철 노선도, 관광지 티켓 및 오프라인 중국어 카드까지 한 번에."
   ),
-  toolsTitle: t4("13 Interactive China Travel Tools", "13 个中国旅行实用工具", "中国旅行に役立つ13の無料ツール", "중국 여행 필수 13가지 무료 도구"),
+  toolsTitle: t4("17 Interactive China Travel Tools", "17 个中国旅行实用工具", "中国旅行に役立つ17の無料ツール", "중국 여행 필수 17가지 무료 도구"),
   toolsSub: t4(
     "Instant calculators, 49-city metro maps and full-screen Chinese cards built for your phone.",
     "专为手机打造的即时计算器、全国地铁图与全屏中文展示卡。",
@@ -78,7 +78,7 @@ const U = {
   ),
   blackoutCta: t4("See best months & blackout dates", "查看最佳月份与避坑日历", "ベストシーズン＆混雑カレンダーを見る", "추천 시즌 및 연휴 달력 보기"),
   hubsTitle: t4("Core Survival Guides", "核心生存指南", "中国旅行の3大必須ガイド", "중국 여행 3대 핵심 가이드"),
-  citiesTitle: t4("Top 8 Destinations for First-Timers", "首次赴华 8 大热门目的地", "初めての中国旅行・人気8都市ガイド", "중국 첫 여행 인기 8대 도시 가이드"),
+  citiesTitle: t4("Top Destinations for First-Timers", "首次赴华热门目的地", "初めての中国旅行・人気都市ガイド", "중국 첫 여행 인기 도시 가이드"),
   guidesTitle: t4("Essential Guides to Read First", "必读核心攻略", "まず読むべき重要ガイド", "필독 핵심 가이드"),
   plannerCta: t4("Need a day-by-day route? Try the Trip Planner", "需要逐日行程？试试行程规划器", "日程別のルート作成は旅程プランナーへ", "일차별 루트가 필요하신가요? 일정 플래너 쓰기"),
 };
@@ -122,16 +122,24 @@ const HUBS = [
   },
 ];
 
+const FEATURED_TOOL_IDS = [
+  "visa-checker",
+  "payment-fee-calculator",
+  "app-checker",
+  "esim-calculator",
+  "china-metro-maps",
+  "tax-refund-calculator",
+  "chinese-dish-decoder",
+  "crowd-calendar",
+];
+
 const FEATURED_SLUGS = [
   "visa-free-countries",
   "240-hour-transit",
   "alipay-wechat-pay",
   "internet-esim",
-  "high-speed-trains",
   "hotels-in-china",
-  "attraction-tickets",
   "shopping-tax-refund",
-  "airports",
 ];
 
 const HOME_FAQ: FaqItem[] = [
@@ -208,7 +216,7 @@ export default async function HomePage({ params }: P) {
     "@type": "WebSite",
     name: SITE.name,
     url: absUrl(lang, "/"),
-    inLanguage: lang === "zh" ? "zh-CN" : "en",
+    inLanguage: lang === "zh" ? "zh-Hans" : lang,
   };
 
   const orgLd = {
@@ -282,8 +290,10 @@ export default async function HomePage({ params }: P) {
               {t.allTools} <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
-          <div className="grid gap-3.5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-            {TOOLS.map((tool) => (
+          <div className="grid gap-3.5 sm:grid-cols-2 lg:grid-cols-4">
+            {FEATURED_TOOL_IDS.map((id) => TOOLS.find((t) => t.id === id))
+              .filter((tool): tool is NonNullable<typeof tool> => !!tool)
+              .map((tool) => (
               <Link
                 key={tool.id}
                 href={href(lang, `/tools/${tool.id}`)}
@@ -386,7 +396,7 @@ export default async function HomePage({ params }: P) {
             </div>
           </div>
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {CITIES.map((c) => (
+            {CITIES.slice(0, 4).map((c) => (
               <CityCard key={c.id} c={c} lang={lang} />
             ))}
           </div>

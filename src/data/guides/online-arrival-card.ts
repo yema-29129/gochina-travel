@@ -1,21 +1,30 @@
 import type { Guide } from "@/data/types";
-import { t2 } from "@/lib/i18n";
+import { t2, t4 } from "@/lib/i18n";
 
 const guide: Guide = {
   slug: "online-arrival-card",
   category: "visa",
   icon: "visa",
-  title: t2("China Online Arrival Card: Step-by-Step Guide", "中国外国人入境卡网上填报全攻略"),
-  seoTitle: t2(
-    "How to Fill Out China Online Arrival Card Before Flight (Step-by-Step 2026)",
-    "出发前如何在线填写中国外国人入境卡（2026 逐屏实操指南）"
+  title: t4(
+    "China Online Arrival Card (NIA 12367): How Early to Fill Out & Step-by-Step Guide",
+    "中国外国人入境卡网上填写提前多久？2026 移民局 12367 填报全攻略",
+    "中国オンライン入国カード（NIA 12367）：いつから入力？2026年手順ガイド",
+    "중국 온라인 입국카드(NIA 12367) 언제 작성하나요? 2026 단계별 가이드"
   ),
-  summary: t2(
-    "Fill out China's Online Arrival Card 24–72 hours before flying via the NIA website or 12367 mini-program, save the QR code, and see who is exempt.",
-    "登机前 24–72 小时通过国家移民管理局官网或 12367 小程序在线填报中国入境卡、保存二维码回执，并查看 7 类免填人群名单。"
+  seoTitle: t4(
+    "How Early to Fill Out China Online Arrival Card (NIA 12367) Before Flight (2026)",
+    "外国人入境卡网上填写提前多久（2026）？中国移民局 12367 在线填报与二维码指南",
+    "中国オンライン入国カード（NIA 12367）いつから入力可能？2026年最新手順",
+    "중국 온라인 입국카드(NIA 12367) 작성 시기 및 방법 총정리 (2026)"
   ),
-  updated: "2026-11-24",
-  readMin: 5,
+  summary: t4(
+    "How early can you fill out China's NIA 12367 Online Arrival Card? Submit 24–72 hours before departure (or up to 3 months ahead), save your QR receipt, and see the 7 exempt groups.",
+    "外国人入境卡网上填写提前多久？建议登机前 24–72 小时提交（系统最长可提前 3 个月填报）。本文附国家移民管理局官网与 12367 小程序逐屏步骤、二维码保存与 7 类免填名单。",
+    "中国オンライン入国カード（NIA 12367）は出発24〜72時間前（最長3カ月前）から入力可能。QRコード保存手順や空港での代替方法、免除対象7カテゴリーを解説。",
+    "중국 온라인 입국카드(NIA 12367)는 출발 24~72시간 전(최대 3개월 전)부터 작성 가능합니다. QR 코드 저장법, 공항 키오스크 대안 및 면제 대상 7가지 총정리."
+  ),
+  updated: "2026-12-01",
+  readMin: 6,
   keyPoints: [
     t2(
       "Launched November 20, 2025 by China's National Immigration Administration (NIA), online submission lets you skip the paper-card queue at the airport.",
@@ -41,13 +50,20 @@ const guide: Guide = {
   sections: [
     {
       id: "what-is-it",
-      heading: t2("What changed on November 20, 2025", "2025 年 11 月 20 日起的新变化"),
+      heading: t2("How early to fill out the China NIA 12367 Online Arrival Card", "外国人入境卡网上填写提前多久？最佳时间与新政说明"),
       blocks: [
         {
           type: "p",
           text: t2(
-            "Since November 20, 2025, China's National Immigration Administration (NIA) has rolled out the Online Arrival Card system nationwide. Most first-time visitors still scramble for a pen and queue at the writing desks after landing, unaware they can finish the entire form on their phone before boarding.",
-            "自 2025 年 11 月 20 日起，中国国家移民管理局正式上线了外国人入境卡网上提前填报系统。绝大多数外国游客还不知道这个省时大招，落地后仍在填表台前排长队抢圆珠笔填纸质蓝白卡片。"
+            "Quick answer: The ideal window to fill out China's NIA 12367 Online Arrival Card is 24–72 hours before your flight departure, though the portal accepts submissions up to 3 months before landing. Filling it out 1–3 days before flying ensures your inbound flight number and first-night hotel address won't change — and saves ~20 minutes of queuing at the paper-card desks after you land.",
+            "一句话结论：外国人入境卡网上填写最佳时间是航班起飞前 24–72 小时（系统最长支持在入境落地前 3 个月内提前填报）。建议在出发前 1–3 天、航班号与首晚酒店已彻底敲定时提交，落地后可直接跳过纸质填表台，省下约 20 分钟排队时间。"
+          ),
+        },
+        {
+          type: "p",
+          text: t2(
+            "Rolled out nationwide on November 20, 2025 by China's National Immigration Administration (NIA), the digital Arrival Card links directly to your passport number so border officers pull up your entry details in seconds.",
+            "该系统由中国国家移民管理局于 2025 年 11 月 20 日起在全国口岸正式推行，网上提交后数据会直接与护照号关联，边检人员扫护照即可瞬间调取申报信息。"
           ),
         },
         {
@@ -183,10 +199,10 @@ const guide: Guide = {
       ),
     },
     {
-      q: t2("How early can I submit the China Online Arrival Card?", "最早可以提前多久提交中国网上入境卡？"),
+      q: t2("How early can I submit the China Online Arrival Card?", "外国人入境卡网上填写最早可以提前多久？"),
       a: t2(
-        "Submit it 24 to 72 hours before your flight departure so your flight number and first-night hotel details are confirmed and fresh in the system.",
-        "建议在航班起飞前 24 至 72 小时提交，确保航班号和第一晚酒店信息已确定且在系统有效期内。"
+        "You can submit it up to 3 months before landing, though 24 to 72 hours before your flight departure is the recommended sweet spot so your flight number and first-night hotel details are confirmed and won't need re-entry.",
+        "系统最长可提前 3 个月填报，但最推荐在航班起飞前 24 至 72 小时提交，确保航班号和第一晚酒店信息已经最终确定、无需反复重填。"
       ),
     },
     {

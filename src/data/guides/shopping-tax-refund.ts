@@ -23,7 +23,7 @@ const guide: Guide = {
     "中国では同一店舗・同日200元（約4,200円）以上の買い物で実質約9%の免税還付が可能。モールでのアリペイ即時還付、2026年7月ペーパーレス化、DJI・30分メガネ購入、空港税関の注意点を日本語で徹底解説。",
     "중국 동일 매장 당일 200위안 이상 구매 시 실수령 약 9% 부가세 환급! 쇼핑몰 알리페이 즉시 환급, 2026년 7월 무종이 간소화, DJI·안경 쇼핑 팁과 공항 세관 확인 절차를 정리했습니다."
   ),
-  updated: "2026-11-25",
+  updated: "2026-12-01",
   readMin: 7,
   keyPoints: [
     t4(
@@ -55,18 +55,43 @@ const guide: Guide = {
     {
       id: "tax-refund-policy",
       heading: t4(
-        "2026 China tax refund rules at a glance",
-        "2026 中国离境退税新政一览",
-        "2026年 中国の免税・離境還付ルール一覧",
-        "2026 중국 출국 택스리펀 규정 한눈에 보기"
+        "China 200 RMB Tax Refund: 2026 Rules & 9% Net Back Summary",
+        "中国 200 元离境退税：2026 新政与实拿 9% 速算表",
+        "中国200元免税・離境還付：2026年ルール＆手取り9%早見表",
+        "중국 200위안 택스리펀: 2026 규정 및 실수령 9% 요약표"
       ),
       blocks: [
         t4b(
-          "Many travelers still think tax refunds in China require huge luxury purchases. In 2025–2026 China dramatically upgraded its departure tax refund program—even a T-shirt, sneakers, or a tin of tea can qualify.",
-          "很多游客还停留在旧印象里，以为在中国退税门槛很高。实际上 2025–2026 年中国对离境退税做了大幅升级，买件 T 恤、一双鞋或一盒茶叶都能退钱。",
+          "Many travelers still think tax refunds in China require huge luxury purchases. Under the upgraded China 200 RMB Tax Refund policy in 2026, spending just ¥200 (~$28 USD) at one Tax Free store qualifies—even a T-shirt, sneakers, or a tin of tea gets money back.",
+          "很多游客还停留在旧印象里，以为在中国退税门槛很高。按照 2026 现行中国 200 元离境退税新政，在同一退税商店买满 ¥200（约 28 美元）即可退税——买件 T 恤、一双鞋或一盒茶叶都能退钱。",
           "中国の免税は高額ブランド品だけと思われがちですが、2025〜2026年の制度大幅刷新により最低購入額が200元まで引き下げられました。Tシャツ1枚や中国茶・お菓子でも対象店舗なら免税になります。",
           "중국 택스리펀은 명품만 가능하다고 생각하기 쉽지만 2025~2026년 대폭 개편되어 최소 구매액이 200위안으로 낮아졌습니다. 티셔츠나 차(茶) 선물 세트도 환급 가능합니다."
         ),
+        {
+          type: "table",
+          head: [
+            t4("Formula Step", "退税计算项", "計算ステップ", "환급 계산 항목"),
+            t4("Standard Goods (Most Items)", "常规商品（绝大多数）", "一般商品（大半の商品）", "일반 상품 (대부분)"),
+            t4("Reduced-VAT Goods (Books/Food)", "特定商品（书报/部分食品）", "軽減対象（書籍・一部食品）", "특정 상품 (도서/일부 식품)"),
+          ],
+          rows: [
+            [
+              t4("Gross VAT Refund Rate", "名义退税率", "名目還付率", "명목 부가세 환급률"),
+              "11%",
+              "8%",
+            ],
+            [
+              t4("Minus Agency Handling Fee", "扣除退税代理手续费", "代理手数料を控除", "대행 수수료 차감"),
+              "-2%",
+              "-2%",
+            ],
+            [
+              t4("Net Cash / Alipay Back in Pocket", "实际到手净退税", "実質手取り（現金/アリペイ）", "실수령 순 환급률"),
+              t4("~9% Net Back", "实拿约 9%", "実質 約9%返金", "실수령 약 9%"),
+              t4("~6% Net Back", "实拿约 6%", "実質 約6%返金", "실수령 약 6%"),
+            ],
+          ],
+        },
         {
           type: "table",
           head: [

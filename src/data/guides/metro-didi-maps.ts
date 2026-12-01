@@ -1,20 +1,29 @@
 import type { Guide } from "@/data/types";
-import { t2 } from "@/lib/i18n";
+import { t2, t4 } from "@/lib/i18n";
 
 const guide: Guide = {
   slug: "metro-didi-maps",
   category: "transport",
   icon: "map",
-  title: t2("Getting Around Chinese Cities: Maps, Subways & DiDi Without Speaking Mandarin", "中国城市出行：地图、地铁、滴滴与出租车"),
-  seoTitle: t2(
+  title: t4(
+    "Getting Around Chinese Cities: Maps, Subways & DiDi Without Speaking Mandarin",
+    "中国城市出行：地图、地铁、滴滴与出租车",
+    "中国都市の移動完全ガイド：地図・地下鉄（荷物検査）・DiDi・タクシー（2026）",
+    "중국 도시 이동 완벽 가이드: 지도·중국 지하철 노선도·알리페이 지하철·디디 (2026)"
+  ),
+  seoTitle: t4(
     "Getting Around China (2026): Apple Maps, AMap Global, Metro Cards & DiDi Foreign Card Setup",
-    "2026 中国城市出行攻略：苹果地图、高德英文版、地铁拍外卡与滴滴绑外卡教程"
+    "2026 中国城市出行攻略：苹果地图、高德英文版、地铁拍外卡与滴滴绑外卡教程",
+    "中国 地下鉄 荷物検査・乗り方＆地図・DiDiガイド（2026）：アリペイ・クレカ決済対応",
+    "중국 지하철 노선도·알리페이 지하철 타는법 & 고덕지도·디디 가이드 (2026)"
   ),
-  summary: t2(
-    "Skip Google Maps and street-hailing headaches. Navigate accurately in English, tap Visa/Mastercard on subways, and pay DiDi with a foreign credit card inside Alipay (no +86 number needed).",
-    "告别谷歌地图偏移与路边拦车烦恼：用苹果地图或高德英文版精准导航、拍外卡或支付宝坐地铁，并在支付宝内绑外卡叫滴滴（无需 +86 号码）。"
+  summary: t4(
+    "Skip Google Maps and street-hailing headaches. Navigate accurately in English, tap Visa/Mastercard on subways, pass metro X-ray checks smoothly, and pay DiDi with a foreign card inside Alipay.",
+    "告别谷歌地图偏移与路边拦车烦恼：用苹果地图或高德英文版精准导航、拍外卡或支付宝坐地铁、轻松通过地铁安检，并在支付宝内绑外卡叫滴滴（无需 +86 号码）。",
+    "中国の地下鉄の乗り方と毎回必須の荷物検査（X線・液体チェック）、高徳地図(AMap)・Appleマップの使い方、アリペイ内DiDiの配車方法まで2026年最新ルールを解説。",
+    "중국 지하철 노선도와 알리페이 지하철 QR·해외카드 태그 방법, 매번 필수인 지하철 보안검색, 고덕지도(AMap)·애플지도 및 알리페이 디디 호출법까지 한 번에 정리."
   ),
-  updated: "2026-11-26",
+  updated: "2026-12-01",
   readMin: 6,
   keyPoints: [
     t2(
@@ -54,13 +63,51 @@ const guide: Guide = {
           ),
         },
         { type: "widget", widget: "mapDeviceSwitcher" },
+        {
+          type: "callout",
+          tone: "tip",
+          title: t2("AMap (Gaode) not searching or saving outside China?", "高德地图在海外搜不到地名或存不了收藏夹？"),
+          text: t2(
+            "AMap defaults to your current overseas location, so typing a Chinese landmark from home often returns zero results. Fix: manually pinch-zoom and pan the map over Beijing/Shanghai first, then search — or bookmark your hotels & sights in Trip.com or Alipay's DiDi mini-program instead. When arriving on foot, always double-check the Chinese characters on the shopfront sign against AMap, since translated English names can differ.",
+            "高德地图在境外打开时会默认定位在你当前所在国家，直接搜中国地名常显示无结果。解决办法：先手动把地图缩放并拖到北京/上海等中国城市上空再搜索；或直接把酒店和景点收藏在 Trip.com 或支付宝滴滴小程序里。步行到达门口时，务必核对招牌上的中文字符，因为英文译名常有出入。"
+          ),
+        },
       ],
     },
     {
       id: "metro",
-      heading: t2("Metro: two easy ways to ride", "地铁：两种最省心的乘车方式"),
+      heading: t2("Metro & buses: security checks, tap-to-ride & Apple Wallet", "地铁与公交：每次必过安检、刷码乘车与 Apple Wallet 提醒"),
       blocks: [
         { type: "widget", widget: "metroSplitCard" },
+        {
+          type: "callout",
+          tone: "warn",
+          title: t4(
+            "Mandatory X-ray security at EVERY metro entry — pack a light EDC bag!",
+            "每次进地铁站必过 X 光安检——建议背轻便随身小包！",
+            "中国の地下鉄は毎回「荷物検査（X線・液体チェック）」が必須！",
+            "중국 지하철은 매번 X-ray 보안검색 필수 — 가벼운 크로스백 추천!"
+          ),
+          text: t4(
+            "Every single subway entrance in China has airport-style X-ray bag scanners and liquid detectors (staff may ask you to take a sip of your water bottle or test it on a scanner). Leave pocket knives, large aerosol sprays (>120 ml) and flammables at your hotel, and carry a light everyday crossbody bag instead of a bulky backpack so you breeze through 4–6 daily transfers.",
+            "中国所有城市每次进地铁站都必须将所有包袋过 X 光安检机，水杯/饮料可能被要求喝一口或放液体检测仪。切勿携带瑞士军刀、大容量喷雾（超过 120ml）或易燃品；日常逛城强烈建议背轻便斜挎小包，每天上下四五次地铁会轻松很多。",
+            "中国ではすべての地下鉄駅で入場するたびにX線による荷物検査と液体チェックがあります（飲み物は一口飲むか検査機に載せるよう求められることも）。果物ナイフや大容量スプレー缶は持ち込み不可。1日に何度も乗降するため、大きなリュックより軽量のショルダーバッグ・サコッシュで動くと圧倒的に快適です。",
+            "중국 모든 지하철역은 입장할 때마다 X-ray 가방 검색과 액체 검사를 거칩니다(물병은 한 모금 마시거나 검사기에 올려야 할 수 있음). 휴대용 칼·대용량 스프레이는 반입 금지이며, 하루 여러 번 환승하므로 큰 배낭보다 가벼운 크로스백을 추천합니다."
+          ),
+        },
+        {
+          type: "list",
+          items: [
+            t2(
+              "Apple Wallet China transit cards need a local Chinese card: Adding a Beijing/Shanghai China T-Union transit card inside Apple Wallet requires a mainland China UnionPay debit/credit card. Don't waste time troubleshooting it — Alipay Transport QR (or tapping a physical Visa/Mastercard where supported) works in 10 seconds with foreign cards.",
+              "Apple Wallet 交通卡需要中国内地银行卡：在 iPhone 钱包里开通北京/上海交通联合卡必须用中国内地银联卡充值。别折腾 Apple Wallet，直接用支付宝“出行”乘车码（或在支持城市拍外卡实体卡）10 秒搞定。"
+            ),
+            t2(
+              "Tiered-fare buses require tap-in AND tap-out (tap twice): On suburban or distance-based buses (like Great Wall or airport-suburb routes), you MUST scan your Alipay Bus QR or tap your card BOTH when boarding at the front door AND when exiting at the rear door — otherwise you are automatically charged the maximum end-of-line fare.",
+              "分段计价公交车必须“上车刷一次、下车再刷一次”：乘坐郊区或按里程计费的公交车时，前门上车扫完支付宝公交码后，后门下车前务必再扫一次，否则系统会自动按全程最高票价扣费。"
+            ),
+          ],
+        },
         { type: "tool", tool: "china-metro-maps" },
       ],
     },
@@ -69,6 +116,38 @@ const guide: Guide = {
       heading: t2("Hailing DiDi in English inside Alipay (no +86 number)", "在支付宝里用英文叫滴滴（无需 +86 号码）"),
       blocks: [
         { type: "widget", widget: "didiTimelineMockup" },
+        {
+          type: "callout",
+          tone: "info",
+          title: t2("What if the DiDi driver calls you speaking Mandarin or local dialect?", "滴滴司机打电话讲中文或方言听不懂怎么办？"),
+          text: t2(
+            "Drivers frequently call to ask “Where are you?” — often in a strong local accent. First, always drop your pickup pin at a clear landmark, hotel lobby, or side street off busy main arteries (drivers cannot legally stop on red-curb avenues). Second, if they call, just hang up politely and paste this exact message into the in-app DiDi chat:",
+            "司机接单后常会打电话用中文或地方口音问“你在哪儿”。首先，上车点尽量选酒店大堂、明确地标或支路门口（主干道禁停，司机停不了车）；其次，听不懂电话可直接礼貌挂断，把下面这段话直接复制发到滴滴内置聊天框里："
+          ),
+        },
+        {
+          type: "show",
+          zh: "对不起我是外国人，中文不好，请直接按定位来接，我站在大门口",
+          meaning: t2(
+            "Sorry, I'm a foreigner and don't speak Chinese well. Please pick me up at the map pin — I am standing right at the main entrance.",
+            "对不起我是外国人，中文不好，请直接按定位来接，我站在大门口。"
+          ),
+        },
+      ],
+    },
+    {
+      id: "sidewalk-safety",
+      heading: t2("Street safety: watch out for silent e-bikes & mopeds on sidewalks", "街头安全提醒：警惕人行道上“无声电动自行车”"),
+      blocks: [
+        {
+          type: "callout",
+          tone: "warn",
+          title: t2("Look over your shoulder before stepping sideways — especially with kids & seniors", "横向挪步前先回头看——带孩子和老人尤其要注意"),
+          text: t2(
+            "China's cities are packed with electric scooters and food-delivery mopeds that glide at 25 km/h completely silently — not just in bike lanes, but frequently cutting onto sidewalks and pedestrian crossings. Always glance over your shoulder before stepping sideways, exiting a taxi, or walking out of a shop doorway, and keep children and older family members on the inside edge of the sidewalk.",
+            "中国城市街头有大量电动自行车和外卖电瓶车，行驶几乎完全无声，而且不仅在非机动车道穿行，也经常借道人行道或斑马线。在街上横向迈步、下出租车或走出商铺门口前，务必养成先回头看一眼的习惯；带小朋友和老人出行时，尽量让他们走人行道内侧。"
+          ),
+        },
       ],
     },
     {
@@ -120,6 +199,20 @@ const guide: Guide = {
       a: t2(
         "Yes in major gateways: Beijing (all metro lines + Capital/Daxing Airport Express), Shanghai Maglev, and Chengdu Airport Express accept contactless Visa/Mastercard directly at the gate. Everywhere else, use the Alipay Transport QR code.",
         "在主要枢纽城市可以：北京全线及两大机场线、上海磁悬浮、成都机场快线支持直接拍境外 Visa/Mastercard 实体卡进站；其他城市使用支付宝乘车码即可。"
+      ),
+    },
+    {
+      q: t4(
+        "Do I have to go through X-ray security every time I enter a Chinese subway?",
+        "在中国每次坐地铁都要过行李安检吗？",
+        "中国の地下鉄は毎回「荷物検査」がありますか？飲み物や持ち込み禁止物は？",
+        "중국 지하철을 탈 때마다 매번 보안검색(짐 검사)을 받아야 하나요?"
+      ),
+      a: t4(
+        "Yes — every single metro station entrance in China requires placing all bags (even small purses) through an X-ray machine, and staff may inspect water bottles with a liquid scanner or ask you to take a sip. Avoid carrying pocket knives or large aerosols (>120 ml), and pack a light crossbody bag for fast daily transfers.",
+        "是的，中国所有城市的地铁站每次进站都必须过 X 光行李安检，饮料/水杯可能需要测液体或喝一口。请勿携带折叠小刀或超过 120ml 的压缩喷雾，日常出行背轻便斜挎包最省心。",
+        "はい。中国の地下鉄では駅に入るたび毎回X線による荷物検査が必須で、ペットボトルや水筒は検査機に載せるか一口飲んで確認されます。ポケットナイフや120ml超のスプレー缶・引火物は持ち込み不可なので、軽量のショルダーバッグで移動するのがおすすめです。",
+        "네. 중국의 모든 지하철역은 입장할 때마다 X-ray 가방 검색을 거쳐야 하며, 물병이나 음료는 액체 검사기에 올리거나 한 모금 마셔 확인합니다. 휴대용 칼·120ml 초과 스프레이는 반입 금지이므로 가벼운 크로스백을 챙기면 편합니다."
       ),
     },
     {

@@ -14,8 +14,8 @@ const guide: Guide = {
     "Book China bullet trains with your passport: 12306 vs Trip.com, Second vs First vs Business Class, luggage limits, refund fees, child tickets and station tips.",
     "用护照订中国高铁：12306 与 Trip.com 对比、二等座/一等座/商务座区别、行李限制、退票手续费、儿童票与车站实用提示。"
   ),
-  updated: "2026-11-24",
-  readMin: 11,
+  updated: "2026-12-01",
+  readMin: 12,
   keyPoints: [
     t2(
       "Tickets go on sale 15 days ahead. Book on the 12306 English app or Trip.com, with your name exactly as in your passport.",
@@ -45,28 +45,39 @@ const guide: Guide = {
   sections: [
     {
       id: "booking",
-      heading: t2("How to book: 12306 vs Trip.com", "怎么订票：12306 还是 Trip.com"),
+      heading: t2("12306 vs. Trip.com: Which Is Better for Foreigners?", "12306 vs Trip.com 对比：外国人买高铁票选哪个？"),
       blocks: [
         t2b("p",
-          "China's high-speed rail network is the fastest and most comfortable way to travel between cities. Every ticket is real-name: it is linked to your passport number, and your passport is your ticket at the gate.",
-          "中国高铁网络是城市间出行最快、最舒适的方式。每张车票都是实名制：车票与你的护照号码绑定，进站时护照就是你的车票。"
+          "China's high-speed rail network is the fastest and most comfortable way to travel between cities. Every ticket is real-name and electronic: it is linked directly to your passport number, so your physical passport IS your ticket (no paper ticket needed).",
+          "中国高铁网络是城市间出行最快、最舒适的方式。每张车票都是实名电子票，直接与你的护照号绑定，进站刷护照原件即可（完全无需取纸质车票）。"
         ),
         {
           type: "table",
           head: [t2("", ""), t2("Railway 12306 (English app)", "铁路 12306（英文版 App）"), t2("Trip.com", "Trip.com（携程国际版）")],
           rows: [
-            [t2("Price", "价格"), t2("Official price, no booking fee", "官方原价，无订票服务费"), t2("Official price plus a small service fee", "官方价格加少量服务费")],
+            [t2("Price", "价格"), t2("Official price, no booking fee", "官方原价，无订票服务费"), t2("Official price plus a small service fee (~$3–$5)", "官方价格加少量服务费（约 $3–$5）")],
             [t2("Payment", "支付"), t2("Alipay, WeChat Pay or foreign cards (can be unreliable)", "支付宝、微信支付或外卡（有时不稳定）"), t2("Foreign Visa/Mastercard work smoothly, no 3% QR-code fee", "境外 Visa/Mastercard 支付顺畅，无 3% 扫码手续费")],
-            [t2("Account setup", "注册"), t2("Register with passport; identity check can take time", "用护照注册；身份核验可能需要等待"), t2("Easy sign-up with email", "用邮箱即可轻松注册")],
-            [t2("Changes & child declaration", "改签与儿童申报"), t2("Full control: changes, refunds, free child declaration", "完全自主：改签、退票、免费儿童申报"), t2("Changes and refunds via Trip.com support", "改签退票需通过 Trip.com 客服")],
-            [t2("Best for", "适合"), t2("Travelers comfortable with Chinese-style apps", "能适应中国式 App 的游客"), t2("First-time visitors who want English support", "想要英文客服的首次来华游客")],
+            [t2("Account setup", "注册"), t2("Register with passport; identity check can take time", "用护照注册；身份核验可能需要等待"), t2("Easy sign-up with email + pre-order ticket-sniping", "邮箱即可注册，支持放票前预约抢票")],
+            [t2("Changes & child declaration", "改签与儿童申报"), t2("Full control: changes, refunds, free child declaration", "完全自主：改签、退票、免费儿童申报"), t2("24/7 English support handles changes & refunds", "24/7 英文客服协助改签退票")],
+            [t2("Best for", "适合"), t2("Budget-minded travelers & frequent riders", "精打细算、多程乘车的游客"), t2("First-time visitors who want stress-free English booking", "想要省心英文下单与客服兜底的首次来华游客")],
           ],
+        },
+        {
+          type: "callout",
+          tone: "tip",
+          title: t2("12306 vs. Trip.com verdict", "一句话选型结论"),
+          text: t2(
+            "Short trip (1–3 train rides)? Use Trip.com — the small ~$3–$5 fee buys effortless foreign credit card checkout, pre-release ticket sniping, and 24/7 English support. Doing 5+ rides or traveling with a free child under 6? Verify your passport on Railway 12306 to save fees and manage free child declarations directly.",
+            "只坐 1–3 趟高铁？直接用 Trip.com，花几美元服务费换来外卡秒付、预约抢票和 24/7 英文客服。如果坐 5 趟以上或带 6 岁以下免票儿童，建议在 12306 英文版完成护照核验，省服务费且能直接办免费儿童申报。"
+          ),
         },
         {
           type: "list",
           items: [
             t2("Tickets are released 15 days before departure. Popular trains sell out fast, so book as soon as you know your dates.", "车票在发车前 15 天放票。热门车次很快售罄，确定日期后尽早订票。"),
             t2("Enter your name EXACTLY as printed in your passport (same spelling and order). A mismatch means the gate will not let you in.", "姓名必须与护照上印的完全一致（拼写和顺序相同）。不一致会导致无法进站。"),
+            t2("Group travel seating warning: Even when booking multiple tickets together on 12306, the system does NOT guarantee adjacent seats (especially once a train fills up). If sitting together with family or kids is essential, book right at the 15-day release, pick seat letters when offered, or purchase/adjust seats at a staffed station counter.", "多人同行座位提醒：即使在 12306 同一个订单里买多张票，系统也不保证自动分配连座（尤其余票紧张时）。如果带家人孩子必须坐在一起，请提前 15 天准点抢票并在有选座功能时选好字母，或直接到车站人工售票窗口买票/调座。"),
+            t2("Small stations & unmanned kiosks: At smaller county or scenic-town stations, ticket windows may be unmanned and self-service kiosks frequently fail to scan foreign passports. Always pre-book online via 12306 or Trip.com (or use Trip.com's ticket-sniping / staffed counters at major hub stations) instead of planning to buy at a small station.", "小车站无人窗口与自助机陷阱：部分县级或景区小站可能没有人工售票窗口，且现场自助售票机常无法识别外国护照。切勿指望到小站现场买票，务必提前在 12306 或 Trip.com 订妥（热门线路可用 Trip.com 预约抢票，或在大枢纽站人工窗口处理）。"),
           ],
         },
         { type: "widget", widget: "railway12306" },

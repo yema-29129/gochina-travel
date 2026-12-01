@@ -20,7 +20,7 @@ declare global {
 export function AdSlot({ lang, slot = "inArticle" }: { lang: Lang; slot?: keyof typeof SITE.adSlots }) {
   const ref = useRef<HTMLModElement>(null);
   const slotId = SITE.adSlots[slot];
-  const enabled = !!SITE.adsenseClient && !!slotId;
+  const enabled = process.env.NEXT_PUBLIC_ENABLE_ADSENSE === "true" && !!SITE.adsenseClient && !!slotId;
 
   useEffect(() => {
     if (!enabled || !ref.current || ref.current.dataset.loaded) return;

@@ -12,18 +12,18 @@ const guide: Guide = {
     "중국 알리페이·위챗페이 완벽 가이드 (2026): 해외카드 등록·200위안 수수료·결제 오류 해결"
   ),
   seoTitle: t4(
-    "Alipay for Foreigners (2026): Link Visa/Mastercard, ¥200 3% Fee & Declined Card Fixes",
-    "2026 支付宝与微信支付绑外卡教程：200 元 3% 手续费、刷卡拒付与扫码报错解决",
-    "アリペイ（Alipay）クレジットカード登録方法（2026）：200元超3%手数料と使えない時の対処",
-    "알리페이(Alipay) 해외카드 등록 방법 (2026): 200위안 3% 수수료·결제 실패 해결법"
+    "Alipay & WeChat Pay with Foreign Credit Card (2026): Setup, ¥200 Fee & Fixes",
+    "2026 支付宝与微信支付绑外卡教程：你好中国 TourCard、200 元 3% 手续费与拒付解决",
+    "アリペイ（Alipay）・WeChatPay海外クレジットカード登録方法（2026）：200元超3%手数料とエラー対処",
+    "알리페이·위챗페이 해외 신용카드 등록 방법 (2026): 200위안 3% 수수료·결제 실패 해결법"
   ),
   summary: t4(
-    "How foreigners use Alipay & WeChat Pay in China in 2026: step-by-step Visa/Mastercard setup, ¥200 3% fee rule, TourPass vs direct card binding, and 30-second fixes when Alipay declines at checkout.",
-    "2026 外国人开通支付宝（Alipay）与微信支付实操：Visa/Mastercard 绑卡步骤、200 元 3% 手续费规则、个人码避坑与结账拒付 30 秒排错方案。",
-    "日本人旅行者向け中国アリペイ・WeChatPay登録手順。Visa/Mastercard/JCB紐付け、200元以下無料・200元超3%手数料の仕組み、レジで決済失敗した時の30秒対処法を解説。",
-    "한국인 중국 여행 알리페이·위챗페이 완벽 정리: Visa/Mastercard 해외카드 등록, 200위안 이하 수수료 면제·초과 시 3% 규정, 현장 결제 오류 30초 해결법."
+    "How foreigners use Alipay & WeChat Pay with foreign credit cards in China (2026): Visa/Mastercard setup, Nihao China & Alipay TourCard, ¥200 3% split-bill trick, and silent payment failure fixes.",
+    "2026 外国人使用支付宝与微信支付绑外卡全攻略：Visa/Mastercard 绑卡、你好中国（Nihao China）与 Alipay TourCard 对比、200 元拆单省 3% 技巧、群收款及封号/拒付急救方案。",
+    "日本人旅行者向け中国アリペイ・WeChatPay登録手順。Visa/Mastercard/JCB紐付け、Nihao China・TourCard比較、200元以下無料・200元超3%手数料の仕組み、決済失敗時の対処法を解説。",
+    "한국인 중국 여행 알리페이·위챗페이 해외 신용카드 등록 완벽 정리: Visa/Mastercard 연동, 니하오차이나(Nihao China)·TourCard 비교, 200위안 분할결제 팁, 결제 오류 30초 해결법."
   ),
-  updated: "2026-11-26",
+  updated: "2026-12-01",
   readMin: 12,
   keyPoints: [
     t4(
@@ -118,6 +118,50 @@ const guide: Guide = {
           ),
         },
         { type: "tool", tool: "payment-fee-calculator" },
+      ],
+    },
+    {
+      id: "nihao-china-tourcard",
+      heading: t2("Nihao China (你好中国) & Alipay TourCard: Do You Still Need Prepaid Cards?", "你好中国（Nihao China）与 Alipay TourCard 对比：外国人还需要办预付卡吗？"),
+      blocks: [
+        t2p(
+          "Many travelers search for 'Nihao China' or 'Alipay TourCard' (Bank of Shanghai's prepaid mini-program inside Alipay) when preparing for China. In 2026, direct foreign Visa/Mastercard binding inside Alipay and WeChat Pay is free under ¥200 and far simpler—so prepaid TourCard is only needed in specific edge cases.",
+          "很多游客在行前都会搜索「你好中国（Nihao China）」或支付宝里的「TourCard（上海银行预付卡小程序）」。在 2026 年，支付宝和微信直接绑定境外 Visa/Mastercard 在 200 元以下已免手续费且体验更好，预付卡只适合特定人群。"
+        ),
+        {
+          type: "table",
+          head: [
+            t2("Option", "方案"),
+            t2("Fees & Top-up", "手续费与充值"),
+            t2("When to Choose It", "适用场景"),
+          ],
+          rows: [
+            [
+              t2("Direct Card in Alipay / WeChat (Best for 95% of travelers)", "支付宝 / 微信直接绑外卡（95% 游客首选）"),
+              t2("0% fee ≤ ¥200; 3% fee > ¥200. No top-up or leftover balance.", "单笔 ≤ ¥200 免手续费；> ¥200 收 3%。无需预充值、不留余额。"),
+              t2("Everyday scanning at restaurants, metros, Didi, shops and hotels.", "日常餐厅、地铁、滴滴、商店和酒店消费。"),
+            ],
+            [
+              t2("Nihao China (你好中国 by China UnionPay)", "你好中国（中国银联官方 App）"),
+              t2("Bind Visa/Mastercard/UnionPay or load prepaid Tour Balance.", "支持绑国际卡或充值旅行通余额（Tour Balance）。"),
+              t2("Great all-in-one backup if WeChat blocks sign-up: 1 scanner covers UnionPay/Alipay/WeChat merchant codes + 43-city metro QR + voice translator.", "不想折腾微信注册时的绝佳备用：一码通扫银联/支付宝/微信商家码 + 43 城地铁码 + 实时语音翻译。"),
+            ],
+            [
+              t2("Alipay TourCard (Bank of Shanghai prepaid)", "Alipay TourCard（上海银行预付卡）"),
+              t2("~5% top-up fee; 90–180 day validity; unused RMB refunded after expiry.", "充值约收 5% 手续费；有效期 90–180 天，到期后余额退回原卡。"),
+              t2("Only useful if your home bank refuses to authorize direct Alipay charges or you need a local prepaid RMB card number for a domestic app.", "仅适合本国银行死活拦截支付宝扣款，或某个国内 App 必须输本地预付卡号时兜底。"),
+            ],
+          ],
+        },
+        {
+          type: "callout",
+          tone: "tip",
+          title: t2("How to test your linked card safely on arrival", "落地第一件事：如何安全实测你的绑卡"),
+          text: t2(
+            "You cannot test foreign-card Alipay/WeChat at shops back home. Right after clearing customs at a Chinese airport, test your setup on a ¥3–5 bottle of water at an airport vending machine or convenience store, or on your first Didi ride. Always keep BOTH Alipay + WeChat Pay + ¥300–500 cash ready—occasionally one app or bank suddenly demands an email/SMS OTP mid-trip, and having the second app saves you at the register.",
+            "出发前在海外本地商店无法试刷。落地过海关后，第一时间在机场便利店或自动售货机买一瓶 ¥3–5 的水，或付第一笔滴滴车费实测！务必同时备好「支付宝 + 微信支付 + ¥300–500 现金」——旅途中某家银行偶发要求邮箱/短信 OTP 验证卡壳时，秒切另一款 App 就能救急。"
+          ),
+        },
       ],
     },
     {
@@ -309,27 +353,44 @@ const guide: Guide = {
     },
     {
       id: "bug-security-decline",
-      heading: t2("Bug 1: “Transaction declined due to security risk”", "Bug 1：“交易存在安全风险被拦截”"),
+      heading: t2("Bug 1: Silent Payment Failures & Sudden Account Freezes (3 Real Causes & Rescue)", "Bug 1：静默拒付、安全风险拦截与突发封号急救（3 大真实原因）"),
       blocks: [
         { type: "ad" },
         t2p(
-          "Why it happens: either your card issuer (e.g. Chase or Bank of America in the US) blocks it as possible cross-border fraud, or your brand-new Alipay account makes a large first payment (say ¥800) right after landing and Alipay's risk system stops it.",
-          "原因：要么是你的发卡行（例如美国的 Chase 或 Bank of America）把它当作可能的跨境盗刷拦截了，要么是你刚注册的支付宝账号一落地就第一次付一笔大额账单（比如 ¥800），触发了支付宝风控。"
+          "Travelers frequently report payments failing silently or an Alipay/WeChat account suddenly freezing mid-trip. In almost every case, it comes down to one of three real causes:",
+          "很多游客吐槽结账时突然静默失败，甚至旅途中支付宝/微信账号突然被冻结。绝大多数情况都源于以下三个真实原因："
         ),
+        {
+          type: "list",
+          items: [
+            t2(
+              "Cause 1 — Your issuing bank blocked overseas online transactions: many US/EU/UK banks silently decline 'e-commerce' charges originating in China (Alipay/WeChat process as online card-not-present charges). Call or chat with your bank to whitelist China travel AND online/app transactions.",
+              "原因 1 — 发卡行静默拦截境外线上交易：欧美不少银行会把来自中国的支付宝/微信扣款识别为高危境外网购（Card-Not-Present）并直接静默拒付。请联系银行同时报备中国行程与境外线上 App 扣款白名单。"
+            ),
+            t2(
+              "Cause 2 — Cardholder name does NOT match your passport character-for-character: missing a middle name, swapped surname/given name order, or accents/hyphens can trigger instant verification failure or silent declines. Re-enter your card name to match your passport MRZ line exactly.",
+              "原因 2 — 银行卡姓名与护照未逐字一致：漏填中间名、姓与名顺序颠倒或带连字符差异，都会导致实名核验异常或静默失败。请严格按护照机读区拼写重新核对。"
+            ),
+            t2(
+              "Cause 3 — Anti-fraud account freeze on a brand-new account: making a big first payment (e.g. ¥800+) or 4+ rapid back-to-back payments triggers automated freeze. Rescue: open the in-app appeal page and submit a clear selfie holding your passport + a photo of your credit card (covering the middle digits). Unlocks typically complete in 10–30 minutes.",
+              "原因 3 — 新账号触发反欺诈冻结：刚落地就大额首刷（如 ¥800+）或短时间连刷 4 笔以上，极易触发风控冻结。解封方法：立刻点 App 内申诉入口，上传「手持护照自拍照 + 遮住中间卡号的银行卡照」，通常 10–30 分钟解封。"
+            ),
+          ],
+        },
         {
           type: "steps",
           items: [
             t2(
-              "Before you leave, tell your bank in its app that you are travelling to China, and enable international SMS on your bank's registered phone number so you can complete 3D Secure codes.",
-              "出发前在银行 App 里报备中国行程，并为银行预留手机号开通接收国际短信功能，以便完成 3D Secure 验证码校验。"
+              "Before you leave, tell your bank in its app that you are travelling to China, and enable international SMS (or authenticator app / email OTP) so you can pass 3D Secure.",
+              "出发前在银行 App 里报备中国行程，并开启国际短信（或验证器 App/邮箱 OTP）以便通过 3D Secure。"
             ),
             t2(
-              "After landing, make a small first purchase — a ¥3 bottle of water at a convenience store — so the system sees normal in-China spending by you.",
-              "落地后先做一笔小额消费——在便利店买一瓶 ¥3 的矿泉水——让系统确认是你本人在中国正常消费。"
+              "After landing, warm up your account with a tiny ¥3–5 purchase (airport vending machine water or first Didi ride) before attempting a big restaurant or hotel bill.",
+              "落地后先做一笔 ¥3–5 的小额消费（机场自动售货机买水或第一单滴滴）“养一下号”，再去付大额餐饮或酒店账单。"
             ),
             t2(
-              "If Alipay shows an appeal page, follow it: upload a photo of you holding your credit card (cover the middle digits) plus your passport page. It is usually unlocked in about 10 minutes.",
-              "如果支付宝弹出申诉页面，按提示操作：上传一张你手持信用卡（遮住中间数字）的照片和护照页。通常约 10 分钟即可解封。"
+              "If an appeal is pending, switch immediately to your backup app (Alipay ↔ WeChat Pay) or backup cash so you never stall at checkout.",
+              "申诉审核期间，直接切换另一款支付 App（支付宝 ↔ 微信）或现金兜底，绝不耽误行程。"
             ),
           ],
         },
@@ -357,6 +418,10 @@ const guide: Guide = {
             t2(
               "Fix 2 (the clever one): politely give ¥500 in cash to a hotel front desk you trust or to a Chinese friend and ask them to transfer ¥500 to your Alipay Balance or WeChat Change. Once your passport is verified, you can receive this money. With local balance you can pay any personal code and even send red packets.",
               "解法 2（更高级的一招）：礼貌地把 ¥500 现金交给正规酒店前台或你的中国朋友，请他们用支付宝/微信直接转 ¥500 到你的支付宝余额或微信零钱。只要完成了护照实名认证，你就能收到这笔钱。有了本地余额，任何个人码都能付，甚至还能发红包。"
+            ),
+            t2(
+              "Fix 3 (paying a Chinese individual via WeChat 'Split the Bill / 群收款'): need to reimburse a Chinese friend, private guide or tour partner? While direct P2P transfers fail with foreign cards, creating a small WeChat group (3+ people) and having the Chinese recipient initiate 'Split the Bill' (群收款) sometimes allows payment if you have WeChat Balance—or better yet, pay them cash or ask them to use a registered merchant QR.",
+              "解法 3（向中国个人付款的「微信群收款」巧法）：需要给中国朋友、私导或同行伙伴 AA 结账时，外卡无法直接点对点转账；可以让对方在 3 人以上的微信群里发起「群收款（Split the Bill）」（使用本地零钱余额即可秒付；若无本地余额仍建议给现金或扫商户码）。"
             ),
           ],
         },
@@ -406,8 +471,8 @@ const guide: Guide = {
           type: "list",
           items: [
             t2(
-              "Vending machines: “face pay” and “pay later without password” don't work with foreign cards — just choose normal QR-code payment.",
-              "自动售货机：“刷脸支付/免密先享后付”功能外卡不可用——直接选普通扫码付即可。"
+              "Vending machines & unmanned smart fridges: train stations and subway corridors have smart 'grab-and-go' unmanned beverage cabinets that require Sesame Credit (芝麻信用) or WeChat Pay Score (微信支付分) to unlock the door—foreign accounts CANNOT open these credit-score doors! Look for traditional push-button vending machines that take normal QR-code payment (not face-pay or pay-later).",
+              "自动售货机与车站无人智能冷柜：高铁站和地铁通道里的「扫码开门、拿完关门自动扣款」智能冷柜需要开通芝麻信用或微信支付分——外国账户无法开通，门根本打不开！请认准传统按键/选商品后直接扫码付款的普通售货机（不要选刷脸或先享后付）。"
             ),
             t2(
               "Auto-renewals: with an Apple ID outside mainland China, you can't use foreign-card Alipay to auto-renew some Chinese memberships.",

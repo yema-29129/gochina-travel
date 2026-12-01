@@ -230,10 +230,10 @@ export const TOOLS: ToolMeta[] = [
       ko: "중국 택스리펀 즉시 환급 계산기",
     },
     seoTitle: {
-      en: "China Tourist Tax Refund Calculator — How Much Do You Get Back?",
-      zh: "中国游客离境退税计算器——能退回多少钱？",
-      ja: "中国旅行の免税（タックスリファンド）還付額計算ツール",
-      ko: "중국 여행 택스리펀 환급액 계산기 (즉시 환급)",
+      en: "China Tax Refund Calculator (9% Net Back) — ¥200 Minimum Spend (2026)",
+      zh: "2026 中国离境退税计算器（实拿 9% · 满 200 元即退）",
+      ja: "中国旅行の免税（タックスリファンド）還付額計算ツール（200元から実質9%）",
+      ko: "중국 여행 택스리펀 환급액 계산기 (200위안 즉시 환급 · 실수령 9%)",
     },
     desc: {
       en: "Enter what you spend in one store in one day and see your net refund after the agency fee.",
@@ -311,6 +311,98 @@ export const TOOLS: ToolMeta[] = [
       ko: "식당, 교통, 쇼핑, 긴급 상황 필수 표현을 탭 한 번으로 전체화면으로 보여주세요.",
     },
     related: ["food-ordering-allergies", "safety-health"],
+  },
+  {
+    id: "app-checker",
+    icon: "wifi",
+    title: {
+      en: "Does X Work in China? App Checker",
+      zh: "中国 App 可用性速查器（漫游 eSIM vs 酒店 Wi-Fi）",
+      ja: "中国で使えるアプリ判定（eSIM vs ホテルWi-Fi）",
+      ko: "중국 앱 사용 가능 여부 확인기 (로밍 eSIM vs 호텔 Wi-Fi)",
+    },
+    seoTitle: {
+      en: "Does WhatsApp, Instagram, Google Maps & ChatGPT Work in China? (2026 Checker)",
+      zh: "2026 在中国能用 WhatsApp / Instagram / Google / ChatGPT 吗？一键速查",
+      ja: "中国でLINE・Google・WhatsApp・Instagramは使える？2026年最新チェッカー",
+      ko: "중국에서 카카오톡·인스타·구글맵·챗GPT 될까? 2026 실시간 확인기",
+    },
+    desc: {
+      en: "Check 18+ apps (WhatsApp, Gmail, TikTok, ChatGPT, foreign bank apps) on roaming eSIM vs hotel Wi-Fi + best China alternatives.",
+      zh: "一键查询 18+ 常用 App（WhatsApp、Gmail、TikTok、ChatGPT、海外网银）在漫游 eSIM 与酒店 Wi-Fi 下的状态及中国替代方案。",
+      ja: "LINE・Gmail・TikTok・ChatGPT・海外銀行アプリなど18以上の中国利用可否と代替アプリを即確認。",
+      ko: "카카오톡·WhatsApp·지메일·틱톡·해외 은행 앱 등 18개 이상 앱의 로밍 eSIM vs 호텔 Wi-Fi 작동 여부 및 대체 앱 안내.",
+    },
+    related: ["internet-esim", "essential-apps", "no-chinese-phone-number"],
+  },
+  {
+    id: "chinese-dish-decoder",
+    icon: "food",
+    title: {
+      en: "Chinese Dish Decoder & Safe Ordering Card",
+      zh: "中餐防踩雷菜名解码器与全屏点单卡",
+      ja: "中華料理メニュー解読＆安全注文カード（60品以上）",
+      ko: "중국 음식 메뉴 해독기 & 안전 주문 카드 (60개+ 대표 요리)",
+    },
+    seoTitle: {
+      en: "Chinese Dish Decoder (60+ Dishes): Real Ingredients, Hidden Broth & Point-to-Order Cards",
+      zh: "中餐菜名防踩雷解码器（60+ 常见菜）：真实食材、隐形荤汤预警与全屏指菜卡",
+      ja: "中華料理名デコーダー（60品以上）：実食材・辛さ・隠し肉スープ警告＆指さし注文カード",
+      ko: "중국 요리 메뉴 해독기 (60가지+): 실제 재료·맵기·숨은 고기육수 경고 및 전체화면 주문 카드",
+    },
+    desc: {
+      en: "Decode 60+ tricky Chinese menu names (Rolling Donkey, Lion's Head, Ants Climbing a Tree), check hidden meat broth & offal, and show full-screen Chinese to waiters.",
+      zh: "拆解 60+ 易翻车中餐菜名（驴打滚、狮子头、蚂蚁上树等），标注辣度、内脏与隐形荤汤风险，一键全屏指菜点单。",
+      ja: "誤訳されやすい中華料理名60品以上の本当の食材・辛さ・内臓有無を確認し、店員に指さし提示。",
+      ko: "직역 시 헷갈리는 60가지 이상 중국 요리의 실제 재료·맵기·내장·육수 여부를 확인하고 직원에게 바로 보여주세요.",
+    },
+    related: ["food-ordering-allergies", "bubble-tea-coffee", "daily-realities-culture-shock"],
+  },
+  {
+    id: "crowd-calendar",
+    icon: "ticket",
+    title: {
+      en: "2026–2027 China Holiday & Crowd Calendar",
+      zh: "2026–2027 中国节假日与客流红绿灯日历",
+      ja: "2026–2027 中国祝日・混雑カレンダー（大型連休回避）",
+      ko: "2026–2027 중국 공휴일·혼잡도 신호등 달력",
+    },
+    seoTitle: {
+      en: "China Crowd & Public Holiday Calendar (2026–2027): Golden Week, Spring Festival & Best Months",
+      zh: "2026–2027 中国节假日与旅游淡旺季红绿灯日历（避开春节/五一/国庆）",
+      ja: "中国旅行 混雑・祝日カレンダー（2026–2027）：春節・労働節・国慶節の混雑回避",
+      ko: "중국 여행 공휴일 및 혼잡도 달력 (2026–2027): 춘절·노동절·국경절 피하기",
+    },
+    desc: {
+      en: "Month-by-month traffic-light crowd warnings for 2026–2027 with ±3 day Golden Week buffers and attraction ticket reminders.",
+      zh: "逐月查看 2026–2027 客流红黄绿灯，标注春节/五一/暑期/国庆及前后 3 天缓冲期与景点购票提醒。",
+      ja: "2026〜2027年の月別混雑信号と大型連休前後3日間のバッファ、観光地チケット予約注意点を一覧表示。",
+      ko: "2026~2027년 월별 혼잡도 신호등과 대형 연휴 전후 3일 버퍼, 주요 관광지 입장권 사전 예약 안내.",
+    },
+    related: ["when-to-go", "attraction-tickets", "solo-travel-china"],
+  },
+  {
+    id: "budget-estimator",
+    icon: "coins",
+    title: {
+      en: "China Daily Budget Estimator",
+      zh: "中国旅游每日预算换算器",
+      ja: "中国旅行 1日の予算シミュレーター（円・ドル換算）",
+      ko: "중국 여행 일일 예산 계산기 (원화·달러 실시간 환산)",
+    },
+    seoTitle: {
+      en: "China Travel Budget Calculator (2026): Daily Cost in USD, EUR, GBP, AUD, JPY & KRW",
+      zh: "2026 中国旅游每天花多少钱？多币种每日预算计算器",
+      ja: "中国旅行の費用・予算計算機（2026）：ホテル・食事・新幹線・観光費を日本円で試算",
+      ko: "중국 여행 경비 계산기 (2026): 숙소·식비·고속철·입장권 원화 기준 일일 예산 산출",
+    },
+    desc: {
+      en: "Estimate hotel, food, metro/DiDi, high-speed train, and attraction ticket costs in USD, EUR, GBP, AUD, JPY, KRW, or CNY.",
+      zh: "按消费档次与城市级别估算住宿、餐饮、市内交通、高铁与景点门票开销，支持 7 种货币实时换算。",
+      ja: "旅行スタイルと都市ランク別に宿泊・食事・交通・新幹線・入場料を日本円ほか7通貨で自動試算。",
+      ko: "여행 스타일과 도시 등급별 숙박·식비·교통·고속철·입장권 비용을 원화 등 7개 통화로 즉시 계산합니다.",
+    },
+    related: ["hotels-in-china", "solo-travel-china", "alipay-wechat-pay"],
   },
 ];
 

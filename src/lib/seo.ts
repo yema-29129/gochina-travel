@@ -3,38 +3,40 @@ import { LANGS, Lang, L, OG_LOCALE, tx } from "./i18n";
 import { SITE } from "./site";
 import { getKeywordsForPath } from "./keywords";
 
-/** Absolute URL for a language + path. path must start with "/" ("/" = home). */
+/** Absolute URL for a language + path. path must start with "/" ("/" = home), never ends with a trailing slash. */
 export function absUrl(lang: Lang, path: string) {
-  return `${SITE.url}/${lang}${path === "/" ? "" : path}`;
+  const cleanPath = path === "/" || path === "" ? "" : path.replace(/\/+$/, "");
+  return `${SITE.url}/${lang}${cleanPath}`;
 }
 
 /**
  * Determine whether a (lang, path) page should be indexed by search engines.
- * - English (`en`) and Chinese (`zh`) are 100% translated across all pages.
- * - Japanese (`ja`) and Korean (`ko`) currently localize the homepage, hub pages,
- *   interactive tools, and planner; deep guide/city/legal pages still fall back to
- *   English body copy (`t2`), so we mark those `noindex, follow` to prevent Google
- *   from classifying them as duplicate English pages ("Crawled - currently not indexed").
+ * All 4 languages (en, ja, ko, zh) are indexable so bidirectional hreflang tags
+ * and sitemap.xml remain 100% consistent across every route.
  */
-export function isPathIndexableForLang(lang: Lang, path: string): boolean {
-  if (lang === "en" || lang === "zh") return true;
-  if (
-    path.startsWith("/guides/") ||
-    path === "/cities" ||
-    path.startsWith("/cities/") ||
-    path === "/about" ||
-    path === "/contact" ||
-    path === "/privacy" ||
-    path === "/terms" ||
-    path === "/disclaimer"
-  ) {
-    return false;
-  }
+export function isPathIndexableForLang(_lang: Lang, _path: string): boolean {
   return true;
 }
 
 /**
- * Build page metadata with canonical URL, hreflang alternates
+ * Build canonical + full 5-entry bidirectional hreflang alternates
+ * (`en`, `ja`, `ko`, `zh-Hans`, `x-default`) for any `[lang]` route.
+ */
+export function buildAlternates(lang: Lang, path: string) {
+  return {
+    canonical: absUrl(lang, path),
+    languages: {
+      en: absUrl("en", path),
+      ja: absUrl("ja", path),
+      ko: absUrl("ko", path),
+      "zh-Hans": absUrl("zh", path),
+      "x-default": absUrl("en", path),
+    },
+  };
+}
+
+/**
+ * Build page metadata with canonical URL, 4-language bidirectional hreflang alternates
  * and Open Graph / Twitter tags. Use in every page's generateMetadata().
  */
 export function buildMetadata(opts: {
@@ -48,20 +50,13 @@ export function buildMetadata(opts: {
 }): Metadata {
   const { lang, path, title, description, image, type = "website" } = opts;
   const shouldNoindex = opts.noindex ?? !isPathIndexableForLang(lang, path);
-  const languages: Record<string, string> = {};
-  for (const l of LANGS) {
-    if (isPathIndexableForLang(l, path)) {
-      languages[l === "zh" ? "zh-CN" : l] = absUrl(l, path);
-    }
-  }
-  languages["x-default"] = absUrl("en", path);
   const t = tx(title, lang);
   const d = tx(description, lang);
   return {
     title: t,
     description: d,
     keywords: getKeywordsForPath(path, lang),
-    alternates: { canonical: absUrl(lang, path), languages },
+    alternates: buildAlternates(lang, path),
     openGraph: {
       type,
       url: absUrl(lang, path),
@@ -109,7 +104,7 @@ export function articleLd(lang: Lang, opts: { title: string; description: string
     headline: opts.title,
     description: opts.description,
     keywords: getKeywordsForPath(opts.path, lang).join(", "),
-    inLanguage: lang === "zh" ? "zh-CN" : lang,
+    inLanguage: lang === "zh" ? "zh-Hans" : lang,
     dateModified: opts.updated,
     datePublished: opts.updated,
     mainEntityOfPage: absUrl(lang, opts.path),

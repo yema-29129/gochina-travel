@@ -14,8 +14,8 @@ const guide: Guide = {
     "Exact ticket release times, closed days and foreigner booking rules for China's top sights: Forbidden City, Tiananmen, Terracotta Army, Panda Base & more.",
     "中国热门景点精确放票时间、闭馆日与外籍护照预约细则：故宫、天安门、兵马俑、大熊猫基地、陕历博、张家界及苏州园林。"
   ),
-  updated: "2026-11-24",
-  readMin: 8,
+  updated: "2026-12-01",
+  readMin: 9,
   keyPoints: [
     t2(
       "Major Beijing museums (Forbidden City, National Museum, Chairman Mao Memorial Hall) and Suzhou/Shaanxi History Museums sell out in seconds — set a Beijing-time alarm.",
@@ -187,8 +187,17 @@ const guide: Guide = {
     },
     {
       id: "beijing-tips",
-      heading: t2("Beijing booking traps that catch almost everyone", "北京抢票最容易踩的 3 个大坑"),
+      heading: t2("Beijing security & booking traps that catch almost everyone", "北京安检强度与抢票最容易踩的大坑"),
       blocks: [
+        {
+          type: "callout",
+          tone: "danger",
+          title: t2("Extreme security warning: Tiananmen Square & Forbidden City", "极高强度安检预警：天安门广场与故宫博物院"),
+          text: t2(
+            "Expect multiple airport-style X-ray bag checks AND 6–8 separate passport inspections in a single morning (subway exit → outer perimeter → Tiananmen Square security → underpass → Meridian Gate → ticket gate). Leave 45–60 extra minutes of buffer before your timed slot, carry your ORIGINAL physical passport at all times (photocopies are rejected), and travel as light as possible — a small crossbody bag with zero pocket knives, lighters, or bulky power gear speeds you through every checkpoint.",
+            "去天安门广场和故宫请做好心理准备：一个上午要经历多轮机场级 X 光包检和 6–8 次护照核验（地铁出站 → 外围安检 → 广场安检 → 地下通道 → 午门前核验 → 检票口）。务必比预约时段多留 45–60 分钟缓冲，全程随身携带护照原件（复印件/照片一律拒入），尽量极简轻装（背小斜挎包，不带打火机、小刀或累赘杂物）。"
+          ),
+        },
         {
           type: "list",
           items: [
@@ -203,6 +212,10 @@ const guide: Guide = {
             t2(
               "Golden Week reality check: During National Day (Oct 1–7) and Labor Day (May 1–5), DIY ticket success rates drop below 5%. Book a guaranteed-ticket English guided tour early.",
               "黄金周现实提醒：在国庆（10 月 1–7 日）和五一（5 月 1–5 日）期间，散客自抢成功率低于 5%，强烈建议提前预订含保底门票的英文导览团。"
+            ),
+            t2(
+              "Niche events, pop-up exhibitions & city drone shows: City-wide drone shows (e.g., Chongqing or Shenzhen), special night light shows, and niche gallery events are rarely posted on English websites — they are announced mainly on Chinese WeChat Official Accounts (微信公众号) or Xiaohongshu (RedNote). Ask your hotel concierge to check the official WeChat account 1–2 days before you go.",
+              "小众活动、特展与城市无人机表演去哪查：像重庆/深圳的城市无人机表演、夜间灯光秀、小众快闪展等几乎不会发在英文网站上，主要通过景区或主办方的“微信公众号”和小红书发布。建议提前 1–2 天请酒店前台帮你搜一下官方公众号确认最新场次与预约规则。"
             ),
           ],
         },

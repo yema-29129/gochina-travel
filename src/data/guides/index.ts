@@ -19,6 +19,7 @@ import domesticFlights from "./domestic-flights";
 import airports from "./airports";
 import sharedBikes from "./shared-bikes";
 import drivingInChina from "./driving-in-china";
+import hongKongToMainland from "./hong-kong-to-mainland";
 // Food & Shopping
 import foodOrderingAllergies from "./food-ordering-allergies";
 import bubbleTeaCoffee from "./bubble-tea-coffee";
@@ -27,6 +28,9 @@ import shoppingTaxRefund from "./shopping-tax-refund";
 // Practical
 import hotelsInChina from "./hotels-in-china";
 import medicationsCustomsLostPhone from "./medications-customs-lost-phone";
+import noChinesePhoneNumber from "./no-chinese-phone-number";
+import dailyRealitiesCultureShock from "./daily-realities-culture-shock";
+import soloTravelChina from "./solo-travel-china";
 import attractionTickets from "./attraction-tickets";
 import whenToGo from "./when-to-go";
 import safetyHealth from "./safety-health";
@@ -48,12 +52,16 @@ export const GUIDES: Guide[] = [
   airports,
   sharedBikes,
   drivingInChina,
+  hongKongToMainland,
   foodOrderingAllergies,
   bubbleTeaCoffee,
   foodDeliveryLuggage,
   shoppingTaxRefund,
   hotelsInChina,
   medicationsCustomsLostPhone,
+  noChinesePhoneNumber,
+  dailyRealitiesCultureShock,
+  soloTravelChina,
   attractionTickets,
   whenToGo,
   safetyHealth,

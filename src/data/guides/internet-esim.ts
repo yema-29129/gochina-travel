@@ -14,8 +14,8 @@ const guide: Guide = {
     "Compare international roaming eSIMs, local SIM cards and home carrier roaming for China, check your phone for eSIM support, and estimate how much data you need.",
     "对比中国国际漫游 eSIM、本地电话卡和本国漫游，检查手机是否支持 eSIM，并算出你需要多少流量。"
   ),
-  updated: "2026-11-24",
-  readMin: 9,
+  updated: "2026-12-01",
+  readMin: 11,
   keyPoints: [
     t2(
       "Many international apps (Google, Gmail, WhatsApp, Instagram, YouTube) require international data roaming to work seamlessly in China.",
@@ -67,6 +67,32 @@ const guide: Guide = {
             "1) Using Google, WhatsApp, Instagram or Gmail? Turn OFF hotel Wi-Fi and use your international roaming eSIM data—hotel Wi-Fi uses local routing so overseas apps won't load. 2) Keep your home physical SIM card turned ON (with Data Roaming OFF on the home SIM) so you still receive free 2FA bank SMS codes when linking Visa/Mastercard to Alipay or booking flights.",
             "1）要刷 Google、WhatsApp、Instagram 或 Gmail 时：请关掉酒店 Wi-Fi，使用国际漫游 eSIM 移动数据（酒店 Wi-Fi 走本地网络，海外 App 打不开）。2）千万别把本国实体 SIM 卡拔掉或关机——只需关掉本国卡的“数据漫游”，保留开机即可免费接收银行 3D Secure 短信验证码（绑支付宝外卡或买机票验证时救命用）。"
           ),
+        },
+      ],
+    },
+    {
+      id: "whatsapp-esim",
+      heading: t2("Does WhatsApp Work in China with an eSIM?", "用国际漫游 eSIM 在中国能用 WhatsApp 吗？"),
+      blocks: [
+        {
+          type: "p",
+          text: t2(
+            "Yes — WhatsApp messages, photos, voice calls, and video calls all work smoothly in Mainland China when you use an international roaming eSIM routed through Hong Kong or Singapore. Because roaming eSIM traffic exits through an overseas gateway, WhatsApp, Google, Gmail, and Instagram load normally with zero extra apps or setup.",
+            "可以——使用经香港或新加坡路由的国际漫游 eSIM 时，WhatsApp 的文字、图片、语音通话和视频通话在中国大陆都能顺畅使用。因为漫游 eSIM 的流量通过境外网关出口，WhatsApp、Google、Gmail 和 Instagram 无需任何额外配置即可正常加载。"
+          ),
+        },
+        {
+          type: "list",
+          items: [
+            t2(
+              "Turn OFF Hotel Wi-Fi when using WhatsApp: Local hotel Wi-Fi uses domestic Chinese routing, which blocks WhatsApp and frequently interrupts third-party privacy tunnels. Keep Wi-Fi toggled OFF and rely on a generous fixed-data roaming eSIM (20–50 GB) for the most reliable, drop-free experience.",
+              "用 WhatsApp 时务必关掉酒店 Wi-Fi：本地酒店 Wi-Fi 走中国国内路由，不仅打不开 WhatsApp，还经常屏蔽或中断各类境外隐私通道。直接关掉酒店 Wi-Fi，用大容量定量漫游 eSIM（20–50 GB）是最稳、最省心的方案。"
+            ),
+            t2(
+              "Singapore vs. Hong Kong routing: Both run WhatsApp, Google, and Instagram cleanly; pick a Singapore-routed eSIM if you also want TikTok and ChatGPT to work seamlessly.",
+              "新加坡 vs 香港路由：两者都能顺畅跑 WhatsApp、Google 和 Instagram；如果同时需要 TikTok 和 ChatGPT，请选择新加坡路由 eSIM。"
+            ),
+          ],
         },
       ],
     },
@@ -146,6 +172,15 @@ const guide: Guide = {
         {
           type: "callout",
           tone: "warn",
+          title: t2("Older phones without eSIM support — check *#06# BEFORE buying", "老款手机不支持 eSIM——买之前先拨 *#06# 检查"),
+          text: t2(
+            "Older devices (such as iPhone X/8 and earlier, or budget/older Android models) do not have eSIM hardware. Always dial *#06# before paying for an eSIM: if no EID number appears on screen, your phone cannot install an eSIM — use a pocket Wi-Fi rental, home carrier roaming, or a physical SIM instead.",
+            "部分老款机型（如 iPhone X/8 及更早机型、或部分平价/旧款安卓机）不具备 eSIM 硬件。付款购买 eSIM 前务必先拨 *#06#：如果屏幕没有显示 EID 编号，说明手机不支持 eSIM，请改用随身漫游 Wi-Fi 蛋、本国运营商漫游或实体卡。"
+          ),
+        },
+        {
+          type: "callout",
+          tone: "warn",
           title: t2("Carrier-locked phones", "有运营商锁的手机"),
           text: t2(
             "Some contract iPhones bought in the US are carrier-locked. A locked phone can't install a third-party eSIM or use a Chinese SIM. Ask your carrier to unlock it before you leave, or rent a pocket Wi-Fi at the airport, or turn on your home carrier's international roaming day pass. Note: iPhones sold in mainland China have no eSIM.",
@@ -173,10 +208,19 @@ const guide: Guide = {
               "在机场办一张 ¥100 的中国联通实体卡：拿到 +86 号码和大量国内流量。"
             ),
             t2(
-              "Plus a small 5 GB roaming eSIM just for Google, WhatsApp and other blocked apps — no VPN dropouts.",
-              "再加一张小容量 5 GB 漫游 eSIM，专门用于 Google、WhatsApp 等被屏蔽的 App——告别 VPN 断连。"
+              "Plus a small 5 GB roaming eSIM just for Google, WhatsApp and other overseas apps — steady foreign routing with zero dropouts.",
+              "再加一张小容量 5 GB 漫游 eSIM，专门用于 Google、WhatsApp 等海外 App——稳定境外路由不掉线。"
             ),
           ],
+        },
+        {
+          type: "callout",
+          tone: "tip",
+          title: t2("Pro reliability setup: Buy a backup eSIM + turn OFF Cellular Data Switching", "高可靠联网秘诀：备一张第二 eSIM + 关掉“允许切换蜂窝数据”"),
+          text: t2(
+            "1) Buy a cheap 3–5 GB backup eSIM from a second provider before you fly — if your primary eSIM stalls in a crowded station, switching lines takes 5 seconds. 2) On iPhone, go to Settings → Cellular → Cellular Data and turn OFF “Allow Cellular Data Switching” (and keep Data Roaming OFF on your home SIM) so your phone never silently drops back to your expensive home carrier or stalls between lines.",
+            "1）出发前花几美元从另一家服务商备一张 3–5 GB 的备用 eSIM，主卡在人多的车站偶发卡顿时 5 秒切换不抓瞎。2）iPhone 进入设置 → 蜂窝网络 → 蜂窝数据，务必关闭“允许切换蜂窝数据”（并关闭本国主卡的“数据漫游”），既防止意外掉线卡顿，也杜绝高额漫游账单。"
+          ),
         },
         {
           type: "p",
@@ -227,24 +271,38 @@ const guide: Guide = {
     },
     {
       id: "maps",
-      heading: t2("Maps without Google", "没有 Google 怎么用地图"),
+      heading: t2("Real-world app quirks: Banking, Photo Backups & DeepSeek", "真实踩坑与神器：银行 App、相册备份与 DeepSeek"),
       blocks: [
         {
-          type: "p",
-          text: t2(
-            "Google Maps is blocked and its China data is inaccurate. On iPhone, Apple Maps works well because it uses Amap (高德地图) data in China. On Android, install AMap Global (高德地图英文版) before you arrive.",
-            "Google 地图被屏蔽，而且其中国数据不准确。在 iPhone 上，Apple Maps 很好用，因为它在中国使用高德地图的数据。在安卓手机上，请在抵达前安装 AMap Global（高德地图英文版）。"
-          ),
+          type: "list",
+          items: [
+            t2(
+              "Home banking & government apps blocking foreign IP logins: Some home banks, tax portals, and government ID apps automatically block logins from China, Hong Kong, or Singapore IPs. Before you fly, set travel notices with your bank, enable app-based 2FA/passkeys, and keep your home SIM powered on (Data Roaming OFF) to receive SMS codes.",
+              "本国银行与政务 App 拦截境外 IP 登录：部分欧美/海外银行和政府 App 会拦截来自中国大陆、香港或新加坡 IP 的登录。出发前务必向银行报备行程、开启 App 动态令牌，并保留本国卡开机（关数据漫游）接收短信验证码。"
+            ),
+            t2(
+              "Pause iCloud Photos & Google Photos auto-backup: Cloud photo sync stalls on hotel Wi-Fi (local routing) and will silently burn through gigabytes of your roaming eSIM data if cellular backup is left on. Pause auto-backup before boarding and sync once you're home.",
+              "登机前关闭 iCloud / Google Photos 自动备份：相册云同步在酒店 Wi-Fi 下会失败卡死，如果开了蜂窝流量同步又会在后台瞬间烧光你的 eSIM 流量。建议出行前暂停自动备份。"
+            ),
+            t2(
+              "Use DeepSeek natively inside China: Unlike ChatGPT (which requires Singapore-routed eSIM data), DeepSeek works directly on both local Wi-Fi and roaming eSIMs inside China — fantastic for instant Chinese menu/sign translation, cultural etiquette checks, and real-time local travel Q&A.",
+              "在中国直接用 DeepSeek：与需要新加坡路由的 ChatGPT 不同，DeepSeek 在中国本地 Wi-Fi 和漫游 eSIM 下都能原生秒开，用来实时翻译中文菜单/路牌、查当地习俗和旅行问答极其顺手。"
+            ),
+            t2(
+              "Maps without Google: Google Maps is shifted and outdated in China. Use Apple Maps on iPhone (powered by Amap data) or install AMap Global (English UI) on Android before arrival.",
+              "没有 Google 怎么用地图：Google 地图在中国存在偏移且数据陈旧。iPhone 直接用苹果地图（底层为高德数据），安卓提前安装 AMap Global（高德英文版）。"
+            ),
+          ],
         },
       ],
     },
   ],
   faq: [
     {
-      q: t2("Do I need a VPN in China?", "在中国需要 VPN 吗？"),
+      q: t2("Does WhatsApp work in China with an international roaming eSIM?", "用国际漫游 eSIM 在中国能用 WhatsApp 吗？"),
       a: t2(
-        "Not if you use a roaming eSIM routed through Hong Kong or Singapore — Google, WhatsApp and Instagram work without a VPN on its mobile data. On hotel Wi-Fi they are blocked.",
-        "如果你用经香港或新加坡路由的漫游 eSIM 就不需要——在它的移动数据下，Google、WhatsApp 和 Instagram 不用 VPN 就能用。在酒店 Wi-Fi 上它们会被屏蔽。"
+        "Yes. On an international roaming eSIM routed through Hong Kong or Singapore, WhatsApp (messages, voice, and video calls), Google, Gmail, and Instagram work directly on mobile data with zero extra configuration. Just keep Hotel Wi-Fi turned OFF when using overseas apps.",
+        "可以。使用经香港或新加坡路由的国际漫游 eSIM 时，WhatsApp（消息、语音和视频通话）、Google、Gmail 和 Instagram 在移动数据下均可零配置直接使用。使用海外 App 时记得关掉酒店 Wi-Fi 即可。"
       ),
     },
     {

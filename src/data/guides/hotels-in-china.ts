@@ -15,15 +15,15 @@ const guide: Guide = {
     "Hotels in China for Foreigners (2026): Avoid Check-In Refusal, Trip.com vs Booking & Registration",
     "2026 外国人在中国订酒店指南：如何筛选可接待外宾酒店、Trip.com 对比与 24 小时登记",
     "中国ホテル外国人宿泊ルール（2026）：Trip.com vs Booking比較・24時間警察登録・暖房注意",
-    "중국 호텔 외국인 투숙 가이드 (2026): Trip.com vs Booking 비교·24시간 여권 등록·난방 팁"
+    "중국 호텔 예약 가이드 (2026): 외국인 투숙 가능 호텔·트립닷컴(Trip.com) 비교·여권 등록"
   ),
   summary: t4(
-    "How to book foreign-guest-friendly hotels in China without getting turned away at reception: Trip.com vs Booking/Agoda, 24-hour passport registration, late-night check-in, deposits, heating and robot delivery.",
-    "外国游客中国订酒店防拒住指南：如何确认可接待外宾、Trip.com 与 Booking/Agoda 实测对比、前台扫护照 24 小时法定登记、深夜入住、押金、南方暖气与外卖机器人。",
-    "中国で外国人が宿泊拒否されないホテルの選び方。Trip.comとBookingの違い、フロントでのパスポート登録（24時間以内）、深夜チェックイン、デポジット、南方冬の暖房事情まで完全解説。",
-    "중국에서 외국인 체크인 거부 없이 호텔 예약하는 법: Trip.com vs Booking 비교, 프런트 24시간 여권 등록, 심야 체크인, 보증금, 남부 겨울 난방 및 배달 로봇 이용 팁."
+    "How to book foreign-guest-friendly hotels in China without getting turned away at reception: Trip.com vs Booking/Agoda, real guest photos, window/smoke/laundry traps, and 24-hour passport registration.",
+    "外国游客中国订酒店防拒住与避坑指南：外宾资质筛选、Trip.com 买家实拍避开照骗、真外窗/无烟房/免费自助洗衣房技巧及 24 小时护照登记。",
+    "中国で外国人が宿泊拒否されないホテルの選び方。Trip.comとBookingの違い、実写レビュー確認、窓・禁煙・無料ランドリーのコツ、フロントでのパスポート登録まで完全解説。",
+    "중국 호텔 예약 완벽 가이드: 외국인 투숙 가능 호텔을 트립닷컴(Trip.com)으로 안전하게 고르는 법, 24시간 여권 등록, 객실 실사·외창·금연·무료 세탁실 꿀팁까지 총정리."
   ),
-  updated: "2026-11-26",
+  updated: "2026-12-01",
   readMin: 7,
   keyPoints: [
     t4(
@@ -166,6 +166,42 @@ const guide: Guide = {
           ],
         },
         { type: "tool", tool: "taxi-card" },
+      ],
+    },
+    {
+      id: "reddit-hotel-traps",
+      heading: t2("4 Real Hotel Traps Travelers Complain About Most (Photos, Windows, Smoke & Laundry)", "4 个外国游客最常吐槽的中国酒店真实大坑（照骗、假窗、烟味与天价洗衣）"),
+      blocks: [
+        {
+          type: "list",
+          items: [
+            t2(
+              "1. Heavily edited / AI-retouched listing photos: many budget and boutique listings use wide-angle, heavily brightened or AI-retouched promo shots that hide damp carpets, peeling wallpaper or moldy bathrooms. Fix: on Trip.com, ALWAYS tap 'Guest Upload / Real Guest Photos' (住客实拍) and sort reviews by 'Most Recent' before booking.",
+              "1. 过度精修/AI 照骗陷阱：不少平价酒店和网红民宿的官方宣传图用了广角强滤镜甚至 AI 精修，到店才发现潮湿发霉、设施陈旧。避坑法：在 Trip.com 下单前，务必点开「住客实拍（Guest Upload）」并按「最新评价」筛选查看真实照片。"
+            ),
+            t2(
+              "2. 'Partial window' / 'inner window' wordplay: budget rooms labeled 'Window (partial)' or 'Inner window' (内窗/假窗) often open onto an indoor hallway or a dark air shaft with zero daylight and bad ventilation. Always check the room specs for an exterior window (外窗) or pick a newer mid-range chain.",
+              "2. “部分有窗/内窗”文字游戏：标着「内窗」或「部分有窗」的房型往往只对着室内走廊或漆黑天井，没有自然采光且通风差。订房时务必确认标明「外窗（Exterior window）」，或直接选新装修连锁酒店。"
+            ),
+            t2(
+              "3. 'Non-smoking' rooms that still smell of smoke: older 2–3★ local hotels sometimes put an ashtray inside a 'non-smoking' room or share ventilation ducts with smoking floors. If smoke bothers you, book newer strict non-smoking chains like Atour (亚朵), Ji Hotel (全季), Orange Crystal (桔子水晶), or international 4–5★ brands—and inspect the room immediately upon check-in so reception can switch you if needed.",
+              "3. “无烟房”仍有烟味或放着烟灰缸：部分老旧二三星酒店的所谓无烟房只是贴了标识，甚至通风管道串味。对烟味敏感请优先选严格控烟的新品牌——如亚朵（Atour）、全季（Ji Hotel）、桔子水晶或四五星国际连锁，且进门先闻一下，有烟味立刻找前台换房。"
+            ),
+            t2(
+              "4. Sky-high hotel laundry fees (¥280–440) & showers instead of bathtubs: 5-star hotel dry-cleaning/pressing lists can charge ¥280–440 for a few shirts and trousers. Smart hack: Chinese mid-range chains (Atour, Ji Hotel, Hampton by Hilton, Holiday Inn Express) almost ALL include a FREE 24-hour self-service laundry room with commercial washers, dryers and detergent! Also note: most standard rooms in China have walk-in showers rather than bathtubs—filter specifically for 'Bathtub' if you want one.",
+              "4. 天价酒店洗衣费（¥280–440）与淋浴房为主：五星级酒店送洗几件衣裤动辄 ¥280–440。省钱妙招：中国主流中高端连锁（亚朵、全季、欢朋、智选假日等）几乎全配 24 小时「免费自助洗衣房」，商用滚筒洗烘一体机连洗衣液都免费！另外，国内绝大多数标间只有淋浴没有浴缸，想要浴缸需在筛选栏单独勾选。"
+            ),
+          ],
+        },
+        {
+          type: "callout",
+          tone: "tip",
+          title: t2("Pro booking checklist on Trip.com", "Trip.com 选房 10 秒防踩雷口诀"),
+          text: t2(
+            "Filter by: Rating ≥ 4.6 + Opened/Renovated ≥ 2021 + Self-service laundry + Exterior window — then check 5 recent Guest Upload photos. You will get clean, modern, smoke-free rooms at half the price of Western hotels.",
+            "勾选：评分 ≥ 4.6 + 2021 年后开业/翻新 + 自助洗衣房 + 外窗，再翻 5 张最新「住客实拍」——用欧美一半的价格就能住到极度干净现代的无烟好房。"
+          ),
+        },
       ],
     },
   ],

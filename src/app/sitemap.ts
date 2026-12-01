@@ -36,7 +36,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     const indexableLangs = LANGS.filter((l) => isPathIndexableForLang(l, normalizedPath));
     const languages: Record<string, string> = {};
     for (const l of indexableLangs) {
-      languages[l === "zh" ? "zh-CN" : l] = `${SITE.url}/${l}${item.path}`;
+      languages[l === "zh" ? "zh-Hans" : l] = `${SITE.url}/${l}${item.path}`;
     }
     languages["x-default"] = `${SITE.url}/en${item.path}`;
 

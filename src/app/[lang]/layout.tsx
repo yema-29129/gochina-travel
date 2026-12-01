@@ -46,6 +46,8 @@ export default async function LangLayout({
   const { lang } = await params;
   if (!isLang(lang)) notFound();
 
+  const enableAdsense = process.env.NEXT_PUBLIC_ENABLE_ADSENSE === "true" && !!SITE.adsenseClient;
+
   return (
     <html lang={HTML_LANG[lang]}>
       <head>
@@ -61,7 +63,7 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
 gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});`,
           }}
         />
-        {SITE.adsenseClient && (
+        {enableAdsense && (
           <Script
             id="adsense"
             async
@@ -75,17 +77,19 @@ gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_persona
             __html: `(function(){var h=location.hostname;if(h==="china.tmhzz.com"||h==="www.gochinadesk.com"){location.replace("https://gochinadesk.com"+location.pathname+location.search+location.hash);}})();`,
           }}
         />
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `var _hmt = _hmt || [];
+        {lang === "zh" && (
+          <script
+            dangerouslySetInnerHTML={{
+              __html: `var _hmt = _hmt || [];
 (function() {
   var hm = document.createElement("script");
   hm.src = "https://hm.baidu.com/hm.js?4becdacfbf2b7f4e6076134124f11006";
   var s = document.getElementsByTagName("script")[0];
   s.parentNode.insertBefore(hm, s);
 })();`,
-          }}
-        />
+            }}
+          />
+        )}
         <script
           data-noptimize="1"
           data-cfasync="false"

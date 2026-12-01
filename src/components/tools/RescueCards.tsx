@@ -1,8 +1,25 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Maximize2, Phone, Pill, ShieldAlert, Car, Building2, TrainFront, Banknote, Hospital } from "lucide-react";
-import { Lang, L, t2, tx } from "@/lib/i18n";
+import {
+  Maximize2,
+  Phone,
+  Pill,
+  ShieldAlert,
+  Car,
+  Building2,
+  TrainFront,
+  Banknote,
+  Hospital,
+  UserRound,
+  ShoppingBag,
+  Bath,
+  Leaf,
+  MessageSquareText,
+  Copy,
+  Check,
+} from "lucide-react";
+import { Lang, L, t2, t4, tx } from "@/lib/i18n";
 import { ShowCard, useShowCard } from "@/components/ShowCard";
 import { AffiliateBox } from "@/components/AffiliateBox";
 
@@ -138,14 +155,23 @@ const U = {
     "走进街边亮着绿十字灯的大药房。点击你的症状，向药师全屏展示中国标准非处方药（OTC）中文通用名。"
   ),
   tapShow: t2("Tap to show full screen", "点击全屏展示"),
-  cardsTitle: t2("5 Street Rescue Full-Screen Cards", "5 张高频街头救场全屏卡"),
-  cardsIntro: t2(
-    "Screen stays awake while a card is open. Fill in your hotel address or train number below and tap to show.",
-    "卡片打开时屏幕会保持常亮。在下方填入你的酒店地址或车次，点击即可全屏展示。"
+  cardsTitle: t4(
+    "10 Street Rescue Full-Screen Cards",
+    "10 张高频街头救场全屏卡",
+    "10枚の街中レスキュー全画面カード",
+    "10가지 거리 생존 전체화면 카드"
+  ),
+  cardsIntro: t4(
+    "Screen stays awake while a card is open. Fill in your hotel address or train number below, or one-tap copy Mandarin chat messages.",
+    "卡片打开时屏幕会保持常亮。在下方填入酒店地址或车次，点击全屏展示或一键复制中文。",
+    "カード表示中は画面が常時点灯します。ホテル住所や列車番号を入力して全画面表示またはワンタップコピー。",
+    "카드가 열려 있는 동안 화면이 꺼지지 않습니다. 호텔 주소·열차 번호를 입력하거나 중국어 문구를 원탭 복사하세요."
   ),
   hotelPh: t2("Paste hotel Chinese name & address (e.g. 北京王府井希尔顿酒店，王府井东街8号)", "粘贴酒店中文名和地址（例如：北京王府井希尔顿酒店，王府井东街8号）"),
   trainPh: t2("Train number (e.g. G123)", "车次（例如：G123）"),
-  showFull: t2("Show full screen", "全屏展示"),
+  showFull: t4("Show full screen", "全屏展示", "全画面表示", "전체 화면"),
+  copyText: t4("Copy Chinese", "一键复制中文", "中国語コピー", "중국어 복사"),
+  copiedText: t4("Copied!", "已复制！", "コピー済！", "복사됨!"),
   emergTitle: t2("Emergency & Official Hotlines (Tap to Call)", "紧急与官方求助电话（点击拨打）"),
 };
 
@@ -155,6 +181,17 @@ export default function RescueCards({ lang }: { lang: Lang }) {
   const [hotelAddr, setHotelAddr] = useState("");
   const [trainNo, setTrainNo] = useState("G123");
   const [loaded, setLoaded] = useState(false);
+  const [copiedId, setCopiedId] = useState<string | null>(null);
+
+  const handleCopy = (id: string, text: string) => {
+    navigator.clipboard
+      ?.writeText(text)
+      .then(() => {
+        setCopiedId(id);
+        setTimeout(() => setCopiedId((curr) => (curr === id ? null : curr)), 1800);
+      })
+      .catch(() => {});
+  };
 
   useEffect(() => {
     try {
@@ -270,6 +307,136 @@ export default function RescueCards({ lang }: { lang: Lang }) {
         "紧急求助！我是外国游客身体突发不适，请帮我打车送往最近公立三甲医院国际医疗部/特需门诊，或拨打 120，谢谢！"
       ),
     },
+    {
+      id: "asian-no-chinese",
+      Icon: UserRound,
+      accent: "bg-violet-50 border-violet-300 text-violet-900",
+      title: t4(
+        "6. Ethnic Chinese / Asian — Don't Speak Chinese Card",
+        "6. 华裔/亚裔不会说中文说明卡",
+        "6. アジア系・中国語が話せない説明カード",
+        "6. 화교·아시아계 중국어 불가 안내 카드"
+      ),
+      desc: t4(
+        "Prevents awkward misunderstandings when locals assume you speak Mandarin fluently.",
+        "避免当地人误以为你会流利中文而产生沟通尴尬，礼貌引导使用翻译软件。",
+        "中国語が話せると誤解されがちなアジア系旅行者の強い味方。",
+        "현지인이 중국어를 할 줄 안다고 오해할 때 정중하게 번역기 소통을 요청합니다."
+      ),
+      zh: "我是华裔/亚裔，但不会说中文，请用翻译软件沟通，谢谢！",
+      pinyin: "Wǒ shì Huáyì / Yàyì, dàn bù huì shuō Zhōngwén, qǐng yòng fānyì ruǎnjiàn gōutōng, xièxie!",
+      meaning: t4(
+        "I am ethnic Chinese / Asian, but I don't speak Chinese. Please communicate using a translation app. Thank you!",
+        "我是华裔/亚裔，但不会说中文，请用翻译软件沟通，谢谢！",
+        "アジア系ですが中国語が話せません。翻訳アプリで会話しましょう、ありがとう！",
+        "화교/아시아계이지만 중국어를 못합니다. 번역 앱으로 소통해 주세요. 감사합니다!"
+      ),
+      copyable: true,
+    },
+    {
+      id: "no-thanks-browsing",
+      Icon: ShoppingBag,
+      accent: "bg-slate-100 border-slate-300 text-slate-800",
+      title: t4(
+        "7. Polite 'No Thanks / Just Browsing' Card",
+        "7. 礼貌婉拒 / 随便看看卡",
+        "7. 丁寧なお断り・見ているだけカード",
+        "7. 정중한 거절 / 그냥 구경 중 카드"
+      ),
+      desc: t4(
+        "Politely decline persistent market vendors, street touts, or over-eager shop staff.",
+        "在市场、景区或商店礼貌婉拒热情推销，轻松脱身。",
+        "市場や観光地の客引き・店員に丁寧に断りたいときに。",
+        "시장이나 상점에서 적극적인 호객 행위를 정중하게 거절할 때 사용하세요."
+      ),
+      zh: "不用了，谢谢！我自己看看就好。",
+      pinyin: "Bù yòng le, xiè xie! Wǒ zìjǐ kànkan jiù hǎo.",
+      meaning: t4(
+        "No thanks! I'm just browsing on my own.",
+        "不用了，谢谢！我自己看看就好。",
+        "結構です、ありがとう！自分で見ているだけです。",
+        "괜찮습니다, 감사합니다! 혼자 둘러볼게요."
+      ),
+      copyable: true,
+    },
+    {
+      id: "western-toilet",
+      Icon: Bath,
+      accent: "bg-cyan-50 border-cyan-300 text-cyan-900",
+      title: t4(
+        "8. Western Seated Toilet Finder Card",
+        "8. 寻找坐便器（马桶）卫生间卡",
+        "8. 洋式トイレ（座るタイプ）探しカード",
+        "8. 양변기(좌변기) 화장실 찾기 카드"
+      ),
+      desc: t4(
+        "Many public restrooms have squat stalls plus one accessible/Western seated stall. Show this to staff to find it fast.",
+        "许多公共卫生间以蹲便为主，但通常配有无障碍坐便间，出示此卡快速找到。",
+        "和式（しゃがみ式）が多い公衆トイレで、洋式・多目的トイレを素早く見つけるためのカード。",
+        "푸세식(좌식) 칸이 많은 공중화장실에서 양변기/장애인용 칸을 빠르게 찾을 때 보여주세요."
+      ),
+      zh: "请问哪里有坐便器（马桶）卫生间？谢谢！",
+      pinyin: "Qǐngwèn nǎlǐ yǒu zuòbiànqì (mǎtǒng) wèishēngjiān? Xièxie!",
+      meaning: t4(
+        "Excuse me, where is a Western seated toilet? Thank you!",
+        "请问哪里有坐便器（马桶）卫生间？谢谢！",
+        "すみません、洋式トイレ（座る便器）はどこですか？ありがとう！",
+        "실례지만 양변기(좌변기) 화장실이 어디에 있나요? 감사합니다!"
+      ),
+      copyable: true,
+    },
+    {
+      id: "strict-vegan",
+      Icon: Leaf,
+      accent: "bg-emerald-50 border-emerald-300 text-emerald-900",
+      title: t4(
+        "9. Strict Vegetarian / Vegan (No Hidden Broth or Lard) Card",
+        "9. 严格纯素（无骨汤/鸡精/猪油）餐厅卡",
+        "9. 厳格ベジタリアン・ビーガン（隠し出汁・ラード不可）カード",
+        "9. 엄격한 채식/비건 (육수·치킨파우더·라드 금지) 카드"
+      ),
+      desc: t4(
+        "Vegetable dishes in China are frequently stir-fried with lard or seasoned with chicken bouillon / bone broth. Show this before ordering!",
+        "中餐素菜常隐含猪油、鸡精或骨头高汤，点餐前直接全屏展示给服务员和厨师看。",
+        "中華の野菜料理にはラードや鶏ガラスープがよく使われます。注文前に必ず見せましょう。",
+        "중국 채소 요리에는 라드·치킨파우더·사골육수가 자주 들어갑니다. 주문 전 꼭 보여주세요!"
+      ),
+      zh: "我吃纯素：不要任何肉、骨头汤、鸡精或猪油，谢谢！",
+      pinyin: "Wǒ chī chúnsù: bùyào rènhé ròu, gǔtou tāng, jījīng huò zhūyóu, xièxie!",
+      meaning: t4(
+        "I am strict vegan/vegetarian: no meat, no bone broth, no chicken bouillon, and no lard. Thank you!",
+        "我吃纯素：不要任何肉、骨头汤、鸡精或猪油，谢谢！",
+        "完全菜食です：肉・骨スープ・鶏ガラ・ラードは一切入れないでください。ありがとう！",
+        "저는 엄격한 채식(비건)입니다: 고기, 사골 육수, 치킨파우더, 돼지기름을 일절 넣지 말아 주세요. 감사합니다!"
+      ),
+      copyable: true,
+    },
+    {
+      id: "didi-chat",
+      Icon: MessageSquareText,
+      accent: "bg-orange-50 border-orange-300 text-orange-900",
+      title: t4(
+        "10. DiDi Driver One-Tap Copy-Paste Mandarin Chat",
+        "10. 滴滴司机一键复制中文沟通话术",
+        "10. DiDi運転手へのワンタップコピー中国語チャット",
+        "10. DiDi 기사님 원탭 복사 중국어 채팅 문구"
+      ),
+      desc: t4(
+        "DiDi drivers often call to confirm pickup. Tap Copy below and paste straight into the DiDi in-app chat!",
+        "滴滴司机接单后常打电话确认位置。点击下方一键复制，直接粘贴进滴滴内置聊天框即可！",
+        "DiDi運転手から電話が来たら、下をワンタップコピーしてアプリ内チャットに貼り付けましょう！",
+        "DiDi 기사님이 전화할 때 아래 버튼을 눌러 복사한 뒤 DiDi 앱 채팅창에 바로 붙여넣으세요!"
+      ),
+      zh: "对不起我是外国人，中文不好，请直接按定位来接，我站在大门口",
+      pinyin: "Duìbuqǐ wǒ shì wàiguórén, Zhōngwén bù hǎo, qǐng zhíjiē àn dìngwèi lái jiē, wǒ zhàn zài dàménkǒu.",
+      meaning: t4(
+        "Sorry, I'm a foreigner and my Chinese isn't good. Please come directly to the GPS pickup pin — I am standing at the main gate.",
+        "对不起我是外国人，中文不好，请直接按定位来接，我站在大门口",
+        "すみません、外国人で中国語が苦手です。GPSピンの場所へ直接来てください、正面入口に立っています。",
+        "죄송합니다, 외국인이라 중국어가 서툽니다. GPS 핀 위치로 바로 와주세요. 정문 앞에 서 있습니다."
+      ),
+      copyable: true,
+    },
   ];
 
   return (
@@ -362,13 +529,34 @@ export default function RescueCards({ lang }: { lang: Lang }) {
                       <p className="mt-0.5 text-sm text-slate-600">{T(c.desc)}</p>
                     </div>
                   </div>
-                  <button
-                    type="button"
-                    onClick={() => sc.show({ zh: c.zh, pinyin: c.pinyin, meaning: T(c.meaning) })}
-                    className="inline-flex items-center gap-1.5 rounded-lg bg-red-600 px-3.5 py-2 text-sm font-semibold text-white hover:bg-red-700"
-                  >
-                    <Maximize2 className="h-4 w-4" /> {T(U.showFull)}
-                  </button>
+                  <div className="flex flex-wrap items-center gap-2">
+                    {"copyable" in c && c.copyable && (
+                      <button
+                        type="button"
+                        onClick={() => handleCopy(c.id, c.zh)}
+                        className="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm font-semibold text-slate-700 hover:border-red-300 hover:text-red-600"
+                      >
+                        {copiedId === c.id ? (
+                          <>
+                            <Check className="h-4 w-4 text-emerald-600" />
+                            <span className="text-emerald-700">{T(U.copiedText)}</span>
+                          </>
+                        ) : (
+                          <>
+                            <Copy className="h-4 w-4" />
+                            <span>{T(U.copyText)}</span>
+                          </>
+                        )}
+                      </button>
+                    )}
+                    <button
+                      type="button"
+                      onClick={() => sc.show({ zh: c.zh, pinyin: c.pinyin, meaning: T(c.meaning) })}
+                      className="inline-flex items-center gap-1.5 rounded-lg bg-red-600 px-3.5 py-2 text-sm font-semibold text-white hover:bg-red-700"
+                    >
+                      <Maximize2 className="h-4 w-4" /> {T(U.showFull)}
+                    </button>
+                  </div>
                 </div>
 
                 {c.hasInput === "hotel" && (
@@ -401,7 +589,7 @@ export default function RescueCards({ lang }: { lang: Lang }) {
                 >
                   {c.zh}
                 </div>
-                {lang === "en" && <p className="mt-2 text-xs text-slate-500">{T(c.meaning)}</p>}
+                {lang !== "zh" && <p className="mt-2 text-xs text-slate-500">{T(c.meaning)}</p>}
               </div>
             );
           })}

@@ -97,14 +97,16 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
       "how to pay in China as a foreigner",
       "Alipay 200 RMB 3% fee",
       "WeChat Pay foreign card",
-      "best eSIM for China without VPN",
+      "weixin scan qr code charge on credit card",
+      "best international roaming eSIM for China",
       "China ATM DCC scam",
     ],
     zh: [
       "外国人在中国怎么付款",
       "支付宝 200 元 3% 手续费",
       "微信支付绑定外卡",
-      "中国免翻墙 eSIM",
+      "你好中国 tour card",
+      "中国国际漫游 eSIM",
       "中国 ATM 取现 DCC 陷阱",
     ],
   },
@@ -144,8 +146,10 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
     en: [
       "Alipay 200 RMB 3% fee calculator",
       "WeChat Pay foreign card setup tutorial",
+      "weixin scan qr code charge on credit card",
       "Tencent TenPayGo foreigners China",
       "UnionPay Nihao China app tourist",
+      "你好中国 tour card",
       "China personal QR code cash warning",
       "Wise card in China Alipay",
     ],
@@ -154,6 +158,7 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
       "微信支付绑外卡教程",
       "腾讯 TenPayGo 外国人支付",
       "中国银联你好中国 Nihao China",
+      "你好中国 tour card",
       "中国个人收款码备现金提醒",
       "Wise 卡绑定支付宝",
     ],
@@ -177,6 +182,7 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
   "/tools/esim-calculator": {
     en: [
       "best China roaming eSIM 2026",
+      "china esim whatsapp",
       "Singapore routing China eSIM TikTok ChatGPT",
       "how much eSIM data do I need for China 50GB",
       "US iPhone 14 15 16 17 eSIM only China",
@@ -205,6 +211,16 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
       "北京上海广州深圳地铁英文图",
       "成都西安重庆杭州地铁全图",
       "中国支持地铁拍境外外卡城市全表",
+    ],
+    ja: [
+      "中国 地下鉄 路線図 日本語 2026",
+      "中国 地下鉄 荷物検査",
+      "上海 北京 広州 深セン 地下鉄 マップ",
+    ],
+    ko: [
+      "중국 지하철 노선도",
+      "알리페이 지하철",
+      "상하이 베이징 칭다오 청두 지하철 노선도 2026",
     ],
   },
   "/tools/currency-converter": {
@@ -281,6 +297,7 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
   },
   "/tools/tax-refund-calculator": {
     en: [
+      "china 200 rmb tax",
       "China tax refund calculator 2026",
       "how much is the tax refund in China",
       "China tax refund minimum spend 200 RMB",
@@ -295,6 +312,90 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
       "中国即买即退 11% 退税实拿 9%",
       "中国买大疆离境退税",
       "2026 无纸化离境退税新政",
+    ],
+  },
+  "/tools/app-checker": {
+    en: [
+      "does WhatsApp work in China checker",
+      "which apps work in China 2026",
+      "China app compatibility checker roaming eSIM vs hotel Wi-Fi",
+      "Google Maps Instagram ChatGPT DeepSeek in China",
+    ],
+    zh: [
+      "中国可用海外 App 查询工具",
+      "WhatsApp Google Instagram 在中国能用吗",
+      "国际漫游 eSIM 与酒店 Wi-Fi App 兼容性查询",
+    ],
+    ja: [
+      "中国 使えるアプリ チェッカー 2026",
+      "中国 LINE Google WhatsApp 使えるか確認",
+    ],
+    ko: [
+      "중국 사용 가능 앱 확인기 2026",
+      "중국 카카오톡 구글 인스타그램 와이파이 eSIM 비교",
+    ],
+  },
+  "/tools/chinese-dish-decoder": {
+    en: [
+      "Chinese menu dish decoder for foreigners",
+      "translate Chinese restaurant menu dishes English",
+      "how to order Chinese food without speaking Mandarin",
+      "spicy level Sichuan dishes guide foreigners",
+    ],
+    zh: [
+      "中国菜单中英对照解码器",
+      "外国人在中国点菜菜名翻译工具",
+      "中餐菜品辣度与忌口说明",
+    ],
+    ja: [
+      "中国語 メニュー 翻訳 料理デコーダー",
+      "中華料理 注文 辛さ ガイド 外国人",
+    ],
+    ko: [
+      "중국 메뉴판 번역 음식 디코더",
+      "중국 식당 주문 맵기 단계 가이드",
+    ],
+  },
+  "/tools/crowd-calendar": {
+    en: [
+      "China travel crowd calendar 2026 2027",
+      "China public holiday crowd tracker Golden Week",
+      "best weeks to visit China avoid crowds",
+      "China school holiday travel peak dates",
+    ],
+    zh: [
+      "2026 2027 中国旅游人流避坑日历",
+      "中国法定节假日景区拥挤度查询",
+      "避开国庆五一暑假中国出行日历",
+    ],
+    ja: [
+      "中国旅行 混雑カレンダー 2026 2027",
+      "中国 祝日 国慶節 春節 混雑回避",
+    ],
+    ko: [
+      "중국 여행 혼잡도 달력 2026 2027",
+      "중국 공휴일 국경절 춘절 피하기",
+    ],
+  },
+  "/tools/budget-estimator": {
+    en: [
+      "China trip cost calculator 2026",
+      "how much does a 10 day trip to China cost",
+      "China daily travel budget estimator USD CNY",
+      "Beijing Shanghai Chengdu hotel food train cost",
+    ],
+    zh: [
+      "2026 中国旅游预算估算器",
+      "外国人来中国玩 10 天要花多少钱",
+      "中国自由行每日花销预算计算",
+    ],
+    ja: [
+      "中国旅行 予算 計算ツール 2026",
+      "上海 北京 1週間 旅行費用 相場",
+    ],
+    ko: [
+      "중국 여행 경비 계산기 2026",
+      "상하이 베이징 10일 여행 예산",
     ],
   },
   "/guides/240-hour-transit": {
@@ -325,22 +426,33 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
   "/guides/online-arrival-card": {
     en: [
       "China arrival card 2026",
+      "How early to fill out China NIA 12367 arrival card",
       "Chinese arrival card online form",
       "How to fill out China Online Arrival Card before flight",
       "China NIA 12367 online arrival card",
       "China digital arrival card QR code 2026",
     ],
     zh: [
+      "外国人入境卡网上填写提前多久",
       "中国外国人网上入境卡填报教程",
       "入境前几天填中国入境卡",
       "移民局 12367 在线填报入境卡",
       "入境卡电子回执二维码",
+    ],
+    ja: [
+      "中国 オンライン入国カード いつから 2026",
+      "中国 NIA 12367 入国カード 書き方",
+    ],
+    ko: [
+      "중국 온라인 입국카드 언제 작성 2026",
+      "중국 NIA 12367 입국카드 작성법",
     ],
   },
   "/guides/alipay-wechat-pay": {
     en: [
       "Alipay with US credit card 2026",
       "WeChat credit card foreign Visa Mastercard",
+      "weixin scan qr code charge on credit card",
       "Alipay for foreigners 2026",
       "China payment app for tourists",
       "WeChat Pay international foreign credit card",
@@ -349,11 +461,13 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
       "Alipay declined my Visa card in China fix",
       "Alipay 200 RMB 3% fee rule explained",
       "Alipay TourCard vs direct foreign credit card",
+      "你好中国 tour card",
     ],
     zh: [
       "2026 支付宝微信绑定外国信用卡教程",
       "旅行中国 支付宝 微信支付",
       "支付宝 Alipay 外国人实名认证",
+      "你好中国 tour card",
       "支付宝外卡风控拒付解决办法",
       "支付宝 200 元 3% 手续费规则",
     ],
@@ -384,12 +498,14 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
   },
   "/guides/high-speed-trains": {
     en: [
+      "12306 vs trip.com",
       "China high speed train classes explained Business vs First vs Second Class",
       "Railway 12306 vs Trip.com best way for foreigners to book China bullet trains",
       "China bullet train passport e-gate boarding",
       "China high speed train refund fee rules",
     ],
     zh: [
+      "12306 vs trip.com",
       "中国高铁商务座一等座二等座区别",
       "外国人用 12306 还是 Trip.com 买高铁票",
       "外国护照刷证坐中国高铁",
@@ -423,6 +539,7 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
   },
   "/guides/shopping-tax-refund": {
     en: [
+      "china 200 rmb tax",
       "how much is the tax refund in China",
       "China tax refund minimum spend 200 RMB",
       "China 200 RMB instant tax refund guide 2026",
@@ -536,8 +653,14 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
     zh: ["外国人入境中国边检指纹海关流程", "外国人来华 24 小时住宿登记"],
   },
   "/guides/internet-esim": {
-    en: ["China internet guide roaming eSIM 2026", "how to use Google WhatsApp Instagram in China roaming eSIM", "China local SIM vs roaming eSIM"],
-    zh: ["2026 中国国际漫游 eSIM 上网指南", "外国人在中国怎么用 Google WhatsApp"],
+    en: [
+      "china esim whatsapp",
+      "does WhatsApp work in China with an eSIM",
+      "China internet guide roaming eSIM 2026",
+      "how to use Google WhatsApp Instagram in China roaming eSIM",
+      "China local SIM vs roaming eSIM",
+    ],
+    zh: ["2026 中国国际漫游 eSIM 上网指南", "中国 eSIM 能用 WhatsApp 吗", "外国人在中国怎么用 Google WhatsApp"],
   },
   "/guides/metro-didi-maps": {
     en: [
@@ -551,7 +674,17 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
       "DiDi in Alipay without +86 number",
       "China subway tap foreign Visa Mastercard",
     ],
-    zh: ["2026 中国城市出行攻略", "高德地图英文版设置", "上海交通卡 Shanghai Pass", "支付宝内免+86叫滴滴", "中国地铁拍境外外卡城市"],
+    zh: ["2026 中国城市出行攻略", "高德地图英文版设置", "上海交通卡 Shanghai Pass", "支付宝内免+86叫滴滴", "中国地铁拍境外外卡城市", "中国地铁安检规定"],
+    ja: [
+      "中国 地下鉄 荷物検査",
+      "中国 地下鉄 乗り方 アリペイ クレジットカード 2026",
+      "高徳地図 英語 使い方 DiDi アリペイ",
+    ],
+    ko: [
+      "중국 지하철 노선도",
+      "알리페이 지하철",
+      "중국 지하철 보안검색 타는법 디디 고덕지도",
+    ],
   },
   "/guides/airports": {
     en: [
@@ -647,6 +780,8 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
       "中国 ホテル パスポート 登録 24時間",
     ],
     ko: [
+      "외국인 투숙 가능 호텔",
+      "트립닷컴",
       "중국 호텔 외국인 투숙 가능 2026",
       "중국 호텔 예약 트립닷컴 부킹닷컴 비교",
       "중국 호텔 여권 임시숙박등록 24시간",
@@ -665,6 +800,8 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
       "COVA 中国签证网申填表指南",
     ],
     ja: [
+      "中国Lビザ",
+      "中国Lビザ 申請方法 必要書類 費用 2026",
       "中国 観光ビザ Lビザ 申請 2026",
       "中国ビザ COVA 入力 方法",
     ],
@@ -701,6 +838,91 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
     en: ["is China safe for tourists 2026", "China emergency numbers 110 120 12367 pharmacy guide"],
     zh: ["2026 中国旅游安全与紧急电话药店就医指南"],
   },
+  "/guides/no-chinese-phone-number": {
+    en: [
+      "travel to China without a Chinese phone number +86",
+      "can I use Alipay WeChat DiDi without +86 number",
+      "China tourist SIM vs eSIM no Chinese phone number",
+      "hotel Wi-Fi SMS verification without Chinese number",
+    ],
+    zh: [
+      "没有中国 +86 手机号怎么在中国旅游",
+      "无中国手机号用支付宝微信滴滴攻略",
+      "外国游客需要办中国电话卡吗",
+    ],
+    ja: [
+      "中国 電話番号なし 旅行 アリペイ DiDi 2026",
+      "中国 +86 電話番号 必要か 観光",
+    ],
+    ko: [
+      "중국 전화번호 없이 여행 알리페이 디디 2026",
+      "중국 +86 번호 없이 가능한 앱 총정리",
+    ],
+  },
+  "/guides/daily-realities-culture-shock": {
+    en: [
+      "China travel culture shock daily realities foreigners",
+      "squat toilets bring tissues China travel tips",
+      "silent e-bikes smoking indoors spitting etiquette China",
+      "what first time tourists should know about China 2026",
+    ],
+    zh: [
+      "外国人来中国旅游文化差异与日常细节",
+      "中国公厕自带纸巾与街头电动车提醒",
+      "首次赴华游客必看的真实生活习惯",
+    ],
+    ja: [
+      "中国旅行 カルチャーショック トイレ ティッシュ マナー 2026",
+      "中国 初めての旅行 注意点 日常ルール",
+    ],
+    ko: [
+      "중국 여행 문화충격 화장실 휴지 에티켓 2026",
+      "중국 자유여행 현실 꿀팁 주의사항",
+    ],
+  },
+  "/guides/solo-travel-china": {
+    en: [
+      "solo travel China 2026 safety guide",
+      "solo female travel China is it safe",
+      "dining alone in China hotpot QR ordering tips",
+      "best cities for solo travelers in China",
+    ],
+    zh: [
+      "2026 外国人独自游中国安全指南",
+      "女性独自去中国旅游安全吗",
+      "一个人在中国旅游吃饭与住宿攻略",
+    ],
+    ja: [
+      "中国 一人旅 安全 女性 2026",
+      "中国 ひとり旅 おすすめ都市 ホテル 食事",
+    ],
+    ko: [
+      "중국 혼자 여행 안전 여자 솔로 여행 2026",
+      "중국 혼밥 혼여 추천 도시 가이드",
+    ],
+  },
+  "/guides/hong-kong-to-mainland": {
+    en: [
+      "Hong Kong to Mainland China border crossing 2026",
+      "Hong Kong West Kowloon high speed train to Shenzhen Guangzhou",
+      "HKG SkyPier ferry to Shenzhen Shekou visa free",
+      "Lo Wu Futian Shenzhen Bay crossing foreigners",
+    ],
+    zh: [
+      "2026 香港去中国内地过关攻略",
+      "香港西九龙高铁去深圳广州通关流程",
+      "香港机场海天码头快船直达深圳蛇口",
+      "罗湖福田深圳湾口岸外籍过关指南",
+    ],
+    ja: [
+      "香港から中国本土 行き方 深セン 広州 高速鉄道 2026",
+      "香港国際空港 蛇口フェリー ビザ免除",
+    ],
+    ko: [
+      "홍콩에서 중국 본토 가는법 선전 광저우 고속철 2026",
+      "홍콩공항 서커우 페리 무비자 입국",
+    ],
+  },
   "/cities/beijing": {
     en: ["Beijing travel guide for foreigners 2026", "Forbidden City tickets foreigners", "PEK vs PKX airport to downtown", "Mutianyu Great Wall guide"],
     zh: ["2026 外国人北京旅游指南", "故宫外国护照预约", "北京首都机场与大兴机场进城", "慕田峪长城攻略"],
@@ -732,6 +954,66 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
   "/cities/yunnan": {
     en: ["Yunnan Dali Lijiang travel guide for foreigners 2026", "Erhai Lake cycling", "Tiger Leaping Gorge", "Yunnan 240 hour transit Shangri-La restricted"],
     zh: ["2026 外国人云南大理丽江旅游指南", "洱海骑行攻略", "虎跳峡徒步", "云南 240 小时过境免签香格里拉限制"],
+  },
+  "/cities/guangzhou": {
+    en: [
+      "Guangzhou travel guide for foreigners 2026",
+      "Canton Fair Guangzhou Baiyun Airport CAN to downtown",
+      "Canton Tower Shamian Island dim sum Guangzhou",
+      "Guangzhou 240 hour visa free transit",
+    ],
+    zh: [
+      "2026 外国人广州旅游指南",
+      "广交会与广州白云机场进城交通",
+      "广州塔沙面早茶与珠江夜游攻略",
+    ],
+    ja: ["広州 旅行 ガイド 2026", "広州 白雲空港 市内アクセス 飲茶 広州タワー"],
+    ko: ["광저우 여행 가이드 2026", "광저우 바이윈공항 시내 이동 딤섬 캔톤타워"],
+  },
+  "/cities/shenzhen": {
+    en: [
+      "Shenzhen travel guide for foreigners 2026",
+      "Hong Kong to Shenzhen day trip West Kowloon Futian",
+      "Huaqiangbei electronics market Shenzhen tech tour",
+      "Shenzhen Shekou ferry 240 hour transit",
+    ],
+    zh: [
+      "2026 外国人深圳旅游指南",
+      "香港去深圳一日游福田口岸西九龙高铁",
+      "深圳华强北电子市场与蛇口邮轮母港攻略",
+    ],
+    ja: ["深セン 旅行 ガイド 2026", "香港から深セン 日帰り 華強北 高速鉄道"],
+    ko: ["선전 여행 가이드 2026", "홍콩에서 선전 당일치기 화창베이 고속철"],
+  },
+  "/cities/hangzhou": {
+    en: [
+      "Hangzhou travel guide for foreigners 2026",
+      "Shanghai to Hangzhou high speed train 45 minutes",
+      "West Lake Lingyin Temple Longjing tea village Hangzhou",
+      "Hangzhou Xiaoshan Airport HGH transit",
+    ],
+    zh: [
+      "2026 外国人杭州旅游指南",
+      "上海到杭州高铁 45 分钟一日游",
+      "杭州西湖灵隐寺与龙井村攻略",
+    ],
+    ja: ["杭州 旅行 ガイド 2026", "上海から杭州 新幹線 西湖 霊隠寺 龍井茶"],
+    ko: ["항저우 여행 가이드 2026", "상하이에서 항저우 고속철 서호 영은사"],
+  },
+  "/cities/harbin": {
+    en: [
+      "Harbin Ice and Snow World travel guide 2026 2027",
+      "Harbin winter packing list -30C clothing tips",
+      "Central Street Saint Sophia Cathedral Harbin",
+      "Harbin 240 hour visa free transit Snow Town visa",
+    ],
+    zh: [
+      "2026 2027 外国人哈尔滨冰雪大世界攻略",
+      "哈尔滨冬季零下 30 度穿衣保暖清单",
+      "中央大街圣索菲亚教堂与雪乡交通指南",
+    ],
+    ja: ["ハルビン 氷祭り 旅行 ガイド 2026", "ハルビン 冬 服装 防寒 中央大街"],
+    ko: ["하얼빈 빙등제 여행 가이드 2026", "하얼빈 겨울 옷차림 방한 중앙대가"],
   },
 };
 

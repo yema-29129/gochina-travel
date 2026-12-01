@@ -14,7 +14,7 @@ const guide: Guide = {
     "3 ways foreigners can order late-night food delivery without a +86 phone number, plus same-city and ¥50–90 inter-city SF Express luggage delivery.",
     "没有 +86 中国手机号也能点外卖的 3 个妙招，加上同城 2–4 小时行李直送和 50–90 元顺丰跨省寄大箱子攻略。"
   ),
-  updated: "2026-11-24",
+  updated: "2026-12-01",
   readMin: 6,
   keyPoints: [
     t2(
@@ -54,9 +54,18 @@ const guide: Guide = {
       heading: t2("3 ways to order food delivery without a +86 phone number", "没有 +86 中国手机号点外卖的 3 个妙招"),
       blocks: [
         t2b(
-          "China's biggest delivery app, Meituan (美团), usually expects a +86 Chinese phone number because riders call when they arrive. Here are three reliable workarounds for short-term visitors:",
-          "中国最大的外卖平台美团通常需要 +86 中国手机号，因为骑手送达时会打电话。短期外国游客可以用下面 3 个靠谱方法："
+          "Important reality check on Meituan (美团): Meituan completely blocks users without a +86 Chinese phone number and aggressively flags accounts on foreign network routing or roaming IPs. Don't waste an hour trying to register Meituan—use Ele.me (饿了么) inside Alipay, Sherpa's, or ask your hotel reception to order for you:",
+          "关于美团（Meituan）的真实避坑：美团外卖对没有 +86 中国手机号的用户几乎完全封堵，且极易拦截使用境外网络路由或国际漫游 IP 的账号。别浪费一小时折腾注册美团——直接改用支付宝内置的「饿了么（Ele.me）」、食派士，或请酒店前台代点："
         ),
+        {
+          type: "callout",
+          tone: "warn",
+          title: t2("Skip Meituan without a +86 SIM — go straight to Ele.me in Alipay or Reception", "没 +86 手机号别死磕美团 —— 直接用支付宝饿了么或找前台"),
+          text: t2(
+            "Meituan enforces strict +86 SMS verification and anti-bot checks on foreign IP routing, often freezing checkout right before payment. By contrast, Ele.me (饿了么) inside Alipay authorizes directly through your verified Alipay account with foreign cards—and hotel front desks happily place Meituan orders for guests in 30 seconds.",
+            "美团不仅强制 +86 短信验证，还会对境外网络路由触发风控，经常卡在最后一步付不了款。相比之下，支付宝里的「饿了么」小程序可直接用已实名的支付宝账号外卡付款；或者直接请酒店前台 30 秒帮忙代点美团最省心。"
+          ),
+        },
         {
           type: "steps",
           items: [

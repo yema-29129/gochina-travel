@@ -23,8 +23,8 @@ const guide: Guide = {
     "初めての中国旅行でどの空港を選ぶべきか徹底比較。上海浦東(PVG)・北京(PEK/PKX)・広州(CAN)・成都(TFU)・香港(HKG)の市内移動料金と24時間案内カウンターを網羅。",
     "중국 여행 입국 공항 선택 가이드: 상하이 푸동(PVG)·베이징(PEK/PKX)·광저우(CAN)·청두(TFU)·홍콩(HKG) 시내 교통비, 외국인 서비스 데스크, 공항 간 최소 환승 시간 총정리."
   ),
-  updated: "2026-11-26",
-  readMin: 7,
+  updated: "2026-12-01",
+  readMin: 8,
   keyPoints: [
     t2(
       "Tap Foreign Visa/Mastercard at Airport Trains: Shanghai Maglev (¥40 / ~$5.50), Beijing Capital Express (¥25 / ~$3.50) & Daxing Express (¥35 / ~$4.90) accept contactless cards directly at the gate.",
@@ -72,6 +72,15 @@ const guide: Guide = {
           ),
         },
         { type: "widget", widget: "dualAirportTimeBars" },
+        {
+          type: "callout",
+          tone: "warn",
+          title: t2("Megacity commute & multi-leg transfer buffer warning", "特大城市通勤与多段联程缓冲时间预警"),
+          text: t2(
+            "Beijing, Shanghai, and Chengdu are gigantic megacities where rush-hour ring-road traffic (07:30–09:30 & 17:00–19:30) can easily double a 45-minute DiDi/taxi ride to 90+ minutes. Always add a generous 60–90 minute safety buffer on top of map estimates for airport-to-train-station or dual-airport transfers, and default to Airport Express / Metro trains during peak hours so gridlock never costs you a flight or bullet train.",
+            "北京、上海、成都均为超大型城市，早晚高峰（07:30–09:30 与 17:00–19:30）环路拥堵很容易把原本 45 分钟的滴滴/出租车行程拉长到 90 分钟以上。机场转高铁站或同城双机场转机时，务必在导航预计时间之外额外预留 60–90 分钟安全缓冲；高峰时段优先坐机场快轨或地铁，避免堵车误机误车。"
+          ),
+        },
       ],
     },
   ],
