@@ -63,6 +63,14 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
 gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});`,
           }}
         />
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-ML7M7F8R" />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`,
+          }}
+        />
         {enableAdsense && (
           <Script
             id="adsense"
