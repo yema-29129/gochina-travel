@@ -41,6 +41,7 @@ const GUIDE_TOOLS: Record<string, [ToolId, ToolId]> = {
   "arrival-immigration": ["visa-checker", "rescue-cards"],
   "alipay-wechat-pay": ["payment-fee-calculator", "currency-converter"],
   "atm-cash-dcc": ["currency-converter", "payment-fee-calculator"],
+  "sending-money-to-china": ["currency-converter", "payment-fee-calculator"],
   "internet-esim": ["app-checker", "esim-calculator"],
   "essential-apps": ["app-checker", "esim-calculator"],
   "high-speed-trains": ["china-metro-maps", "ticket-alarm"],

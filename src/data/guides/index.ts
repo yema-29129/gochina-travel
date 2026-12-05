@@ -10,6 +10,7 @@ import arrivalImmigration from "./arrival-immigration";
 // Money & Internet
 import alipayWechatPay from "./alipay-wechat-pay";
 import atmCashDcc from "./atm-cash-dcc";
+import sendingMoneyToChina from "./sending-money-to-china";
 import internetEsim from "./internet-esim";
 import essentialApps from "./essential-apps";
 // Transport
@@ -46,6 +47,7 @@ export const GUIDES: Guide[] = [
   arrivalImmigration,
   alipayWechatPay,
   atmCashDcc,
+  sendingMoneyToChina,
   internetEsim,
   essentialApps,
   highSpeedTrains,

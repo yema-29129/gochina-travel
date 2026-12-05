@@ -13,8 +13,8 @@ const guide: Guide = {
   ),
   seoTitle: t4(
     "Alipay & WeChat Pay with Foreign Credit Card (2026): Setup, ¥200 Fee & Fixes",
-    "2026 支付宝与微信支付绑外卡教程：你好中国 TourCard、200 元 3% 手续费与拒付解决",
-    "アリペイ（Alipay）・WeChatPay海外クレジットカード登録方法（2026）：200元超3%手数料とエラー対処",
+    "2026 支付宝与微信支付绑外卡教程：你好中国 (Nihao China) / TourCard、200 元 3% 手续费与拒付解决",
+    "アリペイ・WeChatPay手数料（200元超3%）＆海外クレカ登録方法（2026）：エラー対処まで",
     "알리페이·위챗페이 해외 신용카드 등록 방법 (2026): 200위안 3% 수수료·결제 실패 해결법"
   ),
   summary: t4(

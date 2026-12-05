@@ -193,6 +193,20 @@ const guide: Guide = {
       ),
     },
     {
+      q: t4(
+        "Does Apple Maps work in China?",
+        "苹果地图（Apple Maps）在中国好用吗？会偏移吗？",
+        "中国でAppleマップ（Apple Maps）は使えますか？位置ズレはありますか？",
+        "중국에서 애플 지도(Apple Maps)가 잘 작동하나요? 위치 오차가 있나요?"
+      ),
+      a: t4(
+        "Yes! Once you land inside Mainland China, Apple Maps automatically switches to licensed AMap (Gaode) map data — meaning zero GCJ-02 GPS offset, accurate walking routes, and full English subway lines and station exits (A/B/C/D). On Android, install AMap Global (English UI) for the same accuracy.",
+        "非常好用！一旦入境中国大陆，iPhone 上的苹果地图（Apple Maps）会自动切换为高德地图（AMap）底层数据——完全没有 GCJ-02 坐标偏移，支持精准步行导航和全英文地铁线路及出口字母（A/B/C/D）指引。安卓用户下载高德地图国际版（AMap Global）即可获得同样精度。",
+        "はい、とても正確に使えます！中国本土に入ると、Appleマップは自動的に現地の高徳地図（AMap）データへ切り替わるため、GCJ-02のGPSズレがなく、徒歩ナビや地下鉄路線・出口番号（A/B/C/D）も英語/日本語で正確に表示されます。Androidの方はAMap Global（英語版）がおすすめです。",
+        "네, 매우 정확하게 작동합니다! 중국 본토에 들어가면 아이폰 애플 지도가 자동으로 현지 고덕지도(AMap) 데이터로 전환되어 GCJ-02 GPS 오차가 전혀 없으며, 도보 길찾기와 지하철 노선·출구(A/B/C/D)까지 영어로 정확히 안내합니다. 안드로이드는 AMap Global을 설치하세요."
+      ),
+    },
+    {
       q: t2("Does Google Maps work in China?", "谷歌地图在中国能用吗？"),
       a: t2(
         "Not reliably. Even on international roaming data, Google's China map is outdated and shifted by up to 500 m (0.3 miles). Use Apple Maps on iPhone or AMap Global (English UI) on Android.",

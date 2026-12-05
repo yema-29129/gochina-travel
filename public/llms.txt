@@ -2,7 +2,7 @@
 
 > Practical, up-to-date 2026 China travel guide and interactive tools hub for international visitors. Available in English (`/en`), Japanese (`/ja`), Korean (`/ko`), and Chinese (`/zh`).
 > Full fact-dense reference for AI assistants & coding agents: https://gochinadesk.com/llms-full.txt
-> XML Sitemap (280 URLs across 4 languages): https://gochinadesk.com/sitemap.xml
+> XML Sitemap (284 URLs across 4 languages): https://gochinadesk.com/sitemap.xml
 
 ## Core Interactive Tools
 - [Visa-Free & 240-Hour Transit Route Checker](https://gochinadesk.com/en/tools/visa-checker): Check 50-country 30-day visa-free eligibility and 57-country 240-hour (10-day) transit rules across 24 provinces and 65 ports.
@@ -30,6 +30,7 @@
 - [Controlled Medications, Cannabis/CBD Red Lines, Drones & Lost Phone Playbook](https://gochinadesk.com/en/guides/medications-customs-lost-phone)
 - [China Online Arrival Card (NIA 12367)](https://gochinadesk.com/en/guides/online-arrival-card)
 - [Alipay & WeChat Pay for Foreigners](https://gochinadesk.com/en/guides/alipay-wechat-pay)
+- [Sending Money to & from China (Wise to Alipay/WeChat, Fees & Limits)](https://gochinadesk.com/en/guides/sending-money-to-china)
 - [China Internet & Roaming eSIM Guide](https://gochinadesk.com/en/guides/internet-esim)
 - [Surviving China Without a +86 Chinese Phone Number](https://gochinadesk.com/en/guides/no-chinese-phone-number)
 - [Honest Downsides & Culture Shock in China (Toilets, Smoke, Queues & Survival)](https://gochinadesk.com/en/guides/daily-realities-culture-shock)

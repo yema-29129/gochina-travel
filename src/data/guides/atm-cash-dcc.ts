@@ -190,6 +190,16 @@ const guide: Guide = {
       ),
     },
     {
+      q: t2(
+        "Do Chinese ATMs support cardless / Apple Pay / contactless cash withdrawal for foreign cards?",
+        "中国 ATM 支持外卡无卡取现（Cardless / Apple Pay / 手机闪付）吗？"
+      ),
+      a: t2(
+        "No. Cardless, QR-code, and NFC/Apple Pay ATM cash withdrawals in China only work with local Chinese UnionPay bank cards. Foreign travelers MUST carry a physical Visa/Mastercard debit card (chip + PIN) to insert into Bank of China, ICBC, or CCB ATMs.",
+        "不支持。中国 ATM 的扫码无卡取现和 NFC/Apple Pay 闪付取现仅限中国本地银联借记卡使用。外国游客必须随身携带实体 Visa/Mastercard 借记卡（带芯片和 PIN 码），插入中国银行（Bank of China）或工商银行（ICBC）等 ATM 取现。"
+      ),
+    },
+    {
       q: t2("Do I still need cash in China?", "在中国还需要现金吗？"),
       a: t2(
         "Yes, a little: ¥300–500 for personal QR codes, small stalls and taxis, which must accept cash.",

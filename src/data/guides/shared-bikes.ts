@@ -110,6 +110,37 @@ const guide: Guide = {
       ],
     },
     {
+      id: "didi-qingju-steps",
+      heading: t2("How to scan & ride DiDi Qingju (滴滴青桔) step by step", "滴滴青桔（DiDi Qingju）扫码骑车方法：4 步免押金开锁与还车"),
+      blocks: [
+        t2b(
+          "Green DiDi Qingju (滴滴青桔) bikes are everywhere outside metro exits and tourist areas in China. You do NOT need to download the standalone Qingju app — unlock directly inside Alipay or WeChat.",
+          "青绿色的滴滴青桔（DiDi Qingju）单车遍布全国地铁口和商圈。无需单独下载青桔 App，直接在支付宝或微信内就能免押金扫码骑走。"
+        ),
+        {
+          type: "steps",
+          items: [
+            t2(
+              "Open Alipay or WeChat → open the “DiDi / 滴滴出行” mini-program and tap “Bike / 骑行” (or simply tap Scan / 扫一扫 on the home screen).",
+              "打开支付宝或微信 → 进入“滴滴出行”小程序并点击顶部/底部“骑行”（也可直接用首页“扫一扫”扫车把二维码自动跳转）。"
+            ),
+            t2(
+              "Scan the QR code in the center of the green handlebar (or on the rear wheel lock). First-time users authorize their phone number (foreign numbers work) and unlock with zero deposit (免押金).",
+              "对准青桔车把正中央（或后轮车锁上）的二维码扫码；首次使用按提示授权手机号（支持境外手机号）即可免押金开锁。"
+            ),
+            t2(
+              "Ride in the right-hand bike lane (¥1.5 per 15–30 minutes depending on the city; billed automatically to your linked card).",
+              "车锁“咔哒”弹开后即可沿右侧非机动车道骑行（按城市计费约 ¥1.5 / 15–30 分钟，还车自动扣款）。"
+            ),
+            t2(
+              "To end your ride, park strictly inside a painted white 'P' bike box (白色 P 区), open the DiDi Qingju page, and tap “Lock / 确认还车” until you hear the lock chime — parking outside a P-box triggers a ¥15–¥30 relocation fee.",
+              "还车时务必将单车停进路边白色“P”非机动车停放框内，在青桔小程序页面点击“确认还车”并听到落锁提示音——停在白框外将被扣 ¥15–¥30 车辆调度费。"
+            ),
+          ],
+        },
+      ],
+    },
+    {
       id: "parking-rules-fines",
       heading: t2("Parking rules: how to avoid ¥15–30 relocation fines", "还车红线：如何避免被扣 15–30 元调度费"),
       blocks: [
@@ -183,6 +214,20 @@ const guide: Guide = {
     },
   ],
   faq: [
+    {
+      q: t4(
+        "How do I scan and ride a green DiDi Qingju (滴滴青桔) bike?",
+        "滴滴青桔（DiDi Qingju）扫码骑车方法是什么？需要押金吗？",
+        "緑色のDiDi青桔（滴滴青桔）シェアサイクルの乗り方は？デポジットは必要？",
+        "초록색 디디 칭쥐(滴滴青桔) 공유자전거 QR 스캔 대여 방법과 보증금은?"
+      ),
+      a: t4(
+        "Open the DiDi mini-program inside Alipay or WeChat, tap Bike (骑行), and scan the QR code on the handlebar — no deposit is required. When finished, park inside a painted white 'P' box and tap Lock (还车) in the app to avoid a ¥15–¥30 relocation fee.",
+        "打开支付宝或微信里的“滴滴出行”小程序 → 点击“骑行” → 扫描青桔单车车把二维码即可免押金开锁（也可直接首页扫一扫）。骑完后必须停进地面白色“P”停放框并在小程序点击“还车”听到落锁声，避免被扣 ¥15–¥30 调度费。",
+        "アリペイまたはWeChatの「DiDi（滴滴出行）」ミニプログラムを開き、「騎行（Bike）」からハンドルのQRコードをスキャンすればデポジット不要で解錠できます。返却時は必ず白い「P」枠内に駐輪し、アプリで施錠して15〜30元の罰金を防ぎましょう。",
+        "알리페이·위챗 내 '디디(滴滴出行)' 미니프로그램에서 '자전거(骑行)'를 누르고 핸들 QR을 스캔하면 보증금 없이 바로 잠금이 풀립니다. 반납 시 흰색 'P' 구역 안에 주차하고 앱에서 반납을 눌러 15~30위안 벌금을 피하세요."
+      ),
+    },
     {
       q: t2("Do I need a deposit to rent shared bikes in China?", "在中国骑共享单车需要交押金吗？"),
       a: t2(

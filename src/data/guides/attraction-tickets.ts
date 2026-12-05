@@ -199,6 +199,18 @@ const guide: Guide = {
           ),
         },
         {
+          type: "callout",
+          tone: "info",
+          title: t2(
+            "Tiananmen Rostrum (天安门城楼) vs. Tiananmen Square Booking — Separate Ticket!",
+            "天安门城楼预约方法 vs. 天安门广场预约（两张完全独立的票！）"
+          ),
+          text: t2(
+            "Walking on Tiananmen Square is free, but climbing up onto the Tiananmen Rostrum (天安门城楼) requires a completely separate ¥15 paid ticket! Release window: 7 days ahead at 17:00 Beijing Time via the official WeChat account/mini-program “天安门城楼参观预约” (passport supported; closed every Monday except public holidays). Strict bag rule: NO backpacks, handbags, or large bags are allowed up the Rostrum — you MUST check all bags at the official storage counter across the street (south of Chang'an Avenue / Tiananmen Square) before crossing to the Rostrum entrance.",
+            "天安门广场免费，但登上天安门城楼参观需要单独购买 ¥15 门票！预约方法：提前 7 天每天北京时间 17:00 在官方微信“天安门城楼参观预约”公众号/小程序实名抢票（支持护照；每周一闭馆，法定节假日除外）。严格存包规定：任何双肩包、手提包均不得带上城楼——必须先在长安街对面/天安门广场指定存包处完成强制寄存后，再凭护照原件登楼。"
+          ),
+        },
+        {
           type: "list",
           items: [
             t2(
@@ -251,6 +263,16 @@ const guide: Guide = {
     },
   ],
   faq: [
+    {
+      q: t2(
+        "How do I book Tiananmen Rostrum (天安门城楼), and is it included with a Tiananmen Square reservation?",
+        "天安门城楼预约方法是什么？预约了天安门广场就能登城楼吗？"
+      ),
+      a: t2(
+        "No — Tiananmen Rostrum (天安门城楼) requires a separate ¥15 ticket from the free Tiananmen Square reservation. Tickets release 7 days in advance at 17:00 Beijing Time via “天安门城楼参观预约” (WeChat official account/mini-program; closed Mondays). You cannot bring backpacks or bags up the Rostrum — store them at the mandatory bag-check facility across the street first, and bring your original passport.",
+        "不能——天安门城楼与免费的天安门广场是完全分开预约的。天安门城楼门票 ¥15，提前 7 天每天北京时间 17:00 在“天安门城楼参观预约”官方渠道放票（每周一闭馆）。登楼严禁携带双肩包及各类大包，须先到对面指定存包处强制寄存，并携带护照原件核验入场。"
+      ),
+    },
     {
       q: t2("Can I buy Forbidden City tickets at the gate as a foreigner?", "外国游客能在故宫门口现场买票吗？"),
       a: t2(

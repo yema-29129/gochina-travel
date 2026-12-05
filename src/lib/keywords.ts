@@ -425,6 +425,7 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
   },
   "/guides/online-arrival-card": {
     en: [
+      "china arrival card how many days in advance",
       "China arrival card 2026",
       "How early to fill out China NIA 12367 arrival card",
       "Chinese arrival card online form",
@@ -461,6 +462,7 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
       "Alipay declined my Visa card in China fix",
       "Alipay 200 RMB 3% fee rule explained",
       "Alipay TourCard vs direct foreign credit card",
+      "nihao china scheme",
       "你好中国 tour card",
       "wechat account blocked tourist",
       "wechat scan qr code verification",
@@ -470,6 +472,7 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
       "旅行中国 支付宝 微信支付",
       "支付宝 Alipay 外国人实名认证",
       "你好中国 tour card",
+      "你好中国 申卡",
       "支付宝外卡风控拒付解决办法",
       "支付宝 200 元 3% 手续费规则",
     ],
@@ -477,6 +480,8 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
       "アリペイ クレジットカード 登録 中国 2026",
       "Alipay 使い方 日本人 旅行",
       "アリペイ 200元 手数料 3%",
+      "アリペイ 費用",
+      "wechat pay 手数料",
       "アリペイ 決済できない 対処法",
     ],
     ko: [
@@ -488,6 +493,7 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
   },
   "/guides/atm-cash-dcc": {
     en: [
+      "china cardless atm",
       "Best ATMs in China for foreign debit cards",
       "avoiding DCC conversion scam China ATM",
       "4 digit PIN at China Bank of China ATM",
@@ -496,6 +502,32 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
       "中国支持外卡取现的银行 ATM",
       "避免中国 ATM 和 POS 机 DCC 汇率陷阱",
       "外国 4 位密码在中国 ATM 取现",
+    ],
+  },
+  "/guides/sending-money-to-china": {
+    en: [
+      "send money to china",
+      "wise to alipay",
+      "how to transfer money to China Alipay WeChat Pay 2026",
+      "send money from China overseas bank SWIFT",
+      "Wise Remitly Alipay China transfer fee limit",
+    ],
+    zh: [
+      "海外汇款到中国支付宝微信 2026",
+      "Wise 转账到支付宝微信教程",
+      "从国外往中国打钱最划算方式",
+      "中国往海外汇款额度与手续费",
+    ],
+    ja: [
+      "海外送金 中国",
+      "中国からの送金",
+      "Wise アリペイ 送金 中国 2026",
+      "日本から中国 送金 手数料 安い",
+    ],
+    ko: [
+      "중국 송금 알리페이 위챗페이 2026",
+      "와이즈(Wise) 알리페이 송금 방법",
+      "중국에서 한국으로 해외송금 수수료",
     ],
   },
   "/guides/high-speed-trains": {
@@ -584,6 +616,7 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
       "Shaanxi History Museum Qin Han branch",
     ],
     zh: [
+      "天安门城楼预约方法",
       "天安门广场预约入口外国人",
       "故宫官网提前几天放票 7 天",
       "外国人提前 7 天预约故宫天安门门票",
@@ -668,6 +701,7 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
   },
   "/guides/metro-didi-maps": {
     en: [
+      "does apple maps work in china",
       "Gaode in English AMap Global China",
       "does Alipay have maps DiDi maps China",
       "China metro map English",
@@ -710,6 +744,7 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
       "shared e-bikes Beijing Shanghai rules",
     ],
     zh: [
+      "滴滴青桔扫码骑车方法",
       "外国人在中国扫共享单车支付宝哈啰教程 2026",
       "中国共享单车哈啰美团青桔免押金",
       "共享单车白色P区还车防扣调度费申诉",
@@ -730,7 +765,10 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
     zh: ["外国人在中国扫码点餐与食物过敏指南"],
   },
   "/guides/bubble-tea-coffee": {
-    en: ["how to order bubble tea in China English HEYTEA Chagee Luckin Coffee"],
+    en: [
+      "how to order luckin in china",
+      "how to order bubble tea in China English HEYTEA Chagee Luckin Coffee",
+    ],
     zh: ["中国奶茶咖啡点单英文攻略喜茶霸王茶姬瑞幸"],
   },
   "/guides/food-delivery-luggage": {

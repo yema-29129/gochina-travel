@@ -1,5 +1,5 @@
 import type { Guide } from "@/data/types";
-import { t2 } from "@/lib/i18n";
+import { t2, t4 } from "@/lib/i18n";
 
 const guide: Guide = {
   slug: "bubble-tea-coffee",
@@ -77,6 +77,46 @@ const guide: Guide = {
               t2("Iconic snowman mascot; ¥4 (about US$0.55) fresh-squeezed lemonade and ¥2–3 soft serve.", "标志性雪王吉祥物；4 元（约 0.55 美元）现捣柠檬水和 2–3 元冰淇淋。"),
             ],
           ],
+        },
+      ],
+    },
+    {
+      id: "luckin-coffee-guide",
+      heading: t2("How to order Luckin Coffee in China as a foreigner", "外国游客怎么点瑞幸咖啡（Luckin Coffee）？保姆级 4 步教程"),
+      blocks: [
+        t2b(
+          "Luckin Coffee (瑞幸咖啡) has 20,000+ stores across China and does NOT accept cash or traditional counter ordering — every drink is ordered via mini-program and picked up from the shelf by a 4-digit code. You do not need a +86 Chinese phone number.",
+          "瑞幸咖啡在全国有超过 2 万家门店，但不支持现金或传统柜台人工点单——全部通过小程序下单、凭 4 位取餐码到台面自取，且不需要中国 +86 手机号。"
+        ),
+        {
+          type: "steps",
+          items: [
+            t2(
+              "Open Alipay or WeChat, search “Luckin Coffee” (or “瑞幸咖啡”), and open the official mini-program — or scan the store's counter QR code. Allow location access so it auto-selects the store in front of you.",
+              "打开支付宝或微信，搜索“瑞幸咖啡（Luckin Coffee）”进入官方小程序，或直接扫门店台面二维码；允许定位自动匹配当前门店。"
+            ),
+            t2(
+              "Claim the ¥9.9 new-user coupon (新人 9.9 元券) that pops up on the home banner or under “Coupons / 优惠券” before checkout — it cuts most lattes to ¥9.9 (~US$1.35).",
+              "结账前记得领首页弹窗或“优惠券”里的 9.9 元新人券/每周 9.9 元券，大多数招牌拿铁立减至 9.9 元（约 1.35 美元）。"
+            ),
+            t2(
+              "Pick a signature drink: Raw Coconut Latte (生椰拿铁 — #1 bestseller, dairy-free coconut milk), Velvet Latte (丝绒拿铁 — silky Hokkaido-style milk), or Orange Americano (橙C美式). Choose 少冰 (Less Ice) and 不另外加糖 (0% Added Sugar) or 微糖 (Light Sweet).",
+              "选招牌单品：生椰拿铁（Coconut Latte，销量第一且不含牛奶）、丝绒拿铁（Velvet Latte，丝滑奶香）或橙C美式；温度选“少冰/热”，甜度选“不另外加糖”或“微糖”。"
+            ),
+            t2(
+              "Pay with your linked foreign Visa/Mastercard inside Alipay/WeChat. Wait 2–4 minutes until your 4-digit pickup code (取餐码) flashes on the screen or in the mini-program, then grab your cup from the counter.",
+              "直接用支付宝/微信已绑定的外卡付款，等待 2–4 分钟看到叫号屏或小程序提示你的 4 位取餐码完成，直接到取餐台拿杯即可。"
+            ),
+          ],
+        },
+        {
+          type: "callout",
+          tone: "tip",
+          title: t2("Best Luckin order for first-timers", "首次打卡瑞幸推荐点法"),
+          text: t2(
+            "Order an Iced Raw Coconut Latte (冰生椰拿铁) with 不另外加糖 (0% added sugar) — the coconut milk is already naturally lightly sweet, so 0% added sugar tastes perfectly balanced.",
+            "首推“冰生椰拿铁 + 不另外加糖”——生椰乳本身自带清甜，不另外加糖的甜度最平衡顺口。"
+          ),
         },
       ],
     },
@@ -175,6 +215,20 @@ const guide: Guide = {
     },
   ],
   faq: [
+    {
+      q: t4(
+        "How do foreigners order Luckin Coffee in China?",
+        "外国游客在中国怎么点瑞幸咖啡（Luckin Coffee）？",
+        "中国で外国人が瑞幸コーヒー（Luckin Coffee）を注文する方法は？",
+        "중국에서 외국인이 루이싱 커피(Luckin Coffee) 주문하는 법은?"
+      ),
+      a: t4(
+        "Luckin Coffee has no counter ordering. Open the Luckin Coffee (瑞幸咖啡) mini-program inside Alipay or WeChat (no +86 phone number needed), claim the ¥9.9 new-user coupon, pick a drink like Coconut Latte (生椰拿铁) or Velvet Latte (丝绒拿铁), pay with your linked foreign card, and pick up your cup by the 4-digit code shown on screen.",
+        "瑞幸不支持柜台现金点单。直接打开支付宝或微信里的“瑞幸咖啡”小程序（无需 +86 手机号），领取 ¥9.9 新人券，选择生椰拿铁（Coconut Latte）或丝绒拿铁（Velvet Latte）并用绑定的外卡付款，几分钟后凭 4 位取餐码到台面自取即可。",
+        "瑞幸コーヒー（Luckin）はレジ注文不可です。アリペイまたはWeChat内で「瑞幸咖啡」ミニプログラムを開き（+86番号不要）、9.9元の初回クーポンを取得して生椰拿鉄（ココナッツラテ）や絲絨拿鉄（ベルベットラテ）を注文・決済し、4桁の受取番号でカウンターから受け取ります。",
+        "루이싱 커피는 카운터 직접 주문이 불가합니다. 알리페이나 위챗에서 '瑞幸咖啡(Luckin Coffee)' 미니프로그램을 열고(+86 번호 불필요) 9.9위안 신규 쿠폰을 받은 뒤 코코넛 라떼(生椰拿铁)·벨벳 라떼(丝绒拿铁)를 해외카드로 결제하고 화면의 4자리 픽업 번호로 수령하세요."
+      ),
+    },
     {
       q: t2("Does '去冰' (No Ice) mean the drink is warm?", "选“去冰”饮料是温的吗？"),
       a: t2(
