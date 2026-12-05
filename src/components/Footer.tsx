@@ -147,6 +147,9 @@ export function Footer({ lang }: { lang: Lang }) {
         </div>
 
         <div className="mt-10 flex flex-wrap gap-x-6 gap-y-2 border-t border-slate-800 pt-6 text-sm">
+          <Link href={href(lang, "/updates")} className="font-medium text-red-400 hover:text-red-300">
+            {tx(t4("Policy Updates", "政策快讯", "最新ポリシー速報", "정책 업데이트"), lang)}
+          </Link>
           {(["about", "contact", "privacy", "terms", "disclaimer"] as const).map((k) => (
             <Link key={k} href={href(lang, `/${k}`)} className="hover:text-white">{t.footerLinks[k]}</Link>
           ))}

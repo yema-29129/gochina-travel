@@ -8,6 +8,7 @@ import { SITE } from "@/lib/site";
 import { TOOLS } from "@/data/tools";
 import { CITIES } from "@/data/cities";
 import { GUIDES, getGuide } from "@/data/guides";
+import { POLICY_UPDATES_SORTED } from "@/data/updates";
 import type { FaqItem } from "@/data/types";
 import { UI } from "@/data/ui";
 import { SearchBox } from "@/components/SearchBox";
@@ -458,6 +459,37 @@ export default async function HomePage({ params }: P) {
           <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
             {guidesToShow.map((g) => (
               <GuideCard key={g.slug} g={g} lang={lang} />
+            ))}
+          </div>
+        </section>
+
+        {/* Latest Policy & Travel Updates */}
+        <section>
+          <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
+            <h2 className="text-2xl font-bold text-slate-900 sm:text-3xl">
+              {tx(t4("Latest China Travel & Visa Policy Updates", "2026–2027 中国入境政策与出行快讯", "中国ビザ・旅行ポリシー最新ニュース", "2026–2027 중국 비자·입국 정책 최신 소식"), lang)}
+            </h2>
+            <Link
+              href={href(lang, "/updates")}
+              className="inline-flex items-center gap-1 text-sm font-semibold text-red-600 hover:underline"
+            >
+              {t.viewAll} <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
+          <div className="grid gap-4 md:grid-cols-3">
+            {POLICY_UPDATES_SORTED.slice(0, 3).map((u) => (
+              <Link
+                key={u.slug}
+                href={href(lang, `/updates/${u.slug}`)}
+                className="group flex flex-col rounded-xl border border-slate-200 bg-white p-5 transition hover:border-red-200 hover:shadow-md"
+              >
+                <div className="flex items-center justify-between text-xs text-slate-500">
+                  <span className="rounded-full bg-red-50 px-2.5 py-0.5 font-semibold text-red-700">{tx(u.tag, lang)}</span>
+                  <time dateTime={u.date}>{u.date}</time>
+                </div>
+                <h3 className="mt-3 text-base font-bold leading-snug text-slate-900 group-hover:text-red-600">{tx(u.title, lang)}</h3>
+                <p className="mt-2 line-clamp-2 flex-1 text-xs leading-relaxed text-slate-600">{tx(u.summary, lang)}</p>
+              </Link>
             ))}
           </div>
         </section>

@@ -24,7 +24,11 @@ export async function generateMetadata(): Promise<Metadata> {
     yandex: "e0f2285214d03852",
   };
   if (SITE.gscVerification) verification.google = SITE.gscVerification;
-  if (SITE.bingVerification) verification.other = { "msvalidate.01": SITE.bingVerification };
+  const otherVerification: Record<string, string> = {
+    "naver-site-verification": "a75e1b1135153a4a8bd9e624c9378d0307bb95c8",
+  };
+  if (SITE.bingVerification) otherVerification["msvalidate.01"] = SITE.bingVerification;
+  verification.other = otherVerification;
   return {
     metadataBase: new URL(SITE.url),
     title: { default: SITE.name, template: `%s | ${SITE.name}` },

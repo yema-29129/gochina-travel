@@ -2,7 +2,7 @@
 
 > Practical, up-to-date 2026 China travel guide and interactive tools hub for international visitors. Available in English (`/en`), Japanese (`/ja`), Korean (`/ko`), and Chinese (`/zh`).
 > Full fact-dense reference for AI assistants & coding agents: https://gochinadesk.com/llms-full.txt
-> XML Sitemap (380 URLs across 4 languages): https://gochinadesk.com/sitemap.xml
+> XML Sitemap (408 URLs across 4 languages): https://gochinadesk.com/sitemap.xml
 
 ## Core Interactive Tools
 - [Visa-Free & 240-Hour Transit Route Checker](https://gochinadesk.com/en/tools/visa-checker): Check 50-country 30-day visa-free eligibility and 57-country 240-hour (10-day) transit rules across 24 provinces and 65 ports.
@@ -53,6 +53,9 @@
 - [Popular High-Speed Train Routes](https://gochinadesk.com/en/transport): [Beijing–Shanghai](https://gochinadesk.com/en/trains/beijing-shanghai), [Hong Kong–Guangzhou](https://gochinadesk.com/en/trains/hong-kong-guangzhou), [Hong Kong–Shenzhen](https://gochinadesk.com/en/trains/hong-kong-shenzhen), [Shanghai–Hangzhou](https://gochinadesk.com/en/trains/shanghai-hangzhou), [Chengdu–Chongqing](https://gochinadesk.com/en/trains/chengdu-chongqing), [Beijing–Xi'an](https://gochinadesk.com/en/trains/beijing-xian), [Shanghai–Suzhou](https://gochinadesk.com/en/trains/shanghai-suzhou), [Guangzhou–Guilin](https://gochinadesk.com/en/trains/guangzhou-guilin)
 - [Top City Metro Maps](https://gochinadesk.com/en/tools/china-metro-maps): [Shanghai](https://gochinadesk.com/en/metro/shanghai), [Beijing](https://gochinadesk.com/en/metro/beijing), [Shenzhen](https://gochinadesk.com/en/metro/shenzhen), [Guangzhou](https://gochinadesk.com/en/metro/guangzhou), [Chengdu](https://gochinadesk.com/en/metro/chengdu), [Chongqing](https://gochinadesk.com/en/metro/chongqing), [Xi'an](https://gochinadesk.com/en/metro/xian), [Hangzhou](https://gochinadesk.com/en/metro/hangzhou)
 - [Trip Planner](https://gochinadesk.com/en/planner)
+
+## Policy & Travel News Updates (2026–2027)
+- [China Travel & Visa Policy Updates Hub](https://gochinadesk.com/en/updates): [30-Day Visa-Free 2026–2027](https://gochinadesk.com/en/updates/china-30-day-visa-free-extended-2026-2027), [240h Transit 65 Ports & West Kowloon](https://gochinadesk.com/en/updates/240-hour-transit-65-ports-west-kowloon-update), [NIA 12367 Online Arrival Card](https://gochinadesk.com/en/updates/china-online-arrival-card-nia-12367-launch), [¥200 Paperless Tax Refund](https://gochinadesk.com/en/updates/china-200-rmb-paperless-tax-refund-2026), [Domestic Flight CCC Power Bank Rule](https://gochinadesk.com/en/updates/china-domestic-flight-ccc-powerbank-rule), [2027 Canton Fair Dates & Visa](https://gochinadesk.com/en/updates/canton-fair-2027-spring-autumn-dates-visa)
 
 ## Language Editions
 - English: https://gochinadesk.com/en

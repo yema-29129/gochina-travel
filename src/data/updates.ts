@@ -1,0 +1,857 @@
+import { t4, type L } from "@/lib/i18n";
+import type { FaqItem, ToolId } from "@/data/types";
+import type { JourneyStep } from "@/components/PreTripJourneyBar";
+
+export interface PolicyUpdateExtraLink {
+  path: string;
+  badge: L;
+  title: L;
+  desc: L;
+}
+
+export interface PolicyUpdate {
+  slug: string;
+  date: string; // YYYY-MM-DD
+  tag: L;
+  tagTone: "red" | "blue" | "emerald" | "amber" | "violet" | "sky";
+  journeyStep: JourneyStep;
+  title: L;
+  seoTitle: L;
+  summary: L;
+  impactSummary: L;
+  whatChanged: L[];
+  whoAffected: L;
+  actionSteps: L[];
+  toolIds: ToolId[];
+  guideSlugs: string[];
+  extraLinks?: PolicyUpdateExtraLink[];
+  faq: FaqItem[];
+}
+
+export const POLICY_UPDATES: PolicyUpdate[] = [
+  {
+    slug: "canton-fair-2027-spring-autumn-dates-visa",
+    date: "2026-12-05",
+    tag: t4("Trade & Events", "展会与商旅", "展示会・ビジネス", "전시회·비즈니스"),
+    tagTone: "violet",
+    journeyStep: "visa",
+    title: t4(
+      "2027 Canton Fair Dates, Visa-Free Entry & Guangzhou Metro Access Guide",
+      "2027 广交会春秋两季排期、50 国 30 天免签商务入境与广州地铁指南",
+      "2027年広州交易会（カントンフェア）日程・30日ビザ免除・地下鉄アクセス完全ガイド",
+      "2027 광저우 캔톤페어 일정·30일 무비자 비즈니스 입국 및 지하철 이용 가이드"
+    ),
+    seoTitle: t4(
+      "2027 Canton Fair Dates (Phase 1–3), Visa-Free Business Entry & Metro Line 8",
+      "2027 广交会时间表（1–3 期）、商务免签与 8 号线地铁攻略",
+      "2027年広州交易会（第1〜3期）日程・ビザ免除ビジネス入国・地下鉄8号線ガイド",
+      "2027 캔톤페어(1~3기) 일정·비즈니스 무비자 입국 및 광저우 지하철 8호선 안내"
+    ),
+    summary: t4(
+      "2027 Spring (141st) and Autumn (142nd) Canton Fair Phase 1–3 schedule in Guangzhou, 30-day visa-free business entry for 50 countries, 240-hour transit for US/UK/Canada buyers, and Line 8 metro access.",
+      "2027 年春季（第 141 届）与秋季（第 142 届）广交会三期排期、50 国 30 天商务免签、美英加买家 240 小时过境免签及地铁 8 号线新港东/琶洲站实操指南。",
+      "2027年春（第141回）・秋（第142回）広州交易会の第1〜3期日程、50カ国30日ビジネスビザ免除、米英加バイヤー向け240時間トランジット活用法と地下鉄8号線アクセスを解説。",
+      "2027년 춘계(141회)·추계(142회) 광저우 캔톤페어 1~3기 일정, 50개국 30일 비즈니스 무비자, 미·영·캐나다 바이어용 240시간 경유 무비자 및 8호선 이동 안내."
+    ),
+    impactSummary: t4(
+      "50-country buyers can attend visa-free for 30 days; US/UK/Canada buyers can cover a full 5-day phase via 240h transit.",
+      "50 国买家可凭护照 30 天免签参展；美英加等国买家可用 240 小时过境免签完整覆盖单期 5 天展程。",
+      "50カ国のバイヤーは30日間ビザ免除で商談可能。米・英・加のバイヤーも240時間トランジットで1期分（5日間）を十分カバーできます。",
+      "50개국 바이어는 30일 무비자로 바로 참가 가능하며, 미국·영국·캐나다 바이어도 240시간 경유 무비자로 1개 기수(5일) 전체를 소화할 수 있습니다."
+    ),
+    whatChanged: [
+      t4(
+        "The 141st Spring Session runs April 15–19 (Phase 1: Electronics, Machinery & Hardware), April 23–27 (Phase 2: Home, Gifts & Building Materials), and May 1–5, 2027 (Phase 3: Textiles, Apparel, Toys & Health).",
+        "2027 春季第 141 届广交会排期：第一期 4 月 15–19 日（电子家电/机械五金）、第二期 4 月 23–27 日（家居礼品/建材）、第三期 5 月 1–5 日（纺织服装/玩具/健康休闲）。",
+        "2027年春（第141回）は、第1期：4月15〜19日（電子・機械・金物）、第2期：4月23〜27日（日用品・ギフト・建材）、第3期：5月1〜5日（繊維・アパレル・玩具・ヘルスケア）で開催予定です。",
+        "2027년 춘계(제141회)는 1기 4월 15~19일(전자·기계·하드웨어), 2기 4월 23~27일(홈·기프트·건축자재), 3기 5월 1~5일(섬유·의류·완구·헬스케어)로 진행됩니다."
+      ),
+      t4(
+        "The 142nd Autumn Session follows the traditional October–November cadence: October 15–19 (Phase 1), October 23–27 (Phase 2), and October 31–November 4, 2027 (Phase 3) at the Pazhou Complex in Guangzhou.",
+        "2027 秋季第 142 届广交会沿用传统档期：第一期 10 月 15–19 日、第二期 10 月 23–27 日、第三期 10 月 31 日–11 月 4 日，展馆仍在广州琶洲展馆。",
+        "2027年秋（第142回）は例年通り広州・琶洲（パージョウ）会場にて、第1期：10月15〜19日、第2期：10月23〜27日、第3期：10月31日〜11月4日の日程で実施されます。",
+        "2027년 추계(제142회)는 기존과 동일하게 광저우 파저우 전시장에서 1기 10월 15~19일, 2기 10월 23~27일, 3기 10월 31일~11월 4일 일정으로 열립니다."
+      ),
+      t4(
+        "Ordinary passport holders from 50 unilateral or mutual visa-free countries (including Germany, France, Italy, Japan, South Korea, Australia, Singapore, and Malaysia) qualify for 30-day business entry without an M visa or invitation letter.",
+        "50 个单方面或互免签证国家（含德、法、意、日、韩、澳、新、马等）普通护照持有人可直接 30 天免签入境参展，无需提前办理 M 商贸签证或官方邀请函。",
+        "ドイツ・フランス・イタリア・日本・韓国・オーストラリア・シンガポールなど50カ国の一般旅券保持者は、Mビザや招聘状なしで30日間のビザ免除ビジネス入国が可能です。",
+        "독일·프랑스·이탈리아·일본·한국·호주·싱가포르 등 50개국 일반 여권 소지자는 M비자나 초청장 없이 30일 무비자로 전시회 비즈니스 입국이 가능합니다."
+      ),
+      t4(
+        "Buyers from the US, UK, Canada, and other 240-hour transit-eligible countries can enter via Guangzhou Baiyun Airport (CAN), Shenzhen Bao'an (SZX), or Hong Kong West Kowloon HSR and stay up to 10 full days when continuing to a third country or region (such as Hong Kong or Macau).",
+        "美国、英国、加拿大等适用 240 小时过境免签国家的买家，只要行程满足 A → 中国内地 → C（如经香港或澳门出境），即可经广州白云机场（CAN）、深圳宝安机场（SZX）或香港西九龙高铁口岸入境，停留最长 10 天。",
+        "米国・英国・カナダなど240時間トランジット免除対象国のバイヤーは、第三国・地域（香港・マカオ等）へ抜けるA→中国→Cルートを組めば、広州白雲空港・深圳宝安空港・香港西九龍駅から入国して最大10日間滞在できます。",
+        "미국·영국·캐나다 등 240시간 경유 무비자 대상국 바이어는 제3국·지역(홍콩·마카오 등)으로 출국하는 A→중국→C 노선을 이용하면 광저우 바이윈공항(CAN)·선전 바오안공항(SZX)·홍콩 웨스트카오룽 고속철 역을 통해 최대 10일간 체류할 수 있습니다."
+      ),
+    ],
+    whoAffected: t4(
+      "International sourcing buyers, distributors, brand founders, and factory-visit travelers heading to Guangzhou in spring or autumn 2027.",
+      "计划于 2027 年春、秋两季赴广州观展、选品、看厂的海外采购商、品牌方与外贸从业者。",
+      "2027年春・秋に広州へ仕入れ・商談・工場視察で渡航する海外バイヤー、商社担当者、ブランドオーナー。",
+      "2027년 춘계·추계 광저우 전시회 참관, 소싱, 공장 방문을 계획 중인 해외 바이어 및 무역 실무자."
+    ),
+    actionSteps: [
+      t4(
+        "Check whether your passport qualifies for 30-day visa-free entry or needs a 240-hour A → China → C itinerary (or an M visa for multi-phase stays over 10 days).",
+        "先确认你的护照是否属于 50 国 30 天免签范围；若需使用 240 小时过境免签，务必提前订好前往第三国/地区（含港澳）的联程出境机票或船票；跨多期停留超 10 天建议办 M 签。",
+        "まず30日ビザ免除対象かを確認。240時間トランジットを使う場合は第三国・地域行きの出国チケットを事前予約し、10日超の複数期滞在ならMビザを取得しましょう。",
+        "먼저 여권이 30일 무비자 대상인지 확인하세요. 240시간 경유 무비자 이용 시 제3국·지역행 출국 티켓을 미리 예매해야 하며, 10일 이상 여러 기수를 연속 참관한다면 M비자가 안전합니다."
+      ),
+      t4(
+        "Pre-register your Overseas Buyer Badge on the official Canton Fair website and collect the badge at Guangzhou Baiyun Airport or designated partner hotels to skip the 90-minute Pazhou morning queue.",
+        "提前在广交会官网预登记境外采购商证，落地广州白云机场或在合作酒店前台直接办证，可避开琶洲展馆早高峰 90 分钟长队。",
+        "広州交易会公式サイトで海外バイヤー証を事前登録し、白雲空港や提携ホテルのカウンターで事前発券しておくと、朝の会場の長蛇の列を回避できます。",
+        "캔톤페어 공식 홈페이지에서 해외 바이어 배지를 사전 등록한 뒤 바이윈 공항이나 지정 제휴 호텔에서 미리 수령하면 아침 전시장 대기줄을 크게 줄일 수 있습니다."
+      ),
+      t4(
+        "Take Guangzhou Metro Line 8: exit at Xingangdong (新港东, Exit A) for Area A, or Pazhou (琶洲, Exit A/B/C) for Areas B, C, and D. Avoid taxis between 17:00 and 19:30 when Pazhou roads gridlock.",
+        "前往展馆首选广州地铁 8 号线：A 区在新港东站 A 口出，B/C/D 区在琶洲站 A/B/C 口出。每日 17:00–19:30 散场高峰琶洲周边极度拥堵，尽量乘地铁再换乘打车。",
+        "会場へは広州地下鉄8号線が最も確実です。Aエリアは「新港東駅」A出口、B・C・Dエリアは「琶洲駅」A/B/C出口を利用してください。17:00〜19:30は周辺道路が大渋滞するためタクシーは避けるのが賢明です。",
+        "전시장 이동은 광저우 지하철 8호선이 가장 빠릅니다. A구역은 신강둥(新港东)역 A출구, B·C·D구역은 파저우(琶洲)역 A/B/C출구에서 내리세요. 17:00~19:30 퇴장 시간대는 도로 정체가 심하므로 택시보다 지하철을 권장합니다."
+      ),
+      t4(
+        "Book hotels in Zhujiang New Town (Line 3/5) or along Line 8 at least 60–90 days ahead—Canton Fair rates routinely double or triple within 3 weeks of opening.",
+        "珠江新城（3/5 号线）或地铁 8 号线沿线酒店建议提前 60–90 天预订，开幕前 3 周房价通常会翻倍甚至三倍。",
+        "珠江新城（3・5号線）や8号線沿線のホテルは60〜90日前の予約が鉄則です。開催3週間前には料金が2〜3倍に跳ね上がります。",
+        "주장신성(3·5호선) 또는 8호선 인근 호텔은 최소 60~90일 전에 예약하세요. 개막 3주 전에는 숙박 요금이 2~3배까지 오르는 경우가 흔합니다."
+      ),
+    ],
+    toolIds: ["visa-checker"],
+    guideSlugs: ["visa-free-countries", "240-hour-transit"],
+    extraLinks: [
+      {
+        path: "/cities/guangzhou",
+        badge: t4("City Guide", "城市攻略", "都市ガイド", "도시 가이드"),
+        title: t4("Guangzhou Complete Travel & Business Guide", "广州完整出行与商旅攻略", "広州完全旅行・ビジネスガイド", "광저우 여행 및 비즈니스 완벽 가이드"),
+        desc: t4(
+          "Baiyun Airport transfers, best neighborhoods near Pazhou, Cantonese dining, and 240h transit rules.",
+          "白云机场进城交通、琶洲及珠江新城住宿选址、地道粤菜与 240 小时过境实操。",
+          "白雲空港アクセス、琶洲・珠江新城のホテル選び、広東グルメ、240時間トランジット詳細。",
+          "바이윈 공항 이동, 파저우·주장신성 추천 숙소 지역, 광둥 맛집 및 240시간 경유 규정 안내."
+        ),
+      },
+      {
+        path: "/metro/guangzhou",
+        badge: t4("Metro Map", "地铁线路", "地下鉄マップ", "지하철 노선도"),
+        title: t4("Guangzhou Metro Line 8 & Airport Line Map", "广州地铁 8 号线与机场快线图解", "広州地下鉄8号線＆空港線マップ", "광저우 지하철 8호선·공항선 노선 안내"),
+        desc: t4(
+          "How to ride Line 8 to Xingangdong/Pazhou, Alipay QR transit pass setup, and Line 3 airport transfers.",
+          "8 号线直达新港东/琶洲换乘指引、支付宝乘车码开通与 3 号线机场接驳攻略。",
+          "新港東・琶洲駅への乗換案内、アリペイ交通QRコード設定、3号線空港アクセス方法。",
+          "신강둥·파저우역 환승 경로, 알리페이 교통 QR 설정 및 3호선 공항 환승 방법."
+        ),
+      },
+    ],
+    faq: [
+      {
+        q: t4(
+          "Can I attend the Canton Fair on China's 30-day visa-free policy?",
+          "可以用中国 30 天免签政策直接参加广交会吗？",
+          "中国の30日ビザ免除で広州交易会に参加できますか？",
+          "중국 30일 무비자로 캔톤페어에 참가할 수 있나요?"
+        ),
+        a: t4(
+          "Yes. Business, trade, and exhibition visits are explicitly included in the 30-day visa-free scope for eligible ordinary passport holders. Carry your hotel booking, return flight, and Canton Fair pre-registration confirmation.",
+          "可以。30 天免签明确涵盖商贸、考察与展会访问。入境时建议准备好酒店预订单、返程机票和广交会预登记确认件备查。",
+          "はい。30日ビザ免除の目的に商談・展示会視察が含まれています。入国審査用にホテル予約、帰国便、広州交易会の事前登録控えを持参するとスムーズです。",
+          "네, 가능합니다. 30일 무비자 목적에 비즈니스·무역·전시회 참관이 명시적으로 포함됩니다. 입국 시 호텔 예약서, 귀국 항공권, 캔톤페어 사전등록 확인서를 지참하세요."
+        ),
+      },
+      {
+        q: t4(
+          "Can US or UK buyers use the 240-hour visa-free transit for the Canton Fair?",
+          "美国或英国买家能用 240 小时过境免签去广交会吗？",
+          "米国や英国のバイヤーは240時間トランジット免除で広州交易会に行けますか？",
+          "미국·영국 바이어도 240시간 경유 무비자로 캔톤페어에 갈 수 있나요?"
+        ),
+        a: t4(
+          "Yes, provided you fly into an eligible Guangdong port from Country A and depart to a different Country/Region C (such as Hong Kong, Macau, or a third country) within 240 hours. Note that Shenzhen land checkpoints are exit-only, while Hong Kong West Kowloon HSR is eligible for both entry and exit.",
+          "可以。只要满足从国家/地区 A 入境广东指定口岸，并在 240 小时内离境前往不同的国家/地区 C（如香港、澳门或第三国）即可。注意深圳陆路口岸仅支持出境，而香港西九龙高铁口岸已支持入境与出境。",
+          "はい。国Aから広東省の対象口岸へ入国し、240時間以内に別の国・地域C（香港・マカオ・第三国）へ出国するルートであれば利用可能です。深圳の陸路国境は出国専用ですが、香港西九龍駅は入出国ともに対応しています。",
+          "네. 국가 A에서 광둥성 지정 항구로 입국한 뒤 240시간 이내에 다른 국가·지역 C(홍콩·마카오·제3국)로 출국하는 일정이면 가능합니다. 선전 육로 국경은 출국 전용이며, 홍콩 웨스트카오룽 고속철 역은 입출국 모두 지원합니다."
+        ),
+      },
+      {
+        q: t4(
+          "Which Guangzhou Metro station serves the Canton Fair Complex?",
+          "广交会展馆坐广州地铁到哪一站？",
+          "広州交易会会場の最寄り地下鉄駅はどこですか？",
+          "캔톤페어 전시장과 가장 가까운 광저우 지하철역은 어디인가요?"
+        ),
+        a: t4(
+          "Both stations are on Line 8: use Xingangdong Station (新港东站, Exit A) for Area A, and Pazhou Station (琶洲站, Exits A, B, or C) for Areas B, C, and D.",
+          "均在广州地铁 8 号线：去 A 区在新港东站 A 口出；去 B、C、D 区在琶洲站 A、B 或 C 口出。",
+          "どちらも地下鉄8号線です。Aエリアは「新港東駅（Xingangdong）」A出口、B・C・Dエリアは「琶洲駅（Pazhou）」A・B・C出口が直結しています。",
+          "모두 지하철 8호선입니다. A구역은 신강둥(Xingangdong)역 A출구, B·C·D구역은 파저우(Pazhou)역 A·B·C출구에서 내리면 바로 연결됩니다."
+        ),
+      },
+    ],
+  },
+  {
+    slug: "china-30-day-visa-free-extended-2026-2027",
+    date: "2026-12-01",
+    tag: t4("Visa Policy", "签证政策", "ビザ政策", "비자 정책"),
+    tagTone: "red",
+    journeyStep: "visa",
+    title: t4(
+      "China 30-Day Visa-Free Policy Status for 2026–2027: Full 50-Country Breakdown",
+      "2026–2027 中国 30 天免签政策最新进展：50 国名单与实操要点全解析",
+      "中国30日ビザ免除ポリシー2026–2027年最新状況：対象50カ国と入国時の注意点",
+      "2026–2027 중국 30일 무비자 정책 현황: 50개국 명단 및 입국 핵심 정리"
+    ),
+    seoTitle: t4(
+      "China 30-Day Visa-Free Policy Extended (2026–2027): Eligible Countries & Rules",
+      "中国 30 天免签政策 2026–2027 最新名单与入境规则",
+      "中国30日ビザ免除2026–2027最新ルール：対象国一覧と滞在条件",
+      "중국 30일 무비자 정책 2026–2027 최신 연장 현황 및 대상국 안내"
+    ),
+    summary: t4(
+      "Up-to-date status of China's 30-day unilateral and mutual visa-free entry covering 50 countries across Europe, Asia-Pacific, and Latin America, plus what travelers from the US, UK, and Canada should use instead.",
+      "全面梳理覆盖 50 个国家的中国 30 天单方面与互免签证政策现状、适用入境目的（旅游/商贸/探亲/交流），以及美英加旅客的替代通关方案。",
+      "欧州・アジア太平洋・中南米の計50カ国を対象とする中国の30日ビザ免除（一方的免除・相互免除）の最新状況と、日本・韓国・豪州などの旅行者が確認すべき入国条件を解説。",
+      "유럽·아시아태평양·중남미 50개국을 대상으로 한 중국 30일 단방·상호 무비자 정책 현황, 허용 입국 목적 및 미국·영국·캐나다 여행객의 대안 제도를 정리했습니다."
+    ),
+    impactSummary: t4(
+      "50 countries enjoy 30-day visa-free entry for tourism, business, family visits, and exchanges—no embassy trip needed.",
+      "50 国普通护照持有人可免签停留 30 天（旅游/商贸/探亲/交流），无需跑使馆或签证中心。",
+      "日本・韓国・豪州・欧州主要国を含む50カ国は大使館手続き不要で30日間ビザ免除滞在が可能。",
+      "한국·일본·호주·유럽 주요국 포함 50개국은 대사관 방문 없이 30일 무비자 입국이 가능합니다."
+    ),
+    whatChanged: [
+      t4(
+        "China's expanded 30-day visa-free framework now covers 50 countries combining unilateral visa-free nations (including Japan, South Korea, Australia, New Zealand, Germany, France, Italy, Spain, Netherlands, Switzerland, Poland, and Nordic states) and mutual visa-free partners (including Singapore, Thailand, Malaysia, and the UAE).",
+        "中国 30 天免签体系现已覆盖 50 个国家，涵盖单方面免签国（含日本、韩国、澳大利亚、新西兰、德国、法国、意大利、西班牙、荷兰、瑞士、波兰及北欧多国）与互免签证伙伴国（含新加坡、泰国、马来西亚、阿联酋等）。",
+        "中国の30日ビザ免除枠は、一方的免除国（日本、韓国、オーストラリア、ニュージーランド、ドイツ、フランス、イタリア、スペイン、オランダ、スイス、北欧諸国など）と相互免除国（シンガポール、タイ、マレーシア、UAEなど）を合わせ計50カ国に拡大しています。",
+        "중국의 30일 무비자 체계는 단방 무비자 국가(한국·일본·호주·뉴질랜드·독일·프랑스·이탈리아·스페인·네덜란드·스위스·북유럽 등)와 상호 무비자 국가(싱가포르·태국·말레이시아·UAE 등)를 합쳐 총 50개국에 적용됩니다."
+      ),
+      t4(
+        "Eligible purposes remain tourism, business, visiting family or friends, cultural/academic exchange, and transit—with stay duration doubled from the original 15 days to 30 full calendar days per entry.",
+        "适用事由包括旅游观光、经商、探亲访友、交流访问及过境；单次免签停留期已由早期 15 天延长至完整 30 天。",
+        "対象目的は観光、商用、親族・知人訪問、交流訪問、トランジットで、滞在日数は当初の15日から30日間へと大幅に拡大されています。",
+        "허용 목적은 관광, 비즈니스, 친지 방문, 교류 방문 및 경유이며, 1회 체류 기간은 초기 15일에서 30일로 확대 적용되고 있습니다."
+      ),
+      t4(
+        "There is no strict annual entry cap published, though border officers may ask for return flights, hotel bookings, or an itinerary if you make frequent back-to-back runs.",
+        "官方未设定硬性年度免签入境次数上限，但若短期内频繁连续往返，边检可能会核验返程机票、酒店订单与行程目的。",
+        "年間の入国回数に明確な上限は設けられていませんが、短期間に何度も出入国を繰り返す場合、入国審査で帰国便やホテル予約の確認を求められることがあります。",
+        "연간 입국 횟수에 별도 상한은 없으나 단기간 내 반복 입국 시 출입국 심사관이 귀국 항공권·숙소 예약·체류 목적을 확인할 수 있습니다."
+      ),
+      t4(
+        "Passports from the United States, United Kingdom, Canada, and several other countries remain outside the 30-day unilateral list—travelers from these countries should use the 240-hour (10-day) visa-free transit policy or apply for a 10-year L tourist visa.",
+        "美国、英国、加拿大等国护照暂未纳入 30 天单方面免签名单，相关旅客可通过 240 小时（10 天）过境免签或办理 10 年多次 L 旅游签证赴华。",
+        "米国・英国・カナダなどは引き続き30日一方的免除の対象外です。該当パスポートの方は240時間（10日間）トランジット免除または観光ビザ（Lビザ）をご利用ください。",
+        "미국·영국·캐나다 등은 30일 단방 무비자 대상에 포함되지 않으므로, 240시간(10일) 경유 무비자 또는 관광비자(L비자)를 이용해야 합니다."
+      ),
+    ],
+    whoAffected: t4(
+      "Ordinary passport holders from 50 visa-free countries planning 2026–2027 holidays, family trips, or business visits to mainland China, plus travelers checking whether they need a visa or 240h transit.",
+      "计划在 2026–2027 年赴中国内地旅游、探亲或商务出行的 50 国普通护照持有人，以及需要核验自身是否免签或走 240 小时过境的国际旅客。",
+      "2026〜2027年に中国本土へ観光・ビジネス・帰省で渡航する50カ国の一般旅券保持者、および自身のビザ要否を確認したい旅行者。",
+      "2026~2027년 중국 본토 여행·출장·가족 방문을 계획 중인 50개국 일반 여권 소지자 및 비자 면제 여부를 확인하려는 여행객."
+    ),
+    actionSteps: [
+      t4(
+        "Verify your exact passport eligibility and entry conditions in 10 seconds with our Visa-Free & 240-Hour Transit Checker.",
+        "先用我们的免签与 240 小时过境检查器，10 秒确认你的护照归属政策与停留天数。",
+        "まずは「ビザ免除＆240時間トランジット判定ツール」で、ご自身のパスポート条件を10秒で確認してください。",
+        "먼저 무비자 & 240시간 경유 확인기에서 본인 여권의 적용 제도와 체류 가능 일수를 10초 만에 확인하세요."
+      ),
+      t4(
+        "Ensure your ordinary passport covers your full stay (at least 6 months remaining validity is strongly recommended by airlines) and is not a travel document or emergency passport.",
+        "确认所持为普通护照且有效期覆盖全程（航司普遍建议剩余 6 个月以上）；临时护照、旅行证等不适用单方面免签。",
+        "一般旅券であり滞在期間を十分にカバーしていることを確認してください（航空会社は残存6カ月以上を推奨）。緊急旅券や渡航書は対象外です。",
+        "일반 여권인지와 체류 기간을 충분히 넘기는 잔여 유효기간(항공사 기준 6개월 이상 권장)을 확인하세요. 긴급여권·여행증명서는 단방 무비자 대상이 아닙니다."
+      ),
+      t4(
+        "Complete the NIA 12367 Online Arrival Card 24–72 hours before departure and save the QR confirmation screenshot offline.",
+        "出发前 24–72 小时提前填写国家移民管理局 12367 网上入境卡，并将二维码回执离线截图保存。",
+        "出発の24〜72時間前にNIA 12367オンライン入国カードを申請し、QRコード画面をオフライン保存しておきましょう。",
+        "출발 24~72시간 전에 NIA 12367 온라인 입국카드를 미리 작성하고 QR 확인 화면을 오프라인 스크린샷으로 저장해 두세요."
+      ),
+      t4(
+        "Keep proof of your return/onward flight and first hotel booking ready on your phone (or printed) for airline check-in and immigration inspection.",
+        "将返程/续程机票与首晚酒店确认单保存在手机或纸质打印，方便值机柜台与边检快速核验。",
+        "帰国便（または第三国行き）の航空券控えと最初のホテル予約確認書をスマホ保存または印刷して持参してください。",
+        "귀국·제3국행 항공권과 첫 숙소 예약 확인서를 휴대폰에 저장하거나 출력해 두면 체크인과 입국 심사가 빠릅니다."
+      ),
+    ],
+    toolIds: ["visa-checker"],
+    guideSlugs: ["visa-free-countries", "online-arrival-card"],
+    faq: [
+      {
+        q: t4(
+          "Does the 30-day clock include the day I land in China?",
+          "30 天免签停留期包含落地当天吗？",
+          "30日間のカウントには中国到着日も含まれますか？",
+          "30일 무비자 체류 기간에 입국 당일도 포함되나요?"
+        ),
+        a: t4(
+          "No. The 30-day stay begins at 00:00 the day after you clear immigration, giving you 30 full calendar days until 23:59 on Day 30.",
+          "不包含。免签停留期自入境次日零时起算，可在第 30 个自然日的 23:59 前离境。",
+          "いいえ。入国審査を通過した翌日の0:00からカウントが始まり、30日目の23:59まで合法的に滞在できます。",
+          "아니요. 입국 심사 다음 날 00:00부터 계산되어 30일째 날 23:59까지 합법적으로 체류할 수 있습니다."
+        ),
+      },
+      {
+        q: t4(
+          "Can I enter mainland China visa-free from Hong Kong or Macau by high-speed train or ferry?",
+          "可以从香港或澳门坐高铁、渡轮免签进入中国内地吗？",
+          "香港やマカオから高速鉄道やフェリーでビザ免除入国できますか？",
+          "홍콩이나 마카오에서 고속철·페리로 중국 본토에 무비자 입국할 수 있나요?"
+        ),
+        a: t4(
+          "Yes. Unlike the 240-hour transit policy (which is restricted to 65 designated ports), 30-day visa-free travelers may enter through any open air, sea, rail, or land port in mainland China, including Shenzhen land borders and Hong Kong West Kowloon HSR.",
+          "可以。与仅限 65 个指定口岸的 240 小时过境免签不同，30 天免签旅客可从全国所有对外开放的航空、水运、铁路及陆路口岸入境，包括深圳各陆路口岸与香港西九龙高铁站。",
+          "はい。65口岸に限定される240時間トランジットとは異なり、30日ビザ免除は深圳の陸路国境や香港西九龍駅を含む中国本土のすべての開放口岸から入国できます。",
+          "네. 65개 지정 항구로 제한되는 240시간 경유 무비자와 달리, 30일 무비자 대상자는 선전 육로 국경과 홍콩 웨스트카오룽 고속철 역을 포함한 중국 본토의 모든 개방 출입국 항구로 입국할 수 있습니다."
+        ),
+      },
+      {
+        q: t4(
+          "Do I need a hotel invitation letter for 30-day visa-free tourism?",
+          "30 天免签旅游需要邀请函吗？",
+          "30日ビザ免除での観光に招聘状は必要ですか？",
+          "30일 무비자 관광 시 초청장이 필요한가요?"
+        ),
+        a: t4(
+          "No invitation letter is required for tourism, though you should be able to show your hotel booking and onward/return ticket if asked by immigration.",
+          "旅游免签无需邀请函，但建议随身备好酒店预订单与返程/续程机票订单以备边检抽查。",
+          "観光目的であれば招聘状は不要です。ホテル予約確認書と出国航空券を提示できるようにしておけば十分です。",
+          "관광 목적이라면 초청장이 필요하지 않습니다. 다만 입국 심사 시 요청할 수 있으므로 호텔 예약서와 출국 항공권을 준비해 두세요."
+        ),
+      },
+    ],
+  },
+  {
+    slug: "240-hour-transit-65-ports-west-kowloon-update",
+    date: "2026-11-28",
+    tag: t4("Transit Policy", "过境政策", "トランジット", "경유 정책"),
+    tagTone: "blue",
+    journeyStep: "visa",
+    title: t4(
+      "240-Hour Visa-Free Transit Expanded to 57 Countries, 24 Provinces & 65 Ports (West Kowloon HSR Included)",
+      "240 小时过境免签扩至 57 国、24 省 65 口岸：香港西九龙高铁可入境，深圳陆路仅限出境",
+      "中国240時間トランジット免除が57カ国・24省・65口岸へ拡大（香港西九龍駅からの入国に対応）",
+      "중국 240시간 경유 무비자 57개국·24개 성·65개 항구 확대 (홍콩 웨스트카오룽 고속철 입국 포함)"
+    ),
+    seoTitle: t4(
+      "China 240-Hour Visa-Free Transit (2026): 57 Countries, 65 Ports & West Kowloon HSR Rule",
+      "2026 中国 240 小时过境免签最新规则：57 国、65 口岸与香港西九龙高铁详解",
+      "2026年中国240時間トランジット免除：57カ国・65口岸・香港西九龍駅ルール完全解説",
+      "2026 중국 240시간 경유 무비자: 57개국·65개 항구 및 홍콩 웨스트카오룽 고속철 규정"
+    ),
+    summary: t4(
+      "Everything you need to know about China's 240-hour (10-day) visa-free transit expansion: 57 eligible passports, cross-province travel across 24 provinces, Hong Kong West Kowloon HSR entry, and the Shenzhen land-border exit-only rule.",
+      "详解中国 240 小时（10 天）过境免签核心升级：57 国适用名单、24 省跨省自由流动、香港西九龙高铁口岸正式可入境，以及深圳罗湖/福田等陆路口岸仅限出境的关键区分。",
+      "57カ国対象・24省間の越境移動OK・香港西九龍高速鉄道駅からの入国対応（2025年11月5日〜）と、深圳陸路国境の「出国専用」ルールなど、240時間トランジットの重要ポイントを網羅。",
+      "57개국 대상, 24개 성 간 자유 이동, 홍콩 웨스트카오룽 고속철 역 입국 허용 및 선전 육로 국경의 출국 전용 규정 등 240시간 경유 무비자 핵심 변경사항을 정리했습니다."
+    ),
+    impactSummary: t4(
+      "US, UK, and Canada travelers can now enter by high-speed train from Hong Kong West Kowloon and travel across 24 provinces for 10 days.",
+      "美、英、加等 57 国旅客现可从香港西九龙坐高铁免签过境入境，并在 24 个省区市跨省畅游长达 10 天。",
+      "米・英・加など57カ国の旅行者が、香港西九龍駅から高速鉄道で入国し、24省をまたいで最大10日間滞在できるようになりました。",
+      "미국·영국·캐나다 등 57개국 여행객도 홍콩 웨스트카오룽에서 고속철로 입국해 24개 성을 넘나들며 최대 10일간 여행할 수 있습니다."
+    ),
+    whatChanged: [
+      t4(
+        "Eligible nationalities now stand at 57 countries (including the US, UK, Canada, Mexico, Brazil, Argentina, Indonesia, and all major European nations), with allowed stay extended from 72/144 hours to 240 hours (10 full days starting 00:00 the day after arrival).",
+        "适用国家已扩充至 57 国（覆盖美、英、加、墨、巴西、阿根廷、印尼及欧洲主要国家），免签停留时长由早期的 72/144 小时统一延长至 240 小时（入境次日零时起算整整 10 天）。",
+        "対象国籍は57カ国（米国、英国、カナダ、メキシコ、ブラジル、インドネシア、欧州各国など）となり、滞在時間も従来の72/144時間から240時間（到着翌日0時起算で丸10日間）へ統一延長されています。",
+        "적용 국가는 57개국(미국·영국·캐나다·멕시코·브라질·인도네시아·유럽 주요국 등)으로 확대되었으며, 체류 기간도 기존 72/144시간에서 240시간(입국 다음 날 0시 기준 만 10일)으로 늘어났습니다."
+      ),
+      t4(
+        "Cross-province travel is permitted across all 24 participating provinces and municipalities (Beijing, Shanghai, Guangdong, Sichuan, Shaanxi, Zhejiang, Jiangsu, Yunnan, Guangxi, Chongqing, and more)—so you can land in Beijing, take the bullet train to Xi'an and Chengdu, and fly out of Shanghai.",
+        "允许在全部 24 个实施省区市之间跨省自由旅行（北京、上海、广东、四川、陕西、浙江、江苏、云南、广西、重庆等），例如北京入境、高铁游西安和成都、最后从上海出境完全合规。",
+        "対象となる24省・直轄市（北京、上海、広東、四川、陝西、浙江、江蘇、雲南、広西、重慶など）の間で越境移動が認められています。北京入国→新幹線で西安・成都→上海出国といった周遊が可能です。",
+        "참여 중인 24개 성·직할시(베이징·상하이·광둥·쓰촨·산시·저장·장쑤·윈난·광시·충칭 등) 간 자유로운 이동이 허용되어, 베이징 입국→고속철로 시안·청두 여행→상하이 출국 일정이 가능합니다."
+      ),
+      t4(
+        "Since November 5, 2025, 5 new Guangdong entry ports—most notably the Hong Kong West Kowloon High-Speed Rail Port, plus Guangzhou Pazhou Ferry Terminal, Zhongshan Port, Hong Kong-Zhuhai-Macao Bridge Zhuhai Port, and Hengqin Port—brought the nationwide total to 65 eligible entry ports.",
+        "自 2025 年 11 月 5 日起，广东新增香港西九龙高铁口岸、广州琶洲客运港、中山港、港珠澳大桥珠海口岸、横琴口岸 5 个入境口岸，全国适用 240 小时过境免签的入境口岸增至 65 个。",
+        "2025年11月5日より広東省に5口岸（香港西九龍高速鉄道口岸、広州琶洲フェリー港、中山港、港珠澳大橋珠海口岸、横琴口岸）が追加され、全国の対象入国口岸は計65カ所になりました。",
+        "2025년 11월 5일부터 광둥성에 홍콩 웨스트카오룽 고속철 역, 광저우 파저우 페리 터미널, 중산항, 강주아오 대교 주하이 항구, 헝친 항구 등 5곳이 추가되어 전국 입국 가능 항구가 총 65곳으로 늘었습니다."
+      ),
+      t4(
+        "Important boundary rule: Shenzhen land checkpoints (Luohu, Futian, Shenzhen Bay, Huanggang) remain EXIT-ONLY for 240-hour transit travelers. You cannot enter via Shenzhen land borders on a 240h transit—use West Kowloon HSR, Shekou Ferry, or Shenzhen Bao'an Airport (SZX) instead.",
+        "重要提醒：深圳陆路口岸（罗湖、福田、深圳湾、皇岗等）对 240 小时过境旅客仍为【仅限出境】。切勿尝试走深圳陆路口岸免签过境入境，请改走香港西九龙高铁、蛇口码头或深圳宝安机场（SZX）。",
+        "重要ルール：深圳の陸路国境（羅湖・福田・深圳湾・皇崗など）は240時間トランジットでは【出国専用】のままです。入国には香港西九龍駅・蛇口フェリー・深圳宝安空港（SZX）を利用してください。",
+        "중요 주의사항: 선전 육로 국경(뤄후·푸톈·선전완·황강 등)은 240시간 경유 무비자 여행객에게 여전히 【출국 전용】입니다. 입국 시에는 홍콩 웨스트카오룽 고속철, 서커우 페리 또는 선전 바오안 공항(SZX)을 이용해야 합니다."
+      ),
+    ],
+    whoAffected: t4(
+      "Passport holders from the US, UK, Canada, and other non-30-day-visa-free countries who want up to 10 days in China without applying for a visa, especially travelers combining Hong Kong, Macau, Japan, Korea, or Southeast Asia.",
+      "未享受 30 天免签的美国、英国、加拿大等国护照持有人，尤其适合将中国内地与香港、澳门、日韩或东南亚串联的 10 天内行程。",
+      "30日ビザ免除対象外の米国・英国・カナダ国籍の旅行者や、香港・マカオ・日本・韓国・東南アジアと中国本土を組み合わせて最大10日間旅行したい方。",
+      "30일 무비자 대상이 아닌 미국·영국·캐나다 등 여권 소지자 및 홍콩·마카오·한국·일본·동남아와 중국 본토를 묶어 최대 10일간 여행하려는 여행객."
+    ),
+    actionSteps: [
+      t4(
+        "Confirm your route follows strict A → Mainland China → C logic where Country/Region A and Country/Region C are different (Hong Kong, Macau, and Taiwan each count as separate regions).",
+        "确认行程严格满足 A → 中国内地 → C（A 与 C 必须为不同国家或地区；香港、澳门、台湾均视为独立地区，例如 香港 → 广州/北京 → 东京 或 纽约 → 上海 → 香港 均有效）。",
+        "ルートが必ず「国・地域A → 中国本土 → 国・地域C（A≠C）」になるよう手配してください（香港・マカオ・台湾はそれぞれ独立した地域として扱われます）。",
+        "노선이 반드시 '국가·지역 A → 중국 본토 → 국가·지역 C (A≠C)' 구조를 충족하는지 확인하세요(홍콩·마카오·대만은 각각 별도 지역으로 인정됩니다)."
+      ),
+      t4(
+        "Ensure you have a confirmed, dated, seat-assigned onward ticket (flight, ferry, or West Kowloon HSR train) departing within 240 hours before you board your inbound transport.",
+        "在登机或乘车入境前，必须提前买好确定日期与座位的联程出境客票（机票、船票或西九龙高铁票），且离境时间在 240 小时内。",
+        "中国入国便に乗る前に、240時間以内に出国する日付・座席確定済みの出国チケット（航空券・フェリー・西九龍行き高速鉄道）を必ず購入しておきましょう。",
+        "입국 교통편에 탑승하기 전 240시간 이내에 출국하는 날짜·좌석 확정 출국 티켓(항공권·페리·웨스트카오룽행 고속철)을 반드시 예매해 두세요."
+      ),
+      t4(
+        "Run your exact entry port, exit port, and city list through our Visa-Free & 240-Hour Transit Route Checker before booking non-refundable hotels.",
+        "预订不可退酒店前，先在我们的路线检查器中核验你的入境口岸、出境口岸、计划途经城市与最晚离境时间。",
+        "返金不可のホテルを予約する前に、当サイトの「240時間トランジット判定ツール」で入出国口岸と滞在可能エリア・最終出国時刻を確認してください。",
+        "환불 불가 호텔을 예약하기 전에 노선 확인기에서 입출국 항구, 방문 도시, 정확한 최종 출국 기한을 먼저 검증하세요."
+      ),
+    ],
+    toolIds: ["visa-checker"],
+    guideSlugs: ["240-hour-transit", "hong-kong-to-mainland"],
+    faq: [
+      {
+        q: t4(
+          "Can I do Hong Kong → Guangzhou → Hong Kong on the 240-hour transit policy?",
+          "240 小时过境免签可以走“香港 → 广州 → 香港”往返吗？",
+          "240時間トランジット免除で「香港 → 広州 → 香港」の往復はできますか？",
+          "240시간 경유 무비자로 '홍콩 → 광저우 → 홍콩' 왕복이 가능한가요?"
+        ),
+        a: t4(
+          "No. Because both your origin (A) and destination (C) are Hong Kong, that is a round trip (A → China → A), not a transit. You must exit to Macau, Taiwan, or another country (for example, Hong Kong → Guangzhou → Macau or Hong Kong → Guangzhou → Tokyo).",
+          "不可以。因为出发地 A 和目的地 C 都是香港，属于往返而非过境。你必须离境前往澳门、台湾或其他国家（例如 香港 → 广州 → 澳门，或 香港 → 广州 → 东京）。",
+          "いいえ。出発地Aと目的地Cがどちらも香港になるため「往復」とみなされ対象外です。マカオ・台湾・他国へ抜けるルート（例：香港→広州→マカオ、香港→広州→東京）にする必要があります。",
+          "아니요. 출발지(A)와 도착지(C)가 모두 홍콩이므로 경유가 아닌 왕복으로 간주되어 불가합니다. 마카오·대만·제3국으로 출국하는 노선(예: 홍콩→광저우→마카오 또는 홍콩→광저우→서울)을 구성해야 합니다."
+        ),
+      },
+      {
+        q: t4(
+          "Can I buy a West Kowloon HSR ticket to Shenzhen and exit through Luohu on 240-hour transit?",
+          "用 240 小时过境免签，可以经香港西九龙高铁入境深圳、再从罗湖口岸出境回香港吗？",
+          "240時間トランジットで香港西九龍駅から入国し、羅湖国境から香港へ戻ることはできますか？",
+          "240시간 경유 무비자로 홍콩 웨스트카오룽 고속철로 입국한 뒤 뤄후 국경으로 홍콩에 돌아갈 수 있나요?"
+        ),
+        a: t4(
+          "No for two reasons: entering from Hong Kong and exiting back to Hong Kong fails the A ≠ C rule. If you entered from Macau or flew in from Tokyo/London, however, exiting via Shenzhen's Luohu or Futian land ports into Hong Kong is allowed because Shenzhen land ports are valid exit ports.",
+          "不行，因为从香港入境再回香港违反 A ≠ C 规则。但如果你是从澳门入境，或从东京/伦敦飞抵中国内地，则可以从深圳罗湖/福田等陆路口岸出境前往香港。",
+          "香港発→香港着となるためA≠Cルールに反します。ただし、マカオや東京・ロンドン等から入国した後に、深圳の羅湖・福田から香港へ「出国」するルートは認められています。",
+          "홍콩 입국 후 홍콩으로 돌아가면 A≠C 규칙에 어긋납니다. 단, 마카오나 서울·런던 등에서 입국한 뒤 선전 뤄후·푸톈 육로 국경을 통해 홍콩으로 '출국'하는 것은 가능합니다."
+        ),
+      },
+      {
+        q: t4(
+          "Are Tibet or Xinjiang included in the 240-hour transit area?",
+          "240 小时过境免签可以去西藏或新疆吗？",
+          "240時間トランジットでチベットや新疆へ行くことはできますか？",
+          "240시간 경유 무비자로 티베트나 신장 지역을 방문할 수 있나요?"
+        ),
+        a: t4(
+          "No. Neither Tibet nor Xinjiang is part of the 24 permitted provinces, and Tibet always requires a separate Chinese visa plus a Tibet Travel Permit.",
+          "不可以。西藏与新疆均不在 24 个允许跨省停留的省区市名单内；前往西藏另须持有效中国签证及入藏函。",
+          "いいえ。チベットと新疆はいずれも対象24省に含まれていません。またチベット渡航には別途中国ビザと入域許可証（パーミット）が必要です。",
+          "아니요. 티베트와 신장 모두 허용된 24개 성에 포함되지 않으며, 티베트는 별도의 중국 비자와 입경 허가서(퍼밋)가 필요합니다."
+        ),
+      },
+    ],
+  },
+  {
+    slug: "china-online-arrival-card-nia-12367-launch",
+    date: "2026-11-25",
+    tag: t4("Immigration", "边检入境", "入国審査", "출입국 심사"),
+    tagTone: "emerald",
+    journeyStep: "arrival",
+    title: t4(
+      "China's NIA 12367 Online Arrival Card: How Early to Submit, QR Receipt & 7 Exempt Groups",
+      "中国国家移民管理局 12367 网上入境卡全面上线：提前多久填、二维码通关与 7 类豁免人群",
+      "中国NIA 12367オンライン入国カード完全解説：申請時期・QR提示・免除対象7区分",
+      "중국 NIA 12367 온라인 입국카드 시행: 작성 시점·QR 통과 및 면제 대상 7유형 안내"
+    ),
+    seoTitle: t4(
+      "China Online Arrival Card (NIA 12367) 2026: How to Fill Out, Timing & Exemptions",
+      "2026 中国网上入境卡（NIA 12367）填写指南：提前时间、二维码与豁免条件",
+      "2026年中国オンライン入国カード（NIA 12367）書き方・申請期限・免除条件まとめ",
+      "2026 중국 온라인 입국카드(NIA 12367) 작성법·신청 시기·면제 대상 총정리"
+    ),
+    summary: t4(
+      "Skip the paper blue arrival slip at Chinese airports. Learn how to file China's official NIA 12367 Online Arrival Card up to 3 months ahead (24–72h recommended), how QR receipts work at immigration, and who is exempt.",
+      "告别机场排队手写蓝色纸质入境卡！一文看懂国家移民管理局 12367 网上入境卡官方填报入口、建议提前 24–72 小时（最早 3 个月）提交规则、二维码通关流程与 7 类免填人群。",
+      "空港での紙の入国カード記入が不要に。NIA 12367公式オンライン入国カードの申請タイミング（出発24〜72時間前推奨・最大3カ月前から可）、QR控えの提示方法、免除対象7区分を解説。",
+      "공항에서 종이 입국카드를 적는 번거로움을 줄이세요. 중국 NIA 12367 공식 온라인 입국카드 작성 시점(출발 24~72시간 전 권장, 최대 3개월 전 가능), QR 확인증 사용법, 7개 면제 대상을 정리했습니다."
+    ),
+    impactSummary: t4(
+      "Submit online 24–72h before landing, save your QR code, and walk straight to the immigration desk—no paper card needed.",
+      "落地前 24–72 小时在线填报并保存二维码，下机直接排队过检，省去现场找笔填卡时间。",
+      "到着24〜72時間前にオンライン申請してQRコードを保存すれば、空港で紙に記入せず入国審査へ直行できます。",
+      "도착 24~72시간 전 온라인 작성 후 QR코드를 저장하면 공항에서 종이 카드를 쓰지 않고 바로 심사대로 이동할 수 있습니다."
+    ),
+    whatChanged: [
+      t4(
+        "The National Immigration Administration (NIA) rolled out its official Online Arrival Card across major international airports and ports via the NIA website, the 12367 mobile app, and WeChat/Alipay 12367 mini-programs.",
+        "中国国家移民管理局（NIA）已在全国主要国际机场与口岸推广官方网上入境卡，支持通过 NIA 官网、“移民局 12367”App 及微信/支付宝 12367 小程序免费填报。",
+        "中国国家移民管理局（NIA）は、公式サイト・12367公式アプリ・WeChat/Alipayの12367ミニプログラムを通じてオンライン入国カードを全国の主要空港・口岸へ展開しました。",
+        "중국 국가이민관리국(NIA)은 공식 웹사이트, 12367 앱, 위챗·알리페이 12367 미니프로그램을 통해 전국 주요 국제공항 및 항구에서 온라인 입국카드 제도를 시행하고 있습니다."
+      ),
+      t4(
+        "Travelers can submit up to 3 months before entry, though 24–72 hours prior to departure is recommended so your final flight number, seat, and first hotel address are locked in.",
+        "最早可在入境前 3 个月提交，但最推荐在出发前 24–72 小时填写，此时航班号与首晚酒店地址已最终确定，避免因航变反复修改。",
+        "入国の最大3カ月前から申請可能ですが、フライト便名や最初のホテル住所が確定する出発24〜72時間前の提出が最もおすすめです。",
+        "입국 최대 3개월 전부터 제출 가능하지만, 항공편명과 첫 숙소 주소가 확정되는 출발 24~72시간 전에 작성하는 것이 가장 안전합니다."
+      ),
+      t4(
+        "Once submitted, you receive a digital confirmation QR code. Save a screenshot offline—at the immigration counter, officers pull up your record via passport scan or your QR code. Self-service kiosks and paper cards remain available as backups for travelers who forget.",
+        "提交后会生成电子回执二维码，务必截图离线保存。边检柜台扫描护照或该二维码即可直接调取申报信息；未提前填写的旅客仍可在机场自助终端扫码补填或使用备用纸质卡。",
+        "提出後に発行されるQRコードをスクショ保存しておけば、入国審査官がパスポートまたはQRスキャンで情報を呼び出します。未申請の場合も空港のキオスク端末や紙カードで対応可能です。",
+        "제출 완료 시 발급되는 QR 확인증을 오프라인 스크린샷으로 저장해 두세요. 심사대에서 여권 또는 QR 스캔으로 기록이 조회되며, 미작성자도 공항 키오스크나 예비 종이 카드로 작성할 수 있습니다."
+      ),
+      t4(
+        "Seven traveler groups are exempt from filling out an arrival card altogether: Foreign Permanent Resident ID holders, Mainland Travel Permit holders (HK/Macau/Taiwan), 24-hour direct airside transit passengers staying inside the airport, cruise tour group passengers returning on the same ship, e-channel fast-track registered travelers, foreign crew on duty, and group-visa tourists.",
+        "以下 7 类人员可免填外国人入境卡：持中国外国人永久居留身份证者、持港澳居民来往内地通行证（非中国籍）者、24 小时内直接过境不离开口岸限定区域者、乘邮轮入出境且随原船离境的旅游团成员、已备案走快捷通道（e-Channel）者、出入境交通运输工具外籍员工，以及持团体签证入境者。",
+        "以下の7区分は入国カードの記入が免除されます：中国外国人永久居留ID保持者、非中国籍香港・マカオ住民通行証保持者、24時間以内で制限区域を出ない直接トランジット客、同一クルーズ船で入出国するツアー客、自動化ゲート（e-Channel）登録者、乗務員、団体ビザ旅行者。",
+        "다음 7개 유형은 입국카드 작성이 면제됩니다: 중국 외국인 영주권(영구거류증) 소지자, 비중국 국적 홍콩·마카오 통행증 소지자, 공항 제한구역을 벗어나지 않는 24시간 직접 환승객, 동일 크루즈선 출입국 단체 관광객, 자동출입국심사(e-Channel) 등록자, 운항 승무원, 단체비자 여행객."
+      ),
+    ],
+    whoAffected: t4(
+      "All foreign visitors entering mainland China on 30-day visa-free entry, 240-hour visa-free transit, or standard L/M/Q/X visas who do not fall into the 7 exempt categories.",
+      "除上述 7 类免填人员外，所有持 30 天免签、240 小时过境免签或普通 L/M/Q/X 签证入境中国内地的外籍旅客。",
+      "免除対象7区分を除く、30日ビザ免除・240時間トランジット・各種ビザ（L/M/Q/X）で中国本土へ入国するすべての外国人旅行者。",
+      "면제 대상 7유형을 제외하고 30일 무비자, 240시간 경유 무비자 또는 일반 비자(L/M/Q/X)로 중국 본토에 입국하는 모든 외국인 여행객."
+    ),
+    actionSteps: [
+      t4(
+        "Fill out the official NIA 12367 Online Arrival Card 24–72 hours before your flight using our field-by-field English/Japanese/Korean walkthrough.",
+        "出发前 24–72 小时，对照我们的逐项填写图解通过 NIA 12367 官方入口完成申报（完全免费，切勿点开收费第三方代填网站）。",
+        "出発24〜72時間前に、当サイトの項目別ガイドを見ながらNIA 12367公式フォームで無料申請してください（有料の代行サイトに注意）。",
+        "출발 24~72시간 전 항목별 가이드를 참고해 NIA 12367 공식 채널에서 무료로 작성하세요(유료 대행 사이트 주의)."
+      ),
+      t4(
+        "Have your passport bio page, inbound flight number, first hotel name and address (in English or Chinese), and onward departure date ready before starting.",
+        "填写前备好护照首页、入境航班号、首晚酒店中英文名称与地址，以及计划离境日期。",
+        "入力前にパスポート写真ページ、到着便名、最初のホテル名・住所、出国予定日を手元に用意しましょう。",
+        "작성 전 여권 신원면, 입국 항공편명, 첫 숙소 영문·중문 주소 및 출국 예정일을 미리 준비하세요."
+      ),
+      t4(
+        "Save the generated QR confirmation screenshot to your phone photo album—airport Wi-Fi can be slow before you clear immigration.",
+        "生成确认二维码后立刻截屏存到手机相册，避免在边检大厅尚未联网时打不开网页。",
+        "完了後に表示されるQRコードは必ずスマホの写真フォルダにスクショ保存してください。入国審査前は通信が不安定なことがあります。",
+        "제출 후 생성된 QR 확인 화면은 반드시 휴대폰 앨범에 스크린샷으로 저장해 두세요. 입국 심사 구역에서는 인터넷 연결이 느릴 수 있습니다."
+      ),
+    ],
+    toolIds: ["packing-checklist", "visa-checker"],
+    guideSlugs: ["online-arrival-card", "arrival-immigration"],
+    faq: [
+      {
+        q: t4(
+          "Is the NIA 12367 Online Arrival Card free?",
+          "中国 12367 网上入境卡收费吗？",
+          "NIA 12367オンライン入国カードは無料ですか？",
+          "중국 NIA 12367 온라인 입국카드는 무료인가요?"
+        ),
+        a: t4(
+          "Yes, 100% free. Never pay third-party lookalike websites that charge a processing fee for an arrival card.",
+          "完全免费。官方申报不收取任何费用，请勿在搜索引擎中点击收费的第三方仿冒网站。",
+          "はい、100%無料です。申請手数料を請求する民間の類似サイトには絶対に入力しないでください。",
+          "네, 100% 무료입니다. 수수료를 요구하는 제3자 유사 대행 사이트를 이용하지 않도록 주의하세요."
+        ),
+      },
+      {
+        q: t4(
+          "What if my flight is delayed or I change hotels after submitting?",
+          "提交后如果航班变更或换了酒店怎么办？",
+          "提出後にフライト変更やホテル変更があった場合はどうなりますか？",
+          "제출 후 항공편이 변경되거나 호텔을 바꾼 경우 어떻게 하나요?"
+        ),
+        a: t4(
+          "You can simply submit a fresh entry with the updated details before landing, or let the immigration officer know at the desk—the latest record supersedes the old one.",
+          "在落地前重新提交一份更新后的信息即可，最新记录会自动覆盖旧记录；也可在边检柜台现场向警官说明。",
+          "到着前に最新情報で再提出すれば新しいデータが優先されます。入国審査官に口頭で伝えて修正してもらうことも可能です。",
+          "도착 전 변경된 정보로 새로 제출하면 최신 기록이 반영되며, 입국 심사대에서 심사관에게 직접 알려 수정할 수도 있습니다."
+        ),
+      },
+      {
+        q: t4(
+          "Do 240-hour visa-free transit travelers also need the Online Arrival Card?",
+          "240 小时过境免签旅客也要填网上入境卡吗？",
+          "240時間トランジット免除の旅行者もオンライン入国カードが必要ですか？",
+          "240시간 경유 무비자 여행객도 온라인 입국카드를 작성해야 하나요?"
+        ),
+        a: t4(
+          "Yes. 240-hour transit travelers enter mainland China and must declare their arrival (selecting the temporary entry / transit option in the NIA form or filling the temporary entry card at the transit desk).",
+          "需要。240 小时过境免签旅客需入境中国内地，请在 NIA 12367 中选择临时入境/过境填报，或在机场过境专柜现场填报临时入境外国人入境卡。",
+          "はい。240時間トランジットは中国本土へ入国するため、NIA 12367で一時入国・トランジット区分を選択して申請するか、空港の専用カウンターで記入します。",
+          "네. 240시간 경유 무비자는 중국 본토로 입국하므로 NIA 12367에서 임시 입국·경유 항목을 선택해 작성하거나 공항 경유 전용 카운터에서 작성해야 합니다."
+        ),
+      },
+    ],
+  },
+  {
+    slug: "china-200-rmb-paperless-tax-refund-2026",
+    date: "2026-11-20",
+    tag: t4("Tax & Shopping", "退税与购物", "免税・ショッピング", "택스리펀·쇼핑"),
+    tagTone: "amber",
+    journeyStep: "survival",
+    title: t4(
+      "China's ¥200 Tax Refund Threshold & July 2026 Paperless Customs Verification Explained",
+      "中国离境退税 200 元起退与 2026 年 7 月万元以下无纸化核验全攻略",
+      "中国免税（タックスリファンド）200元から適用＆2026年7月開始・1万元未満ペーパーレス審査解説",
+      "중국 택스리펀 200위안 기준 하향 및 2026년 7월 1만 위안 미만 무서류 세관 심사 총정리"
+    ),
+    seoTitle: t4(
+      "China Tax Refund 2026: ¥200 Minimum, ~9% Net Back & Paperless Customs Under ¥10,000",
+      "2026 中国离境退税新政：200 元门槛、净退 9% 与 1 万元以下无纸化通关",
+      "2026年中国タックスリファンド最新ルール：200元下限・実質9%還付・1万元未満ペーパーレス化",
+      "2026 중국 택스리펀 최신 규정: 최소 200위안·실수령 약 9%·1만 위안 미만 무서류 확인"
+    ),
+    summary: t4(
+      "China cut its departure tax-refund minimum from ¥500 to ¥200, expanded instant in-store 'Refund-upon-Purchase' nationwide, and introduced July 2026 paperless customs verification for purchases under ¥10,000.",
+      "中国已将离境退税起退点从 500 元降至 200 元、全国推广“即买即退”，并于 2026 年 7 月起对 1 万元以下退税商品推行海关无纸化快速核验，到手净退约 9%。",
+      "中国の出国免税（離境退税）は最低購入額が500元から200元へ引き下げられ、「即買即退（店頭即時還付）」が全国拡大。2026年7月からは1万元未満のペーパーレス税関確認も導入されました。",
+      "중국의 출국 택스리펀 최소 구매 금액이 500위안에서 200위안으로 낮아졌으며, 매장 즉시 환급 전국 확대와 2026년 7월 1만 위안 미만 무서류 세관 심사가 도입되었습니다."
+    ),
+    impactSummary: t4(
+      "Spend just ¥200 at one Tax-Free store to get ~9% net back (11% refund minus ~2% agency fee), with faster airport clearance under ¥10,000.",
+      "同店单日满 200 元即可享约 9% 净退税（11% 退税率减约 2% 手续费），1 万元以下机场无纸化核验大幅提速。",
+      "対象店舗で1日200元以上の買物から実質約9%還付。1万元未満は空港でのペーパーレス確認で手続きが大幅に短縮。",
+      "택스프리 매장 1일 200위안 이상 구매 시 실수령 약 9% 환급(11% 환급 - 약 2% 수수료), 1만 위안 미만은 공항 무서류 심사로 빨라졌습니다."
+    ),
+    whatChanged: [
+      t4(
+        "The same-day, same-store minimum spend dropped from ¥500 to ¥200 (~$28 USD), making everyday souvenirs, sneakers, skincare, tea, and electronics accessories eligible for departure tax refunds.",
+        "同日同店离境退税起退门槛从 500 元大幅下调至 200 元（约 28 美元），普通伴手礼、运动鞋、护肤品、茶叶与数码配件均可轻松达标退税。",
+        "同一店舗・同日の最低購入額が500元から200元（約4,200円）に引き下げられ、スニーカー・コスメ・お茶・ガジェット小物でも気軽に免税を受けられるようになりました。",
+        "동일 매장·당일 최소 구매 기준이 500위안에서 200위안(약 3만 8천 원)으로 낮아져 기념품·운동화·화장품·차·전자기기 액세서리도 손쉽게 환급받을 수 있습니다."
+      ),
+      t4(
+        "Most general goods carry an 11% statutory refund rate (9% for 9%-VAT categories). After the ~2% refund agency service fee, travelers typically receive ~9% net back to Alipay, WeChat Pay, credit card, or cash (cash refund cap doubled to ¥20,000).",
+        "一般商品法定退税率为 11%（适用 9% 增值税商品退 8%），扣除约 2% 退税代理机构手续费后，旅客实得约 9% 净退税，可退至支付宝、微信、银行卡或现金（现金退税上限已提至 20,000 元）。",
+        "一般商品の法定還付率は11%で、代理手数料（約2%）を差し引いた実質約9%がアリペイ・WeChatPay・クレジットカード・現金（上限20,000元に倍増）で戻ります。",
+        "일반 품목 법정 환급률은 11%이며 대행 수수료(약 2%)를 제외한 실수령액은 약 9%입니다. 알리페이·위챗페이·신용카드 또는 현금(현금 환급 한도 2만 위안으로 상향)으로 받을 수 있습니다."
+      ),
+      t4(
+        "Instant 'Refund-upon-Purchase' (即买即退) is now widely available at flagship malls in Beijing, Shanghai, Guangzhou, Shenzhen, Chengdu, and Xi'an—you get RMB back on the spot via a credit card pre-authorization, which is automatically released once customs verifies your exit.",
+        "“即买即退”已全面推广至北京、上海、广州、深圳、成都、西安等核心商圈大型商场：刷信用卡预授权即可现场秒拿人民币退税款，离境海关核验后自动解除预授权。",
+        "北京・上海・広州・深圳・成都・西安の主要モールで「即買即退」が普及。クレジットカードの仮押さえで店頭にて即座に還付金を受け取れ、出国時の税関確認後に仮押さえが解除されます。",
+        "베이징·상하이·광저우·선전·청두·시안 주요 백화점·쇼핑몰에서 '즉시 환급(即买即退)'이 확대되어 신용카드 가승인으로 매장에서 바로 환급받고 출국 세관 확인 시 가승인이 해제됩니다."
+      ),
+      t4(
+        "Starting July 2026, eligible departure tax-refund claims under ¥10,000 can use paperless electronic customs verification at major airports, eliminating long paper-stamp queues when your e-invoice and passport are linked at purchase.",
+        "自 2026 年 7 月起，单笔或适用范围在 10,000 元以下的离境退税在主要机场推行电子化无纸海关核验：购物时凭护照关联电子发票与退税单，离境核验大幅提速，无需排长队盖纸质章。",
+        "2026年7月より、主要空港で10,000元未満の対象免税申請についてペーパーレス電子税関確認が導入され、購入時にパスポートと電子インボイスを紐づけておけば、紙の押印待ち行列を大幅に短縮できます。",
+        "2026년 7월부터 주요 공항에서 10,000위안 미만 택스리펀 건에 대해 무서류 전자 세관 심사가 도입되어, 구매 시 여권과 전자 영수증을 연동해 두면 종이 도장 대기 시간을 크게 줄일 수 있습니다."
+      ),
+    ],
+    whoAffected: t4(
+      "Foreign visitors (plus Hong Kong, Macau, and Taiwan residents) staying in mainland China for no more than 183 consecutive days who shop at stores displaying the blue/gold 'Tax Free' (退税商店) sign.",
+      "在中国内地连续居住不超过 183 天的外籍旅客及港澳台同胞，在带有“退税商店 / Tax Free”标识的门店购物时均可享受。",
+      "中国本土での連続滞在が183日以内の外国人旅行者（香港・マカオ・台湾住民含む）で、「Tax Free / 退税商店」マークのある店舗で買い物をする方。",
+      "중국 본토 연속 체류 기간이 183일 이하인 외국인 여행객(홍콩·마카오·대만 주민 포함) 중 'Tax Free(退税商店)' 표지 매장에서 쇼핑하는 모든 여행객."
+    ),
+    actionSteps: [
+      t4(
+        "Carry your physical passport when shopping—stores must scan your passport to issue the electronic Tax Refund Application Form alongside your receipt.",
+        "购物务必随身携带护照原件（部分商场支持护照照片，但多数退税柜台要求原件），付款后当场开具电子离境退税申请单。",
+        "ショッピング時は必ずパスポート原本を持参し、会計時に電子免税申請書（離境退税申請単）を発行してもらいましょう。",
+        "쇼핑 시 반드시 실물 여권을 지참하고, 결제 직후 매장에서 전자 택스리펀 신청서 발급을 요청하세요."
+      ),
+      t4(
+        "Keep tax-refund items unused, unopened, and in your carry-on or inspectable luggage before checking in at the airport—customs may still request a visual spot check.",
+        "退税商品在离境核验前须保持未启用、未拆封消费状态；办理托运前先完成海关核验（即使走无纸化通道，海关仍可能随机抽查实物）。",
+        "免税品は出国審査まで未使用・未開封のままにし、受託手荷物を預ける前に税関確認を済ませてください（ペーパーレス対象でもランダム現物確認が入る場合があります）。",
+        "환급 대상 물품은 출국 세관 확인 전까지 미개봉·미사용 상태를 유지해야 하며, 수하물 위탁 전에 세관 확인을 마치세요(무서류 대상도 무작위 실물 확인이 있을 수 있습니다)."
+      ),
+      t4(
+        "Calculate your exact net payout in RMB, USD, JPY, or KRW before buying with our China Tax Refund Calculator.",
+        "下单前可用我们的中国离境退税计算器，一键换算扣除手续费后的实际到手金额。",
+        "購入前に当サイトの「中国免税（タックスリファンド）計算機」で、手数料控除後の実質還付額をチェックしましょう。",
+        "구매 전 중국 택스리펀 계산기로 수수료 공제 후 실제 수령 금액을 미리 확인해 보세요."
+      ),
+    ],
+    toolIds: ["tax-refund-calculator", "currency-converter"],
+    guideSlugs: ["shopping-tax-refund"],
+    faq: [
+      {
+        q: t4(
+          "How much money do I actually get back on a ¥1,000 purchase?",
+          "买 1,000 元商品实际能退回多少钱？",
+          "1,000元の買い物をすると実際にいくら戻ってきますか？",
+          "1,000위안짜리 물건을 사면 실제로 얼마를 돌려받나요?"
+        ),
+        a: t4(
+          "On a standard 11% tax-refund item, the gross refund is ¥110 and the ~2% agency fee is ¥20, leaving you with ¥90 net back (9% of the receipt total).",
+          "按 11% 标准退税率计算，应退 110 元，扣除约 2%（20 元）代理手续费后，实际到手 90 元（占发票总额 9%）。",
+          "標準11%対象品の場合、還付額110元から代理手数料20元（約2%）が引かれ、実質90元（購入額の9%）が手元に戻ります。",
+          "표준 11% 환급 품목 기준 총 환급액 110위안에서 대행 수수료 약 2%(20위안)를 제외하고 실질적으로 90위안(구매액의 9%)을 돌려받습니다."
+        ),
+      },
+      {
+        q: t4(
+          "Can I receive my China tax refund directly into Alipay or WeChat Pay?",
+          "离境退税可以直接退到支付宝或微信零钱吗？",
+          "還付金はアリペイやWeChatPayで直接受け取れますか？",
+          "택스리펀 환급금을 알리페이나 위챗페이로 바로 받을 수 있나요?"
+        ),
+        a: t4(
+          "Yes. At major airports and instant-refund counters, Alipay and WeChat Pay payouts arrive within minutes—often faster and with better FX than waiting 7–15 business days for a foreign credit card refund.",
+          "可以。在主流国际机场与即买即退柜台，选择支付宝或微信退税通常几分钟内即可实时到账，比境外信用卡等 7–15 个工作日更快捷。",
+          "はい。主要空港や即買即退カウンターではアリペイ・WeChatPayへの即時入金に対応しており、海外クレカ返金（7〜15営業日）より圧倒的にスピーディーです。",
+          "네. 주요 공항과 즉시 환급 카운터에서 알리페이·위챗페이 환급을 선택하면 보통 몇 분 내에 입금되어 해외 신용카드 환급(영업일 7~15일)보다 훨씬 빠릅니다."
+        ),
+      },
+      {
+        q: t4(
+          "Can I combine receipts from different stores to reach ¥200?",
+          "不同店铺的小票可以拼单凑满 200 元吗？",
+          "別々の店舗のレシートを合算して200元にできますか？",
+          "서로 다른 매장 영수증을 합산해 200위안을 채울 수 있나요?"
+        ),
+        a: t4(
+          "No. The ¥200 minimum must be met at the same Tax-Free store on the same calendar day (multiple receipts from the same store on the same day can usually be combined).",
+          "不可以跨店拼单。200 元起退点要求同一退税商店、同一天消费满 200 元（同一店铺当日多笔消费一般可合并开单）。",
+          "いいえ。200元の条件は「同一免税店舗・同日」での購入金額です（同一店舗内の同日複数レシートは通常合算可能です）。",
+          "아니요. 200위안 기준은 '동일 택스프리 매장·당일 구매' 기준입니다(같은 매장에서 당일 여러 번 결제한 영수증은 보통 합산 가능합니다)."
+        ),
+      },
+    ],
+  },
+  {
+    slug: "china-domestic-flight-ccc-powerbank-rule",
+    date: "2026-11-15",
+    tag: t4("Aviation", "民航安检", "航空保安", "항공 보안"),
+    tagTone: "sky",
+    journeyStep: "transport",
+    title: t4(
+      "China Domestic Flight CCC Power Bank Rule: Why Overseas CE/FCC/PSE/KC Units Get Confiscated",
+      "中国国内航班充电宝 3C（CCC）标志严查：海外 CE/FCC/PSE/KC 充电宝为何会被拦截及低成本对策",
+      "中国国内線のモバイルバッテリーCCC認証ルール徹底解説：日本のPSEマーク品が没収される理由と対策",
+      "중국 국내선 보조배터리 CCC 인증 단속: 한국 KC·해외 CE/FCC 제품 압수 이유와 해결법"
+    ),
+    seoTitle: t4(
+      "China Domestic Flight Power Bank CCC Rule (2026): Wh Limits & Confiscation Fix",
+      "2026 中国国内航班充电宝 CCC 认证与 Wh 限制指南（防没收对策）",
+      "2026年中国国内線モバイルバッテリーCCC認証ルール・Wh上限と現地購入ガイド",
+      "2026 중국 국내선 보조배터리 CCC 마크 규정·Wh 한도 및 압수 예방법"
+    ),
+    summary: t4(
+      "CAAC enforcement on China domestic flights now checks for the oval CCC (China Compulsory Certification) logo on power banks. Learn why overseas CE/FCC/PSE/KC units get stopped, how Wh limits work, and the ¥79–¥129 local fix.",
+      "中国民航局针对国内航班全面核查充电宝椭圆形 3C（CCC）认证标志。一文看懂为何国外买的 Anker/Belkin（仅印 CE/FCC/PSE/KC）会被安检拦截，以及如何 79–129 元买到合规小米充电宝或改乘高铁。",
+      "中国国内線の保安検査では楕円形の「CCC認証マーク」の有無が厳格にチェックされます。日本購入のPSEマークのみのバッテリーが没収される理由、Wh上限、現地で79〜129元で買う解決策を解説。",
+      "중국 국내선 보안검색에서 타원형 CCC 인증 마크가 없는 해외 보조배터리(한국 KC·유럽 CE·미국 FCC·일본 PSE만 표기)가 압수될 수 있습니다. Wh 한도와 79~129위안 현지 해결책을 정리했습니다."
+    ),
+    impactSummary: t4(
+      "Flying domestically inside China? Power banks without the oval CCC mark can be confiscated—even if under 100Wh.",
+      "乘坐中国国内航班时，无清晰椭圆形 CCC 标志的海外充电宝即便小于 100Wh 也会被安检拦下。",
+      "中国国内線では100Wh未満でも楕円形CCCマークがない海外製モバイルバッテリーは没収対象になります。",
+      "중국 국내선 탑승 시 100Wh 미만이라도 타원형 CCC 마크가 없는 해외 보조배터리는 보안검색에서 압수될 수 있습니다."
+    ),
+    whatChanged: [
+      t4(
+        "Under China's CAAC safety enforcement on domestic flights (flights departing from a mainland Chinese airport to another mainland Chinese airport), security screens carry-on power banks for a clear, factory-printed oval CCC (China Compulsory Certification) logo alongside legible Wh/mAh specs.",
+        "根据中国民航国内航班安全核查要求，从中国内地机场飞往内地另一机场时，安检会重点核查随身充电宝机身是否清晰印有原厂椭圆形 3C（CCC）认证标志及完整额定能量（Wh）参数。",
+        "中国国内線（中国本土発→中国本土着）の保安検査では、機内持ち込みモバイルバッテリー本体に工場印字された楕円形の「CCC」マークと明確なWh/mAh表記があるかが厳格に確認されます。",
+        "중국 국내선(중국 본토 출발→중국 본토 도착) 보안검색에서는 기내 반입 보조배터리 본체에 선명하게 인쇄된 타원형 CCC 인증 마크와 Wh/mAh 표기 여부를 엄격하게 검사합니다."
+      ),
+      t4(
+        "Power banks bought outside China—even top brands like Anker, Belkin, or Apple MagSafe batteries—typically carry CE, FCC, UL, PSE (Japan), or KC (Korea) marks rather than China's CCC logo, which is why they are routinely stopped on domestic security lines.",
+        "在海外购买的充电宝——哪怕是 Anker、Belkin 或苹果官方磁吸电池——通常仅印有 CE、FCC、UL、日本 PSE 或韩国 KC 标志，缺少中国 CCC 标志，因此极易在国内航班安检处被扣留。",
+        "日本や欧米・韓国で購入したAnkerやBelkin製品でも、印字されているのはPSE・KC・CE・FCCマークのみでCCCマークがないケースが大半のため、中国国内線で没収されるトラブルが急増しています。",
+        "한국이나 해외에서 구입한 앤커·벨킨·애플 정품 보조배터리라도 KC·CE·FCC·PSE 마크만 있고 중국 CCC 마크가 없는 경우가 많아 국내선 보안검색에서 압수되는 사례가 빈번합니다."
+      ),
+      t4(
+        "The CCC rule specifically targets domestic flights within China and recalled battery batches. High-speed trains (CRH/G-trains) do NOT require CCC—they only enforce the 100Wh (≈27,000mAh) limit and clear labeling. International outbound flights are generally governed by standard ICAO 100Wh rules, though domestic connecting legs trigger the CCC check.",
+        "CCC 核查主要针对中国国内航班及召回批次。中国高铁（动车/复兴号）不要求 CCC 标志，仅核查单块不超过 100Wh 且标识清晰；国际直飞出境一般遵循常规 100Wh 规定，但若行程包含内地转机段，国内段安检仍会查 CCC。",
+        "CCC必須ルールは主に中国国内線とリコール対象品が対象です。高速鉄道（新幹線）はCCC不要（100Wh以下・表示明確であればOK）です。国際線直行便は通常の100Wh規定ですが、中国国内線への乗り継ぎ区間ではCCC審査が入ります。",
+        "CCC 단속은 주로 중국 국내선과 리콜 배터리에 적용됩니다. 중국 고속철(G/D 열차)은 CCC 마크가 필요 없으며 100Wh 이하 및 표기 명확 여부만 봅니다. 국제선 직항은 일반 100Wh 규정을 따르나 국내선 환승 구간이 있으면 CCC 검사가 적용됩니다."
+      ),
+      t4(
+        "The easiest workaround if you have domestic flights: leave expensive overseas power banks at home and buy a CCC-certified Xiaomi or Baseus 10,000mAh unit at any Mi Home (小米之家) store or via Meituan delivery in China for ¥79–¥129 (~$11–$18 USD).",
+        "如果行程包含中国国内航班，最省心的方案是不要带昂贵的海外充电宝，落地后直接在任意小米之家或美团闪购花 79–129 元买一块带原厂 CCC 标志的 10,000mAh 小米/倍思充电宝。",
+        "国内線に乗る予定があるなら、高価な日本購入品は持って行かず、中国到着後に「小米之家（Mi Home）」や美団デリバリーで79〜129元（約1,700〜2,700円）のCCC認証済みXiaomiモバイルバッテリーを買うのが最も確実で安上がりです。",
+        "국내선 일정이 있다면 비싼 한국 보조배터리는 집에 두고, 중국 도착 후 샤오미 매장(小米之家)이나 메이퇀 배달로 79~129위안(약 1만 5천~2만 5천 원)짜리 정품 CCC 인증 샤오미 보조배터리를 구매하는 것이 가장 안전합니다."
+      ),
+    ],
+    whoAffected: t4(
+      "Any international traveler taking one or more domestic flights inside mainland China (e.g., Beijing → Xi'an, Shanghai → Chengdu, Guangzhou → Guilin) or connecting domestically onto an international flight.",
+      "任何计划在中国内地乘坐国内航班（如北京→西安、上海→成都、广州→桂林）或经内地城市转机飞国际航班的海外旅客。",
+      "中国本土内で国内線（北京→西安、上海→成都、広州→桂林など）を利用する旅行者、または中国国内乗継便を利用する方。",
+      "중국 본토 내 국내선(베이징→시안, 상하이→청두, 광저우→구이린 등)을 탑승하거나 국내선 환승 일정을 포함한 모든 여행객."
+    ),
+    actionSteps: [
+      t4(
+        "Inspect the back or bottom of your power bank right now for the oval 'CCC' logo and a clear Wh (or mAh + V) rating using our Power Bank & Airport Security Checker.",
+        "出发前立刻翻看充电宝背面/底部，用我们的充电宝与机场安检检查器核对是否有椭圆形 CCC 标志及清晰 Wh 数值。",
+        "出発前にモバイルバッテリー本体の裏面を確認し、当サイトの「モバイルバッテリー＆空港保安チェッカー」でCCCマークとWh数を判定してください。",
+        "출발 전 보조배터리 뒷면을 확인하고 보조배터리·공항 보안 확인기에서 CCC 마크 유무와 Wh 용량을 바로 체크하세요."
+      ),
+      t4(
+        "If you are only taking high-speed trains and direct international flights (no domestic flight legs), your standard ≤100Wh overseas power bank with clear specs is normally fine.",
+        "如果你全程只坐国际直飞 + 中国高铁（不含任何国内航班），标识清晰且 ≤100Wh 的海外充电宝一般可正常携带。",
+        "国際線直行便＋中国高速鉄道のみの旅程（国内線なし）であれば、100Wh以下で表示が鮮明な海外製バッテリーで通常問題ありません。",
+        "국내선 없이 국제선 직항과 중국 고속철만 이용하는 일정이라면 표기가 선명한 100Wh 이하 해외 보조배터리도 보통 문제없이 휴대할 수 있습니다."
+      ),
+      t4(
+        "If you have domestic flights and no CCC mark, either buy a ¥79–¥129 Xiaomi CCC power bank on Day 1 in China or swap short domestic flights (under 5 hours by rail) for high-speed trains.",
+        "若行程含国内航班且手头充电宝无 CCC 标志，建议落地首日在当地买一块 79–129 元的 CCC 认证充电宝，或将 5 小时以内的短途国内航班改为高铁。",
+        "国内線予定がありCCCマークがない場合は、到着初日に現地で79〜129元のCCC認証品を買うか、5時間以内の区間は高速鉄道へ切り替えるのがおすすめです。",
+        "국내선 일정이 있는데 CCC 마크가 없다면 중국 도착 첫날 79~129위안짜리 CCC 인증 제품을 현지 구매하거나, 5시간 이내 구간은 고속철로 변경하는 것이 좋습니다."
+      ),
+      t4(
+        "Never pack any power bank in checked luggage—lithium batteries must always go in your carry-on bag, and units over 160Wh or with rubbed-off text are always confiscated.",
+        "严禁将任何充电宝放入托运行李！锂电池必须随身携带；超过 160Wh 或机身参数磨花看不清的充电宝一律没收。",
+        "モバイルバッテリーは絶対に受託手荷物へ入れず機内持ち込みにしてください。160Wh超や印字がかすれて読めないものは無条件で没収されます。",
+        "보조배터리는 절대 위탁 수하물에 넣지 말고 기내에 휴대하세요. 160Wh 초과 제품이나 글자가 지워져 용량을 읽을 수 없는 제품은 무조건 압수됩니다."
+      ),
+    ],
+    toolIds: ["powerbank-airport", "packing-checklist"],
+    guideSlugs: ["domestic-flights", "airports"],
+    faq: [
+      {
+        q: t4(
+          "My Anker/Apple power bank is under 100Wh (10,000mAh). Will it still be confiscated on a Chinese domestic flight?",
+          "我的 Anker 或苹果充电宝不到 100Wh（仅 10,000mAh），坐中国国内航班也会被没收吗？",
+          "AnkerやApple製の10,000mAh（100Wh未満）でも中国国内線で没収されますか？",
+          "앤커나 애플 정품 10,000mAh(100Wh 미만) 보조배터리도 중국 국내선에서 압수되나요?"
+        ),
+        a: t4(
+          "Yes, if it lacks the oval CCC logo. Security officers check both the 100Wh limit AND the CCC mark on domestic flights, regardless of brand.",
+          "会的，只要机身没有椭圆形 CCC 认证标志，无论是什么大牌或容量多小，在国内航班安检都可能被拦截。",
+          "はい、楕円形のCCCマークが印字されていなければ、有名ブランドや小容量であっても国内線保安検査で没収対象となります。",
+          "네. 유명 브랜드나 소용량 제품이라도 타원형 CCC 마크가 없으면 중국 국내선 보안검색에서 압수될 수 있습니다."
+        ),
+      },
+      {
+        q: t4(
+          "What about shared street power banks (Meituan / Energy Monster) in China?",
+          "如果不想买新的，在中国用共享充电宝方便吗？",
+          "現地でシェアモバイルバッテリー（美団・怪獣充電など）を借りるのは便利ですか？",
+          "새로 사지 않고 중국 길거리 공유 보조배터리를 빌려 써도 되나요?"
+        ),
+        a: t4(
+          "Very convenient! You can rent one at nearly every restaurant, cafe, mall, and convenience store by scanning with Alipay or WeChat Pay for ¥2–¥4/hour, then drop it off at another station—just don't forget to return it before flying.",
+          "非常方便！几乎每家餐厅、奶茶店、商场和便利店都有共享充电宝，用支付宝/微信扫码即可租借（约 2–4 元/小时），异地任意同品牌机柜归还即可，登机前记得还掉。",
+          "とても便利です。飲食店・カフェ・モール・コンビニのほぼすべてに設置されており、アリペイやWeChatで1時間2〜4元ほどで借りて別の場所で返却できます。",
+          "매우 편리합니다. 식당·카페·쇼핑몰·편의점 대부분에 비치되어 있어 알리페이·위챗으로 시간당 2~4위안에 대여하고 다른 지점에 반납할 수 있습니다."
+        ),
+      },
+      {
+        q: t4(
+          "Can I mail my confiscated non-CCC power bank home from the airport?",
+          "如果海外充电宝在机场被拦下，可以当场寄回国外吗？",
+          "空港で止められた場合、海外の自宅へ郵送できますか？",
+          "공항에서 압수된 보조배터리를 해외 집으로 택배 보낼 수 있나요?"
+        ),
+        a: t4(
+          "International courier shipping of loose lithium batteries is usually unavailable at airport counters. Airports typically offer temporary storage (for round trips returning to the same terminal) or domestic Chinese address courier only.",
+          "机场快递柜台通常无法寄送纯锂电池到海外，一般仅提供同航站楼暂存（适合原机场往返）或寄往中国内地地址，因此出发前提前规避最省心。",
+          "空港カウンターからリチウム電池単体を海外へ郵送することは原則できません。同一空港での一時預かり（往復利用時）か中国国内住所への発送のみとなるため、事前対策が重要です。",
+          "공항 택배 카운터에서는 리튬 배터리 단독 해외 발송이 거의 불가능합니다. 동일 공항 임시 보관(왕복 이용 시)이나 중국 국내 주소 발송만 가능하므로 출국 전 미리 대비하는 것이 최선입니다."
+        ),
+      },
+    ],
+  },
+];
+
+/** All policy updates sorted newest-first. */
+export const POLICY_UPDATES_SORTED: PolicyUpdate[] = [...POLICY_UPDATES].sort((a, b) =>
+  b.date.localeCompare(a.date)
+);
+
+export function getPolicyUpdate(slug: string): PolicyUpdate | undefined {
+  return POLICY_UPDATES.find((u) => u.slug === slug);
+}

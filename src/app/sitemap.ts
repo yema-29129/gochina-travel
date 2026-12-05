@@ -6,6 +6,7 @@ import { GUIDES } from "@/data/guides";
 import { TOOLS } from "@/data/tools";
 import { CITIES } from "@/data/cities";
 import { COUNTRY_VISAS, TRAIN_ROUTES, CITY_METROS } from "@/data/programmatic";
+import { POLICY_UPDATES } from "@/data/updates";
 
 export const dynamic = "force-static";
 
@@ -18,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/guides", priority: 0.85, freq: "weekly" },
     { path: "/cities", priority: 0.85, freq: "weekly" },
     { path: "/tools", priority: 0.9, freq: "weekly" },
+    { path: "/updates", priority: 0.9, freq: "weekly" },
     { path: "/planner", priority: 0.8, freq: "monthly" },
     { path: "/about", priority: 0.4, freq: "yearly" },
     { path: "/contact", priority: 0.4, freq: "yearly" },
@@ -30,6 +32,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...COUNTRY_VISAS.map((c) => ({ path: `/visa/${c.slug}`, priority: 0.85, freq: "monthly" as const })),
     ...TRAIN_ROUTES.map((r) => ({ path: `/trains/${r.slug}`, priority: 0.8, freq: "monthly" as const })),
     ...CITY_METROS.map((m) => ({ path: `/metro/${m.slug}`, priority: 0.85, freq: "monthly" as const })),
+    ...POLICY_UPDATES.map((u) => ({ path: `/updates/${u.slug}`, priority: 0.85, freq: "weekly" as const })),
   ];
 
   const allPaths = [...staticPaths, ...dynamicPaths];
