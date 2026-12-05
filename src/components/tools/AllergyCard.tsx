@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { Download, Maximize2, CupSoda, Check } from "lucide-react";
-import { Lang, L, t2, tx } from "@/lib/i18n";
+import { Lang, L, t4, tx } from "@/lib/i18n";
 import { ShowCard, useShowCard } from "@/components/ShowCard";
 
 type Group = "allergy" | "diet" | "taste";
@@ -14,201 +14,343 @@ interface Option {
   /** Chef-level Chinese instruction shown on the card */
   zh: string;
   pinyin: string;
-  /** English meaning of the Chinese instruction (shown to the traveller) */
-  meaning: string;
+  /** Localized meaning of the Chinese instruction (shown to non-Chinese travellers) */
+  meaning: L;
 }
 
 const OPTIONS: Option[] = [
   {
     id: "allergy_peanut",
     group: "allergy",
-    label: t2("Severe Peanut Allergy (incl. Oil)", "严重花生过敏（含花生油）"),
+    label: t4(
+      "Severe Peanut Allergy (incl. Oil)",
+      "严重花生过敏（含花生油）",
+      "重度のピーナッツアレルギー（ピーナッツ油含む）",
+      "심각한 땅콩 알레르기 (땅콩기름 포함)"
+    ),
     zh: "🚨 致命花生过敏：严禁放【花生、花生碎、花生酱】，且绝对不能使用花生油炒菜！请务必用洗干净的炒锅和锅铲单独制作，误食一点点就会休克送医！",
     pinyin: "Wǒ duì huāshēng hé huāshēngyóu yánzhòng guòmǐn!",
-    meaning:
+    meaning: t4(
       "Deadly peanut allergy: no peanuts, crushed peanuts or peanut butter, and absolutely no peanut oil for frying! Please cook my dish separately in a clean wok with a clean spatula — even a tiny amount will send me into shock and to hospital!",
+      "",
+      "重度のピーナッツアレルギー：ピーナッツ・砕いたピーナッツ・ピーナッツバターは一切不可、調理油にピーナッツ油も絶対に使用しないでください！きれいに洗った鍋とヘラで別調理をお願いします。少量でもショック症状で救急搬送されます！",
+      "치명적인 땅콩 알레르기: 땅콩, 땅콩 분태, 땅콩버터는 절대 금지이며 조리 시 땅콩기름도 절대 사용하지 말아 주세요! 깨끗이 씻은 웍과 조리도구로 따로 조리해 주세요. 아주 소량만 먹어도 쇼크로 응급실에 가야 합니다!"
+    ),
   },
   {
     id: "allergy_treenut",
     group: "allergy",
-    label: t2("Tree Nut Allergy", "坚果过敏"),
+    label: t4("Tree Nut Allergy", "坚果过敏", "ナッツ類アレルギー", "견과류 알레르기"),
     zh: "🚨 严重坚果过敏：严禁放任何【核桃、腰果、杏仁、巴旦木、松子、开心果、夏威夷果】及坚果碎！",
     pinyin: "Bùnéng chī rènhé jiānguǒ (hétao, yāoguǒ)!",
-    meaning:
+    meaning: t4(
       "Severe tree nut allergy: no walnuts, cashews, apricot kernels, almonds, pine nuts, pistachios, macadamias or any crushed nuts at all!",
+      "",
+      "重度のナッツ類アレルギー：くるみ・カシューナッツ・アーモンド・杏仁・松の実・ピスタチオ・マカダミアナッツや砕いたナッツは一切入れないでください！",
+      "심각한 견과류 알레르기: 호두, 캐슈너트, 아몬드, 잣, 피스타치오, 마카다미아 등 모든 견과류와 견과류 가루를 절대 넣지 말아 주세요!"
+    ),
   },
   {
     id: "allergy_gluten",
     group: "allergy",
-    label: t2("Celiac / Strict Gluten-Free", "乳糜泻 / 严格无麸质"),
+    label: t4(
+      "Celiac / Strict Gluten-Free",
+      "乳糜泻 / 严格无麸质",
+      "セリアック病・厳格なグルテンフリー",
+      "셀리악병 / 엄격한 글루텐 프리"
+    ),
     zh: "🚨 麦麸/小麦严重过敏：绝对不能吃【面粉、面条、饺子皮、馒头、面包糠、油条】，且炒菜严禁放普通酱油（生抽/老抽）、豆瓣酱、甜面酱、蚝油和陈醋！请仅用【盐、白糖、大米醋和纯植物油】调味，勾芡仅限纯玉米/土豆淀粉！",
     pinyin: "Wǒ bùnéng chī miànfěn hé pǔtōng jiàngyóu!",
-    meaning:
+    meaning: t4(
       "Severe wheat/gluten allergy: no flour, noodles, dumpling wrappers, steamed buns, breadcrumbs or fried dough sticks, and no regular soy sauce (light or dark), chili bean paste, sweet bean sauce, oyster sauce or aged vinegar! Season only with salt, white sugar, rice vinegar and pure vegetable oil; thicken only with pure corn or potato starch!",
+      "",
+      "重度の小麦・グルテンアレルギー：小麦粉・麺・餃子の皮・マントウ・パン粉・揚げパンは不可。さらに通常の醤油（生抽・老抽）・豆板醤・甜麺醤・オイスターソース・黒酢も厳禁です！味付けは塩・白砂糖・米酢・純植物油のみ、とろみ付けは純コーンスターチまたは片栗粉のみでお願いします！",
+      "심각한 밀/글루텐 알레르기: 밀가루, 면, 만두피, 만터우, 빵가루, 유탸오는 물론 일반 간장(생추/노추), 두반장, 춘장(첨면장), 굴소스, 흑식초도 절대 금지입니다! 소금, 백설탕, 쌀식초, 순수 식물성 기름으로만 간해 주시고, 전분은 순수 옥수수/감자 전분만 사용해 주세요!"
+    ),
   },
   {
     id: "allergy_shellfish",
     group: "allergy",
-    label: t2("Crustacean / Shellfish Allergy", "甲壳类 / 贝类海鲜过敏"),
+    label: t4(
+      "Crustacean / Shellfish Allergy",
+      "甲壳类 / 贝类海鲜过敏",
+      "甲殻類・貝類アレルギー",
+      "갑각류 / 조개류 해산물 알레르기"
+    ),
     zh: "🚨 海鲜甲壳类严重过敏：严禁放【虾、虾仁、虾皮、虾米、螃蟹、贝类、生蚝】，且绝对不能放蚝油、虾酱、鱼露或海鲜汤底！",
     pinyin: "Wǒ duì hǎixiān, xiā hé háoyóu guòmǐn!",
-    meaning:
+    meaning: t4(
       "Severe shellfish allergy: no shrimp, peeled shrimp, tiny dried shrimp, dried shrimp, crab, shellfish or oysters, and absolutely no oyster sauce, shrimp paste, fish sauce or seafood broth!",
+      "",
+      "重度の甲殻類・貝類アレルギー：エビ・むきエビ・干しエビ・アミエビ・カニ・貝類・牡蠣は一切不可。オイスターソース・エビペースト・魚醤・海鮮だしも絶対に入れないでください！",
+      "심각한 갑각류·조개류 알레르기: 새우, 깐새우, 건새우, 게, 조개류, 굴은 물론 굴소스, 새우젓·새우장, 액젓, 해물 육수도 절대 넣지 말아 주세요!"
+    ),
   },
   {
     id: "allergy_sesame",
     group: "allergy",
-    label: t2("Sesame Allergy", "芝麻过敏"),
+    label: t4("Sesame Allergy", "芝麻过敏", "ごまアレルギー", "참깨 알레르기"),
     zh: "🚨 芝麻严重过敏：菜里和表面严禁撒【白芝麻、黑芝麻】，出锅前绝对不能淋香油（麻油）或芝麻酱！",
     pinyin: "Bùnéng fàng zhīma hé xiāngyóu (máyóu)!",
-    meaning:
+    meaning: t4(
       "Severe sesame allergy: no white or black sesame seeds in or on the food, and absolutely no sesame oil or sesame paste drizzled on before serving!",
+      "",
+      "重度のごまアレルギー：料理の中にもトッピングにも白ごま・黒ごまは一切不可。仕上げのごま油や練りごま（芝麻醤）も絶対にかけないでください！",
+      "심각한 참깨 알레르기: 음식 속이나 위에 흰깨·검은깨를 절대 뿌리지 마시고, 마무리로 참기름이나 깨소스(즈마장)도 절대 넣지 말아 주세요!"
+    ),
   },
   {
     id: "allergy_dairy",
     group: "allergy",
-    label: t2("Dairy / Milk Allergy", "乳制品 / 牛奶过敏"),
+    label: t4("Dairy / Milk Allergy", "乳制品 / 牛奶过敏", "乳製品・牛乳アレルギー", "유제품 / 우유 알레르기"),
     zh: "⚠️ 乳制品过敏：不能吃任何【牛奶、奶油、黄油、芝士/奶酪、炼乳、奶粉】。",
     pinyin: "Bùnéng chī niúnǎi, huángyóu hé zhīshì.",
-    meaning: "Dairy allergy: no milk, cream, butter, cheese, condensed milk or milk powder.",
+    meaning: t4(
+      "Dairy allergy: no milk, cream, butter, cheese, condensed milk or milk powder.",
+      "",
+      "乳製品アレルギー：牛乳・生クリーム・バター・チーズ・練乳・粉ミルクはすべて食べられません。",
+      "유제품 알레르기: 우유, 크림, 버터, 치즈, 연유, 분유는 모두 먹을 수 없습니다."
+    ),
   },
   {
     id: "allergy_egg",
     group: "allergy",
-    label: t2("Egg Allergy", "蛋类过敏"),
+    label: t4("Egg Allergy", "蛋类过敏", "卵アレルギー", "달걀 알레르기"),
     zh: "⚠️ 蛋类过敏：不能吃【鸡蛋、鸭蛋、鹌鹑蛋、皮蛋、咸蛋黄】以及含蛋液的挂糊油炸食品和蛋黄酱。",
     pinyin: "Bùnéng chī jīdàn hé yādàn.",
-    meaning:
+    meaning: t4(
       "Egg allergy: no chicken eggs, duck eggs, quail eggs, century eggs or salted egg yolk, and no battered fried food made with egg or mayonnaise.",
+      "",
+      "卵アレルギー：鶏卵・アヒルの卵・うずらの卵・ピータン・塩卵の黄身、および卵入りの衣を使った揚げ物やマヨネーズは食べられません。",
+      "달걀 알레르기: 달걀, 오리알, 메추리알, 피단(송화단), 짠 달걀노른자와 달걀물이 들어간 튀김 옷, 마요네즈는 먹을 수 없습니다."
+    ),
   },
   {
     id: "diet_halal",
     group: "diet",
-    label: t2("Halal / No Pork or Lard", "清真 / 不吃猪肉和猪油"),
+    label: t4(
+      "Halal / No Pork or Lard",
+      "清真 / 不吃猪肉和猪油",
+      "ハラル／豚肉・ラード不可",
+      "할랄 / 돼지고기·라드(돼지기름) 금지"
+    ),
     zh: "🌙 清真饮食禁忌：我不吃【猪肉、排骨、培根、火腿肠、肉松】，且炒蔬菜和煮汤绝对不能使用猪油或猪骨汤，请用纯植物油！",
     pinyin: "Wǒ bù chī zhūròu hé zhūyóu, qǐng yòng zhíwùyóu.",
-    meaning:
+    meaning: t4(
       "Halal diet: I don't eat pork, pork ribs, bacon, ham sausage or pork floss, and please never use lard or pork bone broth for vegetables or soup — use pure vegetable oil!",
+      "",
+      "ハラル食：豚肉・スペアリブ・ベーコン・ハムソーセージ・肉でんぶは食べられません。野菜炒めやスープにもラードや豚骨スープは使わず、純植物油で調理してください！",
+      "할랄 식단: 돼지고기, 갈비, 베이컨, 햄 소시지, 육포 가루는 먹지 않으며, 채소 볶음이나 국물에도 돼지기름(라드)이나 돼지 사골 육수 대신 순수 식물성 기름을 사용해 주세요!"
+    ),
   },
   {
     id: "diet_vegan",
     group: "diet",
-    label: t2("Strict Vegan (Plant-Based)", "严格纯素（植物性饮食）"),
+    label: t4(
+      "Strict Vegan (Plant-Based)",
+      "严格纯素（植物性饮食）",
+      "厳格なヴィーガン（完全菜食）",
+      "엄격한 비건 (완전 채식)"
+    ),
     zh: "🌱 严格纯素食：我不吃任何【猪肉、牛羊肉、鸡鸭肉（哪怕一点点肉末臊子都不行！）、鱼虾海鲜、鸡蛋、奶制品】，且炒菜不能用猪油、蚝油、鸡精或肉骨高汤！",
     pinyin: "Wǒ chī chúnsù, yīdiǎn ròumò, zhūyóu, háoyóu dōu bùnéng fàng!",
-    meaning:
+    meaning: t4(
       "Strict vegan: I don't eat any pork, beef, lamb, chicken or duck (not even a little minced meat topping!), fish, shrimp or seafood, eggs or dairy, and please don't cook with lard, oyster sauce, chicken bouillon powder or meat-bone stock!",
+      "",
+      "厳格なヴィーガン：豚・牛・羊・鶏・アヒルなどの肉類（少量のひき肉トッピングも不可！）、魚介類、卵、乳製品は一切食べられません。ラード・オイスターソース・鶏ガラスープの素・肉だしも使わないでください！",
+      "엄격한 비건: 돼지고기, 소·양고기, 닭·오리고기(소량의 다진 고기 고명도 불가!), 생선·해산물, 달걀, 유제품을 전혀 먹지 않으며, 라드·굴소스·치킨스톡·고기 육수도 사용하지 말아 주세요!"
+    ),
   },
   {
     id: "taste_nospicy",
     group: "taste",
-    label: t2("Zero Spicy (No Chili at All)", "完全不辣（一点辣椒都不要）"),
+    label: t4(
+      "Zero Spicy (No Chili at All)",
+      "完全不辣（一点辣椒都不要）",
+      "辛さゼロ（唐辛子一切なし）",
+      "전혀 맵지 않게 (고추 완전 제외)"
+    ),
     zh: "🌶️❌ 完全免辣：我一点辣都不能吃，请不要放任何【干辣椒、鲜辣椒、辣椒油、红油、豆瓣酱和花椒】！",
     pinyin: "Qǐng zuò de wánquán bù là, yīdiǎn làjiāo dōu bùyào!",
-    meaning:
+    meaning: t4(
       "Not spicy at all: I can't eat any heat — please add no dried chili, fresh chili, chili oil, red oil, chili bean paste or Sichuan pepper!",
+      "",
+      "辛味一切不可：辛いものが全く食べられません。乾燥唐辛子・生唐辛子・ラー油・豆板醤・花椒は一切入れないでください！",
+      "전혀 맵지 않게: 매운 음식을 전혀 못 먹습니다. 건고추, 생고추, 고추기름, 두반장, 화자오(산초)를 전혀 넣지 말아 주세요!"
+    ),
   },
   {
     id: "taste_mild",
     group: "taste",
-    label: t2("Slightly Spicy (Tourist Mild)", "微辣（游客版微辣）"),
+    label: t4(
+      "Slightly Spicy (Tourist Mild)",
+      "微辣（游客版微辣）",
+      "ほんのりピリ辛（旅行者向けの微辛）",
+      "아주 약간 맵게 (순한 맛)"
+    ),
     zh: "🌶️ 广东微辣/少少辣：只能接受一点点微辣提味，请少放辣椒。",
     pinyin: "Zhǐyào yīdiǎndiǎn wēilà, xièxie!",
-    meaning: "Cantonese-level mild: I can only take a tiny hint of spice — please use very little chili.",
+    meaning: t4(
+      "Cantonese-level mild: I can only take a tiny hint of spice — please use very little chili.",
+      "",
+      "ごく控えめなピリ辛（広東レベルの微辛）：ほんのり風味づけ程度の辛さしか食べられないので、唐辛子は少なめでお願いします。",
+      "아주 순한 매운맛(광둥식 약한 매운맛): 향만 살짝 날 정도의 약한 매운맛만 먹을 수 있으니 고추를 아주 적게 넣어 주세요."
+    ),
   },
   {
     id: "taste_nocilantro",
     group: "taste",
-    label: t2("No Cilantro / Coriander", "不要香菜"),
+    label: t4("No Cilantro / Coriander", "不要香菜", "パクチー（香菜）抜き", "고수 빼주세요"),
     zh: "🌿 不要香菜：出锅请绝对不要撒【香菜（芫荽）】！",
     pinyin: "Qǐng bùyào fàng xiāngcài!",
-    meaning: "No cilantro: please never sprinkle cilantro (coriander) on the dish!",
+    meaning: t4(
+      "No cilantro: please never sprinkle cilantro (coriander) on the dish!",
+      "",
+      "パクチー抜き：仕上げにパクチー（香菜）を絶対にのせないでください！",
+      "고수 빼기: 음식 위에 고수(샹차이)를 절대 뿌리지 말아 주세요!"
+    ),
   },
   {
     id: "taste_nomsg",
     group: "taste",
-    label: t2("No Added MSG", "不额外加味精"),
+    label: t4("No Added MSG", "不额外加味精", "化学調味料（味の素）控えめ", "조미료(MSG) 추가 안 함"),
     zh: "🧂 请尽量不要额外放【味精】。",
     pinyin: "Qǐng bùyào fàng wèijīng.",
-    meaning: "Please try not to add extra MSG.",
+    meaning: t4(
+      "Please try not to add extra MSG.",
+      "",
+      "できれば化学調味料（味精）は追加しないでください。",
+      "가능하면 조미료(미원/MSG)는 추가로 넣지 말아 주세요."
+    ),
   },
 ];
 
 const GROUPS: { id: Group; title: L; tone: string }[] = [
-  { id: "allergy", title: t2("Life-threatening allergies", "危及生命的过敏"), tone: "text-red-700" },
-  { id: "diet", title: t2("Religious & lifestyle diets", "宗教与生活方式饮食"), tone: "text-emerald-700" },
-  { id: "taste", title: t2("Taste preferences", "口味偏好"), tone: "text-amber-700" },
+  {
+    id: "allergy",
+    title: t4("Life-threatening allergies", "危及生命的过敏", "命に関わる食物アレルギー", "생명을 위협하는 알레르기"),
+    tone: "text-red-700",
+  },
+  {
+    id: "diet",
+    title: t4("Religious & lifestyle diets", "宗教与生活方式饮食", "宗教・ライフスタイルによる食事制限", "종교 및 식습관 제한"),
+    tone: "text-emerald-700",
+  },
+  {
+    id: "taste",
+    title: t4("Taste preferences", "口味偏好", "味の好み・抜きリクエスト", "입맛 및 기호 요청"),
+    tone: "text-amber-700",
+  },
 ];
 
 const HEADER = "🔴 请给厨师看 SHOW TO WAITER & CHEF";
 const OPENER_ALLERGY = "您好！我是外国游客，我有非常严重的食物过敏，误食会有生命危险！请厨师师傅务必帮我注意：";
 const OPENER_OTHER = "您好！我是外国游客，请厨师师傅帮我注意：";
-const OPENER_ALLERGY_EN =
-  "Hello! I'm a foreign tourist with a very serious food allergy — eating it could kill me! Chef, please make sure to note:";
-const OPENER_OTHER_EN = "Hello! I'm a foreign tourist. Chef, please note:";
+const OPENER_ALLERGY_MEANING = t4(
+  "Hello! I'm a foreign tourist with a very serious food allergy — eating it could kill me! Chef, please make sure to note:",
+  "",
+  "こんにちは！外国人旅行者です。重度の食物アレルギーがあり、誤食すると命に関わります！料理長様、必ず以下にご注意ください：",
+  "안녕하세요! 외국인 여행객입니다. 아주 심각한 음식 알레르기가 있어 잘못 먹으면 생명이 위험합니다! 셰프님, 아래 사항을 꼭 확인해 주세요:"
+);
+const OPENER_OTHER_MEANING = t4(
+  "Hello! I'm a foreign tourist. Chef, please note:",
+  "",
+  "こんにちは！外国人旅行者です。料理長様、以下にご配慮をお願いします：",
+  "안녕하세요! 외국인 여행객입니다. 셰프님, 아래 사항을 참고해 주세요:"
+);
 const THANKS = "谢谢您！";
 
 const STORE_KEY = "gochina-allergy-card";
 
 /* ---------------- Bubble tea builder data ---------------- */
 const BASES = [
-  { zh: "茉莉奶绿", en: "Jasmine Milk Tea" },
-  { zh: "生椰拿铁", en: "Coconut Latte" },
-  { zh: "鲜果茶", en: "Fruit Tea" },
+  { zh: "茉莉奶绿", label: t4("Jasmine Milk Tea", "茉莉奶绿", "ジャスミンミルクティー", "재스민 밀크티") },
+  { zh: "生椰拿铁", label: t4("Coconut Latte", "生椰拿铁", "ココナッツラテ", "코코넛 라떼") },
+  { zh: "鲜果茶", label: t4("Fruit Tea", "鲜果茶", "フレッシュフルーツティー", "생과일 티") },
 ];
 const ICES = [
-  { zh: "少冰", en: "Less Ice" },
-  { zh: "去冰", en: "No Ice Cubes" },
-  { zh: "正常冰", en: "Regular Ice" },
-  { zh: "热饮", en: "Hot" },
+  { zh: "少冰", label: t4("Less Ice", "少冰", "氷少なめ", "얼음 적게") },
+  { zh: "去冰", label: t4("No Ice Cubes", "去冰", "氷なし", "얼음 빼고") },
+  { zh: "正常冰", label: t4("Regular Ice", "正常冰", "氷ふつう", "얼음 보통") },
+  { zh: "热饮", label: t4("Hot", "热饮", "ホット", "따뜻하게") },
 ];
 const SUGARS = [
-  { zh: "三分糖", en: "30% Sugar" },
-  { zh: "五分糖", en: "50% Sugar" },
-  { zh: "不另外加糖", en: "0% Added Sugar" },
+  { zh: "三分糖", label: t4("30% Sugar", "三分糖", "微糖（30%）", "당도 30%") },
+  { zh: "五分糖", label: t4("50% Sugar", "五分糖", "甘さ控えめ（50%）", "당도 50%") },
+  { zh: "不另外加糖", label: t4("0% Added Sugar", "不另外加糖", "無糖（追加砂糖なし）", "무가당 (설탕 추가 안 함)") },
 ];
 const SERVES = [
-  { zh: "打包带走", en: "To go" , zhLabel: "打包带走" },
-  { zh: "在这里喝", en: "Dine in", zhLabel: "堂食" },
+  { zh: "打包带走", label: t4("To go", "打包带走", "テイクアウト", "포장 (테이크아웃)") },
+  { zh: "在这里喝", label: t4("Dine in", "堂食", "店内で飲む", "매장 이용") },
 ];
 
 const U = {
-  pick: t2("Tick everything that applies to you:", "勾选所有适用于你的选项："),
-  preview: t2("Live preview of your card", "你的卡片实时预览"),
-  empty: t2("Tick at least one option above to build your card.", "请在上方至少勾选一项来生成卡片。"),
-  full: t2("Show full screen", "全屏展示"),
-  save: t2("Save as image", "保存为图片"),
-  clear: t2("Clear all", "全部清除"),
-  saved: t2("Your selections are saved on this device.", "你的选择已保存在本设备上。"),
-  sayIt: t2("Say it yourself:", "自己读出来："),
-  teaTitle: t2("Bubble Tea & Coffee Order Builder", "奶茶与咖啡点单拼装器"),
-  teaIntro: t2(
-    "Tap one option in each row. The staff will understand the big card instantly.",
-    "每行点选一个选项。店员看到大字卡立刻就懂。"
+  pick: t4(
+    "Tick everything that applies to you:",
+    "勾选所有适用于你的选项：",
+    "当てはまる項目をすべてチェックしてください：",
+    "해당하는 항목을 모두 선택해 주세요:"
   ),
-  base: t2("Drink", "饮品"),
-  ice: t2("Ice", "冰量"),
-  sugar: t2("Sugar", "甜度"),
-  serve: t2("To go or dine in", "打包或堂食"),
-  howTitle: t2("How it works", "使用说明"),
+  preview: t4("Live preview of your card", "你的卡片实时预览", "カードプレビュー", "카드 실시간 미리보기"),
+  empty: t4(
+    "Tick at least one option above to build your card.",
+    "请在上方至少勾选一项来生成卡片。",
+    "上の項目から1つ以上選ぶと、中国語カードが作成されます。",
+    "위에서 하나 이상 선택하면 중국어 카드가 생성됩니다."
+  ),
+  full: t4("Show full screen", "全屏展示", "全画面で表示", "전체 화면으로 보기"),
+  save: t4("Save as image", "保存为图片", "画像として保存", "이미지로 저장"),
+  clear: t4("Clear all", "全部清除", "すべてクリア", "모두 지우기"),
+  saved: t4(
+    "Your selections are saved on this device.",
+    "你的选择已保存在本设备上。",
+    "選択内容はこの端末に自動保存されます。",
+    "선택한 내용은 이 기기에 자동 저장됩니다."
+  ),
+  sayIt: t4("Say it yourself:", "自己读出来：", "中国語で伝えるとき：", "직접 말해 보기:"),
+  teaTitle: t4(
+    "Bubble Tea & Coffee Order Builder",
+    "奶茶与咖啡点单拼装器",
+    "中国ドリンク（ミルクティー＆コーヒー）注文カード",
+    "밀크티 & 커피 중국어 주문 카드 만들기"
+  ),
+  teaIntro: t4(
+    "Tap one option in each row. The staff will understand the big card instantly.",
+    "每行点选一个选项。店员看到大字卡立刻就懂。",
+    "各行から1つずつ選ぶだけで、店員さんに一目で伝わる注文カードができます。",
+    "각 줄에서 하나씩 고르면 직원이 한눈에 알아보는 큰 글씨 주문 카드가 완성됩니다."
+  ),
+  base: t4("Drink", "饮品", "ドリンク", "음료"),
+  ice: t4("Ice", "冰量", "氷の量", "얼음량"),
+  sugar: t4("Sugar", "甜度", "甘さ", "당도"),
+  serve: t4("To go or dine in", "打包或堂食", "テイクアウト／店内", "포장 / 매장"),
+  howTitle: t4("How it works", "使用说明", "使い方のポイント", "사용 안내"),
 };
 
 const HOW: L[] = [
-  t2(
+  t4(
     "Normal machine translation turns \"I am allergic to gluten\" into a medical word (麸质) that many small-town cooks don't know — and they may then pour wheat-brewed soy sauce into your wok.",
-    "普通机器翻译会把 \"I am allergic to gluten\" 翻成一个医学词（麸质），很多小城市的厨师并不认识——然后他们可能会把用小麦酿造的酱油倒进你的锅里。"
+    "普通机器翻译会把 \"I am allergic to gluten\" 翻成一个医学词（麸质），很多小城市的厨师并不认识——然后他们可能会把用小麦酿造的酱油倒进你的锅里。",
+    "通常の翻訳アプリで「グルテンアレルギー」と訳すと「麸质」という専門用語になり、街の食堂の料理人には伝わらず、小麦入りの醤油を使われてしまうことがあります。",
+    "일반 번역기로 '글루텐 알레르기'를 번역하면 '麸质'라는 생소한 의학 용어로 나와, 동네 식당 요리사가 이해하지 못하고 밀이 들어간 간장을 넣는 경우가 많습니다."
   ),
-  t2(
+  t4(
     "This card translates medical allergy terms into the concrete ingredients, sauces and cooking oils a Chinese kitchen actually uses, and tells the chef exactly what not to add.",
-    "这张卡把医学过敏术语翻译成中国厨房实际使用的具体食材、酱料和食用油，并明确告诉厨师不能放什么。"
+    "这张卡把医学过敏术语翻译成中国厨房实际使用的具体食材、酱料和食用油，并明确告诉厨师不能放什么。",
+    "このカードはアレルギー項目を、中国の厨房で実際に使われる食材・調味料・油の具体的な名称に置き換え、何を入れてはいけないかを明確に伝えます。",
+    "이 카드는 알레르기 의학 용어를 중국 주방에서 실제로 쓰는 구체적인 식재료, 소스, 식용유 이름으로 바꾸어 요리사에게 넣지 말아야 할 재료를 정확히 전달합니다."
   ),
-  t2(
+  t4(
     "Show the card before you order. Use \"Show full screen\" for the waiter, or \"Save as image\" to keep it in your photos for offline use.",
-    "点菜前出示卡片。用“全屏展示”给服务员看，或用“保存为图片”存进相册以便离线使用。"
+    "点菜前出示卡片。用“全屏展示”给服务员看，或用“保存为图片”存进相册以便离线使用。",
+    "注文前に店員さんへ見せてください。「全画面で表示」を使うか、「画像として保存」して写真フォルダに入れておけばオフラインでも安心です。",
+    "주문하기 전에 직원에게 보여주세요. '전체 화면으로 보기'를 누르거나 '이미지로 저장'해 사진첩에 담아 두면 오프라인에서도 바로 쓸 수 있습니다."
   ),
-  t2(
+  t4(
     "A card reduces risk but cannot guarantee a kitchen is free of cross-contamination. If your allergy is severe, always carry your own emergency medication.",
-    "卡片能降低风险，但不能保证厨房完全没有交叉污染。如果你的过敏很严重，请务必随身携带自己的急救药物。"
+    "卡片能降低风险，但不能保证厨房完全没有交叉污染。如果你的过敏很严重，请务必随身携带自己的急救药物。",
+    "カードはリスクを減らすための補助ツールであり、調理場での微量の混入（コンタミネーション）を完全に防ぐ保証はできません。重度のアレルギーをお持ちの方は、必ずエピペン等の緊急薬を携帯してください。",
+    "카드는 위험을 줄이는 데 도움이 되지만 주방 내 교차 오염까지 100% 막아주지는 못합니다. 심한 알레르기가 있다면 반드시 개인 응급약을 상시 휴대하세요."
   ),
 ];
 
@@ -260,15 +402,15 @@ export default function AllergyCard({ lang }: { lang: Lang }) {
   const chosen = useMemo(() => OPTIONS.filter((o) => sel.includes(o.id)), [sel]);
   const hasAllergy = chosen.some((o) => o.group === "allergy");
   const opener = hasAllergy ? OPENER_ALLERGY : OPENER_OTHER;
-  const openerEn = hasAllergy ? OPENER_ALLERGY_EN : OPENER_OTHER_EN;
+  const openerMeaning = T(hasAllergy ? OPENER_ALLERGY_MEANING : OPENER_OTHER_MEANING);
 
   const toggle = (id: string) => setSel((s) => (s.includes(id) ? s.filter((x) => x !== id) : [...s, id]));
 
   const cardText = [opener, ...chosen.map((o, i) => `${i + 1}. ${o.zh}`), THANKS].join("\n");
-  const cardMeaning = [openerEn, ...chosen.map((o, i) => `${i + 1}. ${o.meaning}`)].join(" ");
+  const cardMeaning = [openerMeaning, ...chosen.map((o, i) => `${i + 1}. ${T(o.meaning)}`)].join(" ");
 
   const showFull = () =>
-    sc.show({ zh: cardText, meaning: lang === "en" ? cardMeaning : undefined });
+    sc.show({ zh: cardText, meaning: lang !== "zh" ? cardMeaning : undefined });
 
   const saveImage = () => {
     const W = 1080;
@@ -332,7 +474,15 @@ export default function AllergyCard({ lang }: { lang: Lang }) {
   };
 
   const teaSentence = `您好！我要一杯【${BASES[base].zh}】，【${ICES[ice].zh}】、【${SUGARS[sugar].zh}】，${SERVES[serve].zh}，谢谢！`;
-  const teaMeaning = `Hello! One ${BASES[base].en}, ${ICES[ice].en.toLowerCase()}, ${SUGARS[sugar].en.toLowerCase()}, ${SERVES[serve].en.toLowerCase()}, thank you!`;
+  const teaMeaning = tx(
+    t4(
+      `Hello! One ${BASES[base].label.en}, ${ICES[ice].label.en.toLowerCase()}, ${SUGARS[sugar].label.en.toLowerCase()}, ${SERVES[serve].label.en.toLowerCase()}, thank you!`,
+      "",
+      `こんにちは！${BASES[base].label.ja}を1杯、${ICES[ice].label.ja}・${SUGARS[sugar].label.ja}、${SERVES[serve].label.ja}でお願いします！`,
+      `안녕하세요! ${BASES[base].label.ko} 한 잔, ${ICES[ice].label.ko}·${SUGARS[sugar].label.ko}, ${SERVES[serve].label.ko}으로 주세요. 감사합니다!`
+    ),
+    lang
+  );
 
   const chip = (active: boolean) =>
     `rounded-lg border px-3 py-2 text-left text-sm transition ${
@@ -395,7 +545,7 @@ export default function AllergyCard({ lang }: { lang: Lang }) {
               <div className="bg-red-600 px-4 py-3 text-center text-base font-bold text-white sm:text-lg">{HEADER}</div>
               <div className="space-y-3 p-4 sm:p-5">
                 <p className="text-lg font-bold leading-snug text-red-700">{opener}</p>
-                {lang === "en" && <p className="text-xs text-slate-500">{openerEn}</p>}
+                {lang !== "zh" && <p className="text-xs text-slate-500">{openerMeaning}</p>}
                 <ol className="space-y-3">
                   {chosen.map((o, i) => (
                     <li key={o.id} className="border-t border-slate-100 pt-3">
@@ -405,7 +555,7 @@ export default function AllergyCard({ lang }: { lang: Lang }) {
                       <div className="mt-1 text-xs italic text-slate-500">
                         {T(U.sayIt)} {o.pinyin}
                       </div>
-                      {lang === "en" && <div className="mt-1 text-xs text-slate-600">{o.meaning}</div>}
+                      {lang !== "zh" && <div className="mt-1 text-xs text-slate-600">{T(o.meaning)}</div>}
                     </li>
                   ))}
                 </ol>
@@ -453,7 +603,7 @@ export default function AllergyCard({ lang }: { lang: Lang }) {
                   <div className="flex items-center gap-1">
                     {val === i && <Check className="h-3.5 w-3.5" />} {o.zh}
                   </div>
-                  {lang === "en" && <div className="text-xs font-normal text-slate-500">{o.en}</div>}
+                  {lang !== "zh" && <div className="text-xs font-normal text-slate-500">{T(o.label)}</div>}
                 </button>
               ))}
             </div>
@@ -464,18 +614,18 @@ export default function AllergyCard({ lang }: { lang: Lang }) {
           <div className="grid grid-cols-2 gap-2">
             {SERVES.map((o, i) => (
               <button key={o.zh} type="button" onClick={() => setServe(i)} className={chip(serve === i)}>
-                {lang === "en" ? o.en : o.zhLabel}
+                {T(o.label)}
               </button>
             ))}
           </div>
         </div>
         <div className="mt-5 rounded-xl bg-slate-900 p-4 text-white">
           <div className="text-xl font-bold leading-snug">{teaSentence}</div>
-          {lang === "en" && <div className="mt-2 text-sm text-slate-300">{teaMeaning}</div>}
+          {lang !== "zh" && <div className="mt-2 text-sm text-slate-300">{teaMeaning}</div>}
         </div>
         <button
           type="button"
-          onClick={() => sc.show({ zh: teaSentence, meaning: lang === "en" ? teaMeaning : undefined })}
+          onClick={() => sc.show({ zh: teaSentence, meaning: lang !== "zh" ? teaMeaning : undefined })}
           className="mt-3 inline-flex w-full items-center justify-center gap-2 rounded-lg bg-red-600 px-4 py-3 text-sm font-semibold text-white hover:bg-red-700"
         >
           <Maximize2 className="h-4 w-4" /> {T(U.full)}

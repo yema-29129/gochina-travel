@@ -106,7 +106,9 @@ export function Footer({ lang }: { lang: Lang }) {
             <div className="mt-4 space-y-1.5 text-xs text-slate-400">
               <div>
                 WeChat: <span className="font-semibold text-white">{SITE.wechat}</span>{" "}
-                <span className="text-slate-500">({lang === "zh" ? "国内 Wi-Fi 100% 可用" : "works on China Wi-Fi"})</span>
+                <span className="text-slate-500">
+                  ({tx(t4("works on China Wi-Fi", "国内 Wi-Fi 100% 可用", "中国Wi-Fiでそのまま利用可", "중국 Wi-Fi에서 바로 연결"), lang)})
+                </span>
               </div>
               <div>
                 Email:{" "}
@@ -117,7 +119,9 @@ export function Footer({ lang }: { lang: Lang }) {
                 <a href={SITE.whatsappUrl} target="_blank" rel="noopener noreferrer" className="font-medium text-emerald-400 hover:underline">
                   {SITE.whatsapp}
                 </a>{" "}
-                <span className="text-slate-500">({lang === "zh" ? "需漫游流量" : "roaming data"})</span>
+                <span className="text-slate-500">
+                  ({tx(t4("roaming data", "需漫游流量", "ローミング通信が必要", "로밍 데이터 필요"), lang)})
+                </span>
               </div>
             </div>
           </div>

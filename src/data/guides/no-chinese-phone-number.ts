@@ -1,5 +1,5 @@
 import type { Guide } from "@/data/types";
-import { t2, t4 } from "@/lib/i18n";
+import { t4 } from "@/lib/i18n";
 
 const guide: Guide = {
   slug: "no-chinese-phone-number",
@@ -54,33 +54,48 @@ const guide: Guide = {
   sections: [
     {
       id: "what-works-without-86",
-      heading: t2("What works seamlessly with your home phone number", "用你的境外手机号就能直接搞定的 95% 场景"),
+      heading: t4(
+        "What works seamlessly with your home phone number",
+        "用你的境外手机号就能直接搞定的 95% 场景",
+        "日本の電話番号のままで快適に使える95%のサービス",
+        "해외 전화번호만으로 문제없이 해결되는 95%의 여행 상황"
+      ),
       blocks: [
         {
           type: "p",
-          text: t2(
+          text: t4(
             "Before spending 30 minutes at an airport telecom counter, know that China's major travel platforms have been thoroughly upgraded for international visitors. You can set up almost everything from home before you even board your flight:",
-            "在决定要不要花半小时去机场营业厅排队办卡前，先明确一件事：中国最核心的出行与支付 App 已经全面支持境外手机号 + 护照注册，出发前在家就能全部配好："
+            "在决定要不要花半小时去机场营业厅排队办卡前，先明确一件事：中国最核心的出行与支付 App 已经全面支持境外手机号 + 护照注册，出发前在家就能全部配好：",
+            "空港の通信カウンターで30分並ぶ前に知っておきたいのは、中国の主要旅行プラットフォームが訪中客向けに大幅アップデートされたこと。出発前に自宅でほぼすべての設定を完了できます。",
+            "공항 통신사 카운터에서 30분씩 줄 서기 전에 알아두세요. 중국의 핵심 결제·교통 앱은 외국인 관광객을 위해 대폭 개선되어, 출국 전 집에서 거의 모든 준비를 마칠 수 있습니다."
           ),
         },
         {
           type: "list",
           items: [
-            t2(
+            t4(
               "Payments: Alipay and WeChat Pay both register with foreign mobile numbers, verify with your passport, and link Visa/Mastercard.",
-              "支付：支付宝和微信支付均支持境外手机号注册 + 护照实名 + 绑定 Visa/Mastercard。"
+              "支付：支付宝和微信支付均支持境外手机号注册 + 护照实名 + 绑定 Visa/Mastercard。",
+              "決済：Alipay・WeChat Payともに海外の携帯番号で登録でき、パスポート本人確認＋Visa/Mastercard紐付けに対応しています。",
+              "결제: 알리페이와 위챗페이 모두 해외 휴대폰 번호 가입, 여권 실명 인증, Visa/Mastercard 연동을 지원합니다."
             ),
-            t2(
+            t4(
               "Transport: Didi (built into Alipay & WeChat), metro QR codes, 12306 Railway app, and Trip.com trains/flights all accept foreign numbers.",
-              "交通：支付宝/微信内的滴滴出行、各城地铁乘车码、12306 铁路官方 App 和 Trip.com 订票都不需要 +86 号码。"
+              "交通：支付宝/微信内的滴滴出行、各城地铁乘车码、12306 铁路官方 App 和 Trip.com 订票都不需要 +86 号码。",
+              "交通：DiDi（Alipay・WeChat内蔵）、各都市の地下鉄QRコード、中国鉄路12306アプリ、Trip.comの列車・航空券予約も海外番号でOK。",
+              "교통: 디디(알리페이·위챗 내 미니프로그램), 각 도시 지하철 QR코드, 12306 철도 앱, Trip.com 기차·항공 예매 모두 해외 번호로 가능합니다."
             ),
-            t2(
+            t4(
               "Maps & Hotels: Amap (Gaode Maps) English mode, Apple Maps, Trip.com, and Booking.com work without a Chinese SIM.",
-              "地图与住宿：高德地图英文版、苹果地图、Trip.com、Booking.com 均无需中国手机号。"
+              "地图与住宿：高德地图英文版、苹果地图、Trip.com、Booking.com 均无需中国手机号。",
+              "地図・ホテル：高徳地図（Amap）英語モード、Appleマップ、Trip.com、Booking.comは中国SIM不要で使えます。",
+              "지도 및 숙소: 가오더지도(Amap) 영문 모드, 애플지도, Trip.com, Booking.com 모두 중국 유심 없이 작동합니다."
             ),
-            t2(
+            t4(
               "Food delivery: Ele.me (饿了么) mini-program inside Alipay accepts foreign phone numbers in most Tier-1 and Tier-2 cities (your hotel front desk number can be entered if a rider needs to call).",
-              "外卖：支付宝里的“饿了么”小程序在绝大多数一二线城市支持境外号下单（备注留酒店前台座机号即可配合机器人送餐）。"
+              "外卖：支付宝里的“饿了么”小程序在绝大多数一二线城市支持境外号下单（备注留酒店前台座机号即可配合机器人送餐）。",
+              "フードデリバリー：Alipay内の「餓了麼（Ele.me）」ミニプログラムは主要都市で海外番号のまま注文可能（配達員からの連絡用にホテルフロント番号を備考に記入すればロボット配達にも対応）。",
+              "배달 음식: 알리페이 내 어러머(Ele.me) 미니프로그램은 주요 1·2선 도시에서 해외 번호 주문을 지원합니다(배달원 연락이 필요할 경우를 대비해 메모에 호텔 프런트 번호를 남기면 로봇 배달까지 매끄럽게 연결됩니다)."
             ),
           ],
         },
@@ -88,33 +103,48 @@ const guide: Guide = {
     },
     {
       id: "exact-pain-points",
-      heading: t2("The 4 real pain points without a +86 number (and exact workarounds)", "没有 +86 手机号真正会踩的 4 个坑（及实操解法）"),
+      heading: t4(
+        "The 4 real pain points without a +86 number (and exact workarounds)",
+        "没有 +86 手机号真正会踩的 4 个坑（及实操解法）",
+        "+86番号なしで本当に困る4つの場面（と具体的な回避策）",
+        "+86 번호가 없을 때 실제로 부딪히는 4가지 난관 (및 해결법)"
+      ),
       blocks: [
         {
           type: "p",
-          text: t2(
+          text: t4(
             "Travelers on Reddit consistently report hitting the same four friction points when traveling without a Chinese SIM. None of them will ruin your trip if you know the workaround in advance:",
-            "结合大量外籍游客的真实吐槽，没有 +86 号码最常卡壳的就是以下 4 个具体场景。提前知道替代方案，完全不会影响行程："
+            "结合大量外籍游客的真实吐槽，没有 +86 号码最常卡壳的就是以下 4 个具体场景。提前知道替代方案，完全不会影响行程：",
+            "現地SIMなしで旅した旅行者が共通して直面するのは、実は次の4つの場面だけ。事前に回避策を知っておけば旅の支障にはなりません。",
+            "중국 유심 없이 여행한 외국인 여행자들이 공통적으로 겪는 불편은 딱 아래 4가지입니다. 대처법만 미리 알아두면 여행에 전혀 지장이 없습니다."
           ),
         },
         {
           type: "steps",
           items: [
-            t2(
+            t4(
               "1. Smart vending machines, self-service lockers & shared power banks: Many modern grab-and-go fridges and rental power-bank stations (Meituan/Monster) require Sesame Credit (芝麻信用) or WeChat Pay Score (微信支付分), which are generally restricted to Mainland ID holders or +86 verified accounts. Workaround: Buy drinks and snacks at 7-Eleven, FamilyMart, Lawson, or local corner stores (Alipay/WeChat Pay works 100%), and carry your own CCC-certified power bank.",
-              "1. 智能自提售货柜、寄存柜与共享充电宝：很多扫码开门的冰柜和充电宝机柜依赖“芝麻信用”或“微信支付分”，外籍账号往往无法免押开启。解法：直接去 7-11、全家、罗森或街边便利店扫码付款，并随身自带符合 CCC 认证的充电宝。"
+              "1. 智能自提售货柜、寄存柜与共享充电宝：很多扫码开门的冰柜和充电宝机柜依赖“芝麻信用”或“微信支付分”，外籍账号往往无法免押开启。解法：直接去 7-11、全家、罗森或街边便利店扫码付款，并随身自带符合 CCC 认证的充电宝。",
+              "1. スマート自販機・コインロッカー・シェアモバイルバッテリー：QRで開く無人冷蔵棚やレンタルバッテリー（美団・Monster等）は中国国内向けの信用スコア（芝麻信用／WeChat Pay Score）が必要で海外アカウントでは開かないことが多め。回避策：飲み物や軽食はセブン・ファミマ・ローソン等のコンビニで買い、CCC認証済みの自前モバイルバッテリーを持ち歩きましょう。",
+              "1. 스마트 자판기·무인 보관함·공유 보조배터리: QR로 문을 여는 무인 냉장고나 공유 보조배터리(메이퇀·몬스터 등)는 중국 신용점수(즈마신용/위챗페이 스코어)가 필요해 해외 계정으로는 결제가 막히는 경우가 많습니다. 해결법: 음료·간식은 세븐일레븐·패밀리마트·로손 등 편의점에서 구매하고, CCC 인증이 있는 개인 보조배터리를 챙기세요."
             ),
-            t2(
+            t4(
               "2. Meituan, Dianping & free/local attraction mini-programs: Meituan food delivery, Dianping restaurant queue tickets, and certain municipal attraction portals (such as Harbin Ice & Snow World's official mini-program, smaller city museums, or local park reservations) often demand a +86 SMS code. Workaround: Use Ele.me inside Alipay for delivery; book major attractions on Trip.com (which handles passport booking in English); or ask your hotel front desk to register your passport under their local phone number.",
-              "2. 美团、大众点评与部分景区/免费场馆小程序：美团外卖、大众点评热门餐厅线上排号，以及部分地方景区小程序（如哈尔滨冰雪大世界官方入口、部分免费市级博物馆）常强制校验 +86 短信。解法：外卖改用支付宝内“饿了么”；景区优先通过 Trip.com 订票；免费预约场馆直接请酒店前台用他们的工作号代填你的护照预约。"
+              "2. 美团、大众点评与部分景区/免费场馆小程序：美团外卖、大众点评热门餐厅线上排号，以及部分地方景区小程序（如哈尔滨冰雪大世界官方入口、部分免费市级博物馆）常强制校验 +86 短信。解法：外卖改用支付宝内“饿了么”；景区优先通过 Trip.com 订票；免费预约场馆直接请酒店前台用他们的工作号代填你的护照预约。",
+              "2. 美団・大衆点評・一部地方観光地の予約ミニプログラム：美団デリバリー、大衆点評の人気店順番待ち、一部自治体の観光予約（ハルビン氷雪大世界の公式ミニプログラムや地方博物館など）は+86のSMS認証を求めることがあります。回避策：デリバリーはAlipay内の餓了麼を使い、主要観光地はTrip.comで予約。無料施設はホテルフロントに仕事用番号で代理予約を頼みましょう。",
+              "2. 메이퇀·따종디엔핑 및 일부 지역 명소 미니프로그램: 메이퇀 배달, 따종디엔핑 식당 웨이팅, 일부 지방 관광지(하얼빈 빙설대세계 공식 미니프로그램, 지방 무료 박물관 등)는 +86 문자 인증을 요구합니다. 해결법: 배달은 알리페이 내 어러머(Ele.me)를 쓰고, 주요 명소는 Trip.com에서 예매하세요. 무료 입장 시설은 호텔 프런트에 직원 번호로 여권 대리 예약을 부탁하면 됩니다."
             ),
-            t2(
+            t4(
               "3. Intercity minibuses & local transport in non-HSR regions: Once you leave the high-speed rail network (rural Yunnan, western Sichuan, Xinjiang, Inner Mongolia, small mountain towns), local coach stations and shared minibuses often book through WeChat mini-programs that require a +86 number so the driver can call you 15 minutes before pickup. Workaround: Ask your guesthouse or hotel host to book the seat and act as the phone contact, use Trip.com bus/transfer bookings where available, or hire a Didi/chartered car.",
-              "3. 非高铁地区的城际小巴与乡镇班车：离开高铁网后（如云南偏远县城、川西、新疆、内蒙古等），当地客运小程序或拼车司机通常必须留 +86 手机号以便发车前致电确认上车点。解法：请客栈老板或酒店前台帮忙代订并留他们的电话沟通，或在 Trip.com 预订点对点接驳/包车。"
+              "3. 非高铁地区的城际小巴与乡镇班车：离开高铁网后（如云南偏远县城、川西、新疆、内蒙古等），当地客运小程序或拼车司机通常必须留 +86 手机号以便发车前致电确认上车点。解法：请客栈老板或酒店前台帮忙代订并留他们的电话沟通，或在 Trip.com 预订点对点接驳/包车。",
+              "3. 高速鉄道のない地方の都市間ミニバス：雲南の奥地・四川西部・新疆・内モンゴルなど高速鉄道網の外へ出ると、長距離バスや乗合ミニバスは運転手が乗車15分前に電話連絡するため+86番号が必須になることがあります。回避策：宿のオーナーやホテルフロントに予約と連絡窓口をお願いするか、Trip.comの送迎・チャーター車を手配しましょう。",
+              "3. 고속철 미개통 지역의 시외 미니버스: 윈난 외곽·쓰촨 서부·신장·내몽골 등 고속철이 닿지 않는 지역에서는 기사가 출발 15분 전 전화로 탑승 위치를 확인하기 위해 +86 번호를 요구하는 경우가 많습니다. 해결법: 숙소 호스트나 호텔 프런트에 대신 예약 및 연락 창구 역할을 부탁하거나 Trip.com 셔틀·전용차를 이용하세요."
             ),
-            t2(
+            t4(
               "4. Public Wi-Fi SMS walls: Airport, mall, and cafe Wi-Fi portals in China almost universally require a +86 SMS code to log in (though major airports have passport-scanning Wi-Fi kiosks). Workaround: Stay on your international roaming eSIM data—it's faster, more private, and never asks for an SMS login.",
-              "4. 公共 Wi-Fi 短信登录墙：中国商场、餐厅和部分车站的公共 Wi-Fi 基本都需要 +86 短信验证码（大机场可用自助机扫护照取号）。解法：全程开国际漫游 eSIM 流量，省心又顺畅。"
+              "4. 公共 Wi-Fi 短信登录墙：中国商场、餐厅和部分车站的公共 Wi-Fi 基本都需要 +86 短信验证码（大机场可用自助机扫护照取号）。解法：全程开国际漫游 eSIM 流量，省心又顺畅。",
+              "4. 公共Wi-FiのSMS認証の壁：商業施設やカフェ、駅の無料Wi-Fiはほぼ+86のSMS認証が必要です（主要空港にはパスポートスキャン式Wi-Fi発券機あり）。回避策：国際ローミングeSIMのモバイルデータを使い続けるのが最速・安全でストレスゼロです。",
+              "4. 공공 와이파이 문자 인증: 중국 쇼핑몰·카페·기차역의 무료 와이파이는 대부분 +86 문자 인증이 필요합니다(대형 공항에는 여권 스캔 와이파이 키오스크 구비). 해결법: 국제 로밍 eSIM 데이터를 계속 쓰는 편이 훨씬 빠르고 안전하며 번거로움이 없습니다."
             ),
           ],
         },
@@ -122,50 +152,62 @@ const guide: Guide = {
     },
     {
       id: "skip-sim-vs-airport-sim",
-      heading: t2("Skip local SIM vs. Buy an airport +86 SIM: honest comparison", "不办本地卡 vs 机场买短期 +86 卡：客观对比"),
+      heading: t4(
+        "Skip local SIM vs. Buy an airport +86 SIM: honest comparison",
+        "不办本地卡 vs 机场买短期 +86 卡：客观对比",
+        "現地SIMなし vs 空港で短期+86 SIM購入：本音の徹底比較",
+        "현지 유심 생략 vs 공항 단기 +86 유심 구매: 솔직 비교"
+      ),
       blocks: [
         {
           type: "table",
           head: [
-            t2("Factor", "对比维度"),
-            t2("Skip Local SIM (Roaming eSIM + Ele.me + Hotel Desk)", "不办本地卡（国际漫游 eSIM + 饿了么 + 酒店前台）"),
-            t2("Buy Short-Term Airport +86 SIM", "落地机场买短期 +86 旅游卡"),
+            t4("Factor", "对比维度", "比較項目", "비교 항목"),
+            t4("Skip Local SIM (Roaming eSIM + Ele.me + Hotel Desk)", "不办本地卡（国际漫游 eSIM + 饿了么 + 酒店前台）", "現地SIMなし（ローミングeSIM＋餓了麼＋フロント活用）", "현지 유심 생략 (로밍 eSIM + 어러머 + 호텔 프런트)"),
+            t4("Buy Short-Term Airport +86 SIM", "落地机场买短期 +86 旅游卡", "空港で短期+86観光SIMを購入", "공항에서 단기 +86 관광 유심 구매"),
           ],
           rows: [
             [
-              t2("Setup time & cost", "耗时与费用"),
-              t2("2 min before flight; ~$10–25 depending on data", "出发前 2 分钟装好；约 $10–25 按流量计费"),
-              t2("20–45 min queue + passport/face scan; ~$15–30 (¥100–200)", "机场排队+护照人脸认证约 20–45 分钟；约 ¥100–200（$15–30）"),
+              t4("Setup time & cost", "耗时与费用", "準備時間・費用", "준비 시간 및 비용"),
+              t4("2 min before flight; ~$10–25 depending on data", "出发前 2 分钟装好；约 $10–25 按流量计费", "出発前に2分で設定完了／約$10〜25（データ量による）", "출국 전 2분 만에 설정 / 데이터 용량에 따라 약 $10~25"),
+              t4("20–45 min queue + passport/face scan; ~$15–30 (¥100–200)", "机场排队+护照人脸认证约 20–45 分钟；约 ¥100–200（$15–30）", "空港で20〜45分待機＋パスポート＆顔認証／約100〜200元（$15〜30）", "공항 대기 및 여권·안면 인증 20~45분 / 약 100~200위안 ($15~30)"),
             ],
             [
-              t2("International apps (Google, WhatsApp, Instagram)", "海外常用 App 连通性"),
-              t2("Works directly out of the box via roaming", "走国际漫游，Google/WhatsApp/IG 等直接可用"),
-              t2("Local Chinese network only (same restrictions as direct hotel Wi-Fi)", "仅限本地网络（与直连酒店 Wi-Fi 相同限制）"),
+              t4("International apps (Google, WhatsApp, Instagram)", "海外常用 App 连通性", "海外アプリ（Google/LINE/Instagram等）", "해외 앱 연결성 (구글·카카오톡·인스타그램)"),
+              t4("Works directly out of the box via roaming", "走国际漫游，Google/WhatsApp/IG 等直接可用", "国際ローミング経由でそのまま利用可能", "국제 로밍망을 통해 별도 설정 없이 바로 사용 가능"),
+              t4("Local Chinese network only (same restrictions as direct hotel Wi-Fi)", "仅限本地网络（与直连酒店 Wi-Fi 相同限制）", "中国国内回線のみ（ホテルWi-Fi直結と同じ制限）", "중국 현지 망만 이용 (호텔 와이파이 직결과 동일한 제한)"),
             ],
             [
-              t2("SMS verification reliability", "收短信验证码成功率"),
-              t2("Uses your home number (works on Alipay/WeChat/Didi/12306)", "用境外号（支付宝/微信/滴滴/12306 均可收）"),
-              t2("Surprisingly patchy—short-term tourist SIMs still fail ~40–50% of strict domestic SMS checks", "实测坑多：短期旅游卡在很多国内 App 仍会收不到约一半验证码"),
+              t4("SMS verification reliability", "收短信验证码成功率", "SMS認証コードの受信率", "SMS 인증번호 수신 안정성"),
+              t4("Uses your home number (works on Alipay/WeChat/Didi/12306)", "用境外号（支付宝/微信/滴滴/12306 均可收）", "普段の海外番号を使用（Alipay/WeChat/DiDi/12306は受信OK）", "본인 해외 번호 사용 (알리페이·위챗·디디·12306 모두 수신)"),
+              t4("Surprisingly patchy—short-term tourist SIMs still fail ~40–50% of strict domestic SMS checks", "实测坑多：短期旅游卡在很多国内 App 仍会收不到约一半验证码", "意外と不安定：短期観光SIMは国内アプリの厳格なSMS認証の約40〜50%で届かない", "의외로 불안정: 단기 관광 유심도 중국 내 까다로운 앱 문자 인증의 약 40~50%가 실패"),
             ],
             [
-              t2("Post-trip account risk", "离境后账号风险"),
-              t2("Zero—your home number stays yours forever", "零风险——你的海外手机号永久归你所有"),
-              t2("HIGH—carriers recycle inactive numbers; must unbind every app before leaving", "高风险——停机后号码会被运营商回收重卖，离境前必须逐一解绑"),
+              t4("Post-trip account risk", "离境后账号风险", "帰国後のアカウントリスク", "귀국 후 계정 보안 위험"),
+              t4("Zero—your home number stays yours forever", "零风险——你的海外手机号永久归你所有", "ゼロ（自分の番号なので永久に安全）", "없음 (본인 번호가 영구 유지됨)"),
+              t4("HIGH—carriers recycle inactive numbers; must unbind every app before leaving", "高风险——停机后号码会被运营商回收重卖，离境前必须逐一解绑", "高リスク：解約後に番号が再利用されるため、出国前に全アプリの紐付け解除が必須", "높음: 만료 후 통신사가 번호를 재할당하므로 출국 전 모든 앱 연동 해제 필수"),
             ],
             [
-              t2("Best for", "最适合人群"),
-              t2("95% of tourists staying 3 days to 3 weeks", "95% 停留 3 天至 3 周的自由行游客"),
-              t2("Long stays (1–3+ months), rural off-grid travel, or business travelers needing local voice calls", "停留 1–3 个月以上、深度偏远地区自驾/背包客，或有大量本地通话需求的商务客"),
+              t4("Best for", "最适合人群", "おすすめな人", "추천 대상"),
+              t4("95% of tourists staying 3 days to 3 weeks", "95% 停留 3 天至 3 周的自由行游客", "3日〜3週間の一般的な旅行者の95%", "3일~3주 일정 일반 자유여행객의 95%"),
+              t4("Long stays (1–3+ months), rural off-grid travel, or business travelers needing local voice calls", "停留 1–3 个月以上、深度偏远地区自驾/背包客，或有大量本地通话需求的商务客", "1〜3か月以上の長期滞在、秘境・地方の深掘り旅、現地通話が多い出張者", "1~3개월 이상 장기 체류, 오지·지방 심층 여행, 현지 통화가 잦은 출장자"),
             ],
           ],
         },
         {
           type: "callout",
           tone: "danger",
-          title: t2("CRITICAL WARNING: Tourist +86 SIMs fail SMS checks AND get recycled!", "重磅警告：短期旅游卡不仅常收不到验证码，而且离境后会被回收！"),
-          text: t2(
+          title: t4(
+            "CRITICAL WARNING: Tourist +86 SIMs fail SMS checks AND get recycled!",
+            "重磅警告：短期旅游卡不仅常收不到验证码，而且离境后会被回收！",
+            "重要警告：短期+86観光SIMはSMS失敗が多い上、帰国後に番号が再利用されます！",
+            "중요 경고: 단기 +86 관광 유심은 문자 인증 실패가 잦고 귀국 후 번호가 재활용됩니다!"
+          ),
+          text: t4(
             "Two hard lessons learned by travelers who bought a 15-day or 30-day airport SIM: (1) Short-term tourist plans are frequently flagged as low-trust or virtual-tier numbers by domestic platforms, so roughly half of automated SMS verification codes simply never arrive. (2) Once your plan expires after you fly home, China's telecom carriers recycle that +86 number to a brand-new customer within months. If your Alipay, WeChat, Didi, or 12306 account is still bound to that tourist number, the next owner can trigger password resets or lock your account. ALWAYS switch your accounts back to your home number (or unbind the +86 SIM) before you board your departure flight!",
-            "无数买过 15 天/30 天机场旅游卡的游客踩过两个大坑：（1）短期旅游卡经常被国内风控识别为临时/低权重号段，大约一半的平台短信验证码根本收不到；（2）离境后一旦套餐到期停机，运营商几个月内就会把这个 +86 号码回收并卖给下一个人。如果你把支付宝、微信、滴滴或 12306 绑定在了这张临时卡上，下一任号主就可能误登或锁死你的账号。登机离境前务必全部换绑回你的海外手机号！"
+            "无数买过 15 天/30 天机场旅游卡的游客踩过两个大坑：（1）短期旅游卡经常被国内风控识别为临时/低权重号段，大约一半的平台短信验证码根本收不到；（2）离境后一旦套餐到期停机，运营商几个月内就会把这个 +86 号码回收并卖给下一个人。如果你把支付宝、微信、滴滴或 12306 绑定在了这张临时卡上，下一任号主就可能误登或锁死你的账号。登机离境前务必全部换绑回你的海外手机号！",
+            "空港で15日・30日SIMを購入した旅行者が経験する2つの落とし穴：①短期観光プランの番号は国内プラットフォーム側で信用度の低い番号帯と判定されやすく、自動SMS認証コードの約半数が届きません。②帰国後にプランが失効すると、数か月以内にその+86番号は別の新規契約者へ再割り当てされます。Alipay・WeChat・DiDi・12306に紐付けたままにすると、次の持ち主がパスワード再設定やログインを試みる危険があります。帰国便に乗る前に必ず元の海外番号へ戻してください！",
+            "공항에서 15일·30일 유심을 샀던 여행객들이 겪는 두 가지 함정: ① 단기 관광 요금제 번호는 중국 플랫폼에서 신뢰도가 낮은 번호로 분류되는 경우가 많아 자동 SMS 인증번호의 절반 가까이가 도착하지 않습니다. ② 귀국 후 요금제가 만료되면 몇 달 내로 통신사가 해당 +86 번호를 새 가입자에게 재할당합니다. 알리페이·위챗·디디·12306에 연동한 채 방치하면 다음 사용자가 비밀번호를 재설정하거나 계정이 잠길 수 있습니다. 귀국 비행기를 타기 전 반드시 원래 해외 번호로 변경(연동 해제)하세요!"
           ),
         },
         { type: "affiliate", id: "esim" },
@@ -173,40 +215,58 @@ const guide: Guide = {
     },
     {
       id: "hotel-reception-help",
-      heading: t2("How to ask hotel reception for help (with tappable Chinese cards)", "如何请酒店前台帮忙代劳？（直接展示中文卡片）"),
+      heading: t4(
+        "How to ask hotel reception for help (with tappable Chinese cards)",
+        "如何请酒店前台帮忙代劳？（直接展示中文卡片）",
+        "ホテルのフロントに頼むコツ（そのまま見せる中国語カード付き）",
+        "호텔 프런트에 도움 요청하기 (바로 보여주는 중국어 카드)"
+      ),
       blocks: [
         {
           type: "p",
-          text: t2(
+          text: t4(
             "Chinese hotel front desks—especially at chains like Atour (亚朵), Ji Hotel (全季), and international brands—are remarkably helpful with foreign guests. Need a +86 number to book a free museum slot, receive a food delivery call, or confirm a local minibus pickup? Just walk up to reception with a smile and show one of the cards below:",
-            "中国正规酒店前台（尤其是亚朵、全季及国际连锁）对帮外宾处理小麻烦非常热心。只要遇到必须填 +86 手机号的免费景点预约、外卖接听或小巴确认，微笑走到前台出示下面任意一张中文卡即可："
+            "中国正规酒店前台（尤其是亚朵、全季及国际连锁）对帮外宾处理小麻烦非常热心。只要遇到必须填 +86 手机号的免费景点预约、外卖接听或小巴确认，微笑走到前台出示下面任意一张中文卡即可：",
+            "中国のホテルフロント（特に亜朶ホテル・全季ホテルや外資系チェーン）は外国人宿泊客へのサポートがとても親切です。無料博物館の予約やデリバリーの受け取り、地方バスの連絡先で+86番号が必要になったら、笑顔で下のカードを見せてみてください。",
+            "중국 호텔 프런트(특히 아투어·지호텔 및 글로벌 체인)는 외국인 투숙객을 매우 친절히 도와줍니다. 무료 박물관 예약, 배달 연락처, 지방 미니버스 픽업 확인 등으로 +86 번호가 필요하다면 미소 지으며 아래 카드를 보여 주세요."
           ),
         },
         {
           type: "show",
           zh: "你好！我是住店客人，我没有中国手机号。请问能麻烦您用前台电话帮我预约一下这个景点/餐厅吗？这是我的护照，非常感谢！",
           pinyin: "Nǐ hǎo! Wǒ shì zhù diàn kè rén, wǒ méi yǒu Zhōng guó shǒu jī hào. Qǐng wèn néng má fan nín yòng qián tái diàn huà bāng wǒ yù yuē yī xià zhè ge jǐng diǎn / cān tīng ma? Zhè shì wǒ de hù zhào, fēi cháng gǎn xiè!",
-          meaning: t2(
+          meaning: t4(
             "Hello! I'm a hotel guest and don't have a Chinese phone number. Could you help me book this attraction/restaurant using the front desk phone? Here is my passport—thank you so much!",
-            "请酒店前台帮忙用本地号码预约景点或餐厅（点击全屏展示）"
+            "请酒店前台帮忙用本地号码预约景点或餐厅（点击全屏展示）",
+            "ホテルのフロントに現地番号で観光地やレストランの予約をお願いするカード（タップで全画面表示）",
+            "호텔 프런트에 현지 번호로 관광지·식당 대리 예약을 부탁하는 카드 (탭하여 전체 화면)"
           ),
         },
         {
           type: "show",
           zh: "你好！我想点一份外卖（或预约当地班车），但需要填中国手机号。请问我可以填酒店前台的电话吗？到了请通知我房间号，谢谢！",
           pinyin: "Nǐ hǎo! Wǒ xiǎng diǎn yī fèn wài mài (huò yù yuē dāng dì bān chē), dàn xū yào tián Zhōng guó shǒu jī hào. Qǐng wèn wǒ kě yǐ tián jiǔ diàn qián tái de diàn huà ma? Dào le qǐng tōng zhī wǒ fáng jiān hào, xiè xie!",
-          meaning: t2(
+          meaning: t4(
             "Hello! I'd like to order food delivery (or book a local bus) that requires a Chinese phone number. May I enter the hotel front desk number and have you call my room when it arrives? Thank you!",
-            "请酒店前台帮忙留电话收外卖或确认当地接驳车（点击全屏展示）"
+            "请酒店前台帮忙留电话收外卖或确认当地接驳车（点击全屏展示）",
+            "デリバリー受取や地方バス予約の連絡先にホテルフロント番号を使ってよいか確認するカード（タップで全画面表示）",
+            "배달 수령이나 현지 셔틀 연락처로 호텔 프런트 번호를 써도 될지 묻는 카드 (탭하여 전체 화면)"
           ),
         },
         {
           type: "callout",
           tone: "tip",
-          title: t2("Pro tip: Dual-SIM hybrid for 3+ week trips", "进阶技巧：3 周以上长途旅行的双卡方案"),
-          text: t2(
+          title: t4(
+            "Pro tip: Dual-SIM hybrid for 3+ week trips",
+            "进阶技巧：3 周以上长途旅行的双卡方案",
+            "上級テクニック：3週間以上の長期旅はデュアルSIM併用が最強",
+            "프로 팁: 3주 이상 장기 여행이라면 듀얼심(Dual-SIM) 조합"
+          ),
+          text: t4(
             "If you are traveling for a month or heading deep into rural Yunnan, Xinjiang, or Heilongjiang and truly want a +86 number, keep your international roaming eSIM active as your primary data line and insert a cheap physical +86 SIM strictly for local calls and one-off booking SMS—never tie your main Alipay/WeChat login to the temporary SIM.",
-            "如果你打算玩满一个月或深入云南、新疆、东北偏远地区且确实需要本地通话，建议把国际漫游 eSIM 设为主流量卡，再插一张廉价实体 +86 卡仅用于打本地电话和临时订车——绝对不要把主支付宝/微信账号绑在临时卡上。"
+            "如果你打算玩满一个月或深入云南、新疆、东北偏远地区且确实需要本地通话，建议把国际漫游 eSIM 设为主流量卡，再插一张廉价实体 +86 卡仅用于打本地电话和临时订车——绝对不要把主支付宝/微信账号绑在临时卡上。",
+            "1か月以上の滞在や雲南・新疆・黒竜江省の地方深掘り旅でどうしても+86番号が欲しい場合は、国際ローミングeSIMをメインのデータ回線にしつつ、安価な物理+86 SIMを現地通話・一時予約専用として挿すのがベスト。メインのAlipay・WeChatアカウントは絶対に短期SIMへ紐付けないでください。",
+            "한 달 이상 체류하거나 윈난·신장·헤이룽장성 등 외곽 지역을 깊이 여행해 +86 번호가 꼭 필요하다면, 국제 로밍 eSIM을 메인 데이터 회선으로 두고 저렴한 실물 +86 유심은 현지 통화·일회성 예약용으로만 쓰세요. 메인 알리페이·위챗 계정은 절대 임시 유심에 연동하지 마세요."
           ),
         },
         { type: "tool", tool: "esim-calculator" },

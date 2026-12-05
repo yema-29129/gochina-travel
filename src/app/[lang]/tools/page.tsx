@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight } from "lucide-react";
-import { href, isLang, t2, tx } from "@/lib/i18n";
+import { href, isLang, t4, tx } from "@/lib/i18n";
 import { buildMetadata, breadcrumbLd } from "@/lib/seo";
 import { TOOLS } from "@/data/tools";
 import { UI } from "@/data/ui";
@@ -11,10 +11,17 @@ import { IconBox } from "@/components/IconBox";
 import { JsonLd } from "@/components/JsonLd";
 
 type P = { params: Promise<{ lang: string }> };
-const title = t2("Free China Travel Tools & Calculators", "免费中国旅行工具与计算器");
-const description = t2(
+const title = t4(
+  "Free China Travel Tools & Calculators",
+  "免费中国旅行工具与计算器",
+  "中国旅行の無料ツール＆計算機",
+  "무료 중국 여행 도구 & 계산기"
+);
+const description = t4(
   "Visa-free route checker, Alipay fee calculator, ticket release alarm, eSIM data calculator, allergy cards, pharmacy cards, power bank checker and more.",
-  "免签路线检查器、支付宝手续费计算器、放票闹钟、eSIM 流量计算器、过敏卡、药店卡、充电宝自检等更多工具。"
+  "免签路线检查器、支付宝手续费计算器、放票闹钟、eSIM 流量计算器、过敏卡、药店卡、充电宝自检等更多工具。",
+  "ビザ免除ルート診断、アリペイ手数料計算、チケット発売アラーム、eSIMデータ量計算、アレルギーカード、薬局カード、モバイルバッテリーチェックなど実用ツールをまとめました。",
+  "무비자 경로 확인기, 알리페이 수수료 계산기, 티켓 오픈 알람, eSIM 데이터 계산기, 알레르기·약국 카드, 보조배터리 규정 체크까지 한곳에 모았습니다."
 );
 
 export async function generateMetadata({ params }: P): Promise<Metadata> {

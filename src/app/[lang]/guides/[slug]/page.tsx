@@ -87,28 +87,28 @@ export default async function GuidePage({ params }: P) {
   const railAction =
     slug === "airports"
       ? {
-          badge: { en: "Late Arrival?", zh: "深夜落地？" },
-          title: { en: "Pre-Book English Airport Pickup", zh: "预订英文举牌接机" },
-          desc: { en: "Fixed price from ~$28 USD · Free flight-delay wait.", zh: "一口价约 $28 美元起 · 航班延误免费等。" },
-          cta: { en: "Check Pickup Prices", zh: "查看接机一口价" },
+          badge: t4("Late Arrival?", "深夜落地？", "深夜到着ですか？", "심야 도착인가요?"),
+          title: t4("Pre-Book English Airport Pickup", "预订英文举牌接机", "空港送迎を事前予約（ネームボード）", "공항 픽업 사전 예약 (영문 피켓)"),
+          desc: t4("Fixed price from ~$28 USD · Free flight-delay wait.", "一口价约 $28 美元起 · 航班延误免费等。", "定額約4,200円〜・フライト遅延時も無料待機。", "정액 약 3만 8천원~ · 항공편 연착 무료 대기."),
+          cta: t4("Check Pickup Prices", "查看接机一口价", "送迎料金を見る", "픽업 요금 확인"),
           href: "#arrival-pickup",
           external: false,
         }
       : slug === "domestic-flights"
         ? {
-            badge: { en: "3-Second Check", zh: "3 秒自检" },
-            title: { en: "Will Security Confiscate Your Power Bank?", zh: "你的充电宝会被没收吗？" },
-            desc: { en: "Calculate Wh & check the CCC domestic flight rule instantly.", zh: "立刻换算 Wh 并核对国内航班 CCC 规定。" },
-            cta: { en: "Run Instant Check", zh: "立即自检" },
+            badge: t4("3-Second Check", "3 秒自检", "3秒チェック", "3초 자가 진단"),
+            title: t4("Will Security Confiscate Your Power Bank?", "你的充电宝会被没收吗？", "モバイルバッテリーは没収される？", "내 보조배터리 압수될까요?"),
+            desc: t4("Calculate Wh & check the CCC domestic flight rule instantly.", "立刻换算 Wh 并核对国内航班 CCC 规定。", "Wh換算と中国国内線CCC認証ルールを即チェック。", "Wh 계산과 중국 국내선 CCC 규정을 바로 확인하세요."),
+            cta: t4("Run Instant Check", "立即自检", "今すぐ判定する", "바로 확인하기"),
             href: "#power-bank-ccc",
             external: false,
           }
         : slug === "metro-didi-maps"
           ? {
-              badge: { en: "In the Taxi?", zh: "正在打车？" },
-              title: { en: "Live Taxi Address Show-Card", zh: "实时出租车全屏地址卡" },
-              desc: { en: "Type your hotel address & show it full-screen to the driver.", zh: "输入酒店中文地址，一键全屏给司机看。" },
-              cta: { en: "Jump to Taxi Card", zh: "打开地址卡" },
+              badge: t4("In the Taxi?", "正在打车？", "タクシー乗車中？", "택시 탑승 중인가요?"),
+              title: t4("Live Taxi Address Show-Card", "实时出租车全屏地址卡", "運転手に見せる中国語住所カード", "기사님께 보여주는 전체화면 주소 카드"),
+              desc: t4("Type your hotel address & show it full-screen to the driver.", "输入酒店中文地址，一键全屏给司机看。", "ホテルの中国語住所を特大表示してそのまま提示。", "호텔 중국어 주소를 입력해 큰 글씨로 바로 보여주세요."),
+              cta: t4("Jump to Taxi Card", "打开地址卡", "住所カードを開く", "주소 카드 열기"),
               href: "#taxis",
               external: false,
             }

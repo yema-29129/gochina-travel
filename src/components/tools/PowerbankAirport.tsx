@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { AlertTriangle, BatteryCharging, CheckCircle2, Plane, ShieldX, Clock } from "lucide-react";
-import { Lang, L, t2, tx } from "@/lib/i18n";
+import { Lang, L, t4, tx } from "@/lib/i18n";
 import { AffiliateBox } from "@/components/AffiliateBox";
 
 type TransportType = "intl_only" | "domestic" | "hsr_only";
@@ -28,96 +28,216 @@ interface AirportPair {
 const AIRPORT_PAIRS: AirportPair[] = [
   {
     id: "shanghai",
-    label: t2("Shanghai: Pudong (PVG) ↔ Hongqiao (SHA)", "上海：浦东（PVG）↔ 虹桥（SHA）"),
+    label: t4(
+      "Shanghai: Pudong (PVG) ↔ Hongqiao (SHA)",
+      "上海：浦东（PVG）↔ 虹桥（SHA）",
+      "上海：浦東（PVG）↔ 虹橋（SHA）",
+      "상하이: 푸둥(PVG) ↔ 훙차오(SHA)",
+    ),
     codes: "PVG ↔ SHA",
-    distance: t2("~55 km across Shanghai", "横跨上海约 55 公里"),
+    distance: t4(
+      "~55 km across Shanghai",
+      "横跨上海约 55 公里",
+      "上海市内を横断 約55km",
+      "상하이 도심 횡단 약 55km",
+    ),
     immigMin: 45,
     baggageMin: 30,
     crossCityMin: 55,
-    crossCityNote: t2(
+    crossCityNote: t4(
       "Airport Link Line express train (~40 min ride + 15 min wait/walk)",
-      "市域机场联络线快铁（约 40 分钟车程 + 15 分钟候车步行）"
+      "市域机场联络线快铁（约 40 分钟车程 + 15 分钟候车步行）",
+      "市域機場連絡線（乗車約40分＋待ち時間・徒歩約15分）",
+      "공항연결선 급행열차 (탑승 약 40분 + 대기·도보 약 15분)",
     ),
     cutoffMin: 45,
     bufferMin: 45,
     minSafeHours: 4.5,
     dangerBelowHours: 3.5,
-    recommendedText: t2("At least 4.5–5 hours recommended (below 3.5 hours = very high risk of missing your flight).", "建议至少预留 4.5–5 小时以上（低于 3.5 小时极高概率误机）。"),
+    recommendedText: t4(
+      "At least 4.5–5 hours recommended (below 3.5 hours = very high risk of missing your flight).",
+      "建议至少预留 4.5–5 小时以上（低于 3.5 小时极高概率误机）。",
+      "最低4.5〜5時間以上の乗り継ぎ時間を推奨（3.5時間未満は乗り遅れリスクが極めて高いです）。",
+      "최소 4.5~5시간 이상 권장 (3.5시간 미만은 비행기를 놓칠 위험이 매우 높습니다).",
+    ),
   },
   {
     id: "chengdu",
-    label: t2("Chengdu: Tianfu (TFU) ↔ Shuangliu (CTU)", "成都：天府（TFU）↔ 双流（CTU）"),
+    label: t4(
+      "Chengdu: Tianfu (TFU) ↔ Shuangliu (CTU)",
+      "成都：天府（TFU）↔ 双流（CTU）",
+      "成都：天府（TFU）↔ 双流（CTU）",
+      "청두: 톈푸(TFU) ↔ 솽류(CTU)",
+    ),
     codes: "TFU ↔ CTU",
-    distance: t2("~70 km between airports", "两机场相距近 70 公里"),
+    distance: t4(
+      "~70 km between airports",
+      "两机场相距近 70 公里",
+      "両空港間は約70km",
+      "두 공항 간 거리 약 70km",
+    ),
     immigMin: 45,
     baggageMin: 30,
     crossCityMin: 65,
-    crossCityNote: t2(
+    crossCityNote: t4(
       "Metro Line 18 → Line 19 direct express (~50–65 min + walking/waiting)",
-      "地铁 18 号线换 19 号线直快车（约 50–65 分钟 + 换乘候车）"
+      "地铁 18 号线换 19 号线直快车（约 50–65 分钟 + 换乘候车）",
+      "地下鉄18号線→19号線快速直通（約50〜65分＋乗り換え・待ち時間）",
+      "지하철 18호선 → 19호선 직통 급행 (약 50~65분 + 환승·대기)",
     ),
     cutoffMin: 45,
     bufferMin: 45,
     minSafeHours: 5.0,
     dangerBelowHours: 4.0,
-    recommendedText: t2("At least 5–5.5 hours recommended (below 4 hours = high risk of missing your flight).", "建议至少预留 5–5.5 小时以上（低于 4 小时高概率误机）。"),
+    recommendedText: t4(
+      "At least 5–5.5 hours recommended (below 4 hours = high risk of missing your flight).",
+      "建议至少预留 5–5.5 小时以上（低于 4 小时高概率误机）。",
+      "最低5〜5.5時間以上の乗り継ぎ時間を推奨（4時間未満は乗り遅れリスクが高いです）。",
+      "최소 5~5.5시간 이상 권장 (4시간 미만은 비행기를 놓칠 위험이 높습니다).",
+    ),
   },
   {
     id: "beijing",
-    label: t2("Beijing: Daxing (PKX) ↔ Capital (PEK)", "北京：大兴（PKX）↔ 首都（PEK）"),
+    label: t4(
+      "Beijing: Daxing (PKX) ↔ Capital (PEK)",
+      "北京：大兴（PKX）↔ 首都（PEK）",
+      "北京：大興（PKX）↔ 首都（PEK）",
+      "베이징: 다싱(PKX) ↔ 서우두(PEK)",
+    ),
     codes: "PKX ↔ PEK",
-    distance: t2("~85 km north–south across Beijing", "南北纵跨整个北京市近 85 公里"),
+    distance: t4(
+      "~85 km north–south across Beijing",
+      "南北纵跨整个北京市近 85 公里",
+      "北京市内を南北に縦断 約85km",
+      "베이징 남북 종단 약 85km",
+    ),
     immigMin: 50,
     baggageMin: 35,
     crossCityMin: 110,
-    crossCityNote: t2(
+    crossCityNote: t4(
       "Daxing Express + city metro transfer + Capital Airport Express, or taxi (~90–120 min)",
-      "大兴机场线 + 市区地铁换乘 + 首都机场线，或打车（约 90–120 分钟）"
+      "大兴机场线 + 市区地铁换乘 + 首都机场线，或打车（约 90–120 分钟）",
+      "大興空港線＋市内地下鉄乗換＋首都空港線、またはタクシー（約90〜120分）",
+      "다싱공항선 + 시내 지하철 환승 + 서우두공항선, 또는 택시 (약 90~120분)",
     ),
     cutoffMin: 45,
     bufferMin: 45,
     minSafeHours: 6.0,
     dangerBelowHours: 4.5,
-    recommendedText: t2("At least 6 hours recommended (below 4.5 hours = very high risk of missing your flight).", "建议至少预留 6 小时以上（低于 4.5 小时极高概率误机）。"),
+    recommendedText: t4(
+      "At least 6 hours recommended (below 4.5 hours = very high risk of missing your flight).",
+      "建议至少预留 6 小时以上（低于 4.5 小时极高概率误机）。",
+      "最低6時間以上の乗り継ぎ時間を推奨（4.5時間未満は乗り遅れリスクが極めて高いです）。",
+      "최소 6시간 이상 권장 (4.5시간 미만은 비행기를 놓칠 위험이 매우 높습니다).",
+    ),
   },
 ];
 
 const U = {
-  partA: t2("Part A: Will My Power Bank Be Confiscated? (3-Step CCC Checker)", "子工具 A：我的充电宝在中国会被没收吗？（3 步 CCC 自检）"),
-  step1: t2("Step 1 — What transport will you take in China?", "第 1 步——你在中国要坐哪种交通工具？"),
-  tIntl: t2("International Flight ONLY (e.g. NYC → Shanghai → Tokyo)", "仅国际/港澳台航班（例如纽约 → 上海 → 东京，不含国内段）"),
-  tDom: t2("Includes China Domestic Flights (e.g. Shanghai → Xi'an / Chengdu)", "包含中国境内国内航班（例如上海 → 西安 / 成都）"),
-  tHsr: t2("High-Speed Bullet Trains & Subways ONLY", "只坐高铁和地铁（不坐国内飞机）"),
-  step2: t2("Step 2 — Does your power bank have a clear oval CCC logo?", "第 2 步——充电宝外壳是否清晰印有椭圆形 CCC 标志？"),
-  cccYes: t2("Yes — clear oval CCC logo printed", "有——清晰印有椭圆形 CCC 标志"),
-  cccNo: t2("No — bought overseas (only CE / FCC / UL)", "没有——海外购买（只有 CE / FCC / UL 标志）"),
-  cccBad: t2("Scratched off / Unreadable", "字迹磨损 / 看不清参数"),
-  compareLeft: t2("Overseas marks (NOT accepted on China domestic flights)", "海外常见标志（中国国内航班不认可）"),
-  compareRight: t2("China Compulsory Certification (Required for domestic flights)", "中国强制性产品认证（国内航班必备）"),
-  step3: t2("Step 3 — Power bank capacity (mAh & cell voltage)", "第 3 步——充电宝容量参数（mAh 与电芯电压）"),
-  mahLabel: t2("Capacity (mAh)", "容量（mAh）"),
-  voltLabel: t2("Nominal Cell Voltage (V)", "标称电芯电压（V）"),
-  voltHint: t2(
+  partA: t4(
+    "Part A: Will My Power Bank Be Confiscated? (3-Step CCC Checker)",
+    "子工具 A：我的充电宝在中国会被没收吗？（3 步 CCC 自检）",
+    "ツールA：モバイルバッテリーは没収される？（3ステップCCCチェック）",
+    "도구 A: 내 보조배터리, 중국에서 압수될까? (3단계 CCC 자가진단)",
+  ),
+  step1: t4(
+    "Step 1 — What transport will you take in China?",
+    "第 1 步——你在中国要坐哪种交通工具？",
+    "ステップ1：中国国内で利用する交通機関は？",
+    "1단계 — 중국에서 어떤 교통수단을 이용하나요?",
+  ),
+  tIntl: t4(
+    "International Flight ONLY (e.g. NYC → Shanghai → Tokyo)",
+    "仅国际/港澳台航班（例如纽约 → 上海 → 东京，不含国内段）",
+    "国際線のみ（例：東京 → 上海 → バンコクなど中国国内線なし）",
+    "국제선만 이용 (예: 인천 → 상하이 → 방콕, 중국 국내선 없음)",
+  ),
+  tDom: t4(
+    "Includes China Domestic Flights (e.g. Shanghai → Xi'an / Chengdu)",
+    "包含中国境内国内航班（例如上海 → 西安 / 成都）",
+    "中国国内線を利用する（例：上海 → 西安・成都など）",
+    "중국 국내선 포함 (예: 상하이 → 시안 / 청두)",
+  ),
+  tHsr: t4(
+    "High-Speed Bullet Trains & Subways ONLY",
+    "只坐高铁和地铁（不坐国内飞机）",
+    "高速鉄道・地下鉄のみ（中国国内線には乗らない）",
+    "고속철도·지하철만 이용 (중국 국내선 미이용)",
+  ),
+  step2: t4(
+    "Step 2 — Does your power bank have a clear oval CCC logo?",
+    "第 2 步——充电宝外壳是否清晰印有椭圆形 CCC 标志？",
+    "ステップ2：本体に楕円形の「CCC」マークが鮮明に印字されていますか？",
+    "2단계 — 보조배터리에 타원형 CCC 인증 마크가 선명하게 찍혀 있나요?",
+  ),
+  cccYes: t4(
+    "Yes — clear oval CCC logo printed",
+    "有——清晰印有椭圆形 CCC 标志",
+    "あり（楕円形のCCCマークがはっきり読める）",
+    "있음 — 타원형 CCC 마크가 선명함",
+  ),
+  cccNo: t4(
+    "No — bought overseas (only CE / FCC / UL)",
+    "没有——海外购买（只有 CE / FCC / UL 标志）",
+    "なし（日本・海外で購入／PSE・CE・FCC・ULのみ）",
+    "없음 — 한국/해외 구매 (KC·CE·FCC·UL 마크만 있음)",
+  ),
+  cccBad: t4(
+    "Scratched off / Unreadable",
+    "字迹磨损 / 看不清参数",
+    "印字がかすれて読めない・容量表記がない",
+    "글씨가 지워짐 / 용량 표기 판독 불가",
+  ),
+  compareLeft: t4(
+    "Overseas marks (NOT accepted on China domestic flights)",
+    "海外常见标志（中国国内航班不认可）",
+    "海外・日本の認証マーク（中国国内線では不可）",
+    "해외 인증 마크 (중국 국내선 미인정)",
+  ),
+  compareRight: t4(
+    "China Compulsory Certification (Required for domestic flights)",
+    "中国强制性产品认证（国内航班必备）",
+    "中国強制認証 CCCマーク（中国国内線で必須）",
+    "중국 강제인증(CCC) 마크 (국내선 탑승 필수)",
+  ),
+  step3: t4(
+    "Step 3 — Power bank capacity (mAh & cell voltage)",
+    "第 3 步——充电宝容量参数（mAh 与电芯电压）",
+    "ステップ3：バッテリー容量（mAh）と定格電圧（V）",
+    "3단계 — 보조배터리 용량(mAh) 및 셀 전압(V)",
+  ),
+  mahLabel: t4("Capacity (mAh)", "容量（mAh）", "容量（mAh）", "용량 (mAh)"),
+  voltLabel: t4("Nominal Cell Voltage (V)", "标称电芯电压（V）", "定格セル電圧（V）", "정격 셀 전압 (V)"),
+  voltHint: t4(
     "Default is 3.7V (internal battery cell voltage). Do NOT use the 5V USB output voltage!",
-    "默认 3.7V（内部电芯电压）。注意不要误看成 USB 输出口电压 5V！"
+    "默认 3.7V（内部电芯电压）。注意不要误看成 USB 输出口电压 5V！",
+    "標準は 3.7V（内蔵セルの電圧）です。USB出力の 5V と間違えないようご注意ください。",
+    "기본값은 3.7V(내부 배터리 셀 전압)입니다. USB 출력 전압인 5V와 혼동하지 마세요!",
   ),
-  energyLabel: t2("Calculated Rated Energy", "计算额定能量"),
-  partB: t2("Part B: Same-City Airport Transfer Time Calculator", "子工具 B：同城双机场转机最小安全时间计算器"),
-  partBIntro: t2(
+  energyLabel: t4("Calculated Rated Energy", "计算额定能量", "計算された定格電力量", "계산된 정격 에너지"),
+  partB: t4(
+    "Part B: Same-City Airport Transfer Time Calculator",
+    "子工具 B：同城双机场转机最小安全时间计算器",
+    "ツールB：同一都市・異空港乗り継ぎ 必要時間シミュレーター",
+    "도구 B: 같은 도시 다른 공항 환승 최소 안전시간 계산기",
+  ),
+  partBIntro: t4(
     "Shanghai, Chengdu and Beijing each have two major airports far apart. Check if your layover is safe before booking.",
-    "上海、成都和北京各有两个相距很远的大型机场。订票前先算清你的转机时间够不够。"
+    "上海、成都和北京各有两个相距很远的大型机场。订票前先算清你的转机时间够不够。",
+    "上海・成都・北京には互いに大きく離れた2つの主要空港があります。航空券を予約する前に乗り継ぎ時間が足りるか確認しましょう。",
+    "상하이·청두·베이징에는 서로 멀리 떨어진 대형 공항이 2곳씩 있습니다. 항공권 예매 전 환승 시간이 충분한지 미리 계산해 보세요.",
   ),
-  pairLabel: t2("Select airport transfer pair", "选择跨场转机机场组合"),
-  layoverLabel: t2("Your scheduled layover time (hours)", "你预留的转机总时间（小时）"),
-  breakdownTitle: t2("Minimum Safe Time Breakdown (T_min)", "最短安全时间拆解（T_min）"),
-  immig: t2("Immigration & border control", "入境边检"),
-  baggage: t2("Baggage claim", "提取行李"),
-  cross: t2("Cross-city airport transfer", "跨机场交通与候车步行"),
-  cutoff: t2("Next flight check-in cutoff", "下程人工柜台截载"),
-  buffer: t2("Safety buffer", "防延误缓冲时间"),
-  totalMin: t2("Calculated minimum (T_min)", "计算最短耗时（T_min）"),
-  hoursUnit: t2("hours", "小时"),
-  minsUnit: t2("min", "分钟"),
+  pairLabel: t4("Select airport transfer pair", "选择跨场转机机场组合", "乗り継ぎ空港の組み合わせを選択", "환승할 공항 조합 선택"),
+  layoverLabel: t4("Your scheduled layover time (hours)", "你预留的转机总时间（小时）", "予定している乗り継ぎ時間（時間）", "예정된 총 환승 시간 (시간)"),
+  breakdownTitle: t4("Minimum Safe Time Breakdown (T_min)", "最短安全时间拆解（T_min）", "最低限必要な時間の内訳（T_min）", "최소 안전시간 상세 내역 (T_min)"),
+  immig: t4("Immigration & border control", "入境边检", "入国審査", "입국 심사"),
+  baggage: t4("Baggage claim", "提取行李", "受託手荷物の受け取り", "수하물 수취"),
+  cross: t4("Cross-city airport transfer", "跨机场交通与候车步行", "空港間移動（待ち時間・徒歩含む）", "공항 간 이동 (대기·도보 포함)"),
+  cutoff: t4("Next flight check-in cutoff", "下程人工柜台截载", "次便チェックイン締切", "다음 항공편 체크인 마감"),
+  buffer: t4("Safety buffer", "防延误缓冲时间", "遅延対策の余裕時間", "지연 대비 여유 시간"),
+  totalMin: t4("Calculated minimum (T_min)", "计算最短耗时（T_min）", "算出された最低必要時間（T_min）", "계산된 최소 소요 시간 (T_min)"),
+  hoursUnit: t4("hours", "小时", "時間", "시간"),
+  minsUnit: t4("min", "分钟", "分", "분"),
 };
 
 export default function PowerbankAirport({ lang }: { lang: Lang }) {
@@ -144,79 +264,137 @@ export default function PowerbankAirport({ lang }: { lang: Lang }) {
   if (ccc === "unreadable") {
     verdict = {
       tone: "red",
-      title: t2("CONFISCATED — Unreadable Capacity / Markings", "100% 没收——参数磨损模糊不清"),
-      body: t2(
+      title: t4(
+        "CONFISCATED — Unreadable Capacity / Markings",
+        "100% 没收——参数磨损模糊不清",
+        "没収確実 — 容量・仕様の印字が判読不可",
+        "100% 압수 — 용량 및 표기 판독 불가",
+      ),
+      body: t4(
         "Whether on a domestic or international flight, any power bank with scratched-off or unreadable capacity markings is 100% confiscated at Chinese airport security. High-speed trains also require clear markings.",
-        "无论国内还是国际航班，参数模糊不清或字迹磨损的充电宝在中国机场安检 100% 当场没收！高铁同样要求标志清晰。"
+        "无论国内还是国际航班，参数模糊不清或字迹磨损的充电宝在中国机场安检 100% 当场没收！高铁同样要求标志清晰。",
+        "国際線・国内線を問わず、容量表記がかすれたり消えたりしているモバイルバッテリーは中国の空港保安検査で100%没収されます。高速鉄道でも鮮明な印字が必要です。",
+        "국제선·국내선 모두 용량이나 사양 표기가 지워져 읽을 수 없는 보조배터리는 중국 공항 보안검색에서 100% 압수됩니다. 고속철도 역시 선명한 표기가 필요합니다.",
       ),
     };
   } else if (wh > 160) {
     verdict = {
       tone: "red",
-      title: t2(`PROHIBITED (${wh.toFixed(1)} Wh > 160 Wh)`, `严禁携带登机（${wh.toFixed(1)} Wh > 160 Wh）`),
-      body: t2(
+      title: t4(
+        `PROHIBITED (${wh.toFixed(1)} Wh > 160 Wh)`,
+        `严禁携带登机（${wh.toFixed(1)} Wh > 160 Wh）`,
+        `持ち込み禁止（${wh.toFixed(1)} Wh > 160 Wh）`,
+        `반입 금지 (${wh.toFixed(1)} Wh > 160 Wh)`,
+      ),
+      body: t4(
         "Power banks over 160 Wh are strictly banned on all flights (carry-on and checked) and on Chinese high-speed trains (limit 100 Wh).",
-        "超过 160 Wh 的充电宝严禁携带登机（随身和托运均不可），也不能带上中国高铁（上限 100 Wh）。"
+        "超过 160 Wh 的充电宝严禁携带登机（随身和托运均不可），也不能带上中国高铁（上限 100 Wh）。",
+        "160Whを超えるモバイルバッテリーは、すべての航空便で機内持ち込み・預け入れともに厳禁です。中国の高速鉄道（上限100Wh）にも持ち込めません。",
+        "160Wh를 초과하는 보조배터리는 모든 항공편(기내·위탁 모두)에서 반입이 엄격히 금지되며, 중국 고속철도(한도 100Wh)에도 반입할 수 없습니다.",
       ),
     };
   } else if (wh > 100) {
     if (transport === "hsr_only") {
       verdict = {
         tone: "red",
-        title: t2(`NOT ALLOWED ON HIGH-SPEED TRAINS (${wh.toFixed(1)} Wh > 100 Wh)`, `不可带上高铁（${wh.toFixed(1)} Wh > 100 Wh）`),
-        body: t2(
+        title: t4(
+          `NOT ALLOWED ON HIGH-SPEED TRAINS (${wh.toFixed(1)} Wh > 100 Wh)`,
+          `不可带上高铁（${wh.toFixed(1)} Wh > 100 Wh）`,
+          `高速鉄道への持ち込み不可（${wh.toFixed(1)} Wh > 100 Wh）`,
+          `고속철도 반입 불가 (${wh.toFixed(1)} Wh > 100 Wh)`,
+        ),
+        body: t4(
           "Chinese high-speed trains limit a single power bank to 100 Wh (≈27,000 mAh at 3.7V). A power bank over 100 Wh will be stopped at station security.",
-          "中国高铁规定单块充电宝不得超过 100 Wh（3.7V 下约 27,000 mAh）。超过 100 Wh 无法通过火车站安检。"
+          "中国高铁规定单块充电宝不得超过 100 Wh（3.7V 下约 27,000 mAh）。超过 100 Wh 无法通过火车站安检。",
+          "中国の高速鉄道では、モバイルバッテリー1個あたりの上限が100Wh（3.7V換算で約27,000mAh）と定められています。100Wh超は駅の保安検査で止められます。",
+          "중국 고속철도는 보조배터리 1개당 100Wh(3.7V 기준 약 27,000mAh) 이하로 제한합니다. 100Wh를 초과하면 기차역 보안검색을 통과할 수 없습니다.",
         ),
       };
     } else {
       verdict = {
         tone: "amber",
-        title: t2(`REQUIRES AIRLINE APPROVAL (${wh.toFixed(1)} Wh: 100–160 Wh)`, `需航空公司书面批准（${wh.toFixed(1)} Wh：100–160 Wh）`),
-        body: t2(
+        title: t4(
+          `REQUIRES AIRLINE APPROVAL (${wh.toFixed(1)} Wh: 100–160 Wh)`,
+          `需航空公司书面批准（${wh.toFixed(1)} Wh：100–160 Wh）`,
+          `航空会社の事前承認が必要（${wh.toFixed(1)} Wh：100〜160 Wh）`,
+          `항공사 사전 승인 필요 (${wh.toFixed(1)} Wh: 100~160 Wh)`,
+        ),
+        body: t4(
           "Power banks between 100 Wh and 160 Wh require written approval from the airline check-in counter (max 2 units) — very inconvenient and not recommended. Also note: domestic flights still require a clear CCC logo, and high-speed trains ban >100 Wh.",
-          "100 Wh 至 160 Wh 的充电宝需要航空公司柜台书面批准（限带 2 块），极度麻烦，不建议携带！另请注意：国内航班仍要求清晰 CCC 标志，且高铁禁止超过 100 Wh。"
+          "100 Wh 至 160 Wh 的充电宝需要航空公司柜台书面批准（限带 2 块），极度麻烦，不建议携带！另请注意：国内航班仍要求清晰 CCC 标志，且高铁禁止超过 100 Wh。",
+          "100Wh〜160Whのモバイルバッテリーはチェックインカウンターで航空会社の書面承認が必要（最大2個まで）となり大変手間がかかるためおすすめしません。なお中国国内線ではCCCマークも必須、高速鉄道は100Wh超が持ち込み不可です。",
+          "100Wh~160Wh 보조배터리는 항공사 카운터의 서면 승인이 필요해(최대 2개) 매우 번거로우므로 지참을 권장하지 않습니다. 또한 중국 국내선은 CCC 마크가 필수이며, 고속철도는 100Wh 초과 반입이 금지됩니다.",
         ),
       };
     }
   } else if (transport === "domestic" && ccc === "no") {
     verdict = {
       tone: "red",
-      title: t2("CONFISCATION ALERT — No CCC Logo on Domestic Flight!", "没收预警——无 CCC 标志严禁带上国内航班！"),
-      body: t2(
-        "Under mandatory CAAC rules, power banks without China's CCC certification mark are strictly banned on China domestic flights. Even though your overseas power bank is under 100 Wh and flies into China's international arrival hall without issue, it WILL be intercepted at security when you transfer to a domestic flight (e.g. Shanghai → Xi'an or Chengdu).",
-        "根据中国民航局强制新规，乘坐中国境内国内航班严禁携带无 CCC 认证标志的充电宝！您在海外购买的充电宝虽然容量合格、也能飞进中国国际到达厅，但在转乘上海飞西安/成都等国内航班安检时将被强制拦截不可带上飞机！"
+      title: t4(
+        "CONFISCATION ALERT — No CCC Logo on Domestic Flight!",
+        "没收预警——无 CCC 标志严禁带上国内航班！",
+        "没収注意 — CCCマークなしは中国国内線持ち込み禁止！",
+        "압수 주의 — CCC 마크 없는 보조배터리는 국내선 반입 금지!",
       ),
-      tip: t2(
+      body: t4(
+        "Under mandatory CAAC rules, power banks without China's CCC certification mark are strictly banned on China domestic flights. Even though your overseas power bank is under 100 Wh and flies into China's international arrival hall without issue, it WILL be intercepted at security when you transfer to a domestic flight (e.g. Shanghai → Xi'an or Chengdu).",
+        "根据中国民航局强制新规，乘坐中国境内国内航班严禁携带无 CCC 认证标志的充电宝！您在海外购买的充电宝虽然容量合格、也能飞进中国国际到达厅，但在转乘上海飞西安/成都等国内航班安检时将被强制拦截不可带上飞机！",
+        "中国民用航空局（CAAC）の義務化規定により、CCC認証マークのないモバイルバッテリーは中国国内線への持ち込みが厳禁です。100Wh以下で国際線で中国へ入国できても、上海→西安・成都などの国内線へ乗り継ぐ際の保安検査で確実に止められます。",
+        "중국 민용항공국(CAAC) 의무 규정에 따라 CCC 인증 마크가 없는 보조배터리는 중국 국내선 기내 반입이 엄격히 금지됩니다. 100Wh 이하라 국제선으로 중국에 입국할 때는 문제없어도, 상하이→시안·청두 같은 국내선 환승 보안검색에서 반드시 압수됩니다.",
+      ),
+      tip: t4(
         "Money-saving fix: Leave your expensive overseas power bank at home. On Day 1 in China, walk into any Xiaomi Store (小米之家) and buy a brand-new fast-charging power bank with a clear CCC logo for ¥79–¥129 (about $12–$18).",
-        "省钱解法：把海外充电宝留在家里，落地中国第一天在任意小米之家（Xiaomi Store）花 ¥79–¥129（约 $12–$18）买一块全新带 CCC 标志的快充充电宝！"
+        "省钱解法：把海外充电宝留在家里，落地中国第一天在任意小米之家（Xiaomi Store）花 ¥79–¥129（约 $12–$18）买一块全新带 CCC 标志的快充充电宝！",
+        "賢い対策：高価な日本・海外製バッテリーは自宅に置いていきましょう。中国到着初日に街のXiaomi Store（小米之家）で、CCCマーク入りの新品急速充電バッテリーを79〜129元（約1,700〜2,800円）で買うのが一番安心です。",
+        "현명한 해결책: 비싼 한국·해외 보조배터리는 집에 두고 오세요. 중국 도착 첫날 가까운 샤오미 스토어(小米之家)에서 CCC 마크가 선명한 새 고속충전 보조배터리를 79~129위안(약 1.5만~2.5만 원)에 구매하는 것이 가장 안전합니다.",
       ),
     };
   } else if (transport === "hsr_only") {
     verdict = {
       tone: "green",
-      title: t2(`ALLOWED ON HIGH-SPEED TRAINS (${wh.toFixed(1)} Wh ≤ 100 Wh)`, `可带上高铁与地铁（${wh.toFixed(1)} Wh ≤ 100 Wh）`),
-      body: t2(
+      title: t4(
+        `ALLOWED ON HIGH-SPEED TRAINS (${wh.toFixed(1)} Wh ≤ 100 Wh)`,
+        `可带上高铁与地铁（${wh.toFixed(1)} Wh ≤ 100 Wh）`,
+        `高速鉄道・地下鉄に持ち込みOK（${wh.toFixed(1)} Wh ≤ 100 Wh）`,
+        `고속철도·지하철 반입 가능 (${wh.toFixed(1)} Wh ≤ 100 Wh)`,
+      ),
+      body: t4(
         "Your power bank is within the 100 Wh limit and has clear markings. High-speed train security does not currently enforce the CCC logo rule on overseas power banks.",
-        "你的充电宝不超过 100 Wh 且标志清晰。高铁安检目前不卡欧美版无 CCC 标问题，可以放心携带。"
+        "你的充电宝不超过 100 Wh 且标志清晰。高铁安检目前不卡欧美版无 CCC 标问题，可以放心携带。",
+        "100Wh以内で表記も鮮明なため問題ありません。現在のところ、高速鉄道の保安検査では海外製バッテリーのCCCマーク有無は問われません。",
+        "100Wh 이하이며 표기가 선명해 문제없습니다. 현재 중국 고속철도 보안검색에서는 해외 구매 보조배터리의 CCC 마크 유무를 단속하지 않습니다.",
       ),
     };
   } else if (transport === "intl_only") {
     verdict = {
       tone: "green",
-      title: t2(`ALLOWED IN CARRY-ON (${wh.toFixed(1)} Wh ≤ 100 Wh)`, `可随身带上国际航班（${wh.toFixed(1)} Wh ≤ 100 Wh）`),
-      body: t2(
+      title: t4(
+        `ALLOWED IN CARRY-ON (${wh.toFixed(1)} Wh ≤ 100 Wh)`,
+        `可随身带上国际航班（${wh.toFixed(1)} Wh ≤ 100 Wh）`,
+        `国際線の機内持ち込みOK（${wh.toFixed(1)} Wh ≤ 100 Wh）`,
+        `국제선 기내 반입 가능 (${wh.toFixed(1)} Wh ≤ 100 Wh)`,
+      ),
+      body: t4(
         "Allowed in your carry-on bag (NEVER in checked luggage). Just remember: if you later add any China domestic flight leg, a power bank without a CCC logo will be stopped.",
-        "可放入随身行李携带登机（严禁托运）。请记住：如果你后续临时增加任何中国境内国内航班，无 CCC 标志的充电宝会被拦截。"
+        "可放入随身行李携带登机（严禁托运）。请记住：如果你后续临时增加任何中国境内国内航班，无 CCC 标志的充电宝会被拦截。",
+        "機内持ち込み手荷物として持ち込めます（預け入れ荷物には絶対に入れないでください）。なお、後から中国国内線を追加する場合はCCCマークがないと没収対象になる点にご注意ください。",
+        "기내 수하물로 반입할 수 있습니다(위탁 수하물 절대 금지). 단, 추후 중국 국내선 일정을 추가하게 되면 CCC 마크가 없는 경우 압수될 수 있으니 유의하세요.",
       ),
     };
   } else {
     verdict = {
       tone: "green",
-      title: t2(`ALLOWED ON DOMESTIC FLIGHTS (${wh.toFixed(1)} Wh + CCC)`, `可带上国内航班（${wh.toFixed(1)} Wh + CCC 标志）`),
-      body: t2(
+      title: t4(
+        `ALLOWED ON DOMESTIC FLIGHTS (${wh.toFixed(1)} Wh + CCC)`,
+        `可带上国内航班（${wh.toFixed(1)} Wh + CCC 标志）`,
+        `中国国内線の機内持ち込みOK（${wh.toFixed(1)} Wh＋CCCマーク）`,
+        `중국 국내선 기내 반입 가능 (${wh.toFixed(1)} Wh + CCC 마크)`,
+      ),
+      body: t4(
         "Your power bank is ≤ 100 Wh and has a clear CCC logo. Keep it in your carry-on bag only (never in checked luggage).",
-        "你的充电宝不超过 100 Wh 且有清晰的 CCC 标志。请务必随身携带登机（严禁放入托运行李）。"
+        "你的充电宝不超过 100 Wh 且有清晰的 CCC 标志。请务必随身携带登机（严禁放入托运行李）。",
+        "100Wh以下でCCCマークも鮮明なため問題なく持ち込めます。必ず機内持ち込み手荷物に入れ、預け入れ荷物には入れないでください。",
+        "100Wh 이하이고 CCC 마크도 선명해 기내 반입이 가능합니다. 반드시 기내 수하물로 휴대하시고 위탁 수하물에는 넣지 마세요.",
       ),
     };
   }
@@ -230,21 +408,27 @@ export default function PowerbankAirport({ lang }: { lang: Lang }) {
   let transferHeadline: L;
   if (layover < pair.dangerBelowHours) {
     transferTone = "red";
-    transferHeadline = t2(
+    transferHeadline = t4(
       `DANGER (${layover} h) — Very high chance of missing your flight!`,
-      `极高风险（${layover} 小时）——极大概率误机！`
+      `极高风险（${layover} 小时）——极大概率误机！`,
+      `危険（${layover}時間）— 乗り遅れる可能性が極めて高いです！`,
+      `위험 (${layover}시간) — 비행기를 놓칠 확률이 매우 높습니다!`,
     );
   } else if (layover < pair.minSafeHours) {
     transferTone = "amber";
-    transferHeadline = t2(
+    transferHeadline = t4(
       `TIGHT (${layover} h) — Any flight delay or long immigration queue could make you miss it.`,
-      `偏紧（${layover} 小时）——一旦航班晚点或边检排长队就可能误机。`
+      `偏紧（${layover} 小时）——一旦航班晚点或边检排长队就可能误机。`,
+      `ややタイト（${layover}時間）— 遅延や入国審査の混雑があると乗り遅れる恐れがあります。`,
+      `촉박함 (${layover}시간) — 항공편 지연이나 입국심사 대기열이 길어지면 놓칠 수 있습니다.`,
     );
   } else {
     transferTone = "green";
-    transferHeadline = t2(
+    transferHeadline = t4(
       `SAFE (${layover} h) — Enough time for immigration, cross-city transfer and check-in.`,
-      `安全（${layover} 小时）——足够完成入境、跨机场交通和下程值机。`
+      `安全（${layover} 小时）——足够完成入境、跨机场交通和下程值机。`,
+      `安心（${layover}時間）— 入国審査・空港間移動・次便チェックインまで十分に間に合います。`,
+      `안전 (${layover}시간) — 입국심사, 공항 간 이동, 다음 항공편 체크인까지 충분합니다.`,
     );
   }
 

@@ -1,11 +1,11 @@
 import Link from "next/link";
 import { ArrowRight, Calendar, CreditCard } from "lucide-react";
-import { href, Lang, t2, tx } from "@/lib/i18n";
+import { href, Lang, t4, tx } from "@/lib/i18n";
 import type { City } from "@/data/types";
 
 const U = {
-  tapMetro: t2("Tap card on metro", "地铁可拍外卡"),
-  explore: t2("City guide", "查看城市指南"),
+  tapMetro: t4("Tap card on metro", "地铁可拍外卡", "地下鉄タッチ決済対応", "지하철 해외카드 탭 결제"),
+  explore: t4("City guide", "查看城市指南", "都市ガイドを見る", "도시 가이드 보기"),
 };
 
 export function CityCard({ c, lang }: { c: City; lang: Lang }) {

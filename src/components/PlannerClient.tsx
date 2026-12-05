@@ -3,22 +3,20 @@
 import { useState } from "react";
 import Link from "next/link";
 import { ArrowRight, Check, Copy, Printer, ShieldCheck, TrainFront, Wallet } from "lucide-react";
-import { href, Lang, L, t2, tx } from "@/lib/i18n";
+import { href, Lang, L, t4, tx } from "@/lib/i18n";
 import { DURATIONS, Duration, getItinerary, STYLES, TravelStyle } from "@/data/itineraries";
 import { UI } from "@/data/ui";
 
 const U = {
-  step1: t2("1. Trip length", "1. 行程天数"),
-  step2: t2("2. Travel style", "2. 旅行偏好"),
-  dayLabel: t2("Day", "第"),
-  daySuffix: t2("", " 天"),
-  transport: t2("Transport:", "交通："),
-  tip: t2("Tip:", "贴士："),
-  budgetLabel: t2("Estimated budget (per person)", "预估预算（人均）"),
-  visaLabel: t2("Visa / 240h transit fit", "签证 / 240 小时过境适配"),
-  cityGuide: t2("City guide", "城市指南"),
-  checkVisa: t2("Verify visa eligibility", "验证免签资格"),
-  ticketAlarm: t2("Set ticket release alarms", "设置放票闹钟"),
+  step1: t4("1. Trip length", "1. 行程天数", "1. 旅行日数", "1. 여행 기간"),
+  step2: t4("2. Travel style", "2. 旅行偏好", "2. 旅のスタイル", "2. 여행 스타일"),
+  transport: t4("Transport:", "交通：", "移動：", "교통:"),
+  tip: t4("Tip:", "贴士：", "ワンポイント：", "꿀팁:"),
+  budgetLabel: t4("Estimated budget (per person)", "预估预算（人均）", "予算目安（1名あたり）", "예상 예산 (1인 기준)"),
+  visaLabel: t4("Visa / 240h transit fit", "签证 / 240 小时过境适配", "ビザ・240時間トランジット適性", "비자 · 240시간 경유 적합성"),
+  cityGuide: t4("City guide", "城市指南", "都市ガイド", "도시 가이드"),
+  checkVisa: t4("Verify visa eligibility", "验证免签资格", "ビザ免除条件を確認", "무비자 자격 확인"),
+  ticketAlarm: t4("Set ticket release alarms", "设置放票闹钟", "チケット発売アラームを設定", "티켓 오픈 알람 설정"),
 };
 
 export function PlannerClient({ lang }: { lang: Lang }) {
@@ -30,12 +28,15 @@ export function PlannerClient({ lang }: { lang: Lang }) {
 
   const plan = getItinerary(duration, style);
 
+  const formatDay = (day: number) =>
+    tx(t4(`Day ${day}`, `第 ${day} 天`, `${day}日目`, `${day}일차`), lang);
+
   const buildPlainText = () => {
     const header = `${T(plan.title)}\n${T(plan.route)}\n${T(U.budgetLabel)}: ${T(plan.budget)}\n${T(U.visaLabel)}: ${T(plan.transitNote)}\n`;
     const body = plan.days
       .map(
         (d) =>
-          `\n${lang === "zh" ? `第 ${d.day} 天` : `Day ${d.day}`} — ${T(d.city)}: ${T(d.title)}\n` +
+          `\n${formatDay(d.day)} — ${T(d.city)}: ${T(d.title)}\n` +
           `• ${T(d.activities)}\n` +
           `• ${T(U.transport)} ${T(d.transport)}\n` +
           `• ${T(U.tip)} ${T(d.tip)}`
@@ -150,7 +151,7 @@ export function PlannerClient({ lang }: { lang: Lang }) {
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="flex items-center gap-3">
                 <span className="inline-flex h-9 items-center justify-center rounded-lg bg-red-600 px-3 text-sm font-bold text-white">
-                  {lang === "zh" ? `${T(U.dayLabel)} ${d.day}${T(U.daySuffix)}` : `${T(U.dayLabel)} ${d.day}`}
+                  {formatDay(d.day)}
                 </span>
                 <div>
                   <div className="text-xs font-semibold uppercase tracking-wide text-slate-500">{T(d.city)}</div>

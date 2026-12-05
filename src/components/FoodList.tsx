@@ -1,13 +1,18 @@
 "use client";
 
 import { Maximize2 } from "lucide-react";
-import { Lang, t2, tx } from "@/lib/i18n";
+import { Lang, t4, tx } from "@/lib/i18n";
 import type { Dish } from "@/data/types";
 import { ShowCard, useShowCard } from "@/components/ShowCard";
 
 const U = {
-  tapHint: t2("Tap any dish to show the Chinese name full screen to the waiter.", "点击任意菜品，可全屏向服务员展示中文菜名。"),
-  show: t2("Show", "展示"),
+  tapHint: t4(
+    "Tap any dish to show the Chinese name full screen to the waiter.",
+    "点击任意菜品，可全屏向服务员展示中文菜名。",
+    "料理をタップすると中国語名が全画面で表示され、店員さんにそのまま見せて注文できます。",
+    "원하는 요리를 탭하면 중국어 메뉴명이 전체 화면으로 커져 직원에게 바로 보여줄 수 있습니다."
+  ),
+  show: t4("Show", "展示", "大きく表示", "크게 보기"),
 };
 
 export function FoodList({ dishes, lang }: { dishes: Dish[]; lang: Lang }) {

@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { AlertTriangle, CheckCircle2, Clock, MapPin, Plane, Search, ShieldAlert, X, XCircle } from "lucide-react";
-import { Lang, t2, tx } from "@/lib/i18n";
+import { Lang, t4, tx } from "@/lib/i18n";
 import {
   ALL_SPOTS,
   ALLOWED_SPOTS,
@@ -26,6 +26,41 @@ import { AffiliateBox } from "@/components/AffiliateBox";
 
 type Validity = "gt6" | "3to6" | "lt3";
 
+const SPECIAL_REGION_NAMES: Record<string, { en: string; zh: string; ja: string; ko: string }> = {
+  HK: { en: "Hong Kong SAR", zh: "中国香港特别行政区", ja: "香港特別行政区", ko: "홍콩 특별행정구" },
+  MO: { en: "Macau SAR", zh: "中国澳门特别行政区", ja: "マカオ特別行政区", ko: "마카오 특별행정구" },
+  TW: { en: "Taiwan", zh: "中国台湾", ja: "台湾", ko: "대만" },
+};
+
+function getRegionDisplayNames(lang: Lang): Intl.DisplayNames | null {
+  if (lang !== "ja" && lang !== "ko") return null;
+  try {
+    return new Intl.DisplayNames([lang], { type: "region" });
+  } catch {
+    return null;
+  }
+}
+
+function localizedCountryName(
+  c: { code: string; en: string; zh: string },
+  lang: Lang,
+  displayNames: Intl.DisplayNames | null,
+): string {
+  const special = SPECIAL_REGION_NAMES[c.code];
+  if (special) return special[lang];
+  if (lang === "zh") return c.zh;
+  if (lang === "en") return c.en;
+  if (displayNames) {
+    try {
+      const name = displayNames.of(c.code);
+      if (name) return name;
+    } catch {
+      // Fall back to English
+    }
+  }
+  return c.en;
+}
+
 function parseChinaDateTime(dateStr: string, timeStr: string): Date | null {
   if (!dateStr) return null;
   const [y, m, d] = dateStr.split("-").map(Number);
@@ -44,9 +79,16 @@ function addUtcDays(dateStr: string, days: number): { y: number; m: number; d: n
 
 function fmtDate(parts: { y: number; m: number; d: number }, lang: Lang): string {
   const pad = (n: number) => String(n).padStart(2, "0");
-  return lang === "zh"
-    ? `${parts.y} 年 ${parts.m} 月 ${parts.d} 日`
-    : `${parts.y}-${pad(parts.m)}-${pad(parts.d)}`;
+  switch (lang) {
+    case "zh":
+      return `${parts.y} 年 ${parts.m} 月 ${parts.d} 日`;
+    case "ja":
+      return `${parts.y}年${parts.m}月${parts.d}日`;
+    case "ko":
+      return `${parts.y}년 ${parts.m}월 ${parts.d}일`;
+    default:
+      return `${parts.y}-${pad(parts.m)}-${pad(parts.d)}`;
+  }
 }
 
 function futureDateStr(daysAhead: number): string {
@@ -56,6 +98,17 @@ function futureDateStr(daysAhead: number): string {
 }
 
 export default function VisaChecker({ lang }: { lang: Lang }) {
+  const tr = (en: string, zh: string, ja: string, ko: string) => tx(t4(en, zh, ja, ko), lang);
+  const regionDisplayNames = useMemo(() => getRegionDisplayNames(lang), [lang]);
+  const cName = (c: { code: string; en: string; zh: string }) => localizedCountryName(c, lang, regionDisplayNames);
+  const otherPortLabel = tr(
+    OTHER_PORT.en,
+    OTHER_PORT.zh,
+    "その他の国際口岸（対象65口岸リスト外）",
+    "기타 국제 출입국항 (지정 65개 출입국항 외)",
+  );
+  const portLabel = (p: { id: string; en: string; zh: string }) => (p.id === OTHER_PORT.id ? otherPortLabel : tx(p, lang));
+
   const [passport, setPassport] = useState("US");
   const [passportQuery, setPassportQuery] = useState("");
   const [validity, setValidity] = useState<Validity>("gt6");
@@ -92,26 +145,35 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
   const filteredCountries = useMemo(() => {
     const q = passportQuery.trim().toLowerCase();
     if (!q) return COUNTRIES;
-    return COUNTRIES.filter(
-      (c) => c.en.toLowerCase().includes(q) || c.zh.includes(q) || c.code.toLowerCase().includes(q),
-    );
-  }, [passportQuery]);
+    return COUNTRIES.filter((c) => {
+      const local = localizedCountryName(c, lang, regionDisplayNames).toLowerCase();
+      return c.en.toLowerCase().includes(q) || c.zh.includes(q) || local.includes(q) || c.code.toLowerCase().includes(q);
+    });
+  }, [passportQuery, lang, regionDisplayNames]);
 
   const filteredAllowedSpots = useMemo(() => {
     const q = spotQuery.trim().toLowerCase();
     if (!q) return ALLOWED_SPOTS;
     return ALLOWED_SPOTS.filter(
-      (s) => s.name.en.toLowerCase().includes(q) || s.name.zh.includes(q) || s.area.en.toLowerCase().includes(q),
+      (s) =>
+        s.name.en.toLowerCase().includes(q) ||
+        s.name.zh.includes(q) ||
+        tx(s.name, lang).toLowerCase().includes(q) ||
+        s.area.en.toLowerCase().includes(q),
     );
-  }, [spotQuery]);
+  }, [spotQuery, lang]);
 
   const filteredBlacklistSpots = useMemo(() => {
     const q = spotQuery.trim().toLowerCase();
     if (!q) return BLACKLIST_SPOTS;
     return BLACKLIST_SPOTS.filter(
-      (s) => s.name.en.toLowerCase().includes(q) || s.name.zh.includes(q) || s.area.en.toLowerCase().includes(q),
+      (s) =>
+        s.name.en.toLowerCase().includes(q) ||
+        s.name.zh.includes(q) ||
+        tx(s.name, lang).toLowerCase().includes(q) ||
+        s.area.en.toLowerCase().includes(q),
     );
-  }, [spotQuery]);
+  }, [spotQuery, lang]);
 
   const toggleSpot = (id: string) => {
     setSelectedSpots((prev) => (prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id]));
@@ -239,6 +301,8 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
   const regionCObj = findRegion(regionC);
   const entryPortObj = findPort(entryPort);
   const exitPortObj = findPort(exitPort);
+  const regionALabel = regionAObj ? cName(regionAObj) : regionA;
+  const regionCLabel = regionCObj ? cName(regionCObj) : regionC;
 
   return (
     <div className="space-y-6">
@@ -247,15 +311,19 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div>
             <h2 className="text-lg font-bold text-slate-900">
-              {tx(t2("Enter Your Trip Details (9 Inputs)", "填写您的行程信息（9 项输入）"), lang)}
+              {tr(
+                "Enter Your Trip Details (9 Inputs)",
+                "填写您的行程信息（9 项输入）",
+                "旅程の詳細を入力（9項目）",
+                "여행 일정 입력 (9개 항목)",
+              )}
             </h2>
             <p className="mt-1 text-sm text-slate-500">
-              {tx(
-                t2(
-                  "All calculations run locally in your browser. Checks 30-day visa-free, mutual exemption, and 57-country 240-hour transit rules (verified 2026-11-25).",
-                  "所有校验均在您的浏览器本地即时完成，自动匹配 30 天单方面免签、双边互免与 57 国 240 小时过境免签政策（规则复核日：2026-11-25）。",
-                ),
-                lang,
+              {tr(
+                "All calculations run locally in your browser. Checks 30-day visa-free, mutual exemption, and 57-country 240-hour transit rules (verified 2026-11-25).",
+                "所有校验均在您的浏览器本地即时完成，自动匹配 30 天单方面免签、双边互免与 57 国 240 小时过境免签政策（规则复核日：2026-11-25）。",
+                "判定はすべてブラウザ内で即時完結します。30日間ビザ免除・相互免除・57カ国240時間トランジット免除を自動照合（2026-11-25確認済）。",
+                "모든 판정은 브라우저에서 즉시 처리됩니다. 30일 단방 무비자, 상호 무비자, 57개국 240시간 경유 무비자 규정을 자동 대조합니다(2026-11-25 기준).",
               )}
             </p>
           </div>
@@ -264,7 +332,12 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
             onClick={loadExample}
             className="shrink-0 rounded-lg border border-slate-300 bg-slate-50 px-3 py-2 text-xs font-semibold text-slate-800 transition hover:border-slate-900 hover:bg-slate-900 hover:text-white"
           >
-            {tx(t2("Try an example (US → PVG/PEK → HK)", "载入示例行程（美→沪/京→港）"), lang)}
+            {tr(
+              "Try an example (US → PVG/PEK → HK)",
+              "载入示例行程（美→沪/京→港）",
+              "サンプル旅程で試す（米国→上海/北京→香港）",
+              "예시 일정 불러오기 (미국→상하이/베이징→홍콩)",
+            )}
           </button>
         </div>
 
@@ -272,7 +345,7 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
           {/* Input 1: Passport Country */}
           <div>
             <label className="block text-sm font-semibold text-slate-800">
-              1. {tx(t2("Your Passport Country", "护照国籍"), lang)}
+              1. {tr("Your Passport Country", "护照国籍", "パスポートの国籍", "여권 국적")}
             </label>
             <div className="relative mt-1.5">
               <Search className="pointer-events-none absolute left-3 top-2.5 h-4 w-4 text-slate-400" />
@@ -280,7 +353,12 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
                 type="text"
                 value={passportQuery}
                 onChange={(e) => setPassportQuery(e.target.value)}
-                placeholder={tx(t2("Search country (e.g. United States, UK, Japan)...", "搜索国家（如美国、英国、日本）..."), lang)}
+                placeholder={tr(
+                  "Search country (e.g. United States, UK, Japan)...",
+                  "搜索国家（如美国、英国、日本）...",
+                  "国名で検索（例：日本、アメリカ、イギリス）...",
+                  "국가 검색 (예: 대한민국, 미국, 일본)...",
+                )}
                 className="w-full rounded-t-lg border border-b-0 border-slate-300 bg-slate-50 py-2 pl-9 pr-3 text-sm text-slate-900 focus:border-red-500 focus:bg-white focus:outline-none"
               />
             </div>
@@ -291,7 +369,7 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
             >
               {filteredCountries.map((c) => (
                 <option key={c.code} value={c.code}>
-                  {c.flag} {lang === "zh" ? `${c.zh} (${c.en})` : `${c.en} (${c.code})`}
+                  {c.flag} {lang === "en" ? `${c.en} (${c.code})` : `${cName(c)} (${c.en})`}
                 </option>
               ))}
             </select>
@@ -300,14 +378,14 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
           {/* Input 2: Passport Validity */}
           <div>
             <label className="block text-sm font-semibold text-slate-800">
-              2. {tx(t2("Passport Validity Remaining", "护照剩余有效期"), lang)}
+              2. {tr("Passport Validity Remaining", "护照剩余有效期", "パスポートの残存有効期間", "여권 잔여 유효기간")}
             </label>
             <div className="mt-1.5 grid grid-cols-1 gap-2 sm:grid-cols-3">
               {(
                 [
-                  { id: "gt6", label: t2("More than 6 months", "6 个月以上") },
-                  { id: "3to6", label: t2("3 to 6 months", "3 至 6 个月") },
-                  { id: "lt3", label: t2("Less than 3 months", "不足 3 个月") },
+                  { id: "gt6", label: t4("More than 6 months", "6 个月以上", "6カ月以上", "6개월 이상") },
+                  { id: "3to6", label: t4("3 to 6 months", "3 至 6 个月", "3〜6カ月", "3~6개월") },
+                  { id: "lt3", label: t4("Less than 3 months", "不足 3 个月", "3カ月未満", "3개월 미만") },
                 ] as const
               ).map((opt) => (
                 <button
@@ -331,15 +409,20 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
           {/* Input 3: Region A */}
           <div>
             <label className="block text-sm font-semibold text-slate-800">
-              3. {tx(t2("Immediate Origin BEFORE Mainland China (Region A)", "飞进中国大陆前紧邻的起飞地（区域 A）"), lang)}
+              3.{" "}
+              {tr(
+                "Immediate Origin BEFORE Mainland China (Region A)",
+                "飞进中国大陆前紧邻的起飞地（区域 A）",
+                "中国本土へ入る直前の出発地（エリアA）",
+                "중국 본토 입국 직전 출발지 (지역 A)",
+              )}
             </label>
             <p className="mt-0.5 text-xs text-slate-500">
-              {tx(
-                t2(
-                  "Look at your LAST flight leg! e.g., NYC → Tokyo transit → Shanghai means you must select Japan. HK, Macau & Taiwan count separately.",
-                  "看最后一段航程！例如 纽约 → 东京转机 → 上海，此处必须选日本。中国香港、中国澳门、中国台湾均算独立地区。",
-                ),
-                lang,
+              {tr(
+                "Look at your LAST flight leg! e.g., NYC → Tokyo transit → Shanghai means you must select Japan. HK, Macau & Taiwan count separately.",
+                "看最后一段航程！例如 纽约 → 东京转机 → 上海，此处必须选日本。中国香港、中国澳门、中国台湾均算独立地区。",
+                "中国到着直前の便で判定されます！例：ニューヨーク→東京乗継→上海なら「日本」を選択。香港・マカオ・台湾も独立エリア扱いです。",
+                "중국 본토로 들어오기 직전 구간 기준입니다! 예: 뉴욕→도쿄 경유→상하이라면 '일본'을 선택하세요. 홍콩·마카오·대만도 별도 지역으로 인정됩니다.",
               )}
             </p>
             <select
@@ -349,7 +432,7 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
             >
               {REGIONS.map((r) => (
                 <option key={r.code} value={r.code}>
-                  {r.flag} {lang === "zh" ? `${r.zh} (${r.en})` : r.en}
+                  {r.flag} {lang === "en" ? r.en : `${cName(r)} (${r.en})`}
                 </option>
               ))}
             </select>
@@ -358,15 +441,20 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
           {/* Input 8: Region C */}
           <div>
             <label className="block text-sm font-semibold text-slate-800">
-              8. {tx(t2("Immediate Destination AFTER Mainland China (Region C)", "离开中国大陆后紧邻的落脚地（区域 C）"), lang)}
+              8.{" "}
+              {tr(
+                "Immediate Destination AFTER Mainland China (Region C)",
+                "离开中国大陆后紧邻的落脚地（区域 C）",
+                "中国本土を出た直後の到着地（エリアC）",
+                "중국 본토 출국 직후 도착지 (지역 C)",
+              )}
             </label>
             <p className="mt-0.5 text-xs text-slate-500">
-              {tx(
-                t2(
-                  "Must be DIFFERENT from Region A for 240-hour transit (Hong Kong, Macau, Taiwan, Seoul or Tokyo all count).",
-                  "240 小时过境免签要求区域 C 必须与区域 A 不同（香港、澳门、台湾、首尔或东京均算第三方地区）。",
-                ),
-                lang,
+              {tr(
+                "Must be DIFFERENT from Region A for 240-hour transit (Hong Kong, Macau, Taiwan, Seoul or Tokyo all count).",
+                "240 小时过境免签要求区域 C 必须与区域 A 不同（香港、澳门、台湾、首尔或东京均算第三方地区）。",
+                "240時間トランジット免除ではエリアAと異なる国・地域が必須です（香港・マカオ・台湾・ソウル・東京なども第三国/地域扱い）。",
+                "240시간 경유 무비자는 지역 C가 지역 A와 반드시 달라야 합니다(홍콩·마카오·대만·서울·도쿄 모두 제3국/지역 인정).",
               )}
             </p>
             <select
@@ -376,7 +464,7 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
             >
               {REGIONS.map((r) => (
                 <option key={r.code} value={r.code}>
-                  {r.flag} {lang === "zh" ? `${r.zh} (${r.en})` : r.en}
+                  {r.flag} {lang === "en" ? r.en : `${cName(r)} (${r.en})`}
                 </option>
               ))}
             </select>
@@ -385,22 +473,29 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
           {/* Input 4: Entry Port */}
           <div>
             <label className="block text-sm font-semibold text-slate-800">
-              4. {tx(t2("Mainland China Entry Port", "中国大陆入境口岸"), lang)}
+              4. {tr("Mainland China Entry Port", "中国大陆入境口岸", "中国本土の入国口岸（空港・港）", "중국 본토 입국 출입국항")}
             </label>
             <select
               value={entryPort}
               onChange={(e) => setEntryPort(e.target.value)}
               className="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900 focus:border-red-500 focus:outline-none"
             >
-              <optgroup label={tx(t2("65 Official 240-Hour Transit Ports", "官方 65 个 240 小时过境免签口岸"), lang)}>
+              <optgroup
+                label={tr(
+                  "65 Official 240-Hour Transit Ports",
+                  "官方 65 个 240 小时过境免签口岸",
+                  "公式 240時間トランジット対象65口岸",
+                  "공식 240시간 경유 무비자 65개 출입국항",
+                )}
+              >
                 {PORTS.map((p) => (
                   <option key={p.id} value={p.id}>
-                    {lang === "zh" ? p.zh : p.en}
+                    {tx(p, lang)}
                   </option>
                 ))}
               </optgroup>
-              <optgroup label={tx(t2("Other Ports", "其他口岸"), lang)}>
-                <option value={OTHER_PORT.id}>{lang === "zh" ? OTHER_PORT.zh : OTHER_PORT.en}</option>
+              <optgroup label={tr("Other Ports", "其他口岸", "その他の口岸", "기타 출입국항")}>
+                <option value={OTHER_PORT.id}>{otherPortLabel}</option>
               </optgroup>
             </select>
           </div>
@@ -408,29 +503,43 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
           {/* Input 7: Exit Port */}
           <div>
             <label className="block text-sm font-semibold text-slate-800">
-              7. {tx(t2("Mainland China Exit Port", "中国大陆出境口岸"), lang)}
+              7. {tr("Mainland China Exit Port", "中国大陆出境口岸", "中国本土の出国口岸（空港・港）", "중국 본토 출국 출입국항")}
             </label>
             <select
               value={exitPort}
               onChange={(e) => setExitPort(e.target.value)}
               className="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900 focus:border-red-500 focus:outline-none"
             >
-              <optgroup label={tx(t2("65 Official 240-Hour Transit Ports", "官方 65 个 240 小时过境免签口岸"), lang)}>
+              <optgroup
+                label={tr(
+                  "65 Official 240-Hour Transit Ports",
+                  "官方 65 个 240 小时过境免签口岸",
+                  "公式 240時間トランジット対象65口岸",
+                  "공식 240시간 경유 무비자 65개 출입국항",
+                )}
+              >
                 {PORTS.map((p) => (
                   <option key={p.id} value={p.id}>
-                    {lang === "zh" ? p.zh : p.en}
+                    {tx(p, lang)}
                   </option>
                 ))}
               </optgroup>
-              <optgroup label={tx(t2("Guangdong Exit-Only Bonus Ports (to HK / Macau)", "广东全省出境特例口岸（赴港澳）"), lang)}>
+              <optgroup
+                label={tr(
+                  "Guangdong Exit-Only Bonus Ports (to HK / Macau)",
+                  "广东全省出境特例口岸（赴港澳）",
+                  "広東省・出国専用特例口岸（香港・マカオ行き）",
+                  "광둥성 출국 전용 특례 출입국항 (홍콩·마카오행)",
+                )}
+              >
                 {GD_SPECIAL_EXITS.map((p) => (
                   <option key={p.id} value={p.id}>
-                    {lang === "zh" ? p.zh : p.en}
+                    {tx(p, lang)}
                   </option>
                 ))}
               </optgroup>
-              <optgroup label={tx(t2("Other Ports", "其他口岸"), lang)}>
-                <option value={OTHER_PORT.id}>{lang === "zh" ? OTHER_PORT.zh : OTHER_PORT.en}</option>
+              <optgroup label={tr("Other Ports", "其他口岸", "その他の口岸", "기타 출입국항")}>
+                <option value={OTHER_PORT.id}>{otherPortLabel}</option>
               </optgroup>
             </select>
           </div>
@@ -438,7 +547,13 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
           {/* Input 5: Arrival Date & Time */}
           <div>
             <label className="block text-sm font-semibold text-slate-800">
-              5. {tx(t2("Arrival Date & Time (Local China Time)", "航班落地日期与时间（北京时间）"), lang)}
+              5.{" "}
+              {tr(
+                "Arrival Date & Time (Local China Time)",
+                "航班落地日期与时间（北京时间）",
+                "到着日時（中国現地時間）",
+                "도착 날짜 및 시간 (중국 현지시간)",
+              )}
             </label>
             <div className="mt-1.5 grid grid-cols-2 gap-2">
               <input
@@ -459,7 +574,13 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
           {/* Input 9: Planned Departure Date & Time */}
           <div>
             <label className="block text-sm font-semibold text-slate-800">
-              9. {tx(t2("Planned Departure Date & Time (Local China Time)", "计划离境日期与时间（北京时间）"), lang)}
+              9.{" "}
+              {tr(
+                "Planned Departure Date & Time (Local China Time)",
+                "计划离境日期与时间（北京时间）",
+                "出国予定日時（中国現地時間）",
+                "출국 예정 날짜 및 시간 (중국 현지시간)",
+              )}
             </label>
             <div className="mt-1.5 grid grid-cols-2 gap-2">
               <input
@@ -482,7 +603,13 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
         <div className="mt-5 border-t border-slate-100 pt-5">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <label className="text-sm font-semibold text-slate-800">
-              6. {tx(t2("Cities / Spots You Plan to Visit (Multi-select)", "计划游览的城市或景点（可多选）"), lang)}
+              6.{" "}
+              {tr(
+                "Cities / Spots You Plan to Visit (Multi-select)",
+                "计划游览的城市或景点（可多选）",
+                "訪問予定の都市・観光地（複数選択可）",
+                "방문 예정 도시·관광지 (복수 선택 가능)",
+              )}
             </label>
             {selectedSpots.length > 0 && (
               <button
@@ -490,7 +617,7 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
                 onClick={() => setSelectedSpots([])}
                 className="text-xs font-medium text-slate-500 hover:text-red-600"
               >
-                {tx(t2("Clear all", "清空已选"), lang)}
+                {tr("Clear all", "清空已选", "選択をすべて解除", "선택 초기화")}
               </button>
             )}
           </div>
@@ -526,7 +653,12 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
               type="text"
               value={spotQuery}
               onChange={(e) => setSpotQuery(e.target.value)}
-              placeholder={tx(t2("Filter cities or spots (e.g. Jiuzhaigou, Pingyao, Tibet, Chengdu)...", "筛选城市或景点（如九寨沟、平遥、西藏、成都）..."), lang)}
+              placeholder={tr(
+                "Filter cities or spots (e.g. Jiuzhaigou, Pingyao, Tibet, Chengdu)...",
+                "筛选城市或景点（如九寨沟、平遥、西藏、成都）...",
+                "都市・スポットを検索（例：九寨溝、平遥、チベット、成都）...",
+                "도시·관광지 검색 (예: 주자이거우, 핑야오, 티베트, 청두)...",
+              )}
               className="w-full rounded-lg border border-slate-300 bg-slate-50 py-2 pl-9 pr-3 text-sm text-slate-900 focus:border-red-500 focus:bg-white focus:outline-none"
             />
           </div>
@@ -534,7 +666,12 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
           <div className="mt-3 space-y-3">
             <div>
               <div className="text-xs font-semibold uppercase tracking-wide text-slate-500">
-                {tx(t2("Popular Cities Inside 240-Hour Allowed Areas", "240 小时过境免签允许区域内的热门城市"), lang)}
+                {tr(
+                  "Popular Cities Inside 240-Hour Allowed Areas",
+                  "240 小时过境免签允许区域内的热门城市",
+                  "240時間トランジット滞在許可エリア内の人気都市",
+                  "240시간 경유 허용 구역 내 인기 도시",
+                )}
               </div>
               <div className="mt-1.5 flex flex-wrap gap-1.5">
                 {filteredAllowedSpots.map((s) => {
@@ -559,7 +696,12 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
 
             <div>
               <div className="text-xs font-semibold uppercase tracking-wide text-red-600">
-                {tx(t2("High-Risk / Restricted Spots (Check Before You Go!)", "高危越界 / 需特别许可景点（出行前务必核对！）"), lang)}
+                {tr(
+                  "High-Risk / Restricted Spots (Check Before You Go!)",
+                  "高危越界 / 需特别许可景点（出行前务必核对！）",
+                  "要注意・立入制限スポット（訪問前に必ず確認！）",
+                  "경유 제한 / 특별 허가 필요 지역 (방문 전 필수 확인!)",
+                )}
               </div>
               <div className="mt-1.5 flex flex-wrap gap-1.5">
                 {filteredBlacklistSpots.map((s) => {
@@ -590,15 +732,19 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
         <div className="rounded-xl border border-slate-200 bg-slate-50 p-6 text-center">
           <Clock className="mx-auto h-7 w-7 text-slate-400" />
           <h3 className="mt-2 text-base font-bold text-slate-900">
-            {tx(t2("Enter your arrival & departure dates to see your verdict", "请先填写您的入境与离境日期以获取准确判定"), lang)}
+            {tr(
+              "Enter your arrival & departure dates to see your verdict",
+              "请先填写您的入境与离境日期以获取准确判定",
+              "到着日と出国日を入力すると判定結果が表示されます",
+              "입국일과 출국일을 입력하면 정확한 판정 결과가 표시됩니다",
+            )}
           </h3>
           <p className="mx-auto mt-1 max-w-lg text-sm text-slate-600">
-            {tx(
-              t2(
-                "We will not display a green Eligible status until your actual dates, ports and regions are entered — or load a sample future route to preview how it works.",
-                "在您填写实际出行日期、口岸与航段前，系统不会默认亮绿灯；您也可以点击下方按钮载入一条未来示例行程预览校验效果。",
-              ),
-              lang,
+            {tr(
+              "We will not display a green Eligible status until your actual dates, ports and regions are entered — or load a sample future route to preview how it works.",
+              "在您填写实际出行日期、口岸与航段前，系统不会默认亮绿灯；您也可以点击下方按钮载入一条未来示例行程预览校验效果。",
+              "実際の日程・口岸・出発地／到着地が入力されるまで「通過」表示は行いません。下のボタンからサンプル旅程を読み込んで動作を試すこともできます。",
+              "실제 일정·출입국항·노선을 입력하기 전에는 통과 표시가 뜨지 않습니다. 아래 버튼으로 예시 일정을 불러와 먼저 체험해 보세요.",
             )}
           </p>
           <button
@@ -606,435 +752,468 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
             onClick={loadExample}
             className="mt-4 inline-flex items-center gap-1.5 rounded-lg bg-slate-900 px-4 py-2 text-sm font-semibold text-white transition hover:bg-red-600"
           >
-            {tx(t2("Try an example route", "载入示例行程体验"), lang)}
+            {tr("Try an example route", "载入示例行程体验", "サンプル旅程を試す", "예시 일정으로 체험하기")}
           </button>
         </div>
       ) : (
         <>
           {isExample && (
             <div className="rounded-lg border border-sky-200 bg-sky-50 px-4 py-2.5 text-xs font-medium text-sky-900">
-              {tx(
-                t2(
-                  "Example mode: showing a sample US → Shanghai/Beijing → Hong Kong future trip. Replace with your real passport, ports and dates above.",
-                  "当前为示例行程（美国护照 → 上海进/北京出 → 香港）。请在上方替换为您本人的真实护照、口岸与出行日期。",
-                ),
-                lang,
+              {tr(
+                "Example mode: showing a sample US → Shanghai/Beijing → Hong Kong future trip. Replace with your real passport, ports and dates above.",
+                "当前为示例行程（美国护照 → 上海进/北京出 → 香港）。请在上方替换为您本人的真实护照、口岸与出行日期。",
+                "サンプル表示中（米国パスポート → 上海入国／北京出国 → 香港）。上のフォームをご自身の国籍・口岸・日程に書き換えてください。",
+                "예시 모드입니다(미국 여권 → 상하이 입국/베이징 출국 → 홍콩). 위 입력란을 본인의 실제 여권·출입국항·일정으로 변경하세요.",
               )}
             </div>
           )}
           {isPastArrival && (
             <div className="rounded-lg border border-amber-300 bg-amber-50 px-4 py-2.5 text-xs font-semibold text-amber-950">
-              {tx(
-                t2(
-                  "⚠️ Your selected arrival date is in the past. Please update it to your actual future travel date before relying on this result.",
-                  "⚠️ 您选择的入境日期已过去，请更改为未来的实际出行日期后再参考校验结果。",
-                ),
-                lang,
+              {tr(
+                "⚠️ Your selected arrival date is in the past. Please update it to your actual future travel date before relying on this result.",
+                "⚠️ 您选择的入境日期已过去，请更改为未来的实际出行日期后再参考校验结果。",
+                "⚠️ 選択された到着日が過去の日付になっています。実際の今後の渡航日に変更してから結果を確認してください。",
+                "⚠️ 선택한 입국 날짜가 과거입니다. 실제 예정된 출국/입국 날짜로 수정한 뒤 결과를 확인하세요.",
               )}
             </div>
           )}
-      {/* Overall Verdict Banner */}
-      <div
-        className={`rounded-xl border p-5 ${
-          result.overallPass && !isPastArrival
-            ? "border-emerald-300 bg-emerald-50 text-emerald-950"
-            : "border-red-300 bg-red-50 text-red-950"
-        }`}
-      >
-        <div className="flex items-start gap-3">
-          {result.overallPass ? (
-            <CheckCircle2 className="mt-0.5 h-6 w-6 shrink-0 text-emerald-600" />
-          ) : (
-            <XCircle className="mt-0.5 h-6 w-6 shrink-0 text-red-600" />
-          )}
-          <div className="flex-1">
-            <div className="text-lg font-bold">
-              {result.overallPass
-                ? result.channel === "visa_free_30"
-                  ? tx(t2("✅ Eligible: 30-Day Visa-Free Entry", "✅ 校验通过：适用 30 天免签入境"), lang)
-                  : tx(t2("✅ Eligible: 240-Hour (10-Day) Visa-Free Transit", "✅ 校验通过：适用 240 小时（10 天）过境免签"), lang)
-                : tx(t2("❌ Route Blocked — Action Required Before Boarding", "❌ 行程未通过校验 — 登机前必须调整或办签"), lang)}
-            </div>
-            <p className="mt-1 text-sm opacity-90">
-              {passportObj ? `${passportObj.flag} ${lang === "zh" ? passportObj.zh : passportObj.en}` : passport} ·{" "}
-              {regionAObj ? (lang === "zh" ? regionAObj.zh : regionAObj.en) : regionA} →{" "}
-              {tx(t2("Mainland China", "中国大陆"), lang)} →{" "}
-              {regionCObj ? (lang === "zh" ? regionCObj.zh : regionCObj.en) : regionC}
-            </p>
-            {result.unilateralNote && (
-              <p className="mt-1.5 text-xs font-medium text-emerald-800">{tx(result.unilateralNote, lang)}</p>
-            )}
-            {result.transitNote && (
-              <p className="mt-1.5 text-xs font-medium text-slate-700">{tx(result.transitNote, lang)}</p>
-            )}
-          </div>
-        </div>
-      </div>
-
-      {/* 5-Gate Validation Breakdown */}
-      <div className="space-y-3">
-        <h3 className="text-base font-bold text-slate-900">
-          {tx(t2("5-Gate Validation Results", "5 道关卡逐项校验结果"), lang)}
-        </h3>
-
-        {/* Gate 1: Passport Validity */}
-        <div
-          className={`rounded-xl border p-4 ${
-            result.check1Pass ? "border-emerald-200 bg-white" : "border-red-300 bg-red-50"
-          }`}
-        >
-          <div className="flex items-start gap-2.5">
-            <span className="text-base leading-6">{result.check1Pass ? "✅" : "❌"}</span>
-            <div className="flex-1 text-sm">
-              <div className="font-bold text-slate-900">
-                {tx(t2("Gate 1: Passport Validity Check", "第一关：护照有效期校验"), lang)}
-              </div>
-              {validity === "lt3" ? (
-                <p className="mt-1 font-medium text-red-700">
-                  {tx(
-                    t2(
-                      "STOP: Regardless of visa-free policy, a passport with less than 3 months of validity remaining will be denied entry. Renew your passport first!",
-                      "红色终止警告：无论何种免签政策，护照有效期不足 3 个月均会被拒绝入境，请先换发新护照！",
-                    ),
-                    lang,
-                  )}
-                </p>
-              ) : validity === "3to6" ? (
-                <p className="mt-1 text-amber-800">
-                  {tx(
-                    t2(
-                      "Meets the 3-month minimum for visa-free transit, but many airlines enforce a 6-month passport validity rule. Confirm with your airline before flying.",
-                      "满足过境免签最低 3 个月要求，但部分航空公司值机柜台会按 6 个月有效期查验，出发前请与航司确认。",
-                    ),
-                    lang,
-                  )}
-                </p>
+          {/* Overall Verdict Banner */}
+          <div
+            className={`rounded-xl border p-5 ${
+              result.overallPass && !isPastArrival
+                ? "border-emerald-300 bg-emerald-50 text-emerald-950"
+                : "border-red-300 bg-red-50 text-red-950"
+            }`}
+          >
+            <div className="flex items-start gap-3">
+              {result.overallPass ? (
+                <CheckCircle2 className="mt-0.5 h-6 w-6 shrink-0 text-emerald-600" />
               ) : (
-                <p className="mt-1 text-slate-600">
-                  {tx(t2("More than 6 months remaining — meets all entry requirements.", "剩余有效期超过 6 个月，符合所有入境要求。"), lang)}
-                </p>
+                <XCircle className="mt-0.5 h-6 w-6 shrink-0 text-red-600" />
               )}
-            </div>
-          </div>
-        </div>
-
-        {/* Gate 2: Visa-Free Channel Match */}
-        <div
-          className={`rounded-xl border p-4 ${
-            result.check2Pass ? "border-emerald-200 bg-white" : "border-red-300 bg-red-50"
-          }`}
-        >
-          <div className="flex items-start gap-2.5">
-            <span className="text-base leading-6">{result.check2Pass ? "✅" : "❌"}</span>
-            <div className="flex-1 text-sm">
-              <div className="font-bold text-slate-900">
-                {tx(t2("Gate 2: Best Visa-Free Channel Match", "第二关：最优免签通道自动匹配"), lang)}
-              </div>
-              {result.channel === "visa_free_30" && (
-                <div className="mt-1 space-y-1.5 text-slate-700">
-                  <p>
-                    {result.hasUnilateral
-                      ? tx(
-                          t2(
-                            `Matched: 30-day unilateral visa-free list (50 countries). Planned stay: ${result.stayDays} day(s) (max 30 days, counted from 00:00 the day after arrival). Direct round-trips (A = C) are legal, and you can travel nationwide (except Tibet, which always needs a permit).`,
-                            `命中：30 天单方面免签名单（50 国）。计划停留 ${result.stayDays} 天（自入境次日零时起算，最长 30 天）。直飞往返（A = C）合法，无 65 口岸与省内部分市限制（除西藏等需许可地区外全国畅行）。`,
-                          ),
-                          lang,
+              <div className="flex-1">
+                <div className="text-lg font-bold">
+                  {result.overallPass
+                    ? result.channel === "visa_free_30"
+                      ? tr(
+                          "✅ Eligible: 30-Day Visa-Free Entry",
+                          "✅ 校验通过：适用 30 天免签入境",
+                          "✅ 通過：30日間ビザ免除で入国可能",
+                          "✅ 통과: 30일 무비자 입국 가능",
                         )
-                      : tx(
-                          t2(
-                            `Matched: Bilateral mutual visa-exemption list (29 countries). Planned stay: ${result.stayDays} day(s) (max 30 days per entry). Direct round-trips (A = C) are legal, and you can travel nationwide (except Tibet).`,
-                            `命中：双边互免签证名单（29 国）。计划停留 ${result.stayDays} 天（单次最长 30 天）。直飞往返（A = C）合法，全国畅行（西藏除外）。`,
-                          ),
-                          lang,
-                        )}
-                  </p>
-                  {result.hasRule18090 && (
-                    <div className="flex items-start gap-2 rounded-lg border border-amber-200 bg-amber-50 p-2.5 text-xs text-amber-900">
-                      <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-amber-600" />
-                      <span>
-                        {tx(
-                          t2(
-                            "180/90 Rule Reminder: Mutual-exemption stays for your passport are capped at 90 cumulative days in any 180-day period (max 30 days per entry).",
-                            "180/90 天提醒：您的互免协议规定每 180 天内累计停留不得超过 90 天（单次不超过 30 天）。",
-                          ),
-                          lang,
-                        )}
-                      </span>
-                    </div>
-                  )}
-                </div>
-              )}
-              {result.channel === "transit_240" && (
-                <p className="mt-1 text-slate-700">
-                  {tx(
-                    t2(
-                      "Matched: 240-hour (10-day) visa-free transit list (57 countries). You must pass Gates 3, 4, and 5 below.",
-                      "命中：240 小时（10 天）过境免签名单（57 国）。您必须同时通过下方第三、四、五关严格校验。",
-                    ),
-                    lang,
-                  )}
-                </p>
-              )}
-              {result.channel === "visa_required" && (
-                <p className="mt-1 font-medium text-red-700">
-                  {result.has30Day && result.stayDays > 30
-                    ? tx(
-                        t2(
-                          `Your planned stay (${result.stayDays} days) exceeds the 30-day visa-free limit. You must apply in advance for an L tourist visa at a Chinese Visa Application Service Center (CVASC).`,
-                          `您的计划停留天数（${result.stayDays} 天）超过了 30 天免签上限。您必须提前在中国签证申请服务中心（CVASC）办理 L 字旅游签证。`,
-                        ),
-                        lang,
-                      )
-                    : tx(
-                        t2(
-                          "Your passport or itinerary does not qualify for visa-free entry. You must apply in advance for an L tourist visa at a Chinese Visa Application Service Center (CVASC).",
-                          "您的护照或行程未命中免签通道，必须提前在中国签证申请服务中心（CVASC）办理 L 字旅游签证。",
-                        ),
-                        lang,
+                      : tr(
+                          "✅ Eligible: 240-Hour (10-Day) Visa-Free Transit",
+                          "✅ 校验通过：适用 240 小时（10 天）过境免签",
+                          "✅ 通過：240時間（10日間）トランジットビザ免除が適用",
+                          "✅ 통과: 240시간(10일) 경유 무비자 적용 가능",
+                        )
+                    : tr(
+                        "❌ Route Blocked — Action Required Before Boarding",
+                        "❌ 行程未通过校验 — 登机前必须调整或办签",
+                        "❌ 要修正 — 搭乗前に旅程変更またはビザ取得が必要です",
+                        "❌ 조건 미충족 — 탑승 전 일정 수정 또는 비자 발급 필요",
                       )}
+                </div>
+                <p className="mt-1 text-sm opacity-90">
+                  {passportObj ? `${passportObj.flag} ${cName(passportObj)}` : passport} ·{" "}
+                  {regionALabel} → {tr("Mainland China", "中国大陆", "中国本土", "중국 본토")} → {regionCLabel}
                 </p>
-              )}
-              {result.channel === "stopped_validity" && (
-                <p className="mt-1 text-red-700">
-                  {tx(t2("Blocked at Gate 1 due to passport validity under 3 months.", "因护照有效期不足 3 个月已在第一关被拦截。"), lang)}
-                </p>
-              )}
+                {result.unilateralNote && (
+                  <p className="mt-1.5 text-xs font-medium text-emerald-800">{tx(result.unilateralNote, lang)}</p>
+                )}
+                {result.transitNote && (
+                  <p className="mt-1.5 text-xs font-medium text-slate-700">{tx(result.transitNote, lang)}</p>
+                )}
+              </div>
             </div>
           </div>
-        </div>
 
-        {/* Gate 3: 240h Direction A != C */}
-        <div
-          className={`rounded-xl border p-4 ${
-            result.check3Pass ? "border-emerald-200 bg-white" : "border-red-300 bg-red-50"
-          }`}
-        >
-          <div className="flex items-start gap-2.5">
-            <span className="text-base leading-6">{result.check3Pass ? "✅" : "❌"}</span>
-            <div className="flex-1 text-sm">
-              <div className="flex items-center gap-1.5 font-bold text-slate-900">
-                <Plane className="h-4 w-4 text-slate-500" />
-                {tx(t2("Gate 3: Transit Direction Rule (Region A ≠ Region C)", "第三关：240 小时过境方向铁律（区域 A ≠ 区域 C）"), lang)}
-              </div>
-              {result.channel === "visa_free_30" ? (
-                <p className="mt-1 text-slate-600">
-                  {tx(
-                    t2(
-                      "Not restricted under 30-day visa-free entry — direct round-trips (A = C) are completely legal.",
-                      "30 天免签通道不受此限，直飞往返（A = C）完全合法。",
-                    ),
-                    lang,
-                  )}
-                </p>
-              ) : result.isRoundTrip ? (
-                <p className="mt-1 font-medium text-red-700">
-                  {tx(
-                    t2(
-                      `FATAL ERROR — Invalid round-trip! Immigration only checks the immediate legs before and after Mainland China. Your route (${regionAObj?.en ?? regionA} → Mainland China → ${regionCObj?.en ?? regionC}) is a round-trip (A = C) and airlines will 100% deny boarding! Change your return leg to transit via Hong Kong, Macau, Seoul, or Taipei.`,
-                      `致命错误 — 违规往返行程！边检只看紧邻中国大陆的前后航段。您的路线（${regionAObj?.zh ?? regionA} → 中国大陆 → ${regionCObj?.zh ?? regionC}）构成折返（A = C），航司将 100% 拒绝发放登机牌！建议将回程改为经停中国香港、中国澳门、首尔或台北。`,
-                    ),
-                    lang,
-                  )}
-                </p>
-              ) : (
-                <p className="mt-1 text-slate-700">
-                  {tx(
-                    t2(
-                      `Passed: ${regionAObj?.en ?? regionA} → Mainland China → ${regionCObj?.en ?? regionC} (valid third-country/region transit).`,
-                      `方向校验通过：${regionAObj?.zh ?? regionA} → 中国大陆 → ${regionCObj?.zh ?? regionC}（合规第三方过境路线）。`,
-                    ),
-                    lang,
-                  )}
-                </p>
-              )}
-            </div>
-          </div>
-        </div>
+          {/* 5-Gate Validation Breakdown */}
+          <div className="space-y-3">
+            <h3 className="text-base font-bold text-slate-900">
+              {tr("5-Gate Validation Results", "5 道关卡逐项校验结果", "5つのチェック項目別 判定結果", "5단계 조건별 상세 판정 결과")}
+            </h3>
 
-        {/* Gate 4: Exact 240h Deadline & Duration */}
-        <div
-          className={`rounded-xl border p-4 ${
-            result.check4Pass ? "border-emerald-200 bg-white" : "border-red-300 bg-red-50"
-          }`}
-        >
-          <div className="flex items-start gap-2.5">
-            <span className="text-base leading-6">{result.check4Pass ? "✅" : "❌"}</span>
-            <div className="flex-1 text-sm">
-              <div className="flex items-center gap-1.5 font-bold text-slate-900">
-                <Clock className="h-4 w-4 text-slate-500" />
-                {tx(t2("Gate 4: Exact Stay Deadline & Clock Calculation", "第四关：精确停留截止钟点计算"), lang)}
-              </div>
-
-              {result.depBeforeArr ? (
-                <p className="mt-1 font-medium text-red-700">
-                  {tx(t2("Planned departure time must be after arrival time.", "计划离境时间必须晚于航班落地时间。"), lang)}
-                </p>
-              ) : result.channel === "visa_free_30" ? (
-                <p className="mt-1 text-slate-700">
-                  {tx(
-                    t2(
-                      `Planned stay: ${result.stayDays} day(s) (counted from 00:00 the day after arrival). Within the 30-day limit.`,
-                      `计划停留 ${result.stayDays} 天（自入境次日 00:00 起算），在 30 天允许上限内。`,
-                    ),
-                    lang,
-                  )}
-                </p>
-              ) : (
-                <div className="mt-1.5 space-y-2">
-                  {result.startParts && result.deadlineParts && (
-                    <div className="grid gap-2 rounded-lg border border-slate-200 bg-slate-50 p-3 sm:grid-cols-3">
-                      <div>
-                        <div className="text-xs text-slate-500">
-                          {tx(t2("240h Clock Starts", "240 小时起算零点"), lang)}
-                        </div>
-                        <div className="font-bold text-slate-900">{fmtDate(result.startParts, lang)} 00:00</div>
-                      </div>
-                      <div>
-                        <div className="text-xs text-slate-500">
-                          {tx(t2("Hard Exit Deadline", "最晚过边检出境截止"), lang)}
-                        </div>
-                        <div className="font-bold text-red-600">{fmtDate(result.deadlineParts, lang)} 23:59:59</div>
-                      </div>
-                      <div>
-                        <div className="text-xs text-slate-500">
-                          {tx(t2("Actual Max Hours in China", "实际最长在华总小时数"), lang)}
-                        </div>
-                        <div className="font-bold text-slate-900">
-                          {result.actualMaxHours.toFixed(1)} {tx(t2("hours", "小时"), lang)}
-                        </div>
-                      </div>
-                    </div>
-                  )}
-                  {result.overstayHours > 0 ? (
-                    <p className="font-medium text-red-700">
-                      {tx(
-                        t2(
-                          `OVERSTAY ALERT: Your planned departure exceeds the legal 240-hour deadline by ${result.overstayHours.toFixed(1)} hours! Move your flight earlier or apply for an L visa.`,
-                          `超时警报：您的计划离境时刻超出 240 小时法定截止时间 ${result.overstayHours.toFixed(1)} 小时！请提前离境航班或改办 L 签。`,
-                        ),
-                        lang,
+            {/* Gate 1: Passport Validity */}
+            <div
+              className={`rounded-xl border p-4 ${
+                result.check1Pass ? "border-emerald-200 bg-white" : "border-red-300 bg-red-50"
+              }`}
+            >
+              <div className="flex items-start gap-2.5">
+                <span className="text-base leading-6">{result.check1Pass ? "✅" : "❌"}</span>
+                <div className="flex-1 text-sm">
+                  <div className="font-bold text-slate-900">
+                    {tr(
+                      "Gate 1: Passport Validity Check",
+                      "第一关：护照有效期校验",
+                      "第1関門：パスポート残存有効期間",
+                      "1단계: 여권 잔여 유효기간 확인",
+                    )}
+                  </div>
+                  {validity === "lt3" ? (
+                    <p className="mt-1 font-medium text-red-700">
+                      {tr(
+                        "STOP: Regardless of visa-free policy, a passport with less than 3 months of validity remaining will be denied entry. Renew your passport first!",
+                        "红色终止警告：无论何种免签政策，护照有效期不足 3 个月均会被拒绝入境，请先换发新护照！",
+                        "入国不可：どのビザ免除制度でも、パスポート残存期間が3カ月未満の場合は入国拒否となります。先にパスポートを更新してください！",
+                        "입국 불가: 어떤 무비자 제도를 이용하든 여권 잔여 유효기간이 3개월 미만이면 입국이 거절됩니다. 먼저 여권을 재발급받으세요!",
+                      )}
+                    </p>
+                  ) : validity === "3to6" ? (
+                    <p className="mt-1 text-amber-800">
+                      {tr(
+                        "Meets the 3-month minimum for visa-free transit, but many airlines enforce a 6-month passport validity rule. Confirm with your airline before flying.",
+                        "满足过境免签最低 3 个月要求，但部分航空公司值机柜台会按 6 个月有效期查验，出发前请与航司确认。",
+                        "トランジット免除の最低条件（3カ月）は満たしますが、残存6カ月以上を求める航空会社も多いため、出発前に必ず利用航空会社へご確認ください。",
+                        "경유 무비자 최소 기준(3개월)은 충족하지만, 체크인 시 6개월 이상을 요구하는 항공사도 많으니 출발 전 항공사에 꼭 확인하세요.",
                       )}
                     </p>
                   ) : (
-                    <p className="text-emerald-800">
-                      {tx(
-                        t2(
-                          `Within limit! You have ${result.remainingHours.toFixed(1)} hours of buffer before the 23:59:59 deadline.`,
-                          `在允许时限内！距离 23:59:59 截止时刻还有 ${result.remainingHours.toFixed(1)} 小时余量。`,
-                        ),
-                        lang,
+                    <p className="mt-1 text-slate-600">
+                      {tr(
+                        "More than 6 months remaining — meets all entry requirements.",
+                        "剩余有效期超过 6 个月，符合所有入境要求。",
+                        "残存期間6カ月以上 — すべての入国要件を満たしています。",
+                        "잔여 유효기간 6개월 이상 — 모든 입국 기준을 충족합니다.",
                       )}
                     </p>
                   )}
-                  <p className="text-xs text-slate-500">{tx(TRANSIT_EXAMPLE, lang)}</p>
                 </div>
-              )}
-            </div>
-          </div>
-        </div>
-
-        {/* Gate 5: Ports & Restricted Spots */}
-        <div
-          className={`rounded-xl border p-4 ${
-            result.check5Pass ? "border-emerald-200 bg-white" : "border-red-300 bg-red-50"
-          }`}
-        >
-          <div className="flex items-start gap-2.5">
-            <span className="text-base leading-6">{result.check5Pass ? "✅" : "❌"}</span>
-            <div className="flex-1 text-sm">
-              <div className="flex items-center gap-1.5 font-bold text-slate-900">
-                <MapPin className="h-4 w-4 text-slate-500" />
-                {tx(t2("Gate 5: Entry/Exit Ports & Allowed Areas Check", "第五关：出入境口岸与省内禁区黑名单校验"), lang)}
               </div>
+            </div>
 
-              <div className="mt-1.5 space-y-2">
-                {/* Port checks */}
-                {result.channel !== "visa_free_30" && (
-                  <div className="space-y-1">
-                    <div className={result.entryOk ? "text-slate-700" : "font-medium text-red-700"}>
-                      {result.entryOk ? "✅" : "❌"}{" "}
-                      {tx(t2("Entry Port:", "入境口岸："), lang)}{" "}
-                      {entryPortObj ? (lang === "zh" ? entryPortObj.zh : entryPortObj.en) : entryPort}
-                      {!result.entryOk &&
-                        ` — ${tx(
-                          t2(
-                            "Not in the 65 official 240-hour transit ports!",
-                            "不在官方 65 个 240 小时过境免签口岸名单内！",
-                          ),
-                          lang,
-                        )}`}
-                    </div>
-                    <div className={result.exitOk ? "text-slate-700" : "font-medium text-red-700"}>
-                      {result.exitOk ? "✅" : "❌"}{" "}
-                      {tx(t2("Exit Port:", "出境口岸："), lang)}{" "}
-                      {exitPortObj ? (lang === "zh" ? exitPortObj.zh : exitPortObj.en) : exitPort}
-                      {!result.exitOk &&
-                        ` — ${tx(
-                          t2(
-                            "Not in the 65 official ports or Guangdong exit-only bonus ports!",
-                            "不在官方 65 个口岸或广东全省赴港澳出境特例名单内！",
-                          ),
-                          lang,
-                        )}`}
-                    </div>
-                    {result.exitInGdSpecial && (
-                      <div className="rounded-lg border border-emerald-200 bg-emerald-50 p-2.5 text-xs text-emerald-900">
-                        {tx(findProvince("guangdong")!.allowed, lang)}
-                      </div>
+            {/* Gate 2: Visa-Free Channel Match */}
+            <div
+              className={`rounded-xl border p-4 ${
+                result.check2Pass ? "border-emerald-200 bg-white" : "border-red-300 bg-red-50"
+              }`}
+            >
+              <div className="flex items-start gap-2.5">
+                <span className="text-base leading-6">{result.check2Pass ? "✅" : "❌"}</span>
+                <div className="flex-1 text-sm">
+                  <div className="font-bold text-slate-900">
+                    {tr(
+                      "Gate 2: Best Visa-Free Channel Match",
+                      "第二关：最优免签通道自动匹配",
+                      "第2関門：最適なビザ免除枠の自動判定",
+                      "2단계: 최적 무비자 경로 자동 매칭",
                     )}
                   </div>
-                )}
-
-                {/* Spot violations */}
-                {result.activeSpotViolations.length > 0 ? (
-                  <div className="space-y-2 pt-1">
-                    {result.activeSpotViolations.map((s) => (
-                      <div key={s.id} className="rounded-lg border border-red-200 bg-white p-3">
-                        <div className="flex items-center gap-1.5 font-bold text-red-700">
-                          <ShieldAlert className="h-4 w-4 shrink-0" />
-                          {tx(s.name, lang)} ({tx(s.area, lang)})
+                  {result.channel === "visa_free_30" && (
+                    <div className="mt-1 space-y-1.5 text-slate-700">
+                      <p>
+                        {result.hasUnilateral
+                          ? tr(
+                              `Matched: 30-day unilateral visa-free list (50 countries). Planned stay: ${result.stayDays} day(s) (max 30 days, counted from 00:00 the day after arrival). Direct round-trips (A = C) are legal, and you can travel nationwide (except Tibet, which always needs a permit).`,
+                              `命中：30 天单方面免签名单（50 国）。计划停留 ${result.stayDays} 天（自入境次日零时起算，最长 30 天）。直飞往返（A = C）合法，无 65 口岸与省内部分市限制（除西藏等需许可地区外全国畅行）。`,
+                              `該当：30日間一方的ビザ免除対象国（50カ国）。予定滞在日数：${result.stayDays}日間（入国翌日の0時から起算・最大30日間）。直行往復（A＝C）も問題なく、チベット（要入域許可）を除き中国全土を自由に移動できます。`,
+                              `해당: 30일 단방 무비자 대상국(50개국). 예정 체류 ${result.stayDays}일(입국 다음 날 0시부터 기산, 최대 30일). 직항 왕복(A = C) 가능하며, 별도 허가가 필요한 티베트를 제외하고 중국 전역 여행이 가능합니다.`,
+                            )
+                          : tr(
+                              `Matched: Bilateral mutual visa-exemption list (29 countries). Planned stay: ${result.stayDays} day(s) (max 30 days per entry). Direct round-trips (A = C) are legal, and you can travel nationwide (except Tibet).`,
+                              `命中：双边互免签证名单（29 国）。计划停留 ${result.stayDays} 天（单次最长 30 天）。直飞往返（A = C）合法，全国畅行（西藏除外）。`,
+                              `該当：二国間相互ビザ免除対象国（29カ国）。予定滞在日数：${result.stayDays}日間（1回最大30日間）。直行往復（A＝C）可能で、チベットを除き全国を自由に旅行できます。`,
+                              `해당: 양국 상호 무비자 협정국(29개국). 예정 체류 ${result.stayDays}일(1회 최대 30일). 직항 왕복(A = C) 가능하며 티베트를 제외하고 중국 전역 여행이 가능합니다.`,
+                            )}
+                      </p>
+                      {result.hasRule18090 && (
+                        <div className="flex items-start gap-2 rounded-lg border border-amber-200 bg-amber-50 p-2.5 text-xs text-amber-900">
+                          <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-amber-600" />
+                          <span>
+                            {tr(
+                              "180/90 Rule Reminder: Mutual-exemption stays for your passport are capped at 90 cumulative days in any 180-day period (max 30 days per entry).",
+                              "180/90 天提醒：您的互免协议规定每 180 天内累计停留不得超过 90 天（单次不超过 30 天）。",
+                              "180日/90日ルール注意：この相互ビザ免除協定では、直近180日間での累計滞在は最大90日まで（1回あたり最大30日）と定められています。",
+                              "180일/90일 규정 주의: 해당 상호 무비자 협정은 180일 내 누적 체류 최대 90일(1회 최대 30일)로 제한됩니다.",
+                            )}
+                          </span>
                         </div>
-                        {s.warning && <p className="mt-1 text-xs text-red-800">{tx(s.warning, lang)}</p>}
-                        {s.alt && <p className="mt-1 text-xs text-slate-600">{tx(s.alt, lang)}</p>}
-                      </div>
-                    ))}
-                  </div>
-                ) : (
-                  <p className="text-slate-600">
-                    {tx(
-                      t2(
-                        "All selected destinations are permitted under your matched entry channel.",
-                        "您勾选的所有目的地均在当前免签通道的允许范围内。",
-                      ),
-                      lang,
-                    )}
-                  </p>
-                )}
+                      )}
+                    </div>
+                  )}
+                  {result.channel === "transit_240" && (
+                    <p className="mt-1 text-slate-700">
+                      {tr(
+                        "Matched: 240-hour (10-day) visa-free transit list (57 countries). You must pass Gates 3, 4, and 5 below.",
+                        "命中：240 小时（10 天）过境免签名单（57 国）。您必须同时通过下方第三、四、五关严格校验。",
+                        "該当：240時間（10日間）トランジットビザ免除対象国（57カ国）。下の第3〜第5関門もすべてクリアする必要があります。",
+                        "해당: 240시간(10일) 경유 무비자 대상국(57개국). 아래 3·4·5단계 조건을 모두 통과해야 합니다.",
+                      )}
+                    </p>
+                  )}
+                  {result.channel === "visa_required" && (
+                    <p className="mt-1 font-medium text-red-700">
+                      {result.has30Day && result.stayDays > 30
+                        ? tr(
+                            `Your planned stay (${result.stayDays} days) exceeds the 30-day visa-free limit. You must apply in advance for an L tourist visa at a Chinese Visa Application Service Center (CVASC).`,
+                            `您的计划停留天数（${result.stayDays} 天）超过了 30 天免签上限。您必须提前在中国签证申请服务中心（CVASC）办理 L 字旅游签证。`,
+                            `予定滞在日数（${result.stayDays}日間）が30日間のビザ免除上限を超えています。事前に中国ビザ申請サービスセンター（CVASC）で観光ビザ（Lビザ）を取得してください。`,
+                            `예정 체류 기간(${result.stayDays}일)이 30일 무비자 한도를 초과합니다. 출발 전 중국비자신청서비스센터(CVASC)에서 관광(L) 비자를 발급받아야 합니다.`,
+                          )
+                        : tr(
+                            "Your passport or itinerary does not qualify for visa-free entry. You must apply in advance for an L tourist visa at a Chinese Visa Application Service Center (CVASC).",
+                            "您的护照或行程未命中免签通道，必须提前在中国签证申请服务中心（CVASC）办理 L 字旅游签证。",
+                            "お使いのパスポートまたは旅程はビザ免除の対象外です。事前に中国ビザ申請サービスセンター（CVASC）で観光ビザ（Lビザ）を取得してください。",
+                            "선택하신 여권 또는 일정은 무비자 대상이 아닙니다. 출발 전 중국비자신청서비스센터(CVASC)에서 관광(L) 비자를 신청해야 합니다.",
+                          )}
+                    </p>
+                  )}
+                  {result.channel === "stopped_validity" && (
+                    <p className="mt-1 text-red-700">
+                      {tr(
+                        "Blocked at Gate 1 due to passport validity under 3 months.",
+                        "因护照有效期不足 3 个月已在第一关被拦截。",
+                        "パスポート残存有効期間が3カ月未満のため、第1関門で停止しました。",
+                        "여권 잔여 유효기간이 3개월 미만이어서 1단계에서 차단되었습니다.",
+                      )}
+                    </p>
+                  )}
+                </div>
+              </div>
+            </div>
 
-                {/* Info note if Xinjiang is selected on 30-day */}
-                {result.channel === "visa_free_30" && selectedSpots.includes("xinjiang") && (
-                  <div className="rounded-lg border border-amber-200 bg-amber-50 p-2.5 text-xs text-amber-900">
-                    {tx(BLACKLIST_SPOTS.find((s) => s.id === "xinjiang")!.alt!, lang)}
+            {/* Gate 3: 240h Direction A != C */}
+            <div
+              className={`rounded-xl border p-4 ${
+                result.check3Pass ? "border-emerald-200 bg-white" : "border-red-300 bg-red-50"
+              }`}
+            >
+              <div className="flex items-start gap-2.5">
+                <span className="text-base leading-6">{result.check3Pass ? "✅" : "❌"}</span>
+                <div className="flex-1 text-sm">
+                  <div className="flex items-center gap-1.5 font-bold text-slate-900">
+                    <Plane className="h-4 w-4 text-slate-500" />
+                    {tr(
+                      "Gate 3: Transit Direction Rule (Region A ≠ Region C)",
+                      "第三关：240 小时过境方向铁律（区域 A ≠ 区域 C）",
+                      "第3関門：トランジット方向ルール（エリアA ≠ エリアC）",
+                      "3단계: 경유 노선 규정 (지역 A ≠ 지역 C)",
+                    )}
                   </div>
-                )}
+                  {result.channel === "visa_free_30" ? (
+                    <p className="mt-1 text-slate-600">
+                      {tr(
+                        "Not restricted under 30-day visa-free entry — direct round-trips (A = C) are completely legal.",
+                        "30 天免签通道不受此限，直飞往返（A = C）完全合法。",
+                        "30日間ビザ免除ではこの制限は適用されず、直行往復（A＝C）も完全に認められています。",
+                        "30일 무비자 입국에는 해당 제한이 없으므로 직항 왕복(A = C)도 문제없습니다.",
+                      )}
+                    </p>
+                  ) : result.isRoundTrip ? (
+                    <p className="mt-1 font-medium text-red-700">
+                      {tr(
+                        `FATAL ERROR — Invalid round-trip! Immigration only checks the immediate legs before and after Mainland China. Your route (${regionALabel} → Mainland China → ${regionCLabel}) is a round-trip (A = C) and airlines will 100% deny boarding! Change your return leg to transit via Hong Kong, Macau, Seoul, or Taipei.`,
+                        `致命错误 — 违规往返行程！边检只看紧邻中国大陆的前后航段。您的路线（${regionALabel} → 中国大陆 → ${regionCLabel}）构成折返（A = C），航司将 100% 拒绝发放登机牌！建议将回程改为经停中国香港、中国澳门、首尔或台北。`,
+                        `重大エラー — 往復ルート不可！入国審査は中国本土の直前・直後の区間のみで判定します。現在のルート（${regionALabel} → 中国本土 → ${regionCLabel}）は往復（A＝C）となるため、航空会社から100%搭乗拒否されます。復路を香港・マカオ・ソウル・台北経由などに変更してください。`,
+                        `치명적 오류 — 왕복 노선 불가! 출입국 심사는 중국 본토 직전·직후 구간만 확인합니다. 현재 노선(${regionALabel} → 중국 본토 → ${regionCLabel})은 왕복(A = C)에 해당해 항공사 체크인 시 100% 탑승이 거절됩니다. 귀국편을 홍콩·마카오·서울·타이베이 경유 등으로 변경하세요.`,
+                      )}
+                    </p>
+                  ) : (
+                    <p className="mt-1 text-slate-700">
+                      {tr(
+                        `Passed: ${regionALabel} → Mainland China → ${regionCLabel} (valid third-country/region transit).`,
+                        `方向校验通过：${regionALabel} → 中国大陆 → ${regionCLabel}（合规第三方过境路线）。`,
+                        `通過：${regionALabel} → 中国本土 → ${regionCLabel}（有効な第三国・地域へのトランジット経路）。`,
+                        `통과: ${regionALabel} → 중국 본토 → ${regionCLabel} (규정에 맞는 제3국/지역 경유 노선).`,
+                      )}
+                    </p>
+                  )}
+                </div>
+              </div>
+            </div>
+
+            {/* Gate 4: Exact 240h Deadline & Duration */}
+            <div
+              className={`rounded-xl border p-4 ${
+                result.check4Pass ? "border-emerald-200 bg-white" : "border-red-300 bg-red-50"
+              }`}
+            >
+              <div className="flex items-start gap-2.5">
+                <span className="text-base leading-6">{result.check4Pass ? "✅" : "❌"}</span>
+                <div className="flex-1 text-sm">
+                  <div className="flex items-center gap-1.5 font-bold text-slate-900">
+                    <Clock className="h-4 w-4 text-slate-500" />
+                    {tr(
+                      "Gate 4: Exact Stay Deadline & Clock Calculation",
+                      "第四关：精确停留截止钟点计算",
+                      "第4関門：滞在期限・240時間カウント計算",
+                      "4단계: 정확한 체류 기한 및 시간 계산",
+                    )}
+                  </div>
+
+                  {result.depBeforeArr ? (
+                    <p className="mt-1 font-medium text-red-700">
+                      {tr(
+                        "Planned departure time must be after arrival time.",
+                        "计划离境时间必须晚于航班落地时间。",
+                        "出国予定日時は到着日時より後に設定してください。",
+                        "출국 예정 시각은 도착 시각보다 이후여야 합니다.",
+                      )}
+                    </p>
+                  ) : result.channel === "visa_free_30" ? (
+                    <p className="mt-1 text-slate-700">
+                      {tr(
+                        `Planned stay: ${result.stayDays} day(s) (counted from 00:00 the day after arrival). Within the 30-day limit.`,
+                        `计划停留 ${result.stayDays} 天（自入境次日 00:00 起算），在 30 天允许上限内。`,
+                        `予定滞在日数：${result.stayDays}日間（入国翌日の00:00から起算）。30日以内の上限に収まっています。`,
+                        `예정 체류 ${result.stayDays}일(입국 다음 날 00:00부터 기산). 30일 허용 한도 이내입니다.`,
+                      )}
+                    </p>
+                  ) : (
+                    <div className="mt-1.5 space-y-2">
+                      {result.startParts && result.deadlineParts && (
+                        <div className="grid gap-2 rounded-lg border border-slate-200 bg-slate-50 p-3 sm:grid-cols-3">
+                          <div>
+                            <div className="text-xs text-slate-500">
+                              {tr("240h Clock Starts", "240 小时起算零点", "240時間カウント開始", "240시간 기산 시점")}
+                            </div>
+                            <div className="font-bold text-slate-900">{fmtDate(result.startParts, lang)} 00:00</div>
+                          </div>
+                          <div>
+                            <div className="text-xs text-slate-500">
+                              {tr("Hard Exit Deadline", "最晚过边检出境截止", "最終出国期限", "최종 출국 마감 시각")}
+                            </div>
+                            <div className="font-bold text-red-600">{fmtDate(result.deadlineParts, lang)} 23:59:59</div>
+                          </div>
+                          <div>
+                            <div className="text-xs text-slate-500">
+                              {tr("Actual Max Hours in China", "实际最长在华总小时数", "実質的な最大滞在可能時間", "실제 최대 체류 가능 시간")}
+                            </div>
+                            <div className="font-bold text-slate-900">
+                              {result.actualMaxHours.toFixed(1)} {tr("hours", "小时", "時間", "시간")}
+                            </div>
+                          </div>
+                        </div>
+                      )}
+                      {result.overstayHours > 0 ? (
+                        <p className="font-medium text-red-700">
+                          {tr(
+                            `OVERSTAY ALERT: Your planned departure exceeds the legal 240-hour deadline by ${result.overstayHours.toFixed(1)} hours! Move your flight earlier or apply for an L visa.`,
+                            `超时警报：您的计划离境时刻超出 240 小时法定截止时间 ${result.overstayHours.toFixed(1)} 小时！请提前离境航班或改办 L 签。`,
+                            `超過警告：出国予定時刻が法定240時間期限を ${result.overstayHours.toFixed(1)} 時間オーバーしています！出国便を早めるか、観光ビザ（Lビザ）を取得してください。`,
+                            `초과 경고: 출국 예정 시각이 법정 240시간 기한을 ${result.overstayHours.toFixed(1)}시간 초과합니다! 출국편을 앞당기거나 관광(L) 비자를 발급받으세요.`,
+                          )}
+                        </p>
+                      ) : (
+                        <p className="text-emerald-800">
+                          {tr(
+                            `Within limit! You have ${result.remainingHours.toFixed(1)} hours of buffer before the 23:59:59 deadline.`,
+                            `在允许时限内！距离 23:59:59 截止时刻还有 ${result.remainingHours.toFixed(1)} 小时余量。`,
+                            `期限内です！23:59:59の最終期限まで ${result.remainingHours.toFixed(1)} 時間の余裕があります。`,
+                            `허용 기한 이내입니다! 23:59:59 마감까지 ${result.remainingHours.toFixed(1)}시간의 여유가 있습니다.`,
+                          )}
+                        </p>
+                      )}
+                      <p className="text-xs text-slate-500">{tx(TRANSIT_EXAMPLE, lang)}</p>
+                    </div>
+                  )}
+                </div>
+              </div>
+            </div>
+
+            {/* Gate 5: Ports & Restricted Spots */}
+            <div
+              className={`rounded-xl border p-4 ${
+                result.check5Pass ? "border-emerald-200 bg-white" : "border-red-300 bg-red-50"
+              }`}
+            >
+              <div className="flex items-start gap-2.5">
+                <span className="text-base leading-6">{result.check5Pass ? "✅" : "❌"}</span>
+                <div className="flex-1 text-sm">
+                  <div className="flex items-center gap-1.5 font-bold text-slate-900">
+                    <MapPin className="h-4 w-4 text-slate-500" />
+                    {tr(
+                      "Gate 5: Entry/Exit Ports & Allowed Areas Check",
+                      "第五关：出入境口岸与省内禁区黑名单校验",
+                      "第5関門：出入国口岸・滞在可能エリア確認",
+                      "5단계: 출입국항 및 체류 허용 구역 확인",
+                    )}
+                  </div>
+
+                  <div className="mt-1.5 space-y-2">
+                    {/* Port checks */}
+                    {result.channel !== "visa_free_30" && (
+                      <div className="space-y-1">
+                        <div className={result.entryOk ? "text-slate-700" : "font-medium text-red-700"}>
+                          {result.entryOk ? "✅" : "❌"}{" "}
+                          {tr("Entry Port:", "入境口岸：", "入国口岸：", "입국 출입국항:")}{" "}
+                          {entryPortObj ? portLabel(entryPortObj) : entryPort}
+                          {!result.entryOk &&
+                            ` — ${tr(
+                              "Not in the 65 official 240-hour transit ports!",
+                              "不在官方 65 个 240 小时过境免签口岸名单内！",
+                              "公式の240時間トランジット対象65口岸に含まれていません！",
+                              "공식 240시간 경유 무비자 65개 출입국항에 포함되지 않습니다!",
+                            )}`}
+                        </div>
+                        <div className={result.exitOk ? "text-slate-700" : "font-medium text-red-700"}>
+                          {result.exitOk ? "✅" : "❌"}{" "}
+                          {tr("Exit Port:", "出境口岸：", "出国口岸：", "출국 출입국항:")}{" "}
+                          {exitPortObj ? portLabel(exitPortObj) : exitPort}
+                          {!result.exitOk &&
+                            ` — ${tr(
+                              "Not in the 65 official ports or Guangdong exit-only bonus ports!",
+                              "不在官方 65 个口岸或广东全省赴港澳出境特例名单内！",
+                              "公式65口岸および広東省の香港・マカオ行き出国特例口岸に含まれていません！",
+                              "공식 65개 출입국항 또는 광둥성 홍콩·마카오행 특례 출국항에 포함되지 않습니다!",
+                            )}`}
+                        </div>
+                        {result.exitInGdSpecial && (
+                          <div className="rounded-lg border border-emerald-200 bg-emerald-50 p-2.5 text-xs text-emerald-900">
+                            {tx(findProvince("guangdong")!.allowed, lang)}
+                          </div>
+                        )}
+                      </div>
+                    )}
+
+                    {/* Spot violations */}
+                    {result.activeSpotViolations.length > 0 ? (
+                      <div className="space-y-2 pt-1">
+                        {result.activeSpotViolations.map((s) => (
+                          <div key={s.id} className="rounded-lg border border-red-200 bg-white p-3">
+                            <div className="flex items-center gap-1.5 font-bold text-red-700">
+                              <ShieldAlert className="h-4 w-4 shrink-0" />
+                              {tx(s.name, lang)} ({tx(s.area, lang)})
+                            </div>
+                            {s.warning && <p className="mt-1 text-xs text-red-800">{tx(s.warning, lang)}</p>}
+                            {s.alt && <p className="mt-1 text-xs text-slate-600">{tx(s.alt, lang)}</p>}
+                          </div>
+                        ))}
+                      </div>
+                    ) : (
+                      <p className="text-slate-600">
+                        {tr(
+                          "All selected destinations are permitted under your matched entry channel.",
+                          "您勾选的所有目的地均在当前免签通道的允许范围内。",
+                          "選択した目的地はすべて、今回の入国枠で訪問可能です。",
+                          "선택하신 모든 방문지가 현재 무비자 경로의 허용 범위 안에 있습니다.",
+                        )}
+                      </p>
+                    )}
+
+                    {/* Info note if Xinjiang is selected on 30-day */}
+                    {result.channel === "visa_free_30" && selectedSpots.includes("xinjiang") && (
+                      <div className="rounded-lg border border-amber-200 bg-amber-50 p-2.5 text-xs text-amber-900">
+                        {tx(BLACKLIST_SPOTS.find((s) => s.id === "xinjiang")!.alt!, lang)}
+                      </div>
+                    )}
+                  </div>
+                </div>
               </div>
             </div>
           </div>
-        </div>
-      </div>
         </>
       )}
 
       {/* Restricted Provinces Quick Reference */}
       <details className="rounded-xl border border-slate-200 bg-white p-4">
         <summary className="cursor-pointer text-sm font-bold text-slate-900">
-          {tx(
-            t2(
-              "Reference: The 6 Partially Restricted Provinces under 240-Hour Transit (Sichuan, Yunnan, Guangxi, Shanxi, Jiangxi, Heilongjiang)",
-              "附表：240 小时过境免签 6 个「仅限部分城市」省份对照（四川、云南、广西、山西、江西、黑龙江）",
-            ),
-            lang,
+          {tr(
+            "Reference: The 6 Partially Restricted Provinces under 240-Hour Transit (Sichuan, Yunnan, Guangxi, Shanxi, Jiangxi, Heilongjiang)",
+            "附表：240 小时过境免签 6 个「仅限部分城市」省份对照（四川、云南、广西、山西、江西、黑龙江）",
+            "参考：240時間トランジットで一部都市のみ許可の6省（四川・雲南・広西・山西・江西・黒竜江）",
+            "참고: 240시간 경유 무비자 '일부 도시만 허용' 6개 성 (쓰촨·윈난·광시·산시·장시·헤이룽장)",
           )}
         </summary>
         <div className="mt-3 space-y-2.5 text-xs">

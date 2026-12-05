@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { isLang, LANGS, t2, tx } from "@/lib/i18n";
+import { isLang, LANGS, t4, tx } from "@/lib/i18n";
 import { buildMetadata, breadcrumbLd } from "@/lib/seo";
 import { UI } from "@/data/ui";
 import { PageHeader } from "@/components/PageHeader";
@@ -9,10 +9,17 @@ import { JsonLd } from "@/components/JsonLd";
 
 type P = { params: Promise<{ lang: string }> };
 
-const title = t2("China Trip Planner (5, 8, 12 & 14-Day Itineraries)", "中国行程规划器（5 / 8 / 12 / 14 天路线）");
-const description = t2(
+const title = t4(
+  "China Trip Planner (5, 8, 12 & 14-Day Itineraries)",
+  "中国行程规划器（5 / 8 / 12 / 14 天路线）",
+  "中国旅行プランナー（5・8・12・14日間モデルコース）",
+  "중국 여행 플래너 (5·8·12·14일 추천 일정)"
+);
+const description = t4(
   "Pick your trip length and travel style (Classics, Food, Nature, or Modern) to get a realistic high-speed rail China itinerary you can copy or print.",
-  "选择行程天数和旅行偏好（经典历史、美食烟火、自然山水、现代赛博），生成可直接复制或打印的中国高铁行程单。"
+  "选择行程天数和旅行偏好（经典历史、美食烟火、自然山水、现代赛博），生成可直接复制或打印的中国高铁行程单。",
+  "日数と旅のスタイル（王道・歴史、グルメ、絶景・自然、近未来都市）を選ぶだけで、高速鉄道で無理なく回れる中国モデルコースを作成。コピーや印刷も簡単です。",
+  "여행 기간과 스타일(핵심 명소·미식·자연 풍경·미래 도시)만 고르면 고속철로 무리 없이 이동하는 실전 중국 일정이 완성됩니다. 복사하거나 인쇄해 바로 쓰세요."
 );
 
 export function generateStaticParams() {

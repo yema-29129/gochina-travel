@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { MessageCircle, Check, Copy, ExternalLink } from "lucide-react";
-import { Lang, t2, t4, tx } from "@/lib/i18n";
+import { Lang, t4, tx } from "@/lib/i18n";
 import { SITE } from "@/lib/site";
 
 export function HelpContactCard({
@@ -15,9 +15,15 @@ export function HelpContactCard({
   const [copied, setCopied] = useState(false);
 
   const waText = encodeURIComponent(
-    lang === "zh"
-      ? "你好，我在 GoChina 网站看到了中国旅行指南，想咨询一下关于中国支付/出行的问题："
-      : "Hi! I found your China travel guide on GoChina (gochinadesk.com) and have a quick question about traveling/paying in China:"
+    tx(
+      t4(
+        "Hi! I found your China travel guide on GoChina (gochinadesk.com) and have a quick question about traveling/paying in China:",
+        "你好，我在 GoChina 网站看到了中国旅行指南，想咨询一下关于中国支付/出行的问题：",
+        "こんにちは！GoChina（gochinadesk.com）の中国旅行ガイドを見て連絡しました。中国での決済・移動について少し相談があります：",
+        "안녕하세요! GoChina(gochinadesk.com) 중국 여행 가이드를 보고 연락드립니다. 중국 결제/이동과 관련해 문의드릴 내용이 있습니다:"
+      ),
+      lang
+    )
   );
 
   const title =
@@ -64,7 +70,15 @@ export function HelpContactCard({
         <div>
           <div className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-800">
             <MessageCircle className="h-3.5 w-3.5" />
-            {tx(t2("GoChina Trip Rescue Desk", "GoChina 旅行协助台"), lang)}
+            {tx(
+              t4(
+                "GoChina Trip Rescue Desk",
+                "GoChina 旅行协助台",
+                "GoChina 旅行サポートデスク",
+                "GoChina 여행 헬프 데스크"
+              ),
+              lang
+            )}
           </div>
           <h3 className="mt-2 text-lg font-bold text-slate-900">{tx(title, lang)}</h3>
           <p className="mt-1 max-w-xl text-sm leading-relaxed text-slate-600">{tx(desc, lang)}</p>
@@ -90,7 +104,7 @@ export function HelpContactCard({
             {copied ? <Check className="h-4 w-4 text-emerald-600" /> : <Copy className="h-4 w-4 text-emerald-700" />}
             <span>
               WeChat: <strong>{SITE.wechat}</strong>
-              {copied ? (lang === "zh" ? " (已复制)" : " (Copied)") : ""}
+              {copied ? tx(t4(" (Copied)", " (已复制)", "（コピー済み）", " (복사됨)"), lang) : ""}
             </span>
           </button>
         </div>

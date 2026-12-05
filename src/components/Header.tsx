@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { Globe, Menu, X, Megaphone, ChevronRight } from "lucide-react";
-import { LANGS, LANG_LABEL, Lang, href } from "@/lib/i18n";
+import { LANGS, LANG_LABEL, Lang, href, t4, tx } from "@/lib/i18n";
 import { UI } from "@/data/ui";
 
 export function Header({ lang }: { lang: Lang }) {
@@ -94,14 +94,14 @@ export function Header({ lang }: { lang: Lang }) {
                 onClick={() => setOpen(false)}
                 className="rounded-lg bg-slate-900 px-3 py-2 text-center text-xs font-semibold text-white"
               >
-                {lang === "zh" ? "已落地·通关指引" : lang === "ja" ? "到着直後ガイド" : lang === "ko" ? "도착 직후 가이드" : "Just Landed"}
+                {tx(t4("Just Landed", "已落地·通关指引", "到着直後ガイド", "도착 직후 가이드"), lang)}
               </Link>
               <Link
                 href={href(lang, "/tools/rescue-cards")}
                 onClick={() => setOpen(false)}
                 className="rounded-lg bg-red-600 px-3 py-2 text-center text-xs font-semibold text-white"
               >
-                {lang === "zh" ? "紧急求助卡" : lang === "ja" ? "緊急ヘルプカード" : lang === "ko" ? "긴급 도움 카드" : "Need Help Now"}
+                {tx(t4("Need Help Now", "紧急求助卡", "緊急ヘルプカード", "긴급 도움 카드"), lang)}
               </Link>
             </div>
             {links.map((l) => (

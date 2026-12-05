@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useMemo, useState } from "react";
 import { Search, MapPin, BookOpen, Wrench } from "lucide-react";
-import { href, Lang } from "@/lib/i18n";
+import { href, Lang, t4, tx } from "@/lib/i18n";
 import { UI } from "@/data/ui";
 
 type Item = { title: string; path: string; type: "city" | "guide" | "tool"; hay: string };
@@ -27,11 +27,11 @@ export function SearchBoxClient({ lang, index }: { lang: Lang; index: Item[] }) 
   }, [q, index]);
 
   const popular = [
-    { label: lang === "zh" ? "免签" : "Visa-free", path: "/tools/visa-checker" },
-    { label: lang === "zh" ? "支付宝" : "Alipay", path: "/guides/alipay-wechat-pay" },
+    { label: tx(t4("Visa-free", "免签", "ビザ免除", "무비자"), lang), path: "/tools/visa-checker" },
+    { label: tx(t4("Alipay", "支付宝", "アリペイ", "알리페이"), lang), path: "/guides/alipay-wechat-pay" },
     { label: "eSIM", path: "/guides/internet-esim" },
-    { label: lang === "zh" ? "高铁" : "Trains", path: "/guides/high-speed-trains" },
-    { label: lang === "zh" ? "故宫门票" : "Forbidden City tickets", path: "/tools/ticket-alarm" },
+    { label: tx(t4("Trains", "高铁", "高速鉄道", "고속철"), lang), path: "/guides/high-speed-trains" },
+    { label: tx(t4("Forbidden City tickets", "故宫门票", "故宮チケット", "자금성 티켓"), lang), path: "/tools/ticket-alarm" },
   ];
 
   return (

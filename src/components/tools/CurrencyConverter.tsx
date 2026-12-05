@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { ArrowLeftRight, RotateCcw } from "lucide-react";
-import { Lang, L, t2, tx } from "@/lib/i18n";
+import { Lang, L, t4, tx } from "@/lib/i18n";
 
 interface Currency {
   code: string;
@@ -13,37 +13,46 @@ interface Currency {
 }
 
 const CURRENCIES: Currency[] = [
-  { code: "USD", symbol: "$", name: t2("US Dollar", "美元"), cnyPerUnit: 7.25 },
-  { code: "EUR", symbol: "€", name: t2("Euro", "欧元"), cnyPerUnit: 7.85 },
-  { code: "GBP", symbol: "£", name: t2("British Pound", "英镑"), cnyPerUnit: 9.2 },
-  { code: "JPY", symbol: "¥", name: t2("Japanese Yen", "日元"), cnyPerUnit: 0.048 },
-  { code: "KRW", symbol: "₩", name: t2("South Korean Won", "韩元"), cnyPerUnit: 0.0052 },
-  { code: "AUD", symbol: "A$", name: t2("Australian Dollar", "澳元"), cnyPerUnit: 4.75 },
-  { code: "CAD", symbol: "C$", name: t2("Canadian Dollar", "加元"), cnyPerUnit: 5.25 },
-  { code: "SGD", symbol: "S$", name: t2("Singapore Dollar", "新加坡元"), cnyPerUnit: 5.4 },
-  { code: "HKD", symbol: "HK$", name: t2("Hong Kong Dollar", "港币"), cnyPerUnit: 0.93 },
+  { code: "USD", symbol: "$", name: t4("US Dollar", "美元", "米ドル", "미국 달러"), cnyPerUnit: 7.25 },
+  { code: "EUR", symbol: "€", name: t4("Euro", "欧元", "ユーロ", "유로"), cnyPerUnit: 7.85 },
+  { code: "GBP", symbol: "£", name: t4("British Pound", "英镑", "英ポンド", "영국 파운드"), cnyPerUnit: 9.2 },
+  { code: "JPY", symbol: "¥", name: t4("Japanese Yen", "日元", "日本円", "일본 엔"), cnyPerUnit: 0.048 },
+  { code: "KRW", symbol: "₩", name: t4("South Korean Won", "韩元", "韓国ウォン", "대한민국 원"), cnyPerUnit: 0.0052 },
+  { code: "AUD", symbol: "A$", name: t4("Australian Dollar", "澳元", "豪ドル", "호주 달러"), cnyPerUnit: 4.75 },
+  { code: "CAD", symbol: "C$", name: t4("Canadian Dollar", "加元", "カナダドル", "캐나다 달러"), cnyPerUnit: 5.25 },
+  { code: "SGD", symbol: "S$", name: t4("Singapore Dollar", "新加坡元", "シンガポールドル", "싱가포르 달러"), cnyPerUnit: 5.4 },
+  { code: "HKD", symbol: "HK$", name: t4("Hong Kong Dollar", "港币", "香港ドル", "홍콩 달러"), cnyPerUnit: 0.93 },
 ];
 
 const QUICK_CNY = [20, 50, 100, 200];
 const STORE_KEY = "gochina-currency-rates";
 
 const U = {
-  fromCny: t2("Chinese Yuan (CNY ¥)", "人民币（CNY ¥）"),
-  currency: t2("Foreign Currency", "外币"),
-  amount: t2("Amount", "金额"),
-  swap: t2("Swap direction", "切换方向"),
-  quick: t2("Quick CNY amounts:", "快捷人民币金额："),
-  rateLabel: t2("Exchange rate (editable to match your bank)", "汇率（可修改以匹配你的银行）"),
-  reset: t2("Reset default", "恢复默认"),
-  feeTip: t2(
+  fromCny: t4("Chinese Yuan (CNY ¥)", "人民币（CNY ¥）", "中国人民元（CNY ¥）", "중국 위안화 (CNY ¥)"),
+  currency: t4("Foreign Currency", "外币", "外貨", "외화"),
+  amount: t4("Amount", "金额", "金額", "금액"),
+  swap: t4("Swap direction", "切换方向", "換算方向を入れ替え", "환산 방향 바꾸기"),
+  quick: t4("Quick CNY amounts:", "快捷人民币金额：", "よく使う人民元額：", "자주 쓰는 위안화 금액:"),
+  rateLabel: t4(
+    "Exchange rate (editable to match your bank)",
+    "汇率（可修改以匹配你的银行）",
+    "為替レート（ご利用の銀行に合わせて変更可）",
+    "환율 (이용 은행에 맞게 수정 가능)"
+  ),
+  reset: t4("Reset default", "恢复默认", "初期値に戻す", "기본값 복원"),
+  feeTip: t4(
     "Tip: Single Alipay / WeChat Pay transactions of ¥200 or less have 0% platform fee for foreign cards. Above ¥200, a 3% platform fee applies — ask the merchant if you can split large bills.",
-    "提示：外卡通过支付宝/微信支付单笔不超过 ¥200 免收平台手续费；超过 ¥200 收取 3% 平台手续费——大额账单可询问商家能否拆单。"
+    "提示：外卡通过支付宝/微信支付单笔不超过 ¥200 免收平台手续费；超过 ¥200 收取 3% 平台手续费——大额账单可询问商家能否拆单。",
+    "ヒント：Alipay・WeChat Payに紐づけた海外カードは、1回200元以下なら決済手数料無料です。200元を超えると3%の手数料がかかるため、高額なお会計は分割決済できるかお店に相談してみましょう。",
+    "팁: 해외 카드를 연결한 알리페이·위챗페이는 1회 200위안 이하 결제 시 플랫폼 수수료가 무료입니다. 200위안을 넘으면 3% 수수료가 부과되니, 큰 금액은 분할 결제가 가능한지 직원에게 문의해 보세요."
   ),
-  dccTip: t2(
+  dccTip: t4(
     "Always choose to be charged in CNY (Chinese Yuan) at ATMs and card terminals — decline Dynamic Currency Conversion (DCC) to avoid a 5%–10% hidden markup.",
-    "在 ATM 和 POS 机刷卡时务必选择以人民币（CNY）结算——拒绝动态货币转换（DCC），避免 5%–10% 的隐性汇损。"
+    "在 ATM 和 POS 机刷卡时务必选择以人民币（CNY）结算——拒绝动态货币转换（DCC），避免 5%–10% 的隐性汇损。",
+    "ATMやカード端末で決済通貨を聞かれたら、必ず「人民元（CNY）」を選んでください。自国通貨建て決済（DCC）を選ぶと、5〜10%の不利なレートが上乗せされます。",
+    "ATM이나 카드 단말기에서 결제 통화를 물을 때는 반드시 중국 위안화(CNY)로 결제하세요. 자국 통화 결제(DCC)를 선택하면 5~10%의 숨은 환전 수수료가 붙습니다."
   ),
-  refTitle: t2("Quick Reference Table", "常用金额速查表"),
+  refTitle: t4("Quick Reference Table", "常用金额速查表", "早見表", "자주 쓰는 금액 환율표"),
 };
 
 export default function CurrencyConverter({ lang }: { lang: Lang }) {
