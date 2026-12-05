@@ -1,10 +1,65 @@
 import Link from "next/link";
 import { Phone } from "lucide-react";
-import { href, Lang, tx } from "@/lib/i18n";
+import { href, Lang, t4, tx } from "@/lib/i18n";
 import { UI } from "@/data/ui";
-import { GUIDES } from "@/data/guides";
-import { TOOLS } from "@/data/tools";
 import { SITE } from "@/lib/site";
+
+type FooterLink = { path: string; label: ReturnType<typeof t4> };
+
+const FOOTER_COLS: { titleKey: "visa" | "money" | "transport" | "tools"; viewAllPath: string; items: FooterLink[] }[] = [
+  {
+    titleKey: "visa",
+    viewAllPath: "/visa",
+    items: [
+      { path: "/guides/visa-free-countries", label: t4("30-Day Visa-Free Countries", "中国 30 天免签国家", "30日ビザ免除対象国", "30일 무비자 국가") },
+      { path: "/guides/240-hour-transit", label: t4("240-Hour Visa-Free Transit", "240 小时过境免签", "240時間トランジット免除", "240시간 경유 무비자") },
+      { path: "/guides/online-arrival-card", label: t4("Online Arrival Card (12367)", "外国人网上入境卡", "オンライン入国カード", "온라인 입국카드") },
+      { path: "/guides/china-tourist-visa-l", label: t4("Tourist Visa (L) Guide", "L 字旅游签证申请", "中国Lビザ申請ガイド", "중국 관광(L) 비자") },
+      { path: "/guides/special-visa-free", label: t4("Hainan, Cruise & Tibet Rules", "海南免签与西藏新疆规则", "海南免税・チベット規定", "하이난·티베트 규정") },
+      { path: "/guides/arrival-immigration", label: t4("Airport Immigration & First Hour", "落地通关与住宿登记", "空港入国・到着1時間", "공항 입국·첫 1시간") },
+      { path: "/guides/hong-kong-to-mainland", label: t4("Hong Kong to Mainland Border", "香港至内地高铁与口岸", "香港→中国本土 越境ガイド", "홍콩→중국 본토 이동") },
+    ],
+  },
+  {
+    titleKey: "money",
+    viewAllPath: "/money",
+    items: [
+      { path: "/guides/alipay-wechat-pay", label: t4("Alipay & WeChat Pay Setup", "支付宝与微信绑外卡", "アリペイ・WeChatPay登録", "알리페이·위챗페이 설정") },
+      { path: "/guides/internet-esim", label: t4("China Roaming eSIM Guide", "中国国际漫游 eSIM", "中国eSIM通信ガイド", "중국 로밍 eSIM 가이드") },
+      { path: "/guides/shopping-tax-refund", label: t4("¥200 Instant Tax Refund", "200 元即买即退离境退税", "200元即時免税・還付", "200위안 즉시 택스리펀") },
+      { path: "/guides/sending-money-to-china", label: t4("Sending Money to China", "海外汇款与跨境转账", "中国への海外送金", "중국 해외송금 가이드") },
+      { path: "/guides/atm-cash-dcc", label: t4("ATMs, Cash & DCC Trap", "ATM 取现与 DCC 陷阱", "ATM出金・DCC回避", "ATM 출금·DCC 주의") },
+      { path: "/guides/food-ordering-allergies", label: t4("Ordering Food & Allergies", "扫码点餐与食物过敏", "食事注文・アレルギー", "식당 주문·알레르기") },
+      { path: "/guides/bubble-tea-coffee", label: t4("Luckin Coffee & Bubble Tea", "瑞幸咖啡与奶茶点单", "瑞幸コーヒー・タピオカ", "루이싱 커피·버블티") },
+    ],
+  },
+  {
+    titleKey: "transport",
+    viewAllPath: "/transport",
+    items: [
+      { path: "/guides/high-speed-trains", label: t4("High-Speed Trains & 12306", "中国高铁与 12306 订票", "中国新幹線・12306予約", "중국 고속철·12306") },
+      { path: "/guides/metro-didi-maps", label: t4("Maps, Subways & DiDi", "高德地图、地铁与滴滴", "地図・地下鉄・DiDi配車", "지도·지하철·디디") },
+      { path: "/guides/airports", label: t4("Top 12 Entry Airports", "12 大入境国际机场", "中国12大国際空港", "중국 12대 국제공항") },
+      { path: "/guides/domestic-flights", label: t4("Domestic Flights & CCC Rule", "国内航班与充电宝 3C 规定", "国内線・CCCバッテリー", "국내선·보조배터리 CCC") },
+      { path: "/guides/hotels-in-china", label: t4("Booking Hotels for Foreigners", "外宾酒店预订与避坑", "外国人向けホテル予約", "외국인 호텔 예약 팁") },
+      { path: "/guides/china-travel-scams", label: t4("Common Scams & Traps", "防骗指南（茶托/称重/黑车）", "中国の詐欺・ぼったくり対策", "중국 여행 사기 주의") },
+      { path: "/guides/what-to-pack-for-china", label: t4("What to Pack & Survival Tips", "必带物品与文化冲击实录", "持ち物・トイレ・現実ガイド", "필수 준비물·현실 팁") },
+    ],
+  },
+  {
+    titleKey: "tools",
+    viewAllPath: "/tools",
+    items: [
+      { path: "/tools/visa-checker", label: t4("240h Visa-Free Checker", "免签与 240h 路线检查器", "ビザ免除・240h判定", "무비자·240h 확인기") },
+      { path: "/tools/payment-fee-calculator", label: t4("¥200 Payment Fee Calculator", "200 元支付手续费计算器", "200元3%手数料計算機", "200위안 수수료 계산기") },
+      { path: "/tools/app-checker", label: t4("Does X Work in China?", "中国 App 可用性速查器", "中国アプリ利用可否チェッカー", "중국 앱 작동 확인기") },
+      { path: "/tools/china-metro-maps", label: t4("49-City HD Metro Maps", "全国 49 城高清地铁图", "全国49都市地下鉄路線図", "전국 49개 도시 지하철도") },
+      { path: "/tools/tax-refund-calculator", label: t4("Tax Refund Calculator", "离境退税计算器", "免税還付額計算ツール", "택스리펀 계산기") },
+      { path: "/tools/chinese-dish-decoder", label: t4("Chinese Dish Decoder", "中餐防踩雷菜名解码器", "中華メニュー解読カード", "중국 요리 메뉴 해독기") },
+      { path: "/tools/crowd-calendar", label: t4("2026–2027 Crowd Calendar", "节假日客流红绿灯日历", "中国祝日・混雑カレンダー", "중국 공휴일·혼잡 달력") },
+    ],
+  },
+];
 
 export function Footer({ lang }: { lang: Lang }) {
   const t = UI[lang];
@@ -13,11 +68,6 @@ export function Footer({ lang }: { lang: Lang }) {
     { n: "120", l: t.ambulance },
     { n: "119", l: t.fire },
     { n: "12367", l: t.immigration },
-  ];
-  const cols: { title: string; cat: (typeof GUIDES)[number]["category"][] }[] = [
-    { title: t.nav.visa, cat: ["visa"] },
-    { title: t.nav.money, cat: ["money", "food"] },
-    { title: t.nav.transport, cat: ["transport", "practical"] },
   ];
 
   return (
@@ -71,28 +121,25 @@ export function Footer({ lang }: { lang: Lang }) {
               </div>
             </div>
           </div>
-          {cols.map((c) => (
-            <div key={c.title}>
-              <div className="mb-3 font-semibold text-white">{c.title}</div>
+          {FOOTER_COLS.map((c) => (
+            <div key={c.titleKey}>
+              <div className="mb-3 font-semibold text-white">{t.nav[c.titleKey]}</div>
               <ul className="space-y-2 text-sm">
-                {GUIDES.filter((g) => c.cat.includes(g.category)).map((g) => (
-                  <li key={g.slug}>
-                    <Link href={href(lang, `/guides/${g.slug}`)} className="hover:text-white">{tx(g.title, lang)}</Link>
+                {c.items.map((item) => (
+                  <li key={item.path}>
+                    <Link href={href(lang, item.path)} className="block truncate hover:text-white">
+                      {tx(item.label, lang)}
+                    </Link>
                   </li>
                 ))}
+                <li className="pt-1">
+                  <Link href={href(lang, c.viewAllPath)} className="text-xs font-semibold text-red-400 hover:text-red-300">
+                    {t.viewAll} →
+                  </Link>
+                </li>
               </ul>
             </div>
           ))}
-          <div>
-            <div className="mb-3 font-semibold text-white">{t.nav.tools}</div>
-            <ul className="space-y-2 text-sm">
-              {TOOLS.map((tool) => (
-                <li key={tool.id}>
-                  <Link href={href(lang, `/tools/${tool.id}`)} className="hover:text-white">{tx(tool.title, lang)}</Link>
-                </li>
-              ))}
-            </ul>
-          </div>
         </div>
 
         <div className="mt-10 flex flex-wrap gap-x-6 gap-y-2 border-t border-slate-800 pt-6 text-sm">
