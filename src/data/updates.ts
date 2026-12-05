@@ -14,6 +14,8 @@ export interface PolicyUpdate {
   date: string; // YYYY-MM-DD
   tag: L;
   tagTone: "red" | "blue" | "emerald" | "amber" | "violet" | "sky";
+  sourceName: L;
+  sourceUrl: string;
   journeyStep: JourneyStep;
   title: L;
   seoTitle: L;
@@ -34,6 +36,8 @@ export const POLICY_UPDATES: PolicyUpdate[] = [
     date: "2026-12-05",
     tag: t4("Trade & Events", "展会与商旅", "展示会・ビジネス", "전시회·비즈니스"),
     tagTone: "violet",
+    sourceName: t4("Canton Fair Official", "中国进出口商品交易会（广交会）官网", "広州交易会（カントンフェア）公式", "광저우 캔톤페어 공식 웹사이트"),
+    sourceUrl: "https://www.cantonfair.org.cn/en-US",
     journeyStep: "visa",
     title: t4(
       "2027 Canton Fair Dates, Visa-Free Entry & Guangzhou Metro Access Guide",
@@ -193,6 +197,8 @@ export const POLICY_UPDATES: PolicyUpdate[] = [
     date: "2026-12-01",
     tag: t4("Visa Policy", "签证政策", "ビザ政策", "비자 정책"),
     tagTone: "red",
+    sourceName: t4("Ministry of Foreign Affairs (Consular China)", "中国外交部领事服务网", "中国外交部領事サービス公式サイト", "중국 외교부 영사 서비스 공식"),
+    sourceUrl: "https://cs.mfa.gov.cn/",
     journeyStep: "visa",
     title: t4(
       "China 30-Day Visa-Free Policy Status for 2026–2027: Full 50-Country Breakdown",
@@ -328,6 +334,8 @@ export const POLICY_UPDATES: PolicyUpdate[] = [
     date: "2026-11-28",
     tag: t4("Transit Policy", "过境政策", "トランジット", "경유 정책"),
     tagTone: "blue",
+    sourceName: t4("National Immigration Administration (NIA)", "中国国家移民管理局（NIA）官网", "中国国家移民管理局（NIA）公式", "중국 국가이민관리국(NIA) 공식"),
+    sourceUrl: "https://en.nia.gov.cn/",
     journeyStep: "visa",
     title: t4(
       "240-Hour Visa-Free Transit Expanded to 57 Countries, 24 Provinces & 65 Ports (West Kowloon HSR Included)",
@@ -457,6 +465,8 @@ export const POLICY_UPDATES: PolicyUpdate[] = [
     date: "2026-11-25",
     tag: t4("Immigration", "边检入境", "入国審査", "출입국 심사"),
     tagTone: "emerald",
+    sourceName: t4("NIA 12367 Online Arrival Card Portal", "国家移民管理局 12367 网上入境卡官方入口", "NIA 12367 オンライン入国カード公式ポータル", "NIA 12367 온라인 입국카드 공식 포털"),
+    sourceUrl: "https://s.nia.gov.cn/ArrivalCardFillingPC/",
     journeyStep: "arrival",
     title: t4(
       "China's NIA 12367 Online Arrival Card: How Early to Submit, QR Receipt & 7 Exempt Groups",
@@ -586,6 +596,8 @@ export const POLICY_UPDATES: PolicyUpdate[] = [
     date: "2026-11-20",
     tag: t4("Tax & Shopping", "退税与购物", "免税・ショッピング", "택스리펀·쇼핑"),
     tagTone: "amber",
+    sourceName: t4("State Taxation Administration of China", "国家税务总局官网", "中国国家税務総局（STA）公式", "중국 국가세무총국(STA) 공식"),
+    sourceUrl: "https://www.chinatax.gov.cn/",
     journeyStep: "survival",
     title: t4(
       "China's ¥200 Tax Refund Threshold & July 2026 Paperless Customs Verification Explained",
@@ -715,6 +727,8 @@ export const POLICY_UPDATES: PolicyUpdate[] = [
     date: "2026-11-15",
     tag: t4("Aviation", "民航安检", "航空保安", "항공 보안"),
     tagTone: "sky",
+    sourceName: t4("Civil Aviation Administration of China (CAAC)", "中国民用航空局（CAAC）官网", "中国民用航空局（CAAC）公式", "중국 민용항공국(CAAC) 공식"),
+    sourceUrl: "https://www.caac.gov.cn/",
     journeyStep: "transport",
     title: t4(
       "China Domestic Flight CCC Power Bank Rule: Why Overseas CE/FCC/PSE/KC Units Get Confiscated",

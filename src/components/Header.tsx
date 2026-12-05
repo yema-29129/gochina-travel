@@ -19,6 +19,7 @@ export function Header({ lang }: { lang: Lang }) {
     { path: "/cities", label: t.nav.cities },
     { path: "/tools", label: t.nav.tools },
     { path: "/planner", label: t.nav.planner },
+    { path: "/updates", label: tx(t4("Updates", "政策快讯", "最新情報", "정책 소식"), lang) },
   ];
 
   const rest = pathname.replace(/^\/(en|zh|ja|ko)(?=\/|$)/, "");

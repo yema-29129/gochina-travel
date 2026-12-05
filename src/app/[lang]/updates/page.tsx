@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowRight, CalendarDays, Newspaper, Sparkles } from "lucide-react";
-import { href, isLang, LANGS, t4, tx, type Lang } from "@/lib/i18n";
+import { Newspaper } from "lucide-react";
+import { isLang, LANGS, t4, tx, type Lang } from "@/lib/i18n";
 import { buildMetadata, breadcrumbLd } from "@/lib/seo";
-import { POLICY_UPDATES_SORTED, type PolicyUpdate } from "@/data/updates";
+import { POLICY_UPDATES_SORTED } from "@/data/updates";
 import { UI } from "@/data/ui";
 import { PageHeader } from "@/components/PageHeader";
 import { JsonLd } from "@/components/JsonLd";
 import { PreTripJourneyBar } from "@/components/PreTripJourneyBar";
+import { UpdatesFeedClient, type SerializedUpdate } from "@/components/UpdatesFeedClient";
 
 type P = { params: Promise<{ lang: string }> };
 
@@ -45,23 +45,12 @@ const HEADER_SUBTITLE = t4(
 );
 
 const CRUMB_LABEL = t4("Policy Updates", "政策动态", "最新アップデート", "정책 업데이트");
-const IMPACT_LABEL = t4("Traveler impact", "出行影响", "旅行者への影響", "여행객 영향");
-const READ_BRIEFING = t4("Read full briefing", "查看完整政策解读", "詳細を見る", "자세히 보기");
 const VERIFIED_BADGE = t4(
   "Fact-checked against NIA, CAAC & State Taxation Administration",
   "依据国家移民管理局、民航局及税务总局官方口径核验",
   "中国国家移民管理局（NIA）・民航局・税務総局の公式発表に基づき確認",
   "중국 국가이민관리국(NIA)·민항국·세무총국 공식 발표 기준 검증"
 );
-
-const TAG_STYLES: Record<PolicyUpdate["tagTone"], string> = {
-  red: "border-red-200 bg-red-50 text-red-700",
-  blue: "border-blue-200 bg-blue-50 text-blue-700",
-  emerald: "border-emerald-200 bg-emerald-50 text-emerald-700",
-  amber: "border-amber-200 bg-amber-50 text-amber-800",
-  violet: "border-violet-200 bg-violet-50 text-violet-700",
-  sky: "border-sky-200 bg-sky-50 text-sky-700",
-};
 
 function formatDate(date: string, lang: Lang): string {
   const [y, m, d] = date.split("-").map(Number);
@@ -107,58 +96,26 @@ export default async function UpdatesIndexPage({ params }: P) {
         </div>
       </PageHeader>
 
-      <main className="mx-auto max-w-7xl px-4 py-10 sm:px-6">
+      <main className="mx-auto max-w-5xl px-4 py-10 sm:px-6">
         <PreTripJourneyBar currentStep="visa" lang={lang} />
 
-        <div className="grid gap-6 md:grid-cols-2">
-          {POLICY_UPDATES_SORTED.map((item) => (
-            <article
-              key={item.slug}
-              className="group flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 shadow-xs transition hover:border-red-300 hover:shadow-md"
-            >
-              <div>
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <span
-                    className={`inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold ${TAG_STYLES[item.tagTone]}`}
-                  >
-                    {tx(item.tag, lang)}
-                  </span>
-                  <time
-                    dateTime={item.date}
-                    className="inline-flex items-center gap-1.5 text-xs font-medium text-slate-500"
-                  >
-                    <CalendarDays className="h-3.5 w-3.5 text-slate-400" />
-                    {formatDate(item.date, lang)}
-                  </time>
-                </div>
-
-                <h2 className="mt-3 text-xl font-bold leading-snug text-slate-900 transition group-hover:text-red-600">
-                  <Link href={href(lang, `/updates/${item.slug}`)}>{tx(item.title, lang)}</Link>
-                </h2>
-
-                <p className="mt-2.5 text-sm leading-relaxed text-slate-600">{tx(item.summary, lang)}</p>
-
-                <div className="mt-4 rounded-xl border border-slate-200/80 bg-slate-50 px-3.5 py-2.5">
-                  <div className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-500">
-                    <Sparkles className="h-3.5 w-3.5 text-red-500" />
-                    <span>{tx(IMPACT_LABEL, lang)}</span>
-                  </div>
-                  <p className="mt-1 text-sm font-medium text-slate-800">{tx(item.impactSummary, lang)}</p>
-                </div>
-              </div>
-
-              <div className="mt-5 flex items-center justify-between border-t border-slate-100 pt-4">
-                <Link
-                  href={href(lang, `/updates/${item.slug}`)}
-                  className="inline-flex items-center gap-1.5 text-sm font-semibold text-red-600 transition group-hover:gap-2"
-                >
-                  <span>{tx(READ_BRIEFING, lang)}</span>
-                  <ArrowRight className="h-4 w-4" />
-                </Link>
-              </div>
-            </article>
-          ))}
-        </div>
+        <UpdatesFeedClient
+          lang={lang}
+          items={POLICY_UPDATES_SORTED.map(
+            (item): SerializedUpdate => ({
+              slug: item.slug,
+              date: item.date,
+              dateLabel: formatDate(item.date, lang),
+              tag: tx(item.tag, lang),
+              tagTone: item.tagTone,
+              title: tx(item.title, lang),
+              summary: tx(item.summary, lang),
+              impact: tx(item.impactSummary, lang),
+              sourceName: tx(item.sourceName, lang),
+              sourceUrl: item.sourceUrl,
+            })
+          )}
+        />
       </main>
     </>
   );
