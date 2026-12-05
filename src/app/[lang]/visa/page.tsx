@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { notFound } from "next/navigation";
-import { isLang, t4 } from "@/lib/i18n";
+import { href, isLang, t4, tx } from "@/lib/i18n";
 import { buildMetadata } from "@/lib/seo";
+import { COUNTRY_VISAS } from "@/data/programmatic";
 import { HubPage } from "@/components/HubPage";
 
 type P = { params: Promise<{ lang: string }> };
@@ -27,5 +29,26 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
 export default async function Page({ params }: P) {
   const { lang } = await params;
   if (!isLang(lang)) notFound();
-  return <HubPage lang={lang} path="/visa" title={title} subtitle={description} categories={["visa"]} tools={["visa-checker"]} />;
+  return (
+    <>
+      <HubPage lang={lang} path="/visa" title={title} subtitle={description} categories={["visa"]} tools={["visa-checker"]} />
+      <section className="mx-auto max-w-7xl px-4 pb-12 sm:px-6">
+        <h2 className="mb-4 text-xl font-bold text-slate-900">
+          {tx(t4("Quick Visa Rules by Passport", "按护照快速查看免签规则", "国籍・パスポート別ビザ免除ガイド", "여권 국가별 중국 비자·무비자 요약"), lang)}
+        </h2>
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          {COUNTRY_VISAS.map((c) => (
+            <Link
+              key={c.slug}
+              href={href(lang, `/visa/${c.slug}`)}
+              className="rounded-xl border border-slate-200 bg-white p-4 transition hover:border-red-300 hover:shadow-sm"
+            >
+              <div className="font-bold text-slate-900">{tx(c.country, lang)}</div>
+              <div className="mt-1 text-xs text-slate-600">{tx(c.verdict, lang)}</div>
+            </Link>
+          ))}
+        </div>
+      </section>
+    </>
+  );
 }

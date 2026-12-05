@@ -144,45 +144,87 @@ const FEATURED_SLUGS = [
 
 const HOME_FAQ: FaqItem[] = [
   {
-    q: t2("Do I need a visa to visit China in 2026?", "2026 年去中国旅游需要签证吗？"),
-    a: t2(
+    q: t4(
+      "Do I need a visa to visit China in 2026?",
+      "2026 年去中国旅游需要签证吗？",
+      "2026年の中国旅行にビザは必要ですか？",
+      "2026년 중국 여행 시 비자가 필요한가요?"
+    ),
+    a: t4(
       "Passport holders from 50 countries enjoy 30-day unilateral visa-free entry. Travelers from 57 countries (including the US, UK and Canada) can use the 240-hour (10-day) visa-free transit rule when flying A → China → C (third country/region, including Hong Kong or Macau). Use our Visa-Free & 240-Hour Transit Checker to confirm your route.",
-      "50 个国家的护照持有人享有 30 天单方面免签入境。包括美国、英国、加拿大在内的 57 国旅客在满足 A → 中国 → C（第三国或港澳台地区）路线时，可使用 240 小时（10 天）过境免签。请用我们的免签检查器确认你的路线。"
+      "50 个国家的护照持有人享有 30 天单方面免签入境。包括美国、英国、加拿大在内的 57 国旅客在满足 A → 中国 → C（第三国或港澳台地区）路线时，可使用 240 小时（10 天）过境免签。请用我们的免签检查器确认你的路线。",
+      "日本を含む50カ国のパスポート保有者は30日間ビザ免除で入国できます。米国・英国・カナダなど57カ国は第3国・地域（香港・マカオ含む）へ抜ける乗継ルートで240時間（10日間）ビザなし滞在が可能です。",
+      "한국을 포함한 50개국 여권 소지자는 30일 무비자 입국이 가능합니다. 미국·영국·캐나다 등 57개국은 제3국·지역(홍콩·마카오 포함)으로 출국하는 환승 노선 시 240시간(10일) 무비자 체류가 가능합니다."
     ),
   },
   {
-    q: t2("Can foreign tourists use Alipay and WeChat Pay without a Chinese bank account?", "外国游客没有中国银行卡能用支付宝和微信支付吗？"),
-    a: t2(
+    q: t4(
+      "Can foreign tourists use Alipay and WeChat Pay without a Chinese bank account?",
+      "外国游客没有中国银行卡能用支付宝和微信支付吗？",
+      "中国の銀行口座がなくてもアリペイやWeChatPayは使えますか？",
+      "중국 은행 계좌 없이도 알리페이와 위챗페이를 쓸 수 있나요?"
+    ),
+    a: t4(
       "Yes. Download Alipay and WeChat before you fly, verify with your passport, and link your foreign Visa or Mastercard. Single payments up to ¥200 have 0% platform fee; payments above ¥200 incur a 3% fee. Also carry ¥300–500 in small cash for street stalls that use personal QR codes.",
-      "可以。出发前下载支付宝和微信，用护照实名认证并绑定境外 Visa/Mastercard。单笔 ¥200 及以下免收平台手续费，超过 ¥200 收 3%。同时建议随身带 ¥300–500 零钱现金，以备部分使用个人收款码的小摊。"
+      "可以。出发前下载支付宝和微信，用护照实名认证并绑定境外 Visa/Mastercard。单笔 ¥200 及以下免收平台手续费，超过 ¥200 收 3%。同时建议随身带 ¥300–500 零钱现金，以备部分使用个人收款码的小摊。",
+      "はい、使えます。出発前に日本でアプリを入れ、パスポート認証と日本のVisa/Mastercard登録を済ませておきましょう。1回200元以下は手数料無料（200元超は3%）。個人QRしか使えない屋台用に現金300〜500元もあると安心です。",
+      "네, 가능합니다. 출국 전 한국에서 앱을 설치해 여권 인증과 해외 Visa/Mastercard를 등록해 두세요. 1회 200위안 이하는 수수료 무료(초과 시 3%)이며, 개인 QR만 받는 노점 대비 현금 300~500위안도 챙기세요."
     ),
   },
   {
-    q: t2("Will Google, WhatsApp and Instagram work in China?", "在中国能用 Google、WhatsApp 和 Instagram 吗？"),
-    a: t2(
+    q: t4(
+      "Will Google, WhatsApp and Instagram work in China?",
+      "在中国能用 Google、WhatsApp 和 Instagram 吗？",
+      "中国でLINE・Google・Instagram・WhatsAppは使えますか？",
+      "중국에서 카카오톡·구글·인스타그램·WhatsApp을 쓸 수 있나요?"
+    ),
+    a: t4(
       "Not on local Chinese Wi-Fi or local SIM cards. The easiest solution is to install a Singapore-routed international roaming eSIM before departure — international data roaming gives seamless access to Google, WhatsApp, Instagram, TikTok & ChatGPT with zero configuration.",
-      "连接中国本地 Wi-Fi 或使用中国本地 SIM 卡时无法直连。最省心的办法是出发前安装新加坡路由的国际漫游 eSIM——合规国际数据漫游零配置即可无缝使用 Google、WhatsApp、Instagram、TikTok 与 ChatGPT。"
+      "连接中国本地 Wi-Fi 或使用中国本地 SIM 卡时无法直连。最省心的办法是出发前安装新加坡路由的国际漫游 eSIM——合规国际数据漫游零配置即可无缝使用 Google、WhatsApp、Instagram、TikTok 与 ChatGPT。",
+      "ホテルのWi-Fiや中国現地SIMでは接続できません。最も確実なのは出発前にシンガポール経由の国際ローミングeSIMを入れておくこと。設定不要でLINE・Google・Instagram・TikTok・ChatGPTがそのまま使えます。",
+      "중국 현지 Wi-Fi나 현지 유심으로는 접속되지 않습니다. 출국 전 싱가포르 라우팅 국제 로밍 eSIM을 설치해 두면 별도 설정 없이 카카오톡·구글·인스타그램·틱톡·챗GPT를 그대로 쓸 수 있습니다."
     ),
   },
   {
-    q: t2("Can I bring my overseas power bank on Chinese domestic flights?", "可以把海外买的充电宝带上中国国内航班吗？"),
-    a: t2(
+    q: t4(
+      "Can I bring my overseas power bank on Chinese domestic flights?",
+      "可以把海外买的充电宝带上中国国内航班吗？",
+      "日本で買ったモバイルバッテリーは中国国内線に持ち込めますか？",
+      "한국에서 산 보조배터리를 중국 국내선 비행기에 들고 탈 수 있나요?"
+    ),
+    a: t4(
       "No, unless it has a clear China CCC certification oval logo and is ≤ 100 Wh. Overseas power banks with only CE/FCC marks are allowed on international arrivals and high-speed trains, but will be confiscated at security for China domestic flights. Buy a CCC power bank at a Xiaomi Store in China for ¥79–129.",
-      "如果没有清晰的中国椭圆形 CCC 认证标志，则不能带上中国国内航班（且容量须 ≤ 100 Wh）。仅带 CE/FCC 标的海外充电宝可以坐国际航班和高铁，但在国内航班安检会被没收。建议落地后在小米之家花 ¥79–129 买一块带 CCC 标的充电宝。"
+      "如果没有清晰的中国椭圆形 CCC 认证标志，则不能带上中国国内航班（且容量须 ≤ 100 Wh）。仅带 CE/FCC 标的海外充电宝可以坐国际航班和高铁，但在国内航班安检会被没收。建议落地后在小米之家花 ¥79–129 买一块带 CCC 标的充电宝。",
+      "中国CCC認証マーク（楕円ロゴ）と100Wh以下の表記がない場合、中国国内線の保安検査で没収されます（国際線到着便や新幹線はOK）。国内線に乗るなら現地のXiaomiショップで79〜129元のCCC認証品を買うのが確実です。",
+      "중국의 타원형 CCC 인증 마크와 100Wh 이하 표기가 없으면 중국 국내선 보안 검색에서 압수됩니다(국제선 입국 및 고속철은 가능). 국내선을 타신다면 현지 샤오미 매장에서 79~129위안짜리 CCC 인증 제품을 구매하세요."
     ),
   },
   {
-    q: t2("How far in advance do I need to book Forbidden City and train tickets?", "故宫和火车票需要提前多久预订？"),
-    a: t2(
+    q: t4(
+      "How far in advance do I need to book Forbidden City and train tickets?",
+      "故宫和火车票需要提前多久预订？",
+      "故宮博物院や中国新幹線のチケットは何日前から予約できますか？",
+      "자금성 티켓과 중국 고속철도 표는 며칠 전부터 예매해야 하나요?"
+    ),
+    a: t4(
       "Forbidden City tickets open exactly 7 days ahead at 20:00 Beijing time (closed Mondays) and sell out in minutes. High-speed train tickets open 15 days in advance on Railway 12306 or Trip.com.",
-      "故宫门票提前 7 天北京时间 20:00 准时开抢（每周一闭馆），通常几分钟售罄。高铁票提前 15 天在铁路 12306 或 Trip.com 发售。"
+      "故宫门票提前 7 天北京时间 20:00 准时开抢（每周一闭馆），通常几分钟售罄。高铁票提前 15 天在铁路 12306 或 Trip.com 发售。",
+      "故宮博物院は7日前の北京時間20:00（日本時間21:00）発売・月曜休館で数分で完売します。中国新幹線は15日前から12306またはTrip.comで発売されます。",
+      "자금성은 7일 전 베이징 시간 20:00(한국 시간 21:00) 오픈·월요일 휴관이며 몇 분 만에 매진됩니다. 고속철도 승차권은 15일 전부터 12306이나 트립닷컴에서 열립니다."
     ),
   },
   {
-    q: t2("Is China safe for solo and first-time foreign travelers?", "外国游客独自或首次去中国安全吗？"),
-    a: t2(
+    q: t4(
+      "Is China safe for solo and first-time foreign travelers?",
+      "外国游客独自或首次去中国安全吗？",
+      "初めての中国旅行や一人旅でも安全ですか？",
+      "중국 자유여행이나 혼자 여행해도 안전한가요?"
+    ),
+    a: t4(
       "Yes — violent street crime is very rare and public transport is modern and safe even at night. The main frustrations are digital (payments, maps, booking tickets with a passport), not physical safety. Keep emergency numbers handy: 110 (Police), 120 (Ambulance), 12345 (City hotline) and 12367 (Immigration).",
-      "非常安全——街头暴力犯罪极少，公共交通现代且夜间也很安全。主要挑战是数字化门槛（支付、地图、护照实名预约）而非人身安全。记好紧急电话：110（报警）、120（急救）、12345（政务热线）、12367（移民管理局热线）。"
+      "非常安全——街头暴力犯罪极少，公共交通现代且夜间也很安全。主要挑战是数字化门槛（支付、地图、护照实名预约）而非人身安全。记好紧急电话：110（报警）、120（急救）、12345（政务热线）、12367（移民管理局热线）。",
+      "はい、非常に安全です。夜間でも公共交通機関や繁華街の治安は良好で、主なハードルは治安よりも決済・地図・事前予約などのデジタル手続きです。緊急番号は110（警察）・120（救急）・12367（入管英語窓口）を控えておきましょう。",
+      "네, 매우 안전합니다. 밤에도 대중교통과 도심 치안이 좋은 편이며, 실제 어려움은 치안보다 결제·지도·사전 예약 등 디지털 절차입니다. 긴급번호 110(경찰)·120(구급)·12367(출입국 영어 상담)을 메모해 두세요."
     ),
   },
 ];

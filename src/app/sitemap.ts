@@ -5,6 +5,7 @@ import { isPathIndexableForLang } from "@/lib/seo";
 import { GUIDES } from "@/data/guides";
 import { TOOLS } from "@/data/tools";
 import { CITIES } from "@/data/cities";
+import { COUNTRY_VISAS, TRAIN_ROUTES, CITY_METROS } from "@/data/programmatic";
 
 export const dynamic = "force-static";
 
@@ -26,6 +27,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...GUIDES.map((g) => ({ path: `/guides/${g.slug}`, priority: 0.85, freq: "monthly" as const })),
     ...TOOLS.map((t) => ({ path: `/tools/${t.id}`, priority: 0.9, freq: "monthly" as const })),
     ...CITIES.map((c) => ({ path: `/cities/${c.id}`, priority: 0.85, freq: "monthly" as const })),
+    ...COUNTRY_VISAS.map((c) => ({ path: `/visa/${c.slug}`, priority: 0.85, freq: "monthly" as const })),
+    ...TRAIN_ROUTES.map((r) => ({ path: `/trains/${r.slug}`, priority: 0.8, freq: "monthly" as const })),
+    ...CITY_METROS.map((m) => ({ path: `/metro/${m.slug}`, priority: 0.85, freq: "monthly" as const })),
   ];
 
   const allPaths = [...staticPaths, ...dynamicPaths];

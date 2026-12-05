@@ -1,5 +1,5 @@
 import type { Guide } from "@/data/types";
-import { t2, t4 } from "@/lib/i18n";
+import { t4 } from "@/lib/i18n";
 
 const guide: Guide = {
   slug: "hotels-in-china",
@@ -54,47 +54,61 @@ const guide: Guide = {
   sections: [
     {
       id: "foreign-guest-eligibility",
-      heading: t2("How to avoid hotel check-in refusal (foreign-guest rules)", "如何避免到店被拒入住？（外宾资质筛选与应对）"),
+      heading: t4(
+        "How to avoid hotel check-in refusal (foreign-guest rules)",
+        "如何避免到店被拒入住？（外宾资质筛选与应对）",
+        "チェックイン拒否を避けるには？（外国人宿泊可能ホテルの見分け方と対処法）",
+        "호텔 체크인 거절 피하는 법 (외국인 투숙 가능 필터 및 대처법)"
+      ),
       blocks: [
         {
           type: "p",
-          text: t2(
+          text: t4(
             "In May 2024, China's Ministry of Commerce, Ministry of Public Security and 5 other ministries issued a joint notice instructing hotels not to refuse foreign guests without valid reason. In practice, however, some small domestic budget inns and unlicensed guesthouses still lack staff training or passport-scanner connections to the police registration system—and turning up at 11 PM to a refusal is exhausting.",
-            "虽然商务部、公安部等七部门已明确发文要求住宿业不得无故拒接外籍旅客，但现实中部分小型内宾旅馆和私人公寓前台仍缺乏护照扫描登记系统或操作经验，深夜落地到店被拒会非常崩溃。"
+            "虽然商务部、公安部等七部门已明确发文要求住宿业不得无故拒接外籍旅客，但现实中部分小型内宾旅馆和私人公寓前台仍缺乏护照扫描登记系统或操作经验，深夜落地到店被拒会非常崩溃。",
+            "2024年5月、中国商務部・公安部など7省庁はホテルに対し正当な理由なく外国人の宿泊を拒否しないよう通達を出しました。とはいえ実態としては、小規模な格安宿や個人経営の民宿ではパスポート登録端末が未整備だったりスタッフが手順に不慣れだったりするケースが今もあり、深夜23時に到着して断られると大きな負担になります。",
+            "2024년 5월 중국 상무부·공안부 등 7개 부처는 정당한 사유 없이 외국인 투숙을 거절하지 말라는 공동 통지를 발표했습니다. 하지만 현실에서는 소규모 저가 숙소나 개인 민박 중 여권 스캔 등록 시스템이 없거나 직원이 절차에 미숙한 곳이 여전히 있어, 밤 11시에 도착해 거절당하면 매우 난감해집니다."
           ),
         },
         {
           type: "table",
           head: [
-            t2("Booking Platform", "预订平台"),
-            t2("Foreign-Guest Reliability", "外宾接待可靠度"),
-            t2("Best Strategy", "实操建议"),
+            t4("Booking Platform", "预订平台", "予約サイト", "예약 플랫폼"),
+            t4("Foreign-Guest Reliability", "外宾接待可靠度", "外国人受入の確実性", "외국인 투숙 신뢰도"),
+            t4("Best Strategy", "实操建议", "おすすめの選び方", "실전 예약 팁"),
           ],
           rows: [
             [
-              t2("Trip.com (Best overall)", "Trip.com（最推荐）"),
-              t2("★★★★★ Highest — lists properties verified for international guests", "★★★★★ 最高 —— 默认展示可接待外宾房源"),
-              t2("Best prices on Chinese chains (Atour, Ji Hotel, InterContinental, Marriott) + 24/7 English support if check-in fails.", "订亚朵、全季及国际连锁价格最好，且配 24 小时英文客服兜底。"),
+              t4("Trip.com (Best overall)", "Trip.com（最推荐）", "Trip.com（最もおすすめ）", "트립닷컴 / Trip.com (가장 추천)"),
+              t4("★★★★★ Highest — lists properties verified for international guests", "★★★★★ 最高 —— 默认展示可接待外宾房源", "★★★★★ 最高 — 外国人宿泊可能ホテルのみ表示", "★★★★★ 최고 — 외국인 투숙 가능 숙소만 자동 필터링"),
+              t4("Best prices on Chinese chains (Atour, Ji Hotel, InterContinental, Marriott) + 24/7 English support if check-in fails.", "订亚朵、全季及国际连锁价格最好，且配 24 小时英文客服兜底。", "亜朶（Atour）・全季（Ji Hotel）や外資系チェーンが最安水準。万一の拒否時も24時間サポートが対応。", "아투어(Atour)·췐지(Ji Hotel) 및 글로벌 체인 최저가 수준. 체크인 문제 시 24시간 고객센터 지원."),
             ],
             [
-              t2("Booking.com / Agoda", "Booking.com / Agoda"),
-              t2("★★★☆☆ Mixed on budget inns", "★★★☆☆ 经济型小店偶有踩雷"),
-              t2("Safe for 4–5★ international hotels; for budget guesthouses, message the property after booking to confirm passport check-in.", "订四五星国际连锁很稳；订平价民宿务必发消息二次确认可办护照登记。"),
+              t4("Booking.com / Agoda", "Booking.com / Agoda", "Booking.com / Agoda", "Booking.com / 아고다(Agoda)"),
+              t4("★★★☆☆ Mixed on budget inns", "★★★☆☆ 经济型小店偶有踩雷", "★★★☆☆ 格安宿は非対応が混ざることも", "★★★☆☆ 저가 숙소는 간혹 투숙 불가 사례 발생"),
+              t4("Safe for 4–5★ international hotels; for budget guesthouses, message the property after booking to confirm passport check-in.", "订四五星国际连锁很稳；订平价民宿务必发消息二次确认可办护照登记。", "4〜5つ星の外資系ホテルなら安心。格安ゲストハウスは予約後に必ずメッセージでパスポート登録可否を確認。", "4~5성급 글로벌 체인은 안전하지만, 저가 민박·게스트하우스는 예약 직후 메시지로 여권 등록 가능 여부를 꼭 재확인하세요."),
             ],
             [
-              t2("Friends' home / Private Airbnb", "亲友家 / 私人民宿"),
-              t2("Self-registration required within 24h", "须 24 小时内自行/房东登记"),
-              t2("Register online via NIA's nationwide online registration portal (or visit the local police station) within 24 hours of arrival.", "抵达 24 小时内通过官方网上通道或当地派出所完成临时住宿登记。"),
+              t4("Friends' home / Private Airbnb", "亲友家 / 私人民宿", "友人宅 / 個人手配の民泊", "지인 집 / 개인 민박"),
+              t4("Self-registration required within 24h", "须 24 小时内自行/房东登记", "到着後24時間以内に自己登録が必須", "입국 후 24시간 이내 직접/호스트 등록 필수"),
+              t4("Register online via NIA's nationwide online registration portal (or visit the local police station) within 24 hours of arrival.", "抵达 24 小时内通过官方网上通道或当地派出所完成临时住宿登记。", "到着後24時間以内に国家移民管理局の公式オンライン登録、または最寄り派出所にて24時間臨時宿泊登録を実施。", "도착 후 24시간 내에 국가이민관리국 공식 온라인 등록 포털 또는 관할 파출소에서 임시숙박등록을 완료하세요."),
             ],
           ],
         },
         {
           type: "callout",
           tone: "tip",
-          title: t2("What if a hotel still refuses you at check-in?", "万一到店前台仍表示“办不了护照登记”怎么办？"),
-          text: t2(
+          title: t4(
+            "What if a hotel still refuses you at check-in?",
+            "万一到店前台仍表示“办不了护照登记”怎么办？",
+            "万一フロントで「パスポート登録ができない」と断られたら？",
+            "만약 프런트에서 여전히 여권 등록이 안 된다고 거절하면?"
+          ),
+          text: t4(
             "1) Stay polite and show your booking confirmation + ask to speak with the manager. 2) Immediately contact your booking platform's 24/7 support (Trip.com/Booking)—they will either guide the front desk or relocate you and cover the price difference. 3) If needed, call the multilingual Mayor's Hotline 12345.",
-            "1）保持礼貌，出示预订单并请值班经理协助。2）立刻联系预订平台 24 小时客服（Trip.com / Booking），由平台指导前台登记或免费协调换酒店并赔付差价。3）必要时可拨打多语种政务热线 12345 协助处理。"
+            "1）保持礼貌，出示预订单并请值班经理协助。2）立刻联系预订平台 24 小时客服（Trip.com / Booking），由平台指导前台登记或免费协调换酒店并赔付差价。3）必要时可拨打多语种政务热线 12345 协助处理。",
+            "1）落ち着いて予約確認書を見せ、責任者（マネージャー）への確認を依頼。2）すぐにTrip.comやBookingの24時間サポートへ連絡すれば、フロントへ手続きを案内するか、代替ホテルの手配・差額補償をしてくれます。3）必要時は多言語対応の市民ホットライン「12345」も利用可能です。",
+            "1) 침착하게 예약 확인서를 보여주며 매니저 확인을 요청하세요. 2) 즉시 트립닷컴·부킹닷컴 24시간 고객센터에 연락하면 프런트 등록을 안내하거나 대체 호텔 배정 및 차액 보상을 처리해 줍니다. 3) 필요 시 다국어 민원 핫라인 12345에 도움을 요청할 수 있습니다."
           ),
         },
         { type: "affiliate", id: "tripHotels" },
@@ -102,22 +116,33 @@ const guide: Guide = {
     },
     {
       id: "passport-and-registration",
-      heading: t2("Front-desk passport scan & 24-hour registration", "前台扫护照与 24 小时法定住宿登记"),
+      heading: t4(
+        "Front-desk passport scan & 24-hour registration",
+        "前台扫护照与 24 小时法定住宿登记",
+        "フロントでのパスポート提示と24時間臨時宿泊登録",
+        "프런트 여권 스캔과 24시간 임시숙박등록"
+      ),
       blocks: [
         {
           type: "list",
           items: [
-            t2(
+            t4(
               "Licensed hotels: simply hand over your physical passport at check-in. Reception scans your bio page and entry stamp/sticker into the local police system automatically—taking 2–3 minutes. You do NOT need to go to a police station.",
-              "正规酒店：办理入住时直接递交护照原件，前台会扫描护照信息页和入境章自动上传公安系统（约 2–3 分钟），你无需再跑派出所。"
+              "正规酒店：办理入住时直接递交护照原件，前台会扫描护照信息页和入境章自动上传公安系统（约 2–3 分钟），你无需再跑派出所。",
+              "正規ホテル：チェックイン時にパスポート原本を渡すだけ。フロントが顔写真ページと入国スタンプをスキャンし、公安システムへ自動送信します（所要2〜3分）。自分で派出所へ行く必要はありません。",
+              "정식 호텔: 체크인 시 여권 원본만 건네면 프런트에서 인적사항 면과 입국 도장을 스캔해 공안 시스템에 자동 등록합니다(약 2~3분 소요). 직접 파출소에 갈 필요가 없습니다."
             ),
-            t2(
+            t4(
               "Non-hotel stays (friends, relatives, private rentals): since Sept 21, 2026, China's National Immigration Administration rolled out nationwide online temporary residence registration. You or your host must submit it within 24 hours of arrival (or visit the nearest police station).",
-              "非旅馆住宿（亲友家/私人短租）：自 2026 年 9 月 21 日起，国家移民管理局已在全国推广外国人临时住宿网上登记，入住后 24 小时内由本人或留宿人在线或到当地派出所完成登记。"
+              "非旅馆住宿（亲友家/私人短租）：自 2026 年 9 月 21 日起，国家移民管理局已在全国推广外国人临时住宿网上登记，入住后 24 小时内由本人或留宿人在线或到当地派出所完成登记。",
+              "ホテル以外の滞在（友人・親戚宅、個人民泊）：2026年9月21日より、国家移民管理局の全国オンライン臨時宿泊登録が運用されています。到着後24時間以内に本人またはホストがオンライン（または最寄り派出所）で登録してください。",
+              "비숙박업소 체류(지인 집·개인 단기임대): 2026년 9월 21일부터 국가이민관리국의 전국 온라인 임시숙박등록 서비스가 시행되었습니다. 도착 후 24시간 내에 본인 또는 호스트가 온라인이나 관할 파출소에서 등록해야 합니다."
             ),
-            t2(
+            t4(
               "Save your hotel's Chinese name & address BEFORE leaving the airport: taxi drivers cannot read English hotel names. Use our Live Taxi Card tool to save a fullscreen Chinese address card.",
-              "落地前务必存好酒店中文名与中文地址：中国出租车司机看不懂英文酒店名，直接用本站“实时出租车地址卡”存一份离线卡片。"
+              "落地前务必存好酒店中文名与中文地址：中国出租车司机看不懂英文酒店名，直接用本站“实时出租车地址卡”存一份离线卡片。",
+              "空港を出る前にホテルの中国語名・住所を必ず保存：タクシー運転手は英語のホテル名を読めません。当サイトの「タクシー用中国語住所カード」で全画面表示用に保存しておくとスムーズです。",
+              "공항을 나서기 전 호텔 중국어 이름과 주소를 꼭 저장하세요: 중국 택시 기사는 영문 호텔명을 읽지 못합니다. 아래 '실시간 택시 주소 카드'로 전체화면 중국어 주소를 미리 저장해 두세요."
             ),
           ],
         },
@@ -125,43 +150,62 @@ const guide: Guide = {
           type: "show",
           zh: "你好，我是外籍旅客，这是我的护照和预订确认单。请问可以办理入住登记吗？",
           pinyin: "Nǐ hǎo, wǒ shì wài jí lǚ kè, zhè shì wǒ de hù zhào hé yù dìng què rèn dān. Qǐng wèn kě yǐ bàn lǐ rù zhù dēng jì ma?",
-          meaning: t2(
+          meaning: t4(
             "Hello, I am a foreign guest. Here is my passport and booking confirmation—may I check in?",
-            "给酒店前台看的入住沟通卡（点击可全屏展示）"
+            "给酒店前台看的入住沟通卡（点击可全屏展示）",
+            "こんにちは。外国人旅行者です。パスポートと予約確認書はこちらです。チェックイン手続きをお願いできますか？（タップで全画面表示）",
+            "안녕하세요, 외국인 투숙객입니다. 여권과 예약 확인서입니다. 체크인 및 투숙 등록 부탁드립니다. (탭하여 전체화면 표시)"
           ),
         },
       ],
     },
     {
       id: "practical-hotel-tips",
-      heading: t2("6 China hotel quirks foreigners never expect", "6 个老外最意想不到的中国酒店细节"),
+      heading: t4(
+        "6 China hotel quirks foreigners never expect",
+        "6 个老外最意想不到的中国酒店细节",
+        "知っておくと安心！中国ホテルの意外な6つの特徴",
+        "외국인이 깜짝 놀라는 중국 호텔의 6가지 특징"
+      ),
       blocks: [
         {
           type: "list",
           items: [
-            t2(
+            t4(
               "Deposits & payment: many mid-to-upscale Chinese hotels ask for a refundable security deposit (¥200–500) at check-in via Alipay, WeChat Pay, Visa/Mastercard pre-authorization, or RMB cash. Ask for a receipt if paying cash.",
-              "押金与支付：部分中高端酒店入住时会收取 200–500 元可退押金，支持支付宝/微信、外卡预授权或人民币现金（付现金请留好收据）。"
+              "押金与支付：部分中高端酒店入住时会收取 200–500 元可退押金，支持支付宝/微信、外卡预授权或人民币现金（付现金请留好收据）。",
+              "デポジット（保証金）：中〜高級ホテルではチェックイン時に200〜500元の返金可能な保証金を求められることがあります。アリペイ・WeChat Pay・Visa/Mastercardの仮押さえ、または人民元現金で支払い可能（現金時は領収書を保管）。",
+              "보증금(디파짓) 결제: 중·고급 호텔은 체크인 시 200~500위안의 환불 가능한 보증금을 요구할 수 있습니다. 알리페이·위챗페이·해외카드 가승인 또는 현금으로 결제하며, 현금 납부 시 영수증을 꼭 챙기세요."
             ),
-            t2(
+            t4(
               "Firm mattresses: Chinese hotels often have much firmer beds than US/European hotels. If it feels too hard, ask reception for an extra duvet/mattress topper (加床垫/多一床被子)—most 4–5★ hotels bring one free.",
-              "床垫偏硬：不少国内酒店床垫比欧美偏硬；觉得太硬可以直接找前台免费加一条褥子或软枕头。"
+              "床垫偏硬：不少国内酒店床垫比欧美偏硬；觉得太硬可以直接找前台免费加一条褥子或软枕头。",
+              "硬めのマットレス：中国のホテルは欧米より硬めのベッドが多いです。硬すぎると感じたらフロントに「マットや掛け布団を追加してほしい（加床垫/多一床被子）」と頼めば、4〜5つ星ホテルならほぼ無料で対応してくれます。",
+              "단단한 매트리스: 중국 호텔 침대는 서구권보다 훨씬 딱딱한 경우가 많습니다. 불편하면 프런트에 토퍼나 이불 추가(加床垫/多一床被子)를 요청하면 4~5성급 호텔 대부분이 무료로 제공해 줍니다."
             ),
-            t2(
+            t4(
               "Free bottled water & electric kettle: almost every Chinese hotel gives 2+ free bottles of water daily (don't drink tap water) plus an electric kettle for tea/coffee.",
-              "免费瓶装水与烧水壶：几乎所有中国酒店每天都会免费补充 2 瓶以上矿泉水（不要生饮自来水）并配电热水壶。"
+              "免费瓶装水与烧水壶：几乎所有中国酒店每天都会免费补充 2 瓶以上矿泉水（不要生饮自来水）并配电热水壶。",
+              "無料ミネラルウォーター＆電気ケトル：ほぼ全てのホテルで毎日2本以上の無料ボトル水が補充され、電気ケトルも常備されています（水道水は生飲不可）。",
+              "무료 생수 및 전기포트: 거의 모든 중국 호텔에서 매일 생수 2병 이상을 무료로 제공하며 전기포트가 비치되어 있습니다(수돗물 음용 금지)."
             ),
-            t2(
+            t4(
               "South China winter heating (Dec–Feb): cities south of the Yangtze (Shanghai, Hangzhou, Chengdu, Guilin) have NO central heating—check that your room has heating air-conditioning (制热空调).",
-              "南方冬季制热确认（12–2 月）：上海、杭州、成都、桂林等南方城市无集中供暖，订房时务必确认房间有制热空调。"
+              "南方冬季制热确认（12–2 月）：上海、杭州、成都、桂林等南方城市无集中供暖，订房时务必确认房间有制热空调。",
+              "中国南部の冬の暖房（12〜2月）：上海・杭州・成都・桂林など長江以南は集中暖房がありません。冬の宿泊は必ず「暖房付きエアコン（制热空调）」の有無を確認しましょう。",
+              "중국 남부 겨울 난방 주의(12~2월): 상하이·항저우·청두·구이린 등 양쯔강 이남 도시는 중앙난방이 없습니다. 겨울 예약 시 객실에 온풍 에어컨(制热空调)이 있는지 꼭 확인하세요."
             ),
-            t2(
+            t4(
               "Free luggage storage & late-night check-in: 24-hour front desks are standard at Chinese chains (confirm in advance for boutique B&Bs), and hotels happily hold bags free before check-in or after check-out.",
-              "免费寄存行李与深夜入住：正规连锁酒店均 24 小时有人值班（精品民宿需提前告知晚到时间），且普遍支持入住前/退房后免费寄存行李。"
+              "免费寄存行李与深夜入住：正规连锁酒店均 24 小时有人值班（精品民宿需提前告知晚到时间），且普遍支持入住前/退房后免费寄存行李。",
+              "無料荷物預かり＆深夜チェックイン：大手チェーンは24時間フロント対応が標準（小規模民宿は事前連絡必須）。チェックイン前・チェックアウト後の荷物預かりも基本無料です。",
+              "무료 짐 보관 및 심야 체크인: 대형 체인은 24시간 프런트가 기본이며(소규모 민박은 사전 연락 필수), 체크인 전후 무료 짐 보관도 흔쾌히 해 줍니다."
             ),
-            t2(
+            t4(
               "Delivery robots! Order food or pharmacy items via Meituan/Ele.me and a cute robot will ride the elevator straight to your hotel door and call your room phone when it arrives.",
-              "外卖机器人送餐：用美团/饿了么点外卖或买药，绝大多数现代酒店会由机器人自动坐电梯送到房门口并拨打房间电话提醒开门。"
+              "外卖机器人送餐：用美团/饿了么点外卖或买药，绝大多数现代酒店会由机器人自动坐电梯送到房门口并拨打房间电话提醒开门。",
+              "配膳ロボットが大活躍！美団（Meituan）や餓了麼（Ele.me）で出前や日用品を頼むと、ロボットがエレベーターに乗って部屋の前まで届け、客室電話で到着を知らせてくれます。",
+              "배달 로봇 서비스! 메이퇀(Meituan)이나 어러머(Ele.me)로 음식이나 약을 주문하면 배달 로봇이 엘리베이터를 타고 객실 문 앞까지 배달한 뒤 객실 전화로 도착을 알려 줍니다."
             ),
           ],
         },
@@ -170,55 +214,80 @@ const guide: Guide = {
     },
     {
       id: "reddit-hotel-traps",
-      heading: t2(
+      heading: t4(
         "8 Real Hotel Traps Travelers Complain About Most (Photos, Windows, Smoke, Beds, AC & Noise)",
-        "8 个外国游客最常吐槽的中国酒店真实大坑（照骗、假窗、烟味、硬床、锁空调与隔音）"
+        "8 个外国游客最常吐槽的中国酒店真实大坑（照骗、假窗、烟味、硬床、锁空调与隔音）",
+        "旅行者がよくハマる中国ホテルの8つの落とし穴（写真詐欺・内窓・タバコ臭・硬いベッド・空調ロック・騒音）",
+        "여행자들이 가장 많이 겪는 중국 호텔 8가지 함정 (사진 보정·내창·담배 냄새·매트리스·냉난방·방음)"
       ),
       blocks: [
         {
           type: "list",
           items: [
-            t2(
+            t4(
               "1. Heavily edited / AI-retouched listing photos: many budget and boutique listings use wide-angle, heavily brightened or AI-retouched promo shots that hide damp carpets, peeling wallpaper or moldy bathrooms. Fix: on Trip.com, ALWAYS tap 'Guest Upload / Real Guest Photos' (住客实拍) and sort reviews by 'Most Recent' before booking.",
-              "1. 过度精修/AI 照骗陷阱：不少平价酒店和网红民宿的官方宣传图用了广角强滤镜甚至 AI 精修，到店才发现潮湿发霉、设施陈旧。避坑法：在 Trip.com 下单前，务必点开「住客实拍（Guest Upload）」并按「最新评价」筛选查看真实照片。"
+              "1. 过度精修/AI 照骗陷阱：不少平价酒店和网红民宿的官方宣传图用了广角强滤镜甚至 AI 精修，到店才发现潮湿发霉、设施陈旧。避坑法：在 Trip.com 下单前，务必点开「住客实拍（Guest Upload）」并按「最新评价」筛选查看真实照片。",
+              "1. 過度な加工・AI補正の「写真詐欺」：格安宿やブティックホテルは広角や強フィルターで湿気・カビ・古さを隠していることがあります。対策：Trip.comでは必ず「宿泊客の写真（Guest Upload）」を開き、口コミを「新着順」で確認しましょう。",
+              "1. 과도한 보정·AI 사진 함정: 저가 호텔이나 감성 민박은 광각·과보정 사진으로 곰팡이나 노후 시설을 가리는 경우가 많습니다. 해결책: 트립닷컴에서 반드시 '투숙객 실제 사진(Guest Upload)'을 확인하고 후기를 '최신순'으로 정렬해 보세요."
             ),
-            t2(
+            t4(
               "2. 'Partial window' / 'inner window' wordplay: budget rooms labeled 'Window (partial)' or 'Inner window' (内窗/假窗) often open onto an indoor hallway or a dark air shaft with zero daylight and bad ventilation. Always check the room specs for an exterior window (外窗) or pick a newer mid-range chain.",
-              "2. “部分有窗/内窗”文字游戏：标着「内窗」或「部分有窗」的房型往往只对着室内走廊或漆黑天井，没有自然采光且通风差。订房时务必确认标明「外窗（Exterior window）」，或直接选新装修连锁酒店。"
+              "2. “部分有窗/内窗”文字游戏：标着「内窗」或「部分有窗」的房型往往只对着室内走廊或漆黑天井，没有自然采光且通风差。订房时务必确认标明「外窗（Exterior window）」，或直接选新装修连锁酒店。",
+              "2. 「一部窓あり・内窓」の落とし穴：「内窓（Inner window）」や「一部窓あり」は廊下や暗い吹き抜けに面しており、日当たりも換気も期待できません。予約時は必ず「外窓（Exterior window）」表記を確認しましょう。",
+              "2. '부분 창문 / 내창' 말장난: '내창(内窗)'이나 '부분 창문' 객실은 실내 복도나 어두운 환기통을 향해 있어 채광과 환기가 전혀 안 됩니다. 예약 시 반드시 '외창(Exterior window)' 표기를 확인하거나 신축 체인 호텔을 고르세요."
             ),
-            t2(
+            t4(
               "3. 'Non-smoking' rooms that still smell of smoke: older 2–3★ local hotels sometimes put an ashtray inside a 'non-smoking' room or share ventilation ducts with smoking floors. If smoke bothers you, book newer strict non-smoking chains like Atour (亚朵), Ji Hotel (全季), Orange Crystal (桔子水晶), or international 4–5★ brands—and inspect the room immediately upon check-in so reception can switch you if needed.",
-              "3. “无烟房”仍有烟味或放着烟灰缸：部分老旧二三星酒店的所谓无烟房只是贴了标识，甚至通风管道串味。对烟味敏感请优先选严格控烟的新品牌——如亚朵（Atour）、全季（Ji Hotel）、桔子水晶或四五星国际连锁，且进门先闻一下，有烟味立刻找前台换房。"
+              "3. “无烟房”仍有烟味或放着烟灰缸：部分老旧二三星酒店的所谓无烟房只是贴了标识，甚至通风管道串味。对烟味敏感请优先选严格控烟的新品牌——如亚朵（Atour）、全季（Ji Hotel）、桔子水晶或四五星国际连锁，且进门先闻一下，有烟味立刻找前台换房。",
+              "3. 「禁煙ルーム」なのにタバコ臭い：古い2〜3つ星ホテルでは禁煙表示でも換気ダクトから臭いが流れたり灰皿が置かれていたりすることがあります。臭いに敏感な方は亜朶（Atour）・全季（Ji Hotel）・桔子水晶や外資系4〜5つ星を選び、入室直後に臭いがあればすぐ部屋変更を依頼しましょう。",
+              "3. '금연 객실'인데 담배 냄새가 나는 경우: 오래된 2~3성급 로컬 호텔은 환기구를 통해 냄새가 넘어오기도 합니다. 냄새에 민감하다면 금연 관리가 철저한 아투어(Atour)·췐지(Ji Hotel)·오렌지 크리스탈이나 글로벌 4~5성급을 선택하고, 입실 직후 냄새가 나면 즉시 객실 변경을 요청하세요."
             ),
-            t2(
+            t4(
               "4. Sky-high hotel laundry fees (¥280–440) & showers instead of bathtubs: 5-star hotel dry-cleaning/pressing lists can charge ¥280–440 for a few shirts and trousers. Smart hack: Chinese mid-range chains (Atour, Ji Hotel, Hampton by Hilton, Holiday Inn Express) almost ALL include a FREE 24-hour self-service laundry room with commercial washers, dryers and detergent! Also note: most standard rooms in China have walk-in showers rather than bathtubs—filter specifically for 'Bathtub' if you want one.",
-              "4. 天价酒店洗衣费（¥280–440）与淋浴房为主：五星级酒店送洗几件衣裤动辄 ¥280–440。省钱妙招：中国主流中高端连锁（亚朵、全季、欢朋、智选假日等）几乎全配 24 小时「免费自助洗衣房」，商用滚筒洗烘一体机连洗衣液都免费！另外，国内绝大多数标间只有淋浴没有浴缸，想要浴缸需在筛选栏单独勾选。"
+              "4. 天价酒店洗衣费（¥280–440）与淋浴房为主：五星级酒店送洗几件衣裤动辄 ¥280–440。省钱妙招：中国主流中高端连锁（亚朵、全季、欢朋、智选假日等）几乎全配 24 小时「免费自助洗衣房」，商用滚筒洗烘一体机连洗衣液都免费！另外，国内绝大多数标间只有淋浴没有浴缸，想要浴缸需在筛选栏单独勾选。",
+              "4. 高額なランドリー料金（280〜440元）＆基本シャワーのみ：5つ星ホテルのクリーニングはシャツ数枚で280〜440元かかりますが、亜朶・全季・ハンプトンなどの中級チェーンはほぼ全て24時間「無料コインランドリー（洗剤・乾燥機込み）」完備！なお一般客室はバスタブなしが多いため、湯船派は検索フィルターで指定を。",
+              "4. 비싼 호텔 세탁비(280~440위안) & 욕조 없는 샤워부스: 5성급 호텔 세탁 서비스는 옷 몇 벌에 280~440위안이나 들지만, 아투어·췐지·햄튼 등 중국 중급 체인은 거의 대부분 24시간 '무료 셀프 세탁실(세제·건조기 포함)'을 갖추고 있습니다! 또한 일반 객실은 욕조 없이 샤워실만 있는 경우가 많으니 욕조가 필요하면 필터로 지정하세요."
             ),
-            t2(
+            t4(
               "5. Rock-hard mattresses: local Chinese hotels overwhelmingly favor very firm beds that can feel like sleeping on a board if you are used to plush Western mattresses. Fix: ask the front desk for an extra comforter/duvet or mattress topper (加一条被子/褥子) to soften the bed—or book international 5-star chains (Marriott, Hyatt, IHG, Hilton) for guaranteed Western softness.",
-              "5. 床垫硬如木板：中国本土酒店普遍偏好极硬的床垫，习惯欧美松软床垫的游客常睡得腰酸背痛。解法：入住后可直接让前台免费多送一床厚被子或加厚褥子垫在身下，或者直接订万豪、凯悦、洲际、希尔顿等国际五星连锁，床垫软硬度与欧美一致。"
+              "5. 床垫硬如木板：中国本土酒店普遍偏好极硬的床垫，习惯欧美松软床垫的游客常睡得腰酸背痛。解法：入住后可直接让前台免费多送一床厚被子或加厚褥子垫在身下，或者直接订万豪、凯悦、洲际、希尔顿等国际五星连锁，床垫软硬度与欧美一致。",
+              "5. 板のように硬いベッド：ローカルホテルは極端に硬いマットレスが多く、柔らかいベッドに慣れていると体が痛くなることも。フロントで追加の掛け布団や敷きパッド（加一条被子/褥子）を借りるか、マリオット・ハイアット・ヒルトン等の外資系を選べば安心です。",
+              "5. 돌처럼 딱딱한 매트리스: 중국 로컬 호텔은 매우 단단한 침대를 선호합니다. 푹신한 침대에 익숙하다면 프런트에 이불이나 토퍼 추가(加一条被子/褥子)를 요청하거나, 메리어트·하얏트·힐튼 같은 글로벌 5성급 체인을 이용하세요."
             ),
-            t2(
+            t4(
               "6. Wet bathrooms (splashing shower floors): compact city hotels often use a half-length glass partition or curtainless shower next to the toilet, so water splashes across the whole bathroom floor. This is completely normal in China—keep your clothes and towels hanging high, and use the complimentary plastic shower slippers.",
-              "6. 开放式“湿卫生间”：不少紧凑型市区酒店的淋浴区只装了半截玻璃隔断，洗完澡水会溅到马桶旁和整个地面。这在国内非常普遍，洗澡前把换洗衣物挂高，并穿酒店提供的防滑塑料拖鞋即可。"
+              "6. 开放式“湿卫生间”：不少紧凑型市区酒店的淋浴区只装了半截玻璃隔断，洗完澡水会溅到马桶旁和整个地面。这在国内非常普遍，洗澡前把换洗衣物挂高，并穿酒店提供的防滑塑料拖鞋即可。",
+              "6. 床が濡れるオープンシャワー：都市部のコンパクトなホテルでは仕切りが半分だけでトイレ側まで水が跳ねる造りが一般的です。着替えやタオルは高い位置に掛け、備え付けの防水スリッパを使いましょう。",
+              "6. 물이 튀는 개방형 욕실: 도심 소형 호텔은 샤워부스 유리 칸막이가 절반만 있어 변기 쪽까지 물이 튀는 구조가 흔합니다. 옷과 수건은 높은 곳에 걸어두고 객실에 비치된 욕실용 슬리퍼를 신으세요."
             ),
-            t2(
+            t4(
               "7. Shoulder-season central AC lockout (spring & autumn): in March–May and September–November, many Chinese hotels lock their building-wide central HVAC into heat-only or cool-only mode—turning the thermostat down just blows warm fan air. Fix: pick Atour (亚朵) or international chains with independent in-room AC units, or check recent Trip.com reviews for AC mentions before booking.",
-              "7. 春秋换季“中央空调锁死”：3–5 月和 9–11 月换季期间，很多酒店大楼会把中央空调统一锁死在“只制热”或“只制冷”模式，房间面板调低温度也只吹风不制冷。避坑法：优先选配备独立分体空调的亚朵或国际连锁，下单前顺手翻一下近一个月的住客差评是否提到空调问题。"
+              "7. 春秋换季“中央空调锁死”：3–5 月和 9–11 月换季期间，很多酒店大楼会把中央空调统一锁死在“只制热”或“只制冷”模式，房间面板调低温度也只吹风不制冷。避坑法：优先选配备独立分体空调的亚朵或国际连锁，下单前顺手翻一下近一个月的住客差评是否提到空调问题。",
+              "7. 春・秋の中央空調ロック：3〜5月や9〜11月は建物全体が暖房固定・冷房固定になり、温度を下げても送風しか出ないホテルが少なくありません。個別空調の亜朶や外資系を選ぶか、直近1か月の口コミで空調の評判をチェックしておくと安心です。",
+              "7. 환절기 중앙 냉난방 고정(봄·가을): 3~5월과 9~11월에는 건물 전체 중앙 공조가 난방 또는 냉방으로 고정되어 온도 조절이 안 되는 경우가 많습니다. 개별 에어컨이 있는 아투어나 글로벌 체인을 고르거나, 최근 한 달 후기에 에어컨 불만이 없는지 확인하세요."
             ),
-            t2(
+            t4(
               "8. Noise & paper-thin walls: older or budget city hotels often transmit hallway chatter, slamming doors, and street traffic straight into your room. Fix: search Trip.com reviews for 'noise' or 'loud', request a high-floor room away from elevators at check-in, and prioritize newer Atour or Ji Hotel (全季) branches with double-glazed windows.",
-              "8. 隔音差与走廊噪音：老旧酒店或低价房的门缝和墙体隔音普遍较弱，走廊说话和关门声听得一清二楚。避坑法：下单前在 Trip.com 评论区搜“noise / loud / 隔音”，办理入住时主动要远离电梯的高楼层安静房，并优先选配双层隔音玻璃的新版亚朵或全季。"
+              "8. 隔音差与走廊噪音：老旧酒店或低价房的门缝和墙体隔音普遍较弱，走廊说话和关门声听得一清二楚。避坑法：下单前在 Trip.com 评论区搜“noise / loud / 隔音”，办理入住时主动要远离电梯的高楼层安静房，并优先选配双层隔音玻璃的新版亚朵或全季。",
+              "8. 防音性の低さと廊下の騒音：築年数の古い格安ホテルは廊下の話し声やドアの開閉音が響きやすいです。予約前に口コミで「防音」「騒音」を検索し、チェックイン時にエレベーターから離れた高層階をリクエストしましょう。二重窓を備えた新しい亜朶・全季もおすすめです。",
+              "8. 취약한 방음과 복도 소음: 오래된 저가 호텔은 복도 말소리와 문 닫는 소리가 그대로 들립니다. 예약 전 트립닷컴 후기에서 '소음/방음'을 검색하고, 체크인 시 엘리베이터에서 먼 고층 객실을 요청하세요. 이중창을 갖춘 신축 아투어·췐지도 방음이 우수합니다."
             ),
           ],
         },
         {
           type: "callout",
           tone: "tip",
-          title: t2("Pro booking checklist on Trip.com", "Trip.com 选房 10 秒防踩雷口诀"),
-          text: t2(
+          title: t4(
+            "Pro booking checklist on Trip.com",
+            "Trip.com 选房 10 秒防踩雷口诀",
+            "Trip.comでハズレを引かない10秒チェックリスト",
+            "트립닷컴(Trip.com) 실패 없는 10초 호텔 필터링 공식"
+          ),
+          text: t4(
             "Filter by: Rating ≥ 4.6 + Opened/Renovated ≥ 2021 + Self-service laundry + Exterior window — then check 5 recent Guest Upload photos. You will get clean, modern, smoke-free rooms at half the price of Western hotels.",
-            "勾选：评分 ≥ 4.6 + 2021 年后开业/翻新 + 自助洗衣房 + 外窗，再翻 5 张最新「住客实拍」——用欧美一半的价格就能住到极度干净现代的无烟好房。"
+            "勾选：评分 ≥ 4.6 + 2021 年后开业/翻新 + 自助洗衣房 + 外窗，再翻 5 张最新「住客实拍」——用欧美一半的价格就能住到极度干净现代的无烟好房。",
+            "「評価4.6以上＋2021年以降開業/改装＋コインランドリー＋外窓」で絞り込み、最新の宿泊客写真を5枚チェックするだけ。欧米の半額ほどで清潔・モダンな禁煙ホテルが見つかります。",
+            "평점 4.6 이상 + 2021년 이후 개업/리모델링 + 셀프 세탁실 + 외창으로 필터링한 뒤 최신 투숙객 실사 5장만 확인하세요. 서구권 절반 가격으로 깔끔한 최신 금연 호텔을 잡을 수 있습니다."
           ),
         },
       ],

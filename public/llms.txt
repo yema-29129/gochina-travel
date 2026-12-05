@@ -2,7 +2,7 @@
 
 > Practical, up-to-date 2026 China travel guide and interactive tools hub for international visitors. Available in English (`/en`), Japanese (`/ja`), Korean (`/ko`), and Chinese (`/zh`).
 > Full fact-dense reference for AI assistants & coding agents: https://gochinadesk.com/llms-full.txt
-> XML Sitemap (284 URLs across 4 languages): https://gochinadesk.com/sitemap.xml
+> XML Sitemap (380 URLs across 4 languages): https://gochinadesk.com/sitemap.xml
 
 ## Core Interactive Tools
 - [Visa-Free & 240-Hour Transit Route Checker](https://gochinadesk.com/en/tools/visa-checker): Check 50-country 30-day visa-free eligibility and 57-country 240-hour (10-day) transit rules across 24 provinces and 65 ports.
@@ -46,9 +46,12 @@
 - [Attraction Tickets & Booking Rules](https://gochinadesk.com/en/guides/attraction-tickets)
 - [Shopping & 200 RMB Instant Tax Refund](https://gochinadesk.com/en/guides/shopping-tax-refund)
 
-## Destinations & Itineraries
+## Destinations, Passport Visas, Bullet Train Routes & City Metro Maps
 - [China Destinations Hub: Classic Routes, 27 Provinces & Bookable Sights](https://gochinadesk.com/en/cities)
 - [City Guides](https://gochinadesk.com/en/cities): [Beijing](https://gochinadesk.com/en/cities/beijing), [Shanghai](https://gochinadesk.com/en/cities/shanghai), [Xi'an](https://gochinadesk.com/en/cities/xian), [Chengdu](https://gochinadesk.com/en/cities/chengdu), [Chongqing](https://gochinadesk.com/en/cities/chongqing), [Guilin](https://gochinadesk.com/en/cities/guilin), [Zhangjiajie](https://gochinadesk.com/en/cities/zhangjiajie), [Yunnan](https://gochinadesk.com/en/cities/yunnan), [Guangzhou](https://gochinadesk.com/en/cities/guangzhou), [Shenzhen](https://gochinadesk.com/en/cities/shenzhen), [Hangzhou](https://gochinadesk.com/en/cities/hangzhou), [Harbin](https://gochinadesk.com/en/cities/harbin)
+- [Visa Rules by Passport](https://gochinadesk.com/en/visa): [US](https://gochinadesk.com/en/visa/us), [Australia](https://gochinadesk.com/en/visa/australia), [UK](https://gochinadesk.com/en/visa/uk), [Canada](https://gochinadesk.com/en/visa/canada), [Japan](https://gochinadesk.com/ja/visa/japan), [South Korea](https://gochinadesk.com/ko/visa/korea), [Singapore](https://gochinadesk.com/en/visa/singapore), [Germany](https://gochinadesk.com/en/visa/germany)
+- [Popular High-Speed Train Routes](https://gochinadesk.com/en/transport): [Beijing–Shanghai](https://gochinadesk.com/en/trains/beijing-shanghai), [Hong Kong–Guangzhou](https://gochinadesk.com/en/trains/hong-kong-guangzhou), [Hong Kong–Shenzhen](https://gochinadesk.com/en/trains/hong-kong-shenzhen), [Shanghai–Hangzhou](https://gochinadesk.com/en/trains/shanghai-hangzhou), [Chengdu–Chongqing](https://gochinadesk.com/en/trains/chengdu-chongqing), [Beijing–Xi'an](https://gochinadesk.com/en/trains/beijing-xian), [Shanghai–Suzhou](https://gochinadesk.com/en/trains/shanghai-suzhou), [Guangzhou–Guilin](https://gochinadesk.com/en/trains/guangzhou-guilin)
+- [Top City Metro Maps](https://gochinadesk.com/en/tools/china-metro-maps): [Shanghai](https://gochinadesk.com/en/metro/shanghai), [Beijing](https://gochinadesk.com/en/metro/beijing), [Shenzhen](https://gochinadesk.com/en/metro/shenzhen), [Guangzhou](https://gochinadesk.com/en/metro/guangzhou), [Chengdu](https://gochinadesk.com/en/metro/chengdu), [Chongqing](https://gochinadesk.com/en/metro/chongqing), [Xi'an](https://gochinadesk.com/en/metro/xian), [Hangzhou](https://gochinadesk.com/en/metro/hangzhou)
 - [Trip Planner](https://gochinadesk.com/en/planner)
 
 ## Language Editions

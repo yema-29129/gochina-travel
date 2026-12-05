@@ -1,5 +1,5 @@
 import type { Guide } from "@/data/types";
-import { t2, t4 } from "@/lib/i18n";
+import { t4 } from "@/lib/i18n";
 
 const guide: Guide = {
   slug: "china-tourist-visa-l",
@@ -54,35 +54,80 @@ const guide: Guide = {
   sections: [
     {
       id: "l-visa-vs-240h",
-      heading: t2("Should you get an L Visa or use 240-Hour Transit?", "我到底该办 L 签证，还是走 240 小时过境免签？"),
+      heading: t4(
+        "Should you get an L Visa or use 240-Hour Transit?",
+        "我到底该办 L 签证，还是走 240 小时过境免签？",
+        "Lビザを取るべき？それとも240時間トランジット免除？",
+        "L비자를 받아야 할까, 240시간 경유 무비자를 써야 할까?"
+      ),
       blocks: [
         {
           type: "table",
           head: [
-            t2("Factor", "对比项"),
-            t2("Tourist (L) Visa", "L 字旅游签证"),
-            t2("240-Hour Visa-Free Transit", "240 小时过境免签"),
+            t4("Factor", "对比项", "比較項目", "비교 항목"),
+            t4("Tourist (L) Visa", "L 字旅游签证", "観光ビザ（Lビザ）", "관광비자(L비자)"),
+            t4("240-Hour Visa-Free Transit", "240 小时过境免签", "240時間トランジット免除", "240시간 경유 무비자"),
           ],
           rows: [
             [
-              t2("Max stay", "最长停留"),
-              t2("30–60 days per entry (US: 10-year multiple-entry)", "单次 30–60 天（美国可办 10 年多次）"),
-              t2("Up to 10 days (240h from 00:00 next day)", "最长 10 天（次日 00:00 起算）"),
+              t4("Max stay", "最长停留", "最長滞在期間", "최대 체류 기간"),
+              t4(
+                "30–60 days per entry (US: 10-year multiple-entry)",
+                "单次 30–60 天（美国可办 10 年多次）",
+                "1回30〜60日（米国籍は10年マルチ可）",
+                "회당 30~60일 (미국 국적은 10년 복수 가능)"
+              ),
+              t4(
+                "Up to 10 days (240h from 00:00 next day)",
+                "最长 10 天（次日 00:00 起算）",
+                "最長10日間（入国翌日00:00から240時間）",
+                "최대 10일 (입국 다음 날 00:00부터 240시간)"
+              ),
             ],
             [
-              t2("Round-trip flights (e.g. LAX ↔ PVG)", "往返直飞（如洛杉矶 ↔ 上海）"),
-              t2("✅ Allowed — fly in & out of anywhere", "✅ 完全允许 —— 任意往返"),
-              t2("❌ Prohibited — must fly A → China → C (third country/HK/Macau/Taiwan)", "❌ 不允许 —— 必须 A → 中国 → C 第三地"),
+              t4(
+                "Round-trip flights (e.g. LAX ↔ PVG)",
+                "往返直飞（如洛杉矶 ↔ 上海）",
+                "単純往復便（例：LAX ↔ 上海）",
+                "단순 왕복 항공편 (예: LAX ↔ 상하이)"
+              ),
+              t4(
+                "✅ Allowed — fly in & out of anywhere",
+                "✅ 完全允许 —— 任意往返",
+                "✅ OK — どの空港からでも自由に往復可能",
+                "✅ 가능 — 어느 공항이든 자유롭게 왕복"
+              ),
+              t4(
+                "❌ Prohibited — must fly A → China → C (third country/HK/Macau/Taiwan)",
+                "❌ 不允许 —— 必须 A → 中国 → C 第三地",
+                "❌ NG — 必ずA→中国→C（第三国・香港・マカオ・台湾）",
+                "❌ 불가 — 반드시 A → 중국 → C(제3국/홍콩/마카오/대만)"
+              ),
             ],
             [
-              t2("Where you can visit", "可去地区"),
-              t2("All open cities in China (incl. Jiuzhaigou, Pingyao, Snow Town, Xinjiang; Tibet still needs Permit)", "全国所有开放城市（可去九寨沟、平遥、雪乡、新疆；西藏仍需入藏函）"),
-              t2("Restricted to 24 provinces & specific cities (no Jiuzhaigou, Pingyao, Snow Town, Xinjiang)", "仅限 24 省允许区域（不可去九寨沟、平遥、雪乡、新疆）"),
+              t4("Where you can visit", "可去地区", "訪問可能エリア", "방문 가능 지역"),
+              t4(
+                "All open cities in China (incl. Jiuzhaigou, Pingyao, Snow Town, Xinjiang; Tibet still needs Permit)",
+                "全国所有开放城市（可去九寨沟、平遥、雪乡、新疆；西藏仍需入藏函）",
+                "中国全国の開放都市（九寨溝・平遥・雪郷・新疆もOK ※チベットは別途入境許可が必要）",
+                "중국 전역 개방 도시(주자이거우·핑야오·설향·신장 가능, 티베트는 별도 입경허가서 필요)"
+              ),
+              t4(
+                "Restricted to 24 provinces & specific cities (no Jiuzhaigou, Pingyao, Snow Town, Xinjiang)",
+                "仅限 24 省允许区域（不可去九寨沟、平遥、雪乡、新疆）",
+                "対象24省の指定エリアのみ（九寨溝・平遥・雪郷・新疆は不可）",
+                "지정 24개 성·시 허용 구역만 가능 (주자이거우·핑야오·설향·신장 불가)"
+              ),
             ],
             [
-              t2("Cost & effort", "费用与时间"),
-              t2("~$140–$185 (US citizens) + 4 working days", "约 $140–$185（美籍）+ 约 4 个工作日"),
-              t2("Free ($0), no embassy visit", "免费（$0），无需跑使馆"),
+              t4("Cost & effort", "费用与时间", "費用と手間", "비용 및 소요 시간"),
+              t4(
+                "~$140–$185 (US citizens) + 4 working days",
+                "约 $140–$185（美籍）+ 约 4 个工作日",
+                "約$140〜$185（米国籍）＋通常4営業日",
+                "약 $140~$185(미국 기준) + 일반 4영업일"
+              ),
+              t4("Free ($0), no embassy visit", "免费（$0），无需跑使馆", "無料（$0）、大使館・センター訪問不要", "무료($0), 대사관·비자센터 방문 불필요"),
             ],
           ],
         },
@@ -91,36 +136,51 @@ const guide: Guide = {
     },
     {
       id: "cova-steps",
-      heading: t2("Step-by-step L Visa application (COVA → Submit → Pickup)", "L 字旅游签证申请 4 步实操流程"),
+      heading: t4(
+        "Step-by-step L Visa application (COVA → Submit → Pickup)",
+        "L 字旅游签证申请 4 步实操流程",
+        "Lビザ申請の4ステップ（COVA入力→提出→受取）",
+        "L비자 신청 4단계 실전 절차 (COVA 작성 → 접수 → 수령)"
+      ),
       blocks: [
         {
           type: "steps",
           items: [
-            t2(
+            t4(
               "Complete the COVA online application form at cova.cs.mfa.gov.cn. Select the exact Embassy/Consulate or CVASC that serves your state/region. Print the full confirmation page + signed application form. Watch out for common rejection triggers: blank employment/education gaps over 5 years, mismatched middle names, or a non-white photo background.",
-              "在官方 COVA 网站（cova.cs.mfa.gov.cn）在线填表，务必选对居住地所属领区的使领馆或签证中心（CVASC），打印确认页与完整申请表并签名。高频退件雷区：过去 5 年工作/教育经历留空、中间名与护照机读区不一致、证件照底色非纯白。"
+              "在官方 COVA 网站（cova.cs.mfa.gov.cn）在线填表，务必选对居住地所属领区的使领馆或签证中心（CVASC），打印确认页与完整申请表并签名。高频退件雷区：过去 5 年工作/教育经历留空、中间名与护照机读区不一致、证件照底色非纯白。",
+              "COVA公式サイト（cova.cs.mfa.gov.cn）でオンライン申請書を入力します。居住地の管轄大使館・領事館または中国ビザ申請センター（CVASC）を正しく選び、確認ページと申請書一式を印刷して署名してください。過去5年間の職歴・学歴の空白、パスポート表記との氏名不一致、白背景以外の証明写真は差し戻しになりやすいため要注意です。",
+              "COVA 공식 사이트(cova.cs.mfa.gov.cn)에서 온라인 신청서를 작성하세요. 거주지 관할 대사관·영사관 또는 비자신청센터(CVASC)를 정확히 선택한 뒤 확인 페이지와 신청서 전체를 출력해 서명합니다. 최근 5년 경력·학력 누락, 여권 영문명 불일치, 흰색 배경이 아닌 증명사진은 반려 단골 사유이니 꼭 확인하세요."
             ),
-            t2(
+            t4(
               "Prepare your document packet: original passport (6+ months validity & 2+ blank visa pages), photocopy of bio page, printed COVA form, 1 color passport photo (48mm × 33mm, white background, no glasses/headwear), proof of legal residence if applying outside your home country, and (for non-US applicants where required) round-trip flight + hotel bookings or an invitation letter.",
-              "准备纸质材料：护照原件（建议余 6 个月以上有效期、2 页以上空白页）、资料页复印件、COVA 打印表、1 张 48mm×33mm 白底彩照（不戴眼镜）、非本国申请时的合法居留证明；非美籍按领馆要求附往返机酒单或邀请函。"
+              "准备纸质材料：护照原件（建议余 6 个月以上有效期、2 页以上空白页）、资料页复印件、COVA 打印表、1 张 48mm×33mm 白底彩照（不戴眼镜）、非本国申请时的合法居留证明；非美籍按领馆要求附往返机酒单或邀请函。",
+              "必要書類を揃えます：パスポート原本（残存有効期間6カ月以上・査証欄余白2ページ以上推奨）、顔写真ページのコピー、印刷したCOVA申請書、カラー証明写真1枚（48mm×33mm・白背景・眼鏡不可）、第三国で申請する場合は合法滞在証明。米国籍以外で求められる場合は往復航空券・ホテル予約票または招聘状も添付します。",
+              "제출 서류를 준비합니다: 여권 원본(잔여 유효기간 6개월 이상·사증란 여백 2페이지 이상 권장), 여권 인적사항면 사본, 출력한 COVA 신청서, 컬러 증명사진 1매(48mm×33mm, 흰색 배경, 안경·모자 불가), 제3국 신청 시 합법 체류 증명서. 비미국 국적 등 관할 공관에서 요구하는 경우 왕복 항공권·호텔 예약 확인서 또는 초청장도 함께 준비하세요."
             ),
-            t2(
+            t4(
               "Submit in person (or via an authorized visa agency / courier where permitted). Fingerprints are generally exempted for applicants under 14, over 70, or those who already had fingerprints collected on the same passport within 5 years (plus temporary fingerprint waivers for single/double-entry short-stay visas at many consulates—check your local CVASC notice).",
-              "本人递交（或在允许的领区委托签证代理递交）。14 岁以下、70 岁以上、5 年内持同一本护照留过指纹者免采指纹（目前多国使领馆对单/两次短期签证亦有阶段性免采指纹政策，递交前核对当地通知）。"
+              "本人递交（或在允许的领区委托签证代理递交）。14 岁以下、70 岁以上、5 年内持同一本护照留过指纹者免采指纹（目前多国使领馆对单/两次短期签证亦有阶段性免采指纹政策，递交前核对当地通知）。",
+              "窓口へ本人提出します（代理申請が認められている地域では公認代行業者も利用可）。14歳未満・70歳以上・5年以内に同一パスポートで指紋登録済みの場合は指紋採取が免除されます（1次・2次の短期ビザに対する一時的な指紋免除措置も多いため、事前に管轄CVASCの最新案内を確認してください）。",
+              "본인이 직접 접수합니다(대행이 허용된 관할 지역은 공식 비자 대행사 이용 가능). 만 14세 미만, 만 70세 이상, 5년 이내 동일 여권으로 지문을 등록한 경우는 지문 채취가 면제됩니다(단수·더블 단기 비자에 대한 한시적 지문 면제 정책도 시행 중인 공관이 많으니 접수 전 관할 CVASC 공지를 확인하세요)."
             ),
-            t2(
+            t4(
               "Processing & pickup: regular service takes 4 working days; express service (2–3 working days) costs extra. Double-check your name spelling, passport number, entries, and validity dates immediately at the pickup window.",
-              "出签与取件：常规 4 个工作日出签，加急 2–3 个工作日（另收加急费）。窗口取证时立刻核对姓名拼写、护照号、入境次数与有效期。"
+              "出签与取件：常规 4 个工作日出签，加急 2–3 个工作日（另收加急费）。窗口取证时立刻核对姓名拼写、护照号、入境次数与有效期。",
+              "審査・受取：通常申請は4営業日、加急（特急）申請は2〜3営業日（追加料金あり）で発給されます。窓口で受け取ったら、その場で氏名スペル・パスポート番号・入国回数・有効期限に誤りがないか必ず確認しましょう。",
+              "심사 및 수령: 일반 신청은 4영업일, 급행(2~3영업일)은 추가 수수료가 발생합니다. 창구에서 여권을 수령하면 즉시 영문 이름 철자, 여권번호, 입국 횟수, 유효기간에 오타가 없는지 확인하세요."
             ),
           ],
         },
         {
           type: "callout",
           tone: "info",
-          title: t2("Official Sources & Verification Links", "官方来源与核验入口"),
-          text: t2(
+          title: t4("Official Sources & Verification Links", "官方来源与核验入口", "公式情報・確認リンク", "공식 안내 및 확인 링크"),
+          text: t4(
             "Always verify fees, consular jurisdiction, and current document waivers on official portals before booking flights: COVA Online Form (cova.cs.mfa.gov.cn) · China Visa Application Service Center (visaforchina.cn) · National Immigration Administration (en.nia.gov.cn) · Ministry of Foreign Affairs Consular FAQ (cs.mfa.gov.cn).",
-            "订票前请务必在以下官方渠道核对最新领区、费用与免交材料政策：COVA 网申系统（cova.cs.mfa.gov.cn）· 中国签证申请服务中心（visaforchina.cn）· 国家移民管理局（en.nia.gov.cn）· 外交部领事司（cs.mfa.gov.cn）。"
+            "订票前请务必在以下官方渠道核对最新领区、费用与免交材料政策：COVA 网申系统（cova.cs.mfa.gov.cn）· 中国签证申请服务中心（visaforchina.cn）· 国家移民管理局（en.nia.gov.cn）· 外交部领事司（cs.mfa.gov.cn）。",
+            "航空券を予約する前に、必ず以下の公式ポータルで最新の料金・管轄エリア・書類免除ルールをご確認ください：COVAオンライン申請（cova.cs.mfa.gov.cn）・中国ビザ申請センター（visaforchina.cn）・国家移民管理局（en.nia.gov.cn）・外交部領事司（cs.mfa.gov.cn）。",
+            "항공권 예약 전 반드시 아래 공식 사이트에서 최신 수수료, 관할 구역, 서류 면제 정책을 확인하세요: COVA 온라인 신청(cova.cs.mfa.gov.cn) · 중국 비자신청서비스센터(visaforchina.cn) · 국가이민관리국(en.nia.gov.cn) · 외교부 영사사(cs.mfa.gov.cn)."
           ),
         },
       ],
@@ -128,24 +188,45 @@ const guide: Guide = {
   ],
   faq: [
     {
-      q: t2("Do US citizens need flight and hotel bookings to apply for a China L visa in 2026?", "2026 年美国公民申请中国 L 签还需要提交机票和酒店订单吗？"),
-      a: t2(
+      q: t4(
+        "Do US citizens need flight and hotel bookings to apply for a China L visa in 2026?",
+        "2026 年美国公民申请中国 L 签还需要提交机票和酒店订单吗？",
+        "2026年現在、米国籍者が中国Lビザを申請する際に航空券・ホテル予約票は必要ですか？",
+        "2026년 미국 시민권자가 중국 L비자를 신청할 때 항공권과 호텔 예약서가 필요한가요?"
+      ),
+      a: t4(
         "No. The Chinese Embassy and Consulates in the United States waived the requirement for round-trip flight tickets, hotel reservations, itineraries, and invitation letters for US tourist (L) visa applicants. Always double-check your specific consular district's latest checklist before submitting.",
-        "不需要。中国驻美使领馆已简化美籍 L 字旅游签证材料，免交往返机票、酒店预订单、行程单及邀请函。递交前仍建议核对所属领馆官网最新清单。"
+        "不需要。中国驻美使领馆已简化美籍 L 字旅游签证材料，免交往返机票、酒店预订单、行程单及邀请函。递交前仍建议核对所属领馆官网最新清单。",
+        "いいえ、不要です。在米中国大使館・領事館では米国籍の観光（L）ビザ申請者に対し、往復航空券・ホテル予約票・日程表・招聘状の提出を免除しています。提出前には管轄領事館の最新チェックリストも念のため確認してください。",
+        "아니요, 필요 없습니다. 주미 중국 대사관 및 영사관은 미국 시민권자 관광(L) 비자 신청 시 왕복 항공권, 호텔 예약서, 일정표, 초청장 제출을 면제하고 있습니다. 다만 접수 전 관할 영사관의 최신 서류 안내를 한 번 더 확인하세요."
       ),
     },
     {
-      q: t2("Can I apply for a China visa by mail in the United States?", "在美国可以邮寄办理中国签证吗？"),
-      a: t2(
+      q: t4(
+        "Can I apply for a China visa by mail in the United States?",
+        "在美国可以邮寄办理中国签证吗？",
+        "アメリカ国内から郵送で中国ビザを申請できますか？",
+        "미국에서 우편으로 중국 비자를 신청할 수 있나요?"
+      ),
+      a: t4(
         "The Chinese Embassy and Consulates in the US do not accept direct mail-in applications from individuals. You must either submit in person at the consulate for your state or use a licensed courier/visa agency authorized to submit on your behalf.",
-        "中国驻美使领馆不接受个人直接邮寄申请。您须本人前往所属领区使领馆递交，或委托正规代办机构/签证快递代理递交。"
+        "中国驻美使领馆不接受个人直接邮寄申请。您须本人前往所属领区使领馆递交，或委托正规代办机构/签证快递代理递交。",
+        "在米中国大使館・領事館は個人からの直接郵送申請を受け付けていません。居住州を管轄する領事館へ本人提出するか、認可されたビザ代行業者・クーリエサービスを利用する必要があります。",
+        "주미 중국 대사관·영사관은 개인의 직접 우편 접수를 받지 않습니다. 거주 주 관할 영사관에 직접 방문 접수하거나, 대리 접수가 허가된 정식 비자 대행사·특송 대행을 이용해야 합니다."
       ),
     },
     {
-      q: t2("How long does a US 10-year China L visa allow me to stay per visit?", "美国 10 年中国 L 签每次入境可以停留多久？"),
-      a: t2(
+      q: t4(
+        "How long does a US 10-year China L visa allow me to stay per visit?",
+        "美国 10 年中国 L 签每次入境可以停留多久？",
+        "米国籍の10年中国Lビザは1回の入国で何日間滞在できますか？",
+        "미국 10년 중국 L비자는 1회 입국 시 며칠까지 체류할 수 있나요?"
+      ),
+      a: t4(
         "Typically 60 days per entry (check the exact 'Duration of Each Stay' printed on your visa sticker). You can exit to Hong Kong/Macau or abroad and re-enter, subject to immigration inspection.",
-        "通常为每次停留 60 天（具体以签证贴纸上标注的“每次停留天数”为准）。"
+        "通常为每次停留 60 天（具体以签证贴纸上标注的“每次停留天数”为准）。",
+        "通常は1回あたり60日間です（正確な日数はビザシールの「Duration of Each Stay」欄を確認してください）。香港・マカオや海外へ一度出国して再入国することも可能です（入国審査の判断によります）。",
+        "보통 1회 입국당 60일입니다(정확한 기간은 비자 스티커의 'Duration of Each Stay' 항목을 확인하세요). 홍콩·마카오나 해외로 출국 후 재입국할 수 있으며 최종 입국 여부는 출입국 심사에 따릅니다."
       ),
     },
   ],

@@ -15,7 +15,7 @@ import {
   UtensilsCrossed,
   Wallet,
 } from "lucide-react";
-import { href, isLang, LANGS, t2, tx } from "@/lib/i18n";
+import { href, isLang, LANGS, t4, tx } from "@/lib/i18n";
 import { absUrl, buildMetadata, breadcrumbLd, faqLd } from "@/lib/seo";
 import { CITIES, getCity } from "@/data/cities";
 import { UI } from "@/data/ui";
@@ -28,34 +28,34 @@ import { JsonLd } from "@/components/JsonLd";
 type P = { params: Promise<{ lang: string; id: string }> };
 
 const U = {
-  bestTime: t2("Best time", "最佳季节"),
-  days: t2("Suggested stay", "建议天数"),
-  budget: t2("Daily budget", "日均预算"),
-  difficulty: t2("First-timer ease", "新手友好度"),
-  easy: t2("Easy (1/3)", "简单（1/3）"),
-  moderate: t2("Moderate (2/3)", "适中（2/3）"),
-  challenging: t2("More local (3/3)", "偏深度（3/3）"),
-  metroTap: t2("Foreign card on metro", "地铁拍外卡"),
-  yes: t2("Yes (supported)", "支持"),
-  no: t2("Use Alipay QR", "用支付宝乘车码"),
-  transitTitle: t2("240-Hour Visa-Free Transit Boundary", "240 小时过境免签活动范围"),
-  checkRoute: t2("Check your 240-hour route", "检查你的 240 小时过境路线"),
-  airportsTitle: t2("Airports & Getting into the City", "机场与进城交通"),
-  colAirport: t2("Airport", "机场"),
-  colDist: t2("Distance", "距离"),
-  colTransfer: t2("How to get to the city", "进城交通方式"),
-  colTrap: t2("Watch out / Tip", "避坑与贴士"),
-  stayTitle: t2("Where to Stay (Best Neighborhoods)", "住在哪里（推荐区域）"),
-  attrTitle: t2("Top Attractions & Ticket Booking", "必去景点与抢票规则"),
-  alarmCta: t2("Open Ticket Release Alarm", "打开景点放票闹钟"),
-  colSight: t2("Attraction", "景点"),
-  colTicket: t2("Ticket", "票价"),
-  colBooking: t2("Booking rule", "预约规则"),
-  colTime: t2("Time", "游玩时长"),
-  colTip: t2("Practical tip", "实用贴士"),
-  foodTitle: t2("Must-Try Local Food", "必吃当地美食"),
-  aroundTitle: t2("Getting Around", "市内交通与出行"),
-  nearbyTitle: t2("Easy Nearby Trips", "周边顺游目的地"),
+  bestTime: t4("Best time", "最佳季节", "ベストシーズン", "추천 시기"),
+  days: t4("Suggested stay", "建议天数", "おすすめ滞在日数", "추천 일정"),
+  budget: t4("Daily budget", "日均预算", "1日の予算目安", "일일 예산"),
+  difficulty: t4("First-timer ease", "新手友好度", "初心者向け度", "초보자 난이도"),
+  easy: t4("Easy (1/3)", "简单（1/3）", "簡単（1/3）", "쉬움 (1/3)"),
+  moderate: t4("Moderate (2/3)", "适中（2/3）", "普通（2/3）", "보통 (2/3)"),
+  challenging: t4("More local (3/3)", "偏深度（3/3）", "やや上級（3/3）", "심화 (3/3)"),
+  metroTap: t4("Foreign card on metro", "地铁拍外卡", "地下鉄クレカタッチ", "지하철 해외카드 태그"),
+  yes: t4("Yes (supported)", "支持", "対応", "지원"),
+  no: t4("Use Alipay QR", "用支付宝乘车码", "アリペイQR使用", "알리페이 QR 사용"),
+  transitTitle: t4("240-Hour Visa-Free Transit Boundary", "240 小时过境免签活动范围", "240時間トランジット免除の行動範囲", "240시간 경유 무비자 이동 범위"),
+  checkRoute: t4("Check your 240-hour route", "检查你的 240 小时过境路线", "240時間ルートを判定する", "240시간 경유 노선 확인하기"),
+  airportsTitle: t4("Airports & Getting into the City", "机场与进城交通", "空港・市内アクセス", "공항 및 시내 이동"),
+  colAirport: t4("Airport", "机场", "空港", "공항"),
+  colDist: t4("Distance", "距离", "距離", "거리"),
+  colTransfer: t4("How to get to the city", "进城交通方式", "市内への移動手段", "시내 이동 방법"),
+  colTrap: t4("Watch out / Tip", "避坑与贴士", "注意点・コツ", "주의사항 및 팁"),
+  stayTitle: t4("Where to Stay (Best Neighborhoods)", "住在哪里（推荐区域）", "おすすめ宿泊エリア", "추천 숙소 지역"),
+  attrTitle: t4("Top Attractions & Ticket Booking", "必去景点与抢票规则", "定番スポット＆チケット予約ルール", "필수 관광지 및 티켓 예매 규정"),
+  alarmCta: t4("Open Ticket Release Alarm", "打开景点放票闹钟", "チケット発売アラームを使う", "티켓 오픈 알람 열기"),
+  colSight: t4("Attraction", "景点", "スポット", "관광지"),
+  colTicket: t4("Ticket", "票价", "入場料", "입장료"),
+  colBooking: t4("Booking rule", "预约规则", "予約ルール", "예약 규정"),
+  colTime: t4("Time", "游玩时长", "所要時間", "소요 시간"),
+  colTip: t4("Practical tip", "实用贴士", "実用アドバイス", "실전 팁"),
+  foodTitle: t4("Must-Try Local Food", "必吃当地美食", "必食ご当地グルメ", "꼭 먹어봐야 할 현지 음식"),
+  aroundTitle: t4("Getting Around", "市内交通与出行", "市内の移動方法", "시내 교통 및 이동"),
+  nearbyTitle: t4("Easy Nearby Trips", "周边顺游目的地", "近郊の日帰り・周遊先", "근교 추천 여행지"),
 };
 
 export function generateStaticParams() {

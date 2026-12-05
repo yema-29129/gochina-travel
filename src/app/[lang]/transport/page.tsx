@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { notFound } from "next/navigation";
-import { isLang, t4 } from "@/lib/i18n";
+import { href, isLang, t4, tx } from "@/lib/i18n";
 import { buildMetadata } from "@/lib/seo";
+import { TRAIN_ROUTES, CITY_METROS } from "@/data/programmatic";
 import { HubPage } from "@/components/HubPage";
 
 type P = { params: Promise<{ lang: string }> };
@@ -28,13 +30,52 @@ export default async function Page({ params }: P) {
   const { lang } = await params;
   if (!isLang(lang)) notFound();
   return (
-    <HubPage
-      lang={lang}
-      path="/transport"
-      title={title}
-      subtitle={description}
-      categories={["transport", "practical"]}
-      tools={["china-metro-maps", "powerbank-airport", "taxi-card", "rescue-cards"]}
-    />
+    <>
+      <HubPage
+        lang={lang}
+        path="/transport"
+        title={title}
+        subtitle={description}
+        categories={["transport", "practical"]}
+        tools={["china-metro-maps", "powerbank-airport", "taxi-card", "rescue-cards"]}
+      />
+      <div className="mx-auto max-w-7xl space-y-10 px-4 pb-12 sm:px-6">
+        <section>
+          <h2 className="mb-4 text-xl font-bold text-slate-900">
+            {tx(t4("Popular High-Speed Rail Routes", "热门中国高铁路线与票价速查", "人気の中国新幹線ルート＆料金", "인기 중국 고속철도 노선 및 요금"), lang)}
+          </h2>
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {TRAIN_ROUTES.map((r) => (
+              <Link
+                key={r.slug}
+                href={href(lang, `/trains/${r.slug}`)}
+                className="rounded-xl border border-slate-200 bg-white p-4 transition hover:border-red-300 hover:shadow-sm"
+              >
+                <div className="font-bold text-slate-900">{tx(r.routeName, lang)}</div>
+                <div className="mt-1 text-xs text-slate-600">{tx(r.duration, lang)} · {tx(r.secondClass, lang)}</div>
+              </Link>
+            ))}
+          </div>
+        </section>
+
+        <section>
+          <h2 className="mb-4 text-xl font-bold text-slate-900">
+            {tx(t4("Top City Metro Maps & Guides", "热门城市地铁线路图专线指南", "主要都市の地下鉄路線図・乗り方", "중국 주요 도시별 지하철 노선도 가이드"), lang)}
+          </h2>
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {CITY_METROS.map((m) => (
+              <Link
+                key={m.slug}
+                href={href(lang, `/metro/${m.slug}`)}
+                className="rounded-xl border border-slate-200 bg-white p-4 transition hover:border-red-300 hover:shadow-sm"
+              >
+                <div className="font-bold text-slate-900">{tx(m.cityName, lang)} · {m.zhName}</div>
+                <div className="mt-1 text-xs text-slate-600">{m.linesCount} {tx(t4("lines", "条线", "路線", "개 노선"), lang)} · {tx(m.fareRange, lang)}</div>
+              </Link>
+            ))}
+          </div>
+        </section>
+      </div>
+    </>
   );
 }
