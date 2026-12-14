@@ -17,17 +17,17 @@ export function generateStaticParams() {
 }
 
 const META_TITLE = t4(
-  "China Travel Policy & Visa Updates (2026–2027) — Latest Rules & Changes",
-  "中国旅游政策与签证最新动态（2026–2027）— 免签、过境、退税与民航新规",
-  "中国旅行ポリシー・ビザ最新ニュース（2026–2027）— ビザ免除・入国・免税・国内線ルール",
-  "중국 여행 정책 및 비자 최신 업데이트 (2026–2027) — 무비자·경유·택스리펀·항공 규정"
+  "China Travel Policy & Visa Updates (2026–2028) — Latest Rules & Changes",
+  "中国旅游政策与签证最新动态（2026–2028）— 免签延期、过境、退税与民航新规",
+  "中国旅行ポリシー・ビザ最新ニュース（2026–2028）— ビザ免除延長・入国・免税・国内線ルール",
+  "중국 여행 정책 및 비자 최신 업데이트 (2026–2028) — 무비자 연장·경유·택스리펀·항공 규정"
 );
 
 const META_DESC = t4(
-  "Verified 2026–2027 China travel policy updates: 50-country 30-day visa-free entry, 240-hour transit across 65 ports, NIA 12367 online arrival card, ¥200 tax refund, CCC power bank rule, and 2027 Canton Fair.",
-  "2026–2027 外国人来华政策权威追踪：50 国 30 天免签、240 小时过境 65 口岸、NIA 12367 网上入境卡、200 元无纸化退税、国内航班 CCC 充电宝新规与 2027 广交会指南。",
-  "2026〜2027年の中国渡航ルール最新速報：50カ国30日ビザ免除、240時間トランジット65口岸、NIA 12367オンライン入国カード、200元免税、国内線CCCモバイルバッテリー規定、2027年広州交易会。",
-  "2026~2027 중국 여행 핵심 정책 브리핑: 50개국 30일 무비자, 65개 항구 240시간 경유 무비자, NIA 12367 온라인 입국카드, 200위안 택스리펀, 국내선 CCC 보조배터리 규정 및 2027 캔톤페어."
+  "Verified 2026–2028 China travel policy updates: 49-country 30-day unilateral visa-free extended to Dec 31, 2028 (incl. UK & Canada), 240-hour transit across 65 ports, NIA 12367 online arrival card, ¥200 tax refund, CCC power bank rule, and 2027 Canton Fair.",
+  "2026–2028 外国人来华政策权威追踪：49 国 30 天单方面免签延至 2028 年底（含英/加）、240 小时过境 65 口岸、NIA 12367 网上入境卡、200 元无纸化退税、国内航班 CCC 充电宝新规与 2027 广交会指南。",
+  "2026〜2028年の中国渡航ルール最新速報：49カ国30日ビザ免除の2028年末延長（英・加含む）、240時間トランジット65口岸、NIA 12367オンライン入国カード、200元免税、国内線CCCモバイルバッテリー規定、2027年広州交易会。",
+  "2026~2028 중국 여행 핵심 정책 브리핑: 49개국 30일 단방 무비자 2028년 말까지 연장(영국·캐나다 포함), 65개 항구 240시간 경유 무비자, NIA 12367 온라인 입국카드, 200위안 택스리펀, 국내선 CCC 보조배터리 규정 및 2027 캔톤페어."
 );
 
 const HEADER_TITLE = t4(
@@ -46,10 +46,10 @@ const HEADER_SUBTITLE = t4(
 
 const CRUMB_LABEL = t4("Policy Updates", "政策动态", "最新アップデート", "정책 업데이트");
 const VERIFIED_BADGE = t4(
-  "Fact-checked against NIA, CAAC & State Taxation Administration",
-  "依据国家移民管理局、民航局及税务总局官方口径核验",
-  "中国国家移民管理局（NIA）・民航局・税務総局の公式発表に基づき確認",
-  "중국 국가이민관리국(NIA)·민항국·세무총국 공식 발표 기준 검증"
+  "Fact-checked against MFA, NIA, CAAC & State Taxation Administration",
+  "依据外交部、国家移民管理局、民航局及税务总局官方口径核验",
+  "中国外交部・国家移民管理局（NIA）・民航局・税務総局の公式発表に基づき確認",
+  "중국 외교부·국가이민관리국(NIA)·민항국·세무총국 공식 발표 기준 검증"
 );
 
 function formatDate(date: string, lang: Lang): string {

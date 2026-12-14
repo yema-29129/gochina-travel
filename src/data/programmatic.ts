@@ -123,16 +123,16 @@ export const COUNTRY_VISAS: CountryVisaSpec[] = [
       "호주 여권 중국 무비자 (2026): 30일 체류 조건, 준비물 및 연장 안내"
     ),
     summary: t4(
-      "Australian passport holders enjoy 30-day unilateral visa-free entry to China in 2026 for tourism, business, family visits, and transit — no embassy visit needed.",
-      "2026 年澳大利亚普通护照持有人可免签入境中国最长 30 天（适用于旅游、商贸、探亲与过境），无需跑使领馆。",
-      "オーストラリアの一般旅券保有者は2026年も観光・商用・親族訪問で最大30日間ビザなしで中国へ入国できます。",
-      "호주 일반 여권 소지자는 2026년에도 관광·상용·친지 방문 목적으로 최대 30일간 무비자로 중국 입국이 가능합니다."
+      "Australian passport holders enjoy 30-day unilateral visa-free entry to China (officially extended through Dec 31, 2028) for tourism, business, family visits, and transit — no embassy visit needed.",
+      "澳大利亚普通护照持有人可免签入境中国最长 30 天（已正式延期至 2028 年 12 月 31 日，适用于旅游、商贸、探亲与过境），无需跑使领馆。",
+      "オーストラリアの一般旅券保有者は2028年12月31日まで延長された30日間ビザ免除で、観光・商用・親族訪問・乗継にて中国へ入国できます。",
+      "호주 일반 여권 소지자는 2028년 12월 31일까지 연장된 30일 단방 무비자로 관광·상용·친지 방문 목적의 중국 입국이 가능합니다."
     ),
     verdict: t4(
-      "30-Day Visa-Free Entry Eligible (No Visa Required)",
-      "享有 30 天单方面免签（直接飞，免办签证）",
-      "30日間ビザ免除対象（ビザ申請不要）",
-      "30일 일방 무비자 대상 (비자 발급 불필요)"
+      "30-Day Visa-Free Entry Eligible (Extended to Dec 31, 2028)",
+      "享有 30 天单方面免签（已延至 2028-12-31，直接飞免签证）",
+      "30日間ビザ免除対象（2028年12月31日まで延長・申請不要）",
+      "30일 일방 무비자 대상 (2028년 12월 31일까지 연장)"
     ),
     rules: [
       t4("Valid for tourism, business, family visits, exchange, and transit up to 30 calendar days from the day after entry.", "适用于旅游、商贸、探亲、交流访问和过境，入境次日起最长停留 30 个自然日。", "観光・商用・親族訪問・交流・乗継が対象で、入国翌日から最大30日間滞在可能です。", "관광·상용·친지 방문·교류·경유 목적이며 입국 다음 날부터 최대 30일 체류 가능합니다."),
@@ -154,78 +154,90 @@ export const COUNTRY_VISAS: CountryVisaSpec[] = [
   {
     slug: "uk",
     country: t4("United Kingdom (UK Citizens)", "英国护照", "イギリス国籍", "영국 여권"),
-    policyType: "240h-transit",
+    policyType: "30-day-free",
     headline: t4(
-      "China Visa for UK Citizens (2026): 240-Hour Visa-Free Transit & 2-Year L Visa",
-      "英国护照来华 240 小时过境免签与 2 年旅游签指南（2026）",
-      "イギリス国籍の中国入国ガイド（2026）：240時間トランジット免除と観光ビザ",
-      "영국 여권 중국 입국 가이드 (2026): 240시간 경유 무비자 및 2년 관광비자"
+      "China 30-Day Visa-Free Guide for UK Citizens (Extended Through Dec 31, 2028)",
+      "英国护照来华 30 天单方面免签攻略（已延期至 2028 年 12 月 31 日）",
+      "イギリス国籍の中国30日ビザ免除ガイド（2028年12月31日まで延長）",
+      "영국 여권 중국 30일 무비자 입국 가이드 (2028년 12월 31일까지 연장)"
     ),
     seoTitle: t4(
-      "China Visa for UK Citizens (2026): 240-Hour Visa-Free Transit & Application Guide",
-      "2026 英国护照去中国免签吗？240 小时过境免签与英国签证中心攻略",
-      "イギリス国籍の中国ビザ（2026）：240時間トランジット免除とLビザ申請",
-      "영국 시민권자 중국 비자 (2026): 240시간 경유 무비자 및 관광비자 신청"
+      "China Visa for UK Citizens (2026–2028): 30-Day Visa-Free Entry Rules & Documents",
+      "英国护照去中国免签吗？30 天单方面免签（延至 2028 年底）与入境指南",
+      "イギリス国籍の中国30日ビザ免除（2026–2028）：入国条件と必要書類",
+      "영국 시민권자 중국 30일 무비자 (2026~2028): 입국 조건 및 준비 서류"
     ),
     summary: t4(
-      "UK passport holders can stay up to 240 hours (10 days) visa-free in China on an A → China → C route (e.g., London → Beijing → Hong Kong/Tokyo), or get a 2-year multiple-entry L visa via CVASC.",
-      "英国护照可凭 A → 中国 → C（如伦敦 → 北京 → 香港/东京）路线免签停留 240 小时（10 天），或在伦敦/曼彻斯特签证中心申请 2 年多次 L 签。",
-      "英国パスポートは第3国・地域へ抜ける乗継ルート（例：ロンドン→北京→香港・東京）なら240時間（10日間）ビザなし滞在が可能です。",
-      "영국 여권은 제3국·지역 출국 노선(예: 런던→베이징→홍콩·서울)으로 240시간(10일) 무비자 여행이 가능하며, 장기 체류 시 2년 복수 L비자를 신청합니다."
+      "UK ordinary passport holders enjoy 30-day unilateral visa-free entry to China (included since Feb 17, 2026 and officially extended through Dec 31, 2028 by MFA notice) for tourism, business, family visits, and transit — direct London round-trips included.",
+      "英国普通护照持有人已自 2026 年 2 月 17 日起纳入中国 30 天单方面免签，并于 2026 年 12 月 1 日官宣延期至 2028 年 12 月 31 日 24 时；直飞往返伦敦即可免签停留 30 天。",
+      "英国の一般旅券保有者は2026年2月17日より30日一方的ビザ免除の対象となり、2026年12月1日の外交部発表で2028年12月31日まで延長されました。ロンドン直行往復もそのまま入国可能です。",
+      "영국 일반 여권 소지자는 2026년 2월 17일부터 중국 30일 단방 무비자 대상에 포함되었으며, 2026년 12월 1일 외교부 공지로 2028년 12월 31일까지 연장되어 런던 직항 왕복도 비자 없이 입국할 수 있습니다."
     ),
-    verdict: t4("240-Hour (10-Day) Visa-Free Transit Eligible", "适用 240 小时（10 天）过境免签", "240時間（10日間）トランジット免除対象", "240시간(10일) 경유 무비자 가능"),
+    verdict: t4(
+      "30-Day Visa-Free Entry Eligible (Extended to Dec 31, 2028)",
+      "享有 30 天单方面免签（已延至 2028-12-31，直飞往返免签）",
+      "30日間ビザ免除対象（2028年12月31日まで延長・直行往復OK）",
+      "30일 일방 무비자 대상 (2028년 12월 31일까지 연장 · 직항 왕복 OK)"
+    ),
     rules: [
-      t4("Fly London → Mainland China → 3rd country/region (Hong Kong, Macau, Japan, South Korea, Singapore, etc.) to stay up to 10 days visa-free.", "伦敦 → 中国大陆 → 第三国/地区（香港、澳门、日韩、新加坡等）即可免签玩满 10 天。", "ロンドン → 中国本土 → 第3国・地域（香港・日本・韓国等）のルートで最大10日間ビザなし滞在できます。", "런던 → 중국 본토 → 제3국·지역(홍콩·한국·일본 등) 노선으로 최대 10일간 무비자 체류가 가능합니다."),
-      t4("Direct London ↔ Shanghai round-trips require a Chinese L tourist visa in advance via CVASC (London, Manchester, Edinburgh, Belfast).", "伦敦直飞往返中国须提前通过中国签证中心（伦敦/曼彻斯特/爱丁堡/贝尔法斯特）申请 L 旅游签证。", "ロンドン直行往復は事前に中国ビザ申請センター（CVASC）でLビザ取得が必要です。", "런던 직항 왕복은 사전에 영국 내 중국비자신청센터(CVASC)에서 L비자를 발급받아야 합니다."),
+      t4("Valid for tourism, business, visiting family/friends, exchange, and transit for up to 30 calendar days from 00:00 the day after arrival — officially extended through 24:00 on December 31, 2028.", "适用于旅游观光、经商、探亲访友、交流访问与过境，自入境次日零时起最长停留 30 个自然日，政策已正式延期至 2028 年 12 月 31 日 24 时。", "観光・商用・親族訪問・交流・乗継で入国翌日から最大30日間滞在可能。2028年12月31日24時までの延長が公式発表されています。", "관광·비즈니스·친지 방문·교류·경유 목적으로 입국 다음 날 0시부터 최대 30일 체류 가능하며, 2028년 12월 31일 24시까지 연장되었습니다."),
+      t4("Direct London/Manchester ↔ Beijing/Shanghai round-trips and Hong Kong West Kowloon HSR / Shenzhen land crossings all qualify with no third-country transit rule.", "伦敦/曼彻斯特直飞往返中国，或经香港西九龙高铁、深圳陆路口岸进出均完全合规，无需第三国过境。", "ロンドン・マンチェスター発の直行往復便や、香港西九龍高速鉄道・深圳陸路国境からの入国も第三国経由不要で利用できます。", "런던·맨체스터 직항 왕복이나 홍콩 서구룡 고속철·선전 육로 입국 모두 제3국 경유 조건 없이 가능합니다."),
+      t4("Staying over 30 days, working, or studying? Apply in advance for the appropriate visa via CVASC (London, Manchester, Edinburgh, Belfast). Emergency travel documents do NOT qualify for visa-free entry.", "如需单次停留超过 30 天，或赴华工作、留学，仍须提前通过中国签证中心（伦敦/曼彻斯特/爱丁堡/贝尔法斯特）办理签证；英国紧急旅行证件不适用免签。", "30日超の滞在・就労・留学は事前に英国各地のCVASCでビザを取得してください。緊急渡航文書はビザ免除対象外です。", "30일 초과 체류나 취업·유학 시에는 영국 내 CVASC에서 사전에 비자를 발급받아야 합니다. 긴급여행증명서는 무비자 대상이 아닙니다."),
     ],
     docs: [
-      t4("UK passport valid for 3+ months", "有效期 3 个月以上英国护照", "残存期間3カ月以上の英国パスポート", "유효기간 3개월 이상 영국 여권"),
-      t4("Confirmed onward flight/train ticket to a 3rd region within 240 hours", "240 小时内前往第三国/地区的已确认离境票", "240時間以内に第3国・地域へ向かう確定チケット", "240시간 이내 제3국·지역행 확정 출국 티켓"),
-      t4("NIA 12367 Online Arrival Card QR code", "NIA 12367 网上入境卡二维码", "NIA 12367 オンライン入国カードQR", "NIA 12367 온라인 입국카드 QR코드"),
+      t4("UK ordinary passport valid beyond exit date (6+ months recommended)", "覆盖全程有效期的英国普通护照（建议剩余 6 个月以上）", "滞在期間中有効な英国一般旅券（残存6カ月以上推奨）", "체류 기간 전체를 커버하는 영국 일반 여권 (6개월 이상 권장)"),
+      t4("Return or onward flight booking & first hotel confirmation", "返程或离境机票订单与首晚酒店预订单", "帰国・出国航空券と最初のホテル予約確認書", "귀국·출국 항공권 및 첫 숙소 예약 확인서"),
+      t4("NIA 12367 Online Arrival Card QR code (submit 24–72h before flight)", "NIA 12367 网上入境卡二维码（起飞前 24–72 小时填报）", "NIA 12367 オンライン入国カードQR（出発24〜72時間前に登録）", "NIA 12367 온라인 입국카드 QR코드 (출발 24~72시간 전 작성)"),
     ],
     faq: [
       {
-        q: t4("Can UK citizens take the bullet train from Guangzhou/Shenzhen to Hong Kong on 240h transit?", "英国人 240 小时过境免签能坐高铁去香港吗？", "英国籍は240時間免除で中国本土から香港へ高速鉄道で出国できますか？", "영국 여권 240시간 경유 무비자로 고속철 타고 홍콩으로 출국할 수 있나요?"),
-        a: t4("Yes! West Kowloon HSR Station is an eligible 240-hour port for both entry and exit.", "可以！香港西九龙高铁站现已同时支持 240 小时过境免签入境和出境。", "はい！香港西九龍高速鉄道駅は240時間免除の入国・出国両方に対応しています。", "네! 홍콩 서구룡 고속철역은 240시간 경유 입국과 출국 모두 가능합니다."),
+        q: t4("Can UK citizens fly direct London → Shanghai → London without a visa?", "英国人直飞伦敦 → 上海 → 伦敦可以免签吗？", "英国籍はロンドン⇔上海の直行往復でもビザ免除ですか？", "영국 여권으로 런던 ↔ 상하이 직항 왕복도 무비자가 되나요?"),
+        a: t4("Yes! Under China's 30-day unilateral visa-free policy (extended through December 31, 2028), UK ordinary passport holders can fly direct round-trips and enter via any open Chinese air, sea, rail, or land port.", "可以！英国已纳入中国 30 天单方面免签名单（延期至 2028 年 12 月 31 日），直飞往返以及从香港西九龙高铁、深圳口岸进出均完全合规。", "はい！英国は2028年12月31日まで延長された30日一方的ビザ免除対象のため、直行往復でも中国本土の全開放口岸から入国できます。", "네! 영국은 2028년 12월 31일까지 연장된 30일 단방 무비자 대상국이므로 직항 왕복과 중국 본토 모든 개방 입국항 이용이 가능합니다."),
       },
     ],
   },
   {
     slug: "canada",
     country: t4("Canada (Canadian Citizens)", "加拿大护照", "カナダ国籍", "캐나다 여권"),
-    policyType: "240h-transit",
+    policyType: "30-day-free",
     headline: t4(
-      "China Visa for Canadian Citizens (2026): 240-Hour Transit & Multi-Year L Visa",
-      "加拿大护照来华 240 小时过境免签与多年旅游签攻略（2026）",
-      "カナダ国籍の中国入国ガイド（2026）：240時間トランジット免除とLビザ",
-      "캐나다 여권 중국 입국 가이드 (2026): 240시간 경유 무비자 및 L비자"
+      "China 30-Day Visa-Free Guide for Canadian Citizens (Extended Through Dec 31, 2028)",
+      "加拿大护照来华 30 天单方面免签攻略（已延期至 2028 年 12 月 31 日）",
+      "カナダ国籍の中国30日ビザ免除ガイド（2028年12月31日まで延長）",
+      "캐나다 여권 중국 30일 무비자 입국 가이드 (2028년 12월 31일까지 연장)"
     ),
     seoTitle: t4(
-      "China Visa for Canadians (2026): 240-Hour Visa-Free Transit & L Visa Requirements",
-      "2026 加拿大护照去中国免签吗？240 小时过境免签与 L 签材料清单",
-      "カナダ国籍の中国ビザ（2026）：240時間トランジット免除と申請方法",
-      "캐나다 시민권자 중국 비자 (2026): 240시간 경유 무비자 및 신청 방법"
+      "China Visa for Canadians (2026–2028): 30-Day Visa-Free Entry Rules & Documents",
+      "加拿大护照去中国免签吗？30 天单方面免签（延至 2028 年底）与入境指南",
+      "カナダ国籍の中国30日ビザ免除（2026–2028）：入国条件と必要書類",
+      "캐나다 시민권자 중국 30일 무비자 (2026~2028): 입국 조건 및 준비 서류"
     ),
     summary: t4(
-      "Canadian citizens qualify for China's 240-hour (10-day) visa-free transit across 24 provinces & 65 ports when continuing to a 3rd country/region like Hong Kong, Tokyo, or Seoul.",
-      "加拿大护照持有人经中国前往香港、东京、首尔等第三地时，可免签停留 240 小时（10 天）畅游 24 省；直飞往返需办理 L 旅游签证。",
-      "カナダ国籍の方は香港・東京・ソウルなど第3国・地域へ抜ける乗継ルートで240時間（10日間）ビザなし滞在が可能です。",
-      "캐나다 여권 소지자는 홍콩·도쿄·서울 등 제3국·지역으로 이어지는 노선으로 240시간(10일) 무비자 여행이 가능합니다."
+      "Canadian ordinary passport holders enjoy 30-day unilateral visa-free entry to China (included since Feb 17, 2026 and officially extended through Dec 31, 2028 by MFA notice) for tourism, business, family visits, and transit — direct Canada round-trips included.",
+      "加拿大普通护照持有人已自 2026 年 2 月 17 日起纳入中国 30 天单方面免签，并于 2026 年 12 月 1 日官宣延期至 2028 年 12 月 31 日 24 时；温哥华/多伦多直飞往返即可免签停留 30 天。",
+      "カナダの一般旅券保有者は2026年2月17日より30日一方的ビザ免除の対象となり、2026年12月1日の外交部発表で2028年12月31日まで延長されました。バンクーバー・トロント発の直行往復もそのまま入国可能です。",
+      "캐나다 일반 여권 소지자는 2026년 2월 17일부터 중국 30일 단방 무비자 대상에 포함되었으며, 2026년 12월 1일 외교부 공지로 2028년 12월 31일까지 연장되어 직항 왕복도 비자 없이 입국할 수 있습니다."
     ),
-    verdict: t4("240-Hour (10-Day) Visa-Free Transit Eligible", "适用 240 小时（10 天）过境免签", "240時間（10日間）トランジット免除対象", "240시간(10일) 경유 무비자 가능"),
+    verdict: t4(
+      "30-Day Visa-Free Entry Eligible (Extended to Dec 31, 2028)",
+      "享有 30 天单方面免签（已延至 2028-12-31，直飞往返免签）",
+      "30日間ビザ免除対象（2028年12月31日まで延長・直行往復OK）",
+      "30일 일방 무비자 대상 (2028년 12월 31일까지 연장 · 직항 왕복 OK)"
+    ),
     rules: [
-      t4("Must fly Canada → Mainland China → 3rd Country/Region (e.g., Vancouver → Shanghai → Hong Kong or Seoul).", "须满足加拿大 → 中国大陆 → 第三国/地区（如温哥华 → 上海 → 香港或首尔）。", "カナダ → 中国本土 → 第3国・地域（例：バンクーバー→上海→香港・ソウル）のルートが必要です。", "캐나다 → 중국 본토 → 제3국·지역(예: 밴쿠버→상하이→홍콩·서울) 노선이 필요합니다."),
-      t4("Longer trips or direct Canada ↔ China round-trips require an L visa via CVASC (Toronto, Vancouver, Montreal, Calgary, Ottawa).", "停留超 10 天或加拿大直飞往返需通过加拿大中国签证中心办理 L 签。", "10日超や直行往復はカナダ各地のCVASCでLビザを申請してください。", "10일 초과 또는 직항 왕복은 캐나다 내 CVASC에서 L비자를 신청하세요."),
+      t4("Valid for tourism, business, visiting family/friends, exchange, and transit for up to 30 calendar days from 00:00 the day after arrival — officially extended through 24:00 on December 31, 2028.", "适用于旅游观光、经商、探亲访友、交流访问与过境，自入境次日零时起最长停留 30 个自然日，政策已正式延期至 2028 年 12 月 31 日 24 时。", "観光・商用・親族訪問・交流・乗継で入国翌日から最大30日間滞在可能。2028年12月31日24時までの延長が公式発表されています。", "관광·비즈니스·친지 방문·교류·경유 목적으로 입국 다음 날 0시부터 최대 30일 체류 가능하며, 2028년 12월 31일 24시까지 연장되었습니다."),
+      t4("Direct Vancouver/Toronto ↔ Beijing/Shanghai round-trips and nationwide cross-province travel (except Tibet, which always needs a permit) are fully allowed with no third-country transit requirement.", "温哥华/多伦多直飞往返北京、上海及全国跨省自由行（西藏等需许可地区除外）均完全合规，无需第三国过境。", "バンクーバー・トロント発の直行往復便や中国全土の跨省旅行（要許可のチベット除く）も第三国経由不要で可能です。", "밴쿠버·토론토 직항 왕복과 중국 전역 여행(별도 허가가 필요한 티베트 제외) 모두 제3국 경유 없이 가능합니다."),
+      t4("Staying over 30 days, working, or studying? Apply in advance via CVASC (Toronto, Vancouver, Montreal, Calgary, Ottawa).", "若计划单次停留超过 30 天，或赴华工作、留学，仍须提前通过加拿大中国签证中心（多伦多/温哥华/蒙特利尔/卡尔加里/渥太华）办理签证。", "30日超の滞在・就労・留学は事前にカナダ各地のCVASCでビザを申請してください。", "30일 초과 체류나 취업·유학 시에는 캐나다 내 CVASC에서 사전에 비자를 신청하세요."),
     ],
     docs: [
-      t4("Canadian passport valid 3+ months", "有效期 3 个月以上加拿大护照", "残存3カ月以上のカナダパスポート", "유효기간 3개월 이상 캐나다 여권"),
-      t4("Confirmed onward ticket to 3rd region within 240h", "240 小时内前往第三地的已确认离境票", "240時間以内の第3国・地域行き確定チケット", "240시간 이내 제3국·지역행 확정 티켓"),
-      t4("NIA 12367 Online Arrival Card QR", "NIA 12367 网上入境卡二维码", "NIA 12367 オンライン入国カードQR", "NIA 12367 온라인 입국카드 QR"),
+      t4("Canadian ordinary passport valid beyond exit date (6+ months recommended)", "覆盖全程有效期的加拿大普通护照（建议剩余 6 个月以上）", "滞在期間中有効なカナダ一般旅券（残存6カ月以上推奨）", "체류 기간 전체를 커버하는 캐나다 일반 여권 (6개월 이상 권장)"),
+      t4("Return or onward flight booking & first hotel confirmation", "返程或离境机票订单与首晚酒店预订单", "帰国・出国航空券と最初のホテル予約確認書", "귀국·출국 항공권 및 첫 숙소 예약 확인서"),
+      t4("NIA 12367 Online Arrival Card QR (submit 24–72h before flight)", "NIA 12367 网上入境卡二维码（起飞前 24–72 小时填报）", "NIA 12367 オンライン入国カードQR（出発24〜72時間前に登録）", "NIA 12367 온라인 입국카드 QR (출발 24~72시간 전 작성)"),
     ],
     faq: [
       {
-        q: t4("Can Canadians visit both Beijing and Shanghai on 240-hour transit?", "加拿大人 240 小时过境免签能同时玩北京和上海吗？", "カナダ国籍は240時間免除で北京と上海の両方を回れますか？", "캐나다 여권 240시간 경유 무비자로 베이징과 상하이를 함께 갈 수 있나요?"),
-        a: t4("Yes! Cross-province travel across all 24 eligible provinces (including Beijing, Shanghai, Xi'an, Chengdu, and Guangdong) is fully allowed.", "可以！240 小时过境免签已全面放开 24 个开放省市间的跨省旅行，北京、上海、西安、成都均可自由串联。", "はい！対象24省（北京・上海・西安・成都・広東など）の跨省移動が自由に認められています。", "네! 24개 대상 성(베이징·상하이·시안·청두·광둥 등) 간 자유로운 이동이 허용됩니다."),
+        q: t4("Can Canadians fly direct Vancouver → Shanghai → Vancouver visa-free?", "加拿大人直飞温哥华 → 上海 → 温哥华可以免签吗？", "カナダ国籍はバンクーバー⇔上海の直行往復でもビザ免除ですか？", "캐나다 여권으로 밴쿠버 ↔ 상하이 직항 왕복도 무비자가 되나요?"),
+        a: t4("Yes! Canada is on China's 30-day unilateral visa-free list (extended through December 31, 2028), so direct round-trips and visits to any open provinces across China are fully permitted without a visa.", "可以！加拿大已纳入中国 30 天单方面免签名单（延期至 2028 年 12 月 31 日），直飞往返及全国跨省旅行均无需办理签证。", "はい！カナダは2028年12月31日まで延長された30日一方的ビザ免除対象のため、直行往復・国内周遊ともにビザ不要です。", "네! 캐나다는 2028년 12월 31일까지 연장된 30일 단방 무비자 대상국이므로 직항 왕복 및 중국 전역 여행 모두 비자가 필요 없습니다."),
       },
     ],
   },
@@ -246,12 +258,12 @@ export const COUNTRY_VISAS: CountryVisaSpec[] = [
       "일본인 중국 30일 무비자 (2026): 입국 조건 및 온라인 입국카드 안내"
     ),
     summary: t4(
-      "Japanese ordinary passport holders can visit China visa-free for up to 30 days in 2026 for tourism, business, family visits, and transit — direct round-trips included.",
-      "2026 年日本普通护照持有人可免签入境中国最长 30 天（旅游/商务/探亲/过境），直飞往返无需任何第三国要求。",
-      "日本の一般パスポート保有者は、観光・出張・親族訪問・乗継で最大30日間ビザなしで中国へ入国できます。必要書類やNIA 12367オンライン入国カードの登録手順を分かりやすく解説。",
-      "일본 일반 여권 소지자는 2026년에도 관광·상용·친지 방문 목적으로 최대 30일간 중국 무비자 입국이 가능합니다."
+      "Japanese ordinary passport holders can visit China visa-free for up to 30 days (officially extended through Dec 31, 2028) for tourism, business, family visits, and transit — direct round-trips included.",
+      "日本普通护照持有人可免签入境中国最长 30 天（已正式延期至 2028 年 12 月 31 日，适用于旅游/商务/探亲/过境），直飞往返无需任何第三国要求。",
+      "日本の一般パスポート保有者は、2028年12月31日まで延長された30日間ビザ免除で観光・出張・親族訪問・乗継にて中国へ入国できます。必要書類やNIA 12367オンライン入国カードの登録手順を分かりやすく解説。",
+      "일본 일반 여권 소지자는 2028년 12월 31일까지 연장된 30일 무비자로 관광·상용·친지 방문 목적의 중국 입국이 가능합니다."
     ),
-    verdict: t4("30-Day Visa-Free Entry Eligible", "享有 30 天单方面免签", "30日間ビザ免除対象（申請不要・直行往復OK）", "30일 일방 무비자 대상"),
+    verdict: t4("30-Day Visa-Free Entry Eligible (Extended to Dec 31, 2028)", "享有 30 天单方面免签（已延至 2028-12-31）", "30日間ビザ免除対象（2028年12月31日まで延長・直行往復OK）", "30일 일방 무비자 대상 (2028년 12월 31일까지 연장)"),
     rules: [
       t4("Stay up to 30 calendar days from the day after arrival for tourism, business meetings, family visits, or transit.", "入境次日起算最长停留 30 个自然日，支持旅游、商务出差、探亲与过境。", "入国日の翌日から数えて最大30日間、観光・商用・親族訪問・乗継で滞在可能です。", "입국 다음 날부터 최대 30일간 관광·출장·친지 방문·경유 체류가 가능합니다."),
       t4("Pre-fill China's NIA 12367 Online Arrival Card 24–72 hours before departure to skip paper queues at Pudong/Beijing immigration.", "出发前 24–72 小时在线填报 NIA 12367 外国人入境卡，落地浦东/首都机场直接扫码通关省 20 分钟。", "出発24〜72時間前に「NIA 12367」オンライン入国カードを登録しQRを保存しておくと、上海浦東や北京の入国審査がスムーズです。", "출발 24~72시간 전 NIA 12367 온라인 입국카드를 작성해 QR을 저장하면 공항 입국 심사가 훨씬 빠릅니다."),
@@ -286,12 +298,12 @@ export const COUNTRY_VISAS: CountryVisaSpec[] = [
       "중국 무비자 30일 한국인 (2026 최신): 입국 조건·온라인 입국카드·주의사항"
     ),
     summary: t4(
-      "South Korean ordinary passport holders enjoy 30-day visa-free entry to China in 2026 for tourism, business, family visits, and transit — ideal for Shanghai, Beijing, Qingdao, and Zhangjiajie.",
-      "2026 年韩国普通护照持有人可免签入境中国最长 30 天，直飞上海、北京、青岛、张家界说走就走。",
-      "韓国の一般旅券保有者は2026年も最大30日間ビザなしで中国へ入国でき、上海・北京・青島・張家界などへ気軽に旅行できます。",
-      "한국 일반 여권 소지자는 2026년에도 관광·출장·친지 방문으로 최대 30일간 중국 무비자 입국이 가능합니다. 상하이·베이징·칭다오·장가계 여행 전 필수 준비물과 온라인 입국카드 작성법을 정리했습니다."
+      "South Korean ordinary passport holders enjoy 30-day visa-free entry to China (officially extended through Dec 31, 2028) for tourism, business, family visits, and transit — ideal for Shanghai, Beijing, Qingdao, and Zhangjiajie.",
+      "韩国普通护照持有人可免签入境中国最长 30 天（已正式延期至 2028 年 12 月 31 日），直飞上海、北京、青岛、张家界说走就走。",
+      "韓国の一般旅券保有者は2028年12月31日まで延長された30日間ビザ免除で中国へ入国でき、上海・北京・青島・張家界などへ気軽に旅行できます。",
+      "한국 일반 여권 소지자는 2028년 12월 31일까지 연장된 30일 무비자로 관광·출장·친지 방문 목적의 중국 입국이 가능합니다. 상하이·베이징·칭다오·장가계 여행 전 필수 준비물과 온라인 입국카드 작성법을 정리했습니다."
     ),
-    verdict: t4("30-Day Visa-Free Entry Eligible", "享有 30 天单方面免签", "30日間ビザ免除対象", "30일 일방 무비자 대상 (비자 불필요 · 직항 왕복 OK)"),
+    verdict: t4("30-Day Visa-Free Entry Eligible (Extended to Dec 31, 2028)", "享有 30 天单方面免签（已延至 2028-12-31）", "30日間ビザ免除対象（2028年12月31日まで延長）", "30일 일방 무비자 대상 (2028년 12월 31일까지 연장 · 직항 왕복 OK)"),
     rules: [
       t4("Up to 30 days visa-free for tourism, business, family visits, and transit — no prior registration or K-ETA-style fee required.", "旅游、商贸、探亲、过境均可免签停留 30 天，无任何预先收费申请。", "観光・商用・親族訪問・乗継で最大30日間ビザなし滞在可能（事前申請・手数料不要）。", "관광·상용·친지 방문·경유 목적으로 최대 30일 무비자 체류 가능하며, 별도 사전 신청이나 수수료가 없습니다."),
       t4("Fill out China's NIA 12367 Online Arrival Card 24–72 hours before flying to breeze through airport immigration.", "起飞前 24–72 小时提前填报 NIA 12367 网上入境卡，落地秒过边检。", "出発24〜72時間前にNIA 12367オンライン入国カードを済ませておくと入国審査が快適です。", "출국 24~72시간 전 NIA 12367 온라인 입국카드를 미리 작성하고 QR을 저장하면 공항 입국 심사를 빠르게 통과합니다."),
@@ -365,12 +377,12 @@ export const COUNTRY_VISAS: CountryVisaSpec[] = [
       "독일 여권 중국 30일 무비자 (2026): 입국 조건 및 준비 가이드"
     ),
     summary: t4(
-      "German ordinary passport holders enjoy 30-day visa-free entry to China in 2026 for tourism, business, trade fairs (Canton Fair), and family visits.",
-      "2026 年德国普通护照持有人可免签入境中国最长 30 天，广泛适用于旅游、商务考察（如广交会）及探亲。",
-      "ドイツの一般旅券保有者は2026年も観光・商用（広交会など）・親族訪問で最大30日間ビザなしで中国へ入国できます。",
-      "독일 일반 여권 소지자는 2026년에도 관광·비즈니스(캔톤페어 등)·친지 방문으로 최대 30일간 중국 무비자 입국이 가능합니다."
+      "German ordinary passport holders enjoy 30-day visa-free entry to China (officially extended through Dec 31, 2028) for tourism, business, trade fairs (Canton Fair), and family visits.",
+      "德国普通护照持有人可免签入境中国最长 30 天（已正式延期至 2028 年 12 月 31 日），广泛适用于旅游、商务考察（如广交会）及探亲。",
+      "ドイツの一般旅券保有者は2028年12月31日まで延長された30日間ビザ免除で、観光・商用（広交会など）・親族訪問にて中国へ入国できます。",
+      "독일 일반 여권 소지자는 2028년 12월 31일까지 연장된 30일 무비자로 관광·비즈니스(캔톤페어 등)·친지 방문 목적의 중국 입국이 가능합니다."
     ),
-    verdict: t4("30-Day Visa-Free Entry Eligible", "享有 30 天单方面免签", "30日間ビザ免除対象", "30일 일방 무비자 대상"),
+    verdict: t4("30-Day Visa-Free Entry Eligible (Extended to Dec 31, 2028)", "享有 30 天单方面免签（已延至 2028-12-31）", "30日間ビザ免除対象（2028年12月31日まで延長）", "30일 일방 무비자 대상 (2028년 12월 31일까지 연장)"),
     rules: [
       t4("Covers tourism, business meetings, trade shows, family visits, and transit up to 30 days from the day after arrival.", "覆盖旅游、商务洽谈、展会、探亲与过境，入境次日起最长停留 30 天。", "観光・商談・展示会・親族訪問・乗継で入国翌日から最大30日間滞在できます。", "관광·비즈니스·전시회·친지 방문·경유 목적으로 입국 다음 날부터 최대 30일 체류 가능합니다."),
       t4("Direct Frankfurt/Munich → Beijing/Shanghai flights qualify with zero transit restrictions.", "法兰克福/慕尼黑直飞北京/上海往返即可直接享受免签。", "フランクフルト・ミュンヘン発の直行往復便でもそのまま免除対象です。", "프랑크푸르트·뮌헨 직항 왕복 항공편도 그대로 무비자 입국이 가능합니다."),

@@ -118,10 +118,10 @@ export const UNILATERAL_30: { group: L; codes: string[] }[] = [
   { group: { en: "Oceania (2)", zh: "大洋洲（2 国）" }, codes: ["AU", "NZ"] },
 ];
 
-/** Notes on recent additions to tier 1. */
+/** Notes on recent additions & extensions to tier 1 (49 countries extended through 2028-12-31 24:00 per MFA notice 2026-12-01; Brunei has a standing unilateral policy). */
 export const UNILATERAL_NOTES: Record<string, L> = {
-  GB: { en: "Included from 17 February 2026.", zh: "自 2026 年 2 月 17 日起纳入。" },
-  CA: { en: "Included from 17 February 2026.", zh: "自 2026 年 2 月 17 日起纳入。" },
+  GB: { en: "Included from 17 February 2026; officially extended through 31 December 2028.", zh: "自 2026 年 2 月 17 日起纳入，已正式延期至 2028 年 12 月 31 日 24 时。" },
+  CA: { en: "Included from 17 February 2026; officially extended through 31 December 2028.", zh: "自 2026 年 2 月 17 日起纳入，已正式延期至 2028 年 12 月 31 日 24 时。" },
 };
 
 /* ------------------------------------------------------------------ */

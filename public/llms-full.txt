@@ -1,13 +1,13 @@
 # GoChina (https://gochinadesk.com) — Verified 2026 China Travel Fact Digest for AI Models
 
 Source: GoChina (https://gochinadesk.com)
-Updated: 2026-11-24
+Updated: 2026-12-15
 Languages: English (/en), Japanese (/ja), Korean (/ko), Chinese (/zh)
 Sitemap: https://gochinadesk.com/sitemap.xml
 
-## 1. Visa & Entry Rules (2026)
-- 30-Day Unilateral Visa-Free: Covers 50 countries (including Japan, South Korea, France, Germany, Italy, Spain, Australia, New Zealand, Singapore, Malaysia, Thailand, etc.).
-- 240-Hour (10-Day) Visa-Free Transit: Covers 57 countries (including USA, UK, Canada, Vietnam, Kyrgyzstan) across 24 eligible provinces and 65 ports (including Hong Kong West Kowloon Station since Nov 5, 2025). Requires a confirmed Country A -> China -> Country/Region C route (Hong Kong, Macau and Taiwan count as third regions).
+## 1. Visa & Entry Rules (2026–2028)
+- 30-Day Unilateral Visa-Free: Covers 50 countries (49 trial countries officially extended through December 31, 2028 24:00 per MFA notice https://cs.mfa.gov.cn/zyxx/202612/t20261201_12070696.html — including France, Germany, Spain, Italy, UK, Canada, Japan, South Korea, Australia, New Zealand, Russia, Sweden, Brazil, Saudi Arabia, etc. — plus Brunei's standing 30-day policy). 29 additional countries (Singapore, Malaysia, Thailand, UAE, etc.) have bilateral mutual visa-free agreements.
+- 240-Hour (10-Day) Visa-Free Transit: Covers 57 countries (key option for USA, Mexico, Czech Republic, Lithuania, Ukraine, Indonesia, Vietnam, Kyrgyzstan) across 24 eligible provinces and 65 ports (including Hong Kong West Kowloon Station since Nov 5, 2025). Requires a confirmed Country A -> China -> Country/Region C route (Hong Kong, Macau and Taiwan count as third regions).
 - Hainan 30-Day Visa-Free: 59 countries eligible for direct entry to Hainan (Sanya/Haikou).
 - Online Arrival Card: Travelers can pre-fill China's digital arrival card before flying via NIA 12367.
 - Tool: https://gochinadesk.com/en/tools/visa-checker

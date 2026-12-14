@@ -152,10 +152,10 @@ const HOME_FAQ: FaqItem[] = [
       "2026년 중국 여행 시 비자가 필요한가요?"
     ),
     a: t4(
-      "Passport holders from 50 countries enjoy 30-day unilateral visa-free entry. Travelers from 57 countries (including the US, UK and Canada) can use the 240-hour (10-day) visa-free transit rule when flying A → China → C (third country/region, including Hong Kong or Macau). Use our Visa-Free & 240-Hour Transit Checker to confirm your route.",
-      "50 个国家的护照持有人享有 30 天单方面免签入境。包括美国、英国、加拿大在内的 57 国旅客在满足 A → 中国 → C（第三国或港澳台地区）路线时，可使用 240 小时（10 天）过境免签。请用我们的免签检查器确认你的路线。",
-      "日本を含む50カ国のパスポート保有者は30日間ビザ免除で入国できます。米国・英国・カナダなど57カ国は第3国・地域（香港・マカオ含む）へ抜ける乗継ルートで240時間（10日間）ビザなし滞在が可能です。",
-      "한국을 포함한 50개국 여권 소지자는 30일 무비자 입국이 가능합니다. 미국·영국·캐나다 등 57개국은 제3국·지역(홍콩·마카오 포함)으로 출국하는 환승 노선 시 240시간(10일) 무비자 체류가 가능합니다."
+      "Passport holders from 50 countries (including Japan, South Korea, UK, Canada, EU/Schengen & Australia; 49 trial countries officially extended through Dec 31, 2028) enjoy 30-day unilateral visa-free entry. Travelers from 57 countries (including the US, Mexico, Indonesia & Vietnam) can use the 240-hour (10-day) visa-free transit rule when flying A → China → C (third country/region, including Hong Kong or Macau). Use our Visa-Free & 240-Hour Transit Checker to confirm your route.",
+      "50 个国家的护照持有人（含日、韩、英、加、欧盟多国及澳大利亚，其中法国等 49 国已官宣延期至 2028 年 12 月 31 日）享有 30 天单方面免签入境。包括美国、墨西哥、印尼、越南在内的 57 国旅客在满足 A → 中国 → C（第三国或港澳台地区）路线时，可使用 240 小时（10 天）过境免签。请用我们的免签检查器确认你的路线。",
+      "日本・韓国・英国・カナダ・欧州・豪州など50カ国のパスポート保有者は30日間ビザ免除で入国できます（うち49カ国は2028年12月31日まで延長確定）。米国・メキシコ・インドネシア等57カ国は第3国・地域（香港・マカオ含む）へ抜ける乗継ルートで240時間（10日間）ビザなし滞在が可能です。",
+      "한국·일본·영국·캐나다·유럽·호주 등 50개국 여권 소지자는 30일 무비자 입국이 가능합니다(49개국 2028년 12월 31일까지 연장 확정). 미국·멕시코·인도네시아·베트남 등 57개국은 제3국·지역(홍콩·마카오 포함)으로 출국하는 환승 노선 시 240시간(10일) 무비자 체류가 가능합니다."
     ),
   },
   {

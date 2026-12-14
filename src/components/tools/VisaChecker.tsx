@@ -320,10 +320,10 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
             </h2>
             <p className="mt-1 text-sm text-slate-500">
               {tr(
-                "All calculations run locally in your browser. Checks 30-day visa-free, mutual exemption, and 57-country 240-hour transit rules (verified 2026-11-25).",
-                "所有校验均在您的浏览器本地即时完成，自动匹配 30 天单方面免签、双边互免与 57 国 240 小时过境免签政策（规则复核日：2026-11-25）。",
-                "判定はすべてブラウザ内で即時完結します。30日間ビザ免除・相互免除・57カ国240時間トランジット免除を自動照合（2026-11-25確認済）。",
-                "모든 판정은 브라우저에서 즉시 처리됩니다. 30일 단방 무비자, 상호 무비자, 57개국 240시간 경유 무비자 규정을 자동 대조합니다(2026-11-25 기준).",
+                "All calculations run locally in your browser. Checks 30-day visa-free (49 countries extended to Dec 31, 2028 + Brunei), mutual exemption, and 57-country 240-hour transit rules (verified 2026-12-15).",
+                "所有校验均在您的浏览器本地即时完成，自动匹配 30 天单方面免签（49 国已延至 2028 年 12 月 31 日 + 文莱）、双边互免与 57 国 240 小时过境免签政策（规则复核日：2026-12-15）。",
+                "判定はすべてブラウザ内で即時完結します。30日間ビザ免除（49カ国は2028年12月31日まで延長確定＋ブルネイ）・相互免除・57カ国240時間トランジット免除を自動照合（2026-12-15確認済）。",
+                "모든 판정은 브라우저에서 즉시 처리됩니다. 30일 단방 무비자(49개국 2028년 12월 31일까지 연장 + 브루나이), 상호 무비자, 57개국 240시간 경유 무비자 규정을 자동 대조합니다(2026-12-15 기준).",
               )}
             </p>
           </div>
@@ -905,10 +905,10 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
                       <p>
                         {result.hasUnilateral
                           ? tr(
-                              `Matched: 30-day unilateral visa-free list (50 countries). Planned stay: ${result.stayDays} day(s) (max 30 days, counted from 00:00 the day after arrival). Direct round-trips (A = C) are legal, and you can travel nationwide (except Tibet, which always needs a permit).`,
-                              `命中：30 天单方面免签名单（50 国）。计划停留 ${result.stayDays} 天（自入境次日零时起算，最长 30 天）。直飞往返（A = C）合法，无 65 口岸与省内部分市限制（除西藏等需许可地区外全国畅行）。`,
-                              `該当：30日間一方的ビザ免除対象国（50カ国）。予定滞在日数：${result.stayDays}日間（入国翌日の0時から起算・最大30日間）。直行往復（A＝C）も問題なく、チベット（要入域許可）を除き中国全土を自由に移動できます。`,
-                              `해당: 30일 단방 무비자 대상국(50개국). 예정 체류 ${result.stayDays}일(입국 다음 날 0시부터 기산, 최대 30일). 직항 왕복(A = C) 가능하며, 별도 허가가 필요한 티베트를 제외하고 중국 전역 여행이 가능합니다.`,
+                              `Matched: 30-day unilateral visa-free list (50 countries; 49 trial countries officially extended through Dec 31, 2028). Planned stay: ${result.stayDays} day(s) (max 30 days, counted from 00:00 the day after arrival). Direct round-trips (A = C) are legal, and you can travel nationwide (except Tibet, which always needs a permit).`,
+                              `命中：30 天单方面免签名单（共 50 国，其中法国、英加、日韩澳等 49 国已官宣延期至 2028 年 12 月 31 日 24 时）。计划停留 ${result.stayDays} 天（自入境次日零时起算，最长 30 天）。直飞往返（A = C）合法，无 65 口岸与省内部分市限制（除西藏等需许可地区外全国畅行）。`,
+                              `該当：30日間一方的ビザ免除対象国（計50カ国・うち49カ国は2028年12月31日まで延長確定）。予定滞在日数：${result.stayDays}日間（入国翌日の0時から起算・最大30日間）。直行往復（A＝C）も問題なく、チベット（要入域許可）を除き中国全土を自由に移動できます。`,
+                              `해당: 30일 단방 무비자 대상국(총 50개국, 중 49개국 2028년 12월 31일까지 연장 확정). 예정 체류 ${result.stayDays}일(입국 다음 날 0시부터 기산, 최대 30일). 직항 왕복(A = C) 가능하며, 별도 허가가 필요한 티베트를 제외하고 중국 전역 여행이 가능합니다.`,
                             )
                           : tr(
                               `Matched: Bilateral mutual visa-exemption list (29 countries). Planned stay: ${result.stayDays} day(s) (max 30 days per entry). Direct round-trips (A = C) are legal, and you can travel nationwide (except Tibet).`,

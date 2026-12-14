@@ -52,16 +52,16 @@ export const POLICY_UPDATES: PolicyUpdate[] = [
       "2027 캔톤페어(1~3기) 일정·비즈니스 무비자 입국 및 광저우 지하철 8호선 안내"
     ),
     summary: t4(
-      "2027 Spring (141st) and Autumn (142nd) Canton Fair Phase 1–3 schedule in Guangzhou, 30-day visa-free business entry for 50 countries, 240-hour transit for US/UK/Canada buyers, and Line 8 metro access.",
-      "2027 年春季（第 141 届）与秋季（第 142 届）广交会三期排期、50 国 30 天商务免签、美英加买家 240 小时过境免签及地铁 8 号线新港东/琶洲站实操指南。",
-      "2027年春（第141回）・秋（第142回）広州交易会の第1〜3期日程、50カ国30日ビジネスビザ免除、米英加バイヤー向け240時間トランジット活用法と地下鉄8号線アクセスを解説。",
-      "2027년 춘계(141회)·추계(142회) 광저우 캔톤페어 1~3기 일정, 50개국 30일 비즈니스 무비자, 미·영·캐나다 바이어용 240시간 경유 무비자 및 8호선 이동 안내."
+      "2027 Spring (141st) and Autumn (142nd) Canton Fair Phase 1–3 schedule in Guangzhou, 30-day visa-free business entry for 50 countries (incl. UK & Canada, extended through Dec 31, 2028), 240-hour transit for US/Mexico/Indonesia buyers, and Line 8 metro access.",
+      "2027 年春季（第 141 届）与秋季（第 142 届）广交会三期排期、50 国 30 天商务免签（含英/加，已延至 2028 年底）、美国/墨西哥/印尼等买家 240 小时过境免签及地铁 8 号线新港东/琶洲站实操指南。",
+      "2027年春（第141回）・秋（第142回）広州交易会の第1〜3期日程、50カ国30日ビジネスビザ免除（英・加含む、2028年末まで延長）、米国等のバイヤー向け240時間トランジット活用法と地下鉄8号線アクセスを解説。",
+      "2027년 춘계(141회)·추계(142회) 광저우 캔톤페어 1~3기 일정, 50개국 30일 비즈니스 무비자(영국·캐나다 포함, 2028년 말까지 연장), 미국 등 바이어용 240시간 경유 무비자 및 8호선 이동 안내."
     ),
     impactSummary: t4(
-      "50-country buyers can attend visa-free for 30 days; US/UK/Canada buyers can cover a full 5-day phase via 240h transit.",
-      "50 国买家可凭护照 30 天免签参展；美英加等国买家可用 240 小时过境免签完整覆盖单期 5 天展程。",
-      "50カ国のバイヤーは30日間ビザ免除で商談可能。米・英・加のバイヤーも240時間トランジットで1期分（5日間）を十分カバーできます。",
-      "50개국 바이어는 30일 무비자로 바로 참가 가능하며, 미국·영국·캐나다 바이어도 240시간 경유 무비자로 1개 기수(5일) 전체를 소화할 수 있습니다."
+      "Buyers from 50 countries (incl. UK, Canada, EU, Japan, Korea & Australia) can attend visa-free for 30 days through 2028; US and other 240h-eligible buyers can cover a full 5-day phase via 240h transit.",
+      "50 国买家（含英、加、欧、日、韩、澳）可凭护照 30 天免签参展（单方面免签已延至 2028 年底）；美国等适用过境免签国家的买家可用 240 小时过境免签覆盖单期 5 天展程。",
+      "英・加・欧州・日本・韓国・豪州など50カ国のバイヤーは30日間ビザ免除（2028年末まで延長済）で商談可能。米国等のバイヤーも240時間トランジットで1期分（5日間）を十分カバーできます。",
+      "영국·캐나다·유럽·한국·일본·호주 등 50개국 바이어는 30일 무비자(2028년 말까지 연장)로 참가 가능하며, 미국 등 바이어도 240시간 경유 무비자로 1개 기수(5일) 전체를 소화할 수 있습니다."
     ),
     whatChanged: [
       t4(
@@ -77,16 +77,16 @@ export const POLICY_UPDATES: PolicyUpdate[] = [
         "2027년 추계(제142회)는 기존과 동일하게 광저우 파저우 전시장에서 1기 10월 15~19일, 2기 10월 23~27일, 3기 10월 31일~11월 4일 일정으로 열립니다."
       ),
       t4(
-        "Ordinary passport holders from 50 unilateral or mutual visa-free countries (including Germany, France, Italy, Japan, South Korea, Australia, Singapore, and Malaysia) qualify for 30-day business entry without an M visa or invitation letter.",
-        "50 个单方面或互免签证国家（含德、法、意、日、韩、澳、新、马等）普通护照持有人可直接 30 天免签入境参展，无需提前办理 M 商贸签证或官方邀请函。",
-        "ドイツ・フランス・イタリア・日本・韓国・オーストラリア・シンガポールなど50カ国の一般旅券保持者は、Mビザや招聘状なしで30日間のビザ免除ビジネス入国が可能です。",
-        "독일·프랑스·이탈리아·일본·한국·호주·싱가포르 등 50개국 일반 여권 소지자는 M비자나 초청장 없이 30일 무비자로 전시회 비즈니스 입국이 가능합니다."
+        "Ordinary passport holders from 50 unilateral visa-free countries (including Germany, France, Italy, UK, Canada, Japan, South Korea, and Australia—49 of which were officially extended through December 31, 2028) plus 29 mutual visa-free partners (including Singapore and Malaysia) qualify for 30-day business entry without an M visa or invitation letter.",
+        "50 个 30 天单方面免签国家（含德、法、意、英、加、日、韩、澳等，其中 49 国已官宣延期至 2028 年 12 月 31 日）及 29 个双边互免国（含新加坡、马来西亚等）普通护照持有人可直接 30 天免签入境参展，无需提前办理 M 商贸签证或官方邀请函。",
+        "ドイツ・フランス・イタリア・英国・カナダ・日本・韓国・オーストラリアなど50カ国の30日一方的ビザ免除国（うち49カ国は2028年12月31日まで延長確定）および相互免除国（シンガポール・マレーシア等）の一般旅券保持者は、Mビザや招聘状なしで30日間のビジネス入国が可能です。",
+        "독일·프랑스·이탈리아·영국·캐나다·일본·한국·호주 등 50개 30일 단방 무비자 국가(49개국 2028년 12월 31일까지 연장 확정)와 29개 상호 무비자 국가(싱가포르·말레이시아 등) 일반 여권 소지자는 M비자나 초청장 없이 30일 무비자로 전시회 비즈니스 입국이 가능합니다."
       ),
       t4(
-        "Buyers from the US, UK, Canada, and other 240-hour transit-eligible countries can enter via Guangzhou Baiyun Airport (CAN), Shenzhen Bao'an (SZX), or Hong Kong West Kowloon HSR and stay up to 10 full days when continuing to a third country or region (such as Hong Kong or Macau).",
-        "美国、英国、加拿大等适用 240 小时过境免签国家的买家，只要行程满足 A → 中国内地 → C（如经香港或澳门出境），即可经广州白云机场（CAN）、深圳宝安机场（SZX）或香港西九龙高铁口岸入境，停留最长 10 天。",
-        "米国・英国・カナダなど240時間トランジット免除対象国のバイヤーは、第三国・地域（香港・マカオ等）へ抜けるA→中国→Cルートを組めば、広州白雲空港・深圳宝安空港・香港西九龍駅から入国して最大10日間滞在できます。",
-        "미국·영국·캐나다 등 240시간 경유 무비자 대상국 바이어는 제3국·지역(홍콩·마카오 등)으로 출국하는 A→중국→C 노선을 이용하면 광저우 바이윈공항(CAN)·선전 바오안공항(SZX)·홍콩 웨스트카오룽 고속철 역을 통해 최대 10일간 체류할 수 있습니다."
+        "Buyers from the US, Mexico, Indonesia, Vietnam, and other 240-hour transit-eligible countries outside the 30-day list can enter via Guangzhou Baiyun Airport (CAN), Shenzhen Bao'an (SZX), or Hong Kong West Kowloon HSR and stay up to 10 full days when continuing to a third country or region (such as Hong Kong or Macau).",
+        "美国、墨西哥、印尼、越南等未纳入 30 天免签但适用 240 小时过境免签国家的买家，只要行程满足 A → 中国内地 → C（如经香港或澳门出境），即可经广州白云机场（CAN）、深圳宝安机场（SZX）或香港西九龙高铁口岸入境，停留最长 10 天。",
+        "米国・メキシコ・インドネシア・ベトナムなど30日免除対象外で240時間トランジット免除対象国のバイヤーは、第三国・地域（香港・マカオ等）へ抜けるA→中国→Cルートを組めば、広州白雲空港・深圳宝安空港・香港西九龍駅から入国して最大10日間滞在できます。",
+        "미국·멕시코·인도네시아·베트남 등 30일 무비자 미대상국이지만 240시간 경유 무비자에 해당하는 바이어는 제3국·지역(홍콩·마카오 등)으로 출국하는 A→중국→C 노선을 이용하면 광저우 바이윈공항(CAN)·선전 바오안공항(SZX)·홍콩 웨스트카오룽 고속철 역을 통해 최대 10일간 체류할 수 있습니다."
       ),
     ],
     whoAffected: t4(
@@ -164,16 +164,16 @@ export const POLICY_UPDATES: PolicyUpdate[] = [
       },
       {
         q: t4(
-          "Can US or UK buyers use the 240-hour visa-free transit for the Canton Fair?",
-          "美国或英国买家能用 240 小时过境免签去广交会吗？",
-          "米国や英国のバイヤーは240時間トランジット免除で広州交易会に行けますか？",
-          "미국·영국 바이어도 240시간 경유 무비자로 캔톤페어에 갈 수 있나요?"
+          "Can US buyers use the 240-hour visa-free transit for the Canton Fair (and what about UK & Canada)?",
+          "美国买家能用 240 小时过境免签去广交会吗？英国和加拿大买家呢？",
+          "米国バイヤーは240時間トランジット免除で広州交易会に行けますか？英国・カナダは？",
+          "미국 바이어도 240시간 경유 무비자로 캔톤페어에 갈 수 있나요? 영국·캐나다는?"
         ),
         a: t4(
-          "Yes, provided you fly into an eligible Guangdong port from Country A and depart to a different Country/Region C (such as Hong Kong, Macau, or a third country) within 240 hours. Note that Shenzhen land checkpoints are exit-only, while Hong Kong West Kowloon HSR is eligible for both entry and exit.",
-          "可以。只要满足从国家/地区 A 入境广东指定口岸，并在 240 小时内离境前往不同的国家/地区 C（如香港、澳门或第三国）即可。注意深圳陆路口岸仅支持出境，而香港西九龙高铁口岸已支持入境与出境。",
-          "はい。国Aから広東省の対象口岸へ入国し、240時間以内に別の国・地域C（香港・マカオ・第三国）へ出国するルートであれば利用可能です。深圳の陸路国境は出国専用ですが、香港西九龍駅は入出国ともに対応しています。",
-          "네. 국가 A에서 광둥성 지정 항구로 입국한 뒤 240시간 이내에 다른 국가·지역 C(홍콩·마카오·제3국)로 출국하는 일정이면 가능합니다. 선전 육로 국경은 출국 전용이며, 홍콩 웨스트카오룽 고속철 역은 입출국 모두 지원합니다."
+          "Yes. US buyers can use 240-hour transit by entering an eligible Guangdong port from Country A and departing to a different Country/Region C (such as Hong Kong, Macau, or a third country) within 240 hours (note: Shenzhen land checkpoints are exit-only, while West Kowloon HSR allows both entry and exit). UK and Canadian ordinary passport holders do not even need transit routing—both are in China's 30-day unilateral visa-free policy extended through December 31, 2028.",
+          "可以。美国买家只要从国家/地区 A 入境广东指定口岸，并在 240 小时内离境前往不同的国家/地区 C（如香港、澳门或第三国）即可（注意深圳陆路口岸仅支持出境，香港西九龙高铁口岸支持入境与出境）。英国与加拿大普通护照持有人则已纳入 30 天单方面免签名单（延期至 2028 年 12 月 31 日），可直接往返参展无需过境限制。",
+          "はい。米国バイヤーは国Aから広東省の対象口岸へ入国し、240時間以内に別の国・地域C（香港・マカオ・第三国）へ出国するルートで利用可能です（深圳の陸路国境は出国専用、香港西九龍駅は入出国とも対応）。なお英国・カナダの一般旅券保持者は30日一方的ビザ免除（2028年12月31日まで延長）対象のため、単純往復でそのまま参加できます。",
+          "네. 미국 바이어는 국가 A에서 광둥성 지정 항구로 입국해 240시간 이내에 다른 국가·지역 C(홍콩·마카오·제3국)로 출국하는 일정이면 가능합니다(선전 육로 국경은 출국 전용, 홍콩 웨스트카오룽 고속철 역은 입출국 모두 지원). 영국과 캐나다 일반 여권 소지자는 2028년 12월 31일까지 연장된 30일 단방 무비자 대상이므로 경유 조건 없이 단순 왕복으로 참가할 수 있습니다."
         ),
       },
       {
@@ -197,74 +197,74 @@ export const POLICY_UPDATES: PolicyUpdate[] = [
     date: "2026-12-01",
     tag: t4("Visa Policy", "签证政策", "ビザ政策", "비자 정책"),
     tagTone: "red",
-    sourceName: t4("Ministry of Foreign Affairs (Consular China)", "中国外交部领事服务网", "中国外交部領事サービス公式サイト", "중국 외교부 영사 서비스 공식"),
-    sourceUrl: "https://cs.mfa.gov.cn/",
+    sourceName: t4("Ministry of Foreign Affairs — Notice on Extending Unilateral Visa-Free Policy (Dec 1, 2026)", "中国领事服务网《关于延长单方面免签政策的通知》（2026-12-01）", "中国外交部領事サービス網「一方的ビザ免除政策延長に関する通知」（2026-12-01）", "중국 외교부 영사서비스망 「단방 무비자 정책 연장 공지」 (2026-12-01)"),
+    sourceUrl: "https://cs.mfa.gov.cn/zyxx/202612/t20261201_12070696.html",
     journeyStep: "visa",
     title: t4(
-      "China 30-Day Visa-Free Policy Status for 2026–2027: Full 50-Country Breakdown",
-      "2026–2027 中国 30 天免签政策最新进展：50 国名单与实操要点全解析",
-      "中国30日ビザ免除ポリシー2026–2027年最新状況：対象50カ国と入国時の注意点",
-      "2026–2027 중국 30일 무비자 정책 현황: 50개국 명단 및 입국 핵심 정리"
+      "China Extends 30-Day Unilateral Visa-Free Policy for 49 Countries Until Dec 31, 2028 (Incl. UK, Canada, EU, Japan & Korea)",
+      "官宣：中国对法国、英国、加拿大、日韩澳等 49 国 30 天单方面免签政策延期至 2028 年 12 月 31 日",
+      "【公式発表】中国、日本・韓国・英・加・豪・欧州など49カ国の30日一方的ビザ免除を2028年12月31日まで延長",
+      "[공식] 중국, 한국·일본·영국·캐나다·호주·유럽 등 49개국 30일 단방 무비자 2028년 12월 31일까지 연장"
     ),
     seoTitle: t4(
-      "China 30-Day Visa-Free Policy Extended (2026–2027): Eligible Countries & Rules",
-      "中国 30 天免签政策 2026–2027 最新名单与入境规则",
-      "中国30日ビザ免除2026–2027最新ルール：対象国一覧と滞在条件",
-      "중국 30일 무비자 정책 2026–2027 최신 연장 현황 및 대상국 안내"
+      "China 30-Day Visa-Free Extended to Dec 31, 2028: Full 49-Country Official MFA List (Incl. UK & Canada)",
+      "中国 49 国 30 天单方面免签延期至 2028 年 12 月 31 日：外交部完整名单与入境规则",
+      "中国30日ビザ免除2028年12月31日まで延長：外交部公式49カ国一覧（日本・韓国・英・加含む）",
+      "중국 30일 무비자 2028년 12월 31일까지 연장: 외교부 공식 49개국 명단(한국·영국·캐나다 포함)"
     ),
     summary: t4(
-      "Up-to-date status of China's 30-day unilateral and mutual visa-free entry covering 50 countries across Europe, Asia-Pacific, and Latin America, plus what travelers from the US, UK, and Canada should use instead.",
-      "全面梳理覆盖 50 个国家的中国 30 天单方面与互免签证政策现状、适用入境目的（旅游/商贸/探亲/交流），以及美英加旅客的替代通关方案。",
-      "欧州・アジア太平洋・中南米の計50カ国を対象とする中国の30日ビザ免除（一方的免除・相互免除）の最新状況と、日本・韓国・豪州などの旅行者が確認すべき入国条件を解説。",
-      "유럽·아시아태평양·중남미 50개국을 대상으로 한 중국 30일 단방·상호 무비자 정책 현황, 허용 입국 목적 및 미국·영국·캐나다 여행객의 대안 제도를 정리했습니다."
+      "On December 1, 2026, China's Ministry of Foreign Affairs officially extended the 30-day unilateral visa-free policy for 49 countries (France, Germany, UK, Canada, Japan, South Korea, Australia, New Zealand, Russia, Sweden, Brazil, Saudi Arabia & more) through 24:00 on December 31, 2028.",
+      "2026 年 12 月 1 日，中国外交部领事服务网正式发布《关于延长单方面免签政策的通知》：对法国、德国、英国、加拿大、日本、韩国、澳大利亚、新西兰、俄罗斯、瑞典、巴西、沙特等 49 国单方面免签政策统一延期至 2028 年 12 月 31 日 24 时（单次最长 30 天）。",
+      "2026年12月1日、中国外交部領事サービス網は、日本・韓国・フランス・ドイツ・英国・カナダ・オーストラリア・ニュージーランド・ロシア・スウェーデン・ブラジル・サウジアラビア等49カ国に対する30日間一方的ビザ免除措置を2028年12月31日24時まで延長すると正式発表しました。",
+      "2026년 12월 1일 중국 외교부 영사서비스망은 한국·일본·프랑스·독일·영국·캐나다·호주·뉴질랜드·러시아·스웨덴·브라질·사우디아라비아 등 49개국에 대한 30일 단방 무비자 정책을 2028년 12월 31일 24시까지 연장한다고 공식 발표했습니다."
     ),
     impactSummary: t4(
-      "50 countries enjoy 30-day visa-free entry for tourism, business, family visits, and exchanges—no embassy trip needed.",
-      "50 国普通护照持有人可免签停留 30 天（旅游/商贸/探亲/交流），无需跑使馆或签证中心。",
-      "日本・韓国・豪州・欧州主要国を含む50カ国は大使館手続き不要で30日間ビザ免除滞在が可能。",
-      "한국·일본·호주·유럽 주요국 포함 50개국은 대사관 방문 없이 30일 무비자 입국이 가능합니다."
+      "Official MFA notice (Dec 1, 2026): 49 countries—including the UK, Canada, Japan, South Korea, Australia, New Zealand, EU/Schengen states, Russia, Brazil, and Gulf states—now enjoy 30-day visa-free entry all the way through Dec 31, 2028 (24:00).",
+      "外交部 2026 年 12 月 1 日正式公告：法国、英国、加拿大、日本、韩国、澳大利亚、新西兰、俄罗斯、巴西、沙特等 49 国 30 天单方面免签全部延期至 2028 年 12 月 31 日 24 时（含文莱共 50 国单方面免签）。",
+      "外交部2026年12月1日公式通知：日本・韓国・英国・カナダ・豪州・NZ・欧州諸国・ロシア・ブラジル等49カ国の30日一方的ビザ免除が2028年12月31日24時まで延長確定（ブルネイ含め計50カ国）。",
+      "외교부 2026년 12월 1일 공식 발표: 한국·일본·영국·캐나다·호주·뉴질랜드·유럽 주요국·러시아·브라질 등 49개국의 30일 단방 무비자가 2028년 12월 31일 24시까지 일괄 연장되었습니다(브루나이 포함 총 50개국)."
     ),
     whatChanged: [
       t4(
-        "China's expanded 30-day visa-free framework now covers 50 countries combining unilateral visa-free nations (including Japan, South Korea, Australia, New Zealand, Germany, France, Italy, Spain, Netherlands, Switzerland, Poland, and Nordic states) and mutual visa-free partners (including Singapore, Thailand, Malaysia, and the UAE).",
-        "中国 30 天免签体系现已覆盖 50 个国家，涵盖单方面免签国（含日本、韩国、澳大利亚、新西兰、德国、法国、意大利、西班牙、荷兰、瑞士、波兰及北欧多国）与互免签证伙伴国（含新加坡、泰国、马来西亚、阿联酋等）。",
-        "中国の30日ビザ免除枠は、一方的免除国（日本、韓国、オーストラリア、ニュージーランド、ドイツ、フランス、イタリア、スペイン、オランダ、スイス、北欧諸国など）と相互免除国（シンガポール、タイ、マレーシア、UAEなど）を合わせ計50カ国に拡大しています。",
-        "중국의 30일 무비자 체계는 단방 무비자 국가(한국·일본·호주·뉴질랜드·독일·프랑스·이탈리아·스페인·네덜란드·스위스·북유럽 등)와 상호 무비자 국가(싱가포르·태국·말레이시아·UAE 등)를 합쳐 총 50개국에 적용됩니다."
+        "Official Extension Deadline: On December 1, 2026, China's Ministry of Foreign Affairs announced that the unilateral 30-day visa-free trial policy for 49 countries is extended through 24:00 (Beijing Time) on December 31, 2028—giving travelers and airlines two full extra years of certainty.",
+        "正式延期至 2028 年底：2026 年 12 月 1 日，中国外交部正式公告将法国等 49 国单方面免签政策统一延期至 2028 年 12 月 31 日 24 时，为 2027–2028 年赴华旅游与商旅出行提供长期确定性。",
+        "延長期限を正式確定：2026年12月1日、中国外交部はフランス等49カ国に対する一方的ビザ免除政策を「2028年12月31日24時」まで延長すると公式発表しました。2027〜2028年の旅行・出張計画も安心して立てられます。",
+        "공식 연장 기한 확정: 2026년 12월 1일 중국 외교부는 프랑스 등 49개국에 대한 단방 무비자 정책을 '2028년 12월 31일 24시'까지 연장한다고 발표해 2027~2028년 여행·출장 일정까지 안정적으로 계획할 수 있게 되었습니다."
       ),
       t4(
-        "Eligible purposes remain tourism, business, visiting family or friends, cultural/academic exchange, and transit—with stay duration doubled from the original 15 days to 30 full calendar days per entry.",
-        "适用事由包括旅游观光、经商、探亲访友、交流访问及过境；单次免签停留期已由早期 15 天延长至完整 30 天。",
-        "対象目的は観光、商用、親族・知人訪問、交流訪問、トランジットで、滞在日数は当初の15日から30日間へと大幅に拡大されています。",
-        "허용 목적은 관광, 비즈니스, 친지 방문, 교류 방문 및 경유이며, 1회 체류 기간은 초기 15일에서 30일로 확대 적용되고 있습니다."
+        "Complete 49-Country Official List in the Dec 1, 2026 MFA Attachment: Europe (35): France, Germany, Spain, Italy, Netherlands, Switzerland, Ireland, Hungary, Austria, Belgium, Luxembourg, Poland, Portugal, Greece, Cyprus, Slovenia, Slovakia, Norway, Finland, Denmark, Iceland, Monaco, Liechtenstein, Andorra, Bulgaria, Romania, Croatia, Montenegro, North Macedonia, Malta, Estonia, Latvia, Russia, Sweden, United Kingdom; Asia (6): South Korea, Japan, Saudi Arabia, Oman, Kuwait, Bahrain (plus Brunei's standing 30-day unilateral policy = 50 total unilateral countries); Americas (6): Brazil, Argentina, Chile, Peru, Uruguay, Canada; Oceania (2): Australia, New Zealand.",
+        "外交部附件 49 国完整名单：欧洲（35 国）法国、德国、西班牙、意大利、荷兰、瑞士、爱尔兰、匈牙利、奥地利、比利时、卢森堡、波兰、葡萄牙、希腊、塞浦路斯、斯洛文尼亚、斯洛伐克、挪威、芬兰、丹麦、冰岛、摩纳哥、列支敦士登、安道尔、保加利亚、罗马尼亚、克罗地亚、黑山、北马其顿、马耳他、爱沙尼亚、拉脱维亚、俄罗斯、瑞典、英国；亚洲（6 国）韩国、日本、沙特、阿曼、科威特、巴林（叠加文莱长期单方面 30 天免签共 50 国）；美洲（6 国）巴西、阿根廷、智利、秘鲁、乌拉圭、加拿大；大洋洲（2 国）澳大利亚、新西兰。",
+        "外交部添付リスト全49カ国：欧州（35カ国）フランス、ドイツ、スペイン、イタリア、オランダ、スイス、アイルランド、ハンガリー、オーストリア、ベルギー、ルクセンブルク、ポーランド、ポルトガル、ギリシャ、キプロス、スロベニア、スロバキア、ノルウェー、フィンランド、デンマーク、アイスランド、モナコ、リヒテンシュタイン、アンドラ、ブルガリア、ルーマニア、クロアチア、モンテネグロ、北マケドニア、マルタ、エストニア、ラトビア、ロシア、スウェーデン、英国／アジア（6カ国）韓国、日本、サウジアラビア、オマーン、クウェート、バーレーン（常設のブルネイ含め計50カ国）／米州（6カ国）ブラジル、アルゼンチン、チリ、ペルー、ウルグアイ、カナダ／オセアニア（2カ国）オーストラリア、ニュージーランド。",
+        "외교부 첨부 공식 49개국 전체 명단: 유럽(35개국) 프랑스·독일·스페인·이탈리아·네덜란드·스위스·아일랜드·헝가리·오스트리아·벨기에·룩셈부르크·폴란드·포르투갈·그리스·키프로스·슬로베니아·슬로바키아·노르웨이·핀란드·덴마크·아이슬란드·모나코·리히텐슈타인·안도라·불가리아·루마니아·크로아티아·몬테네그로·북마케도니아·몰타·에스토니아·라트비아·러시아·스웨덴·영국 / 아시아(6개국) 한국·일본·사우디아라비아·오만·쿠웨이트·바레인(기존 브루나이 포함 총 50개국) / 아메리카(6개국) 브라질·아르헨티나·칠레·페루·우루과이·캐나다 / 오세아니아(2개국) 호주·뉴질랜드."
       ),
       t4(
-        "There is no strict annual entry cap published, though border officers may ask for return flights, hotel bookings, or an itinerary if you make frequent back-to-back runs.",
-        "官方未设定硬性年度免签入境次数上限，但若短期内频繁连续往返，边检可能会核验返程机票、酒店订单与行程目的。",
-        "年間の入国回数に明確な上限は設けられていませんが、短期間に何度も出入国を繰り返す場合、入国審査で帰国便やホテル予約の確認を求められることがあります。",
-        "연간 입국 횟수에 별도 상한은 없으나 단기간 내 반복 입국 시 출입국 심사관이 귀국 항공권·숙소 예약·체류 목적을 확인할 수 있습니다."
+        "Unchanged 30-Day Scope: Ordinary passport holders from these countries can enter China visa-free for up to 30 days per visit for business, tourism, visiting family or friends, exchange visits, or transit. Those not meeting visa-free conditions (or staying over 30 days, working, or studying) must still obtain a visa before arrival.",
+        "免签事由与天数保持 30 天：上述国家持普通护照人员来华经商、旅游观光、探亲访友、交流访问、过境不超过 30 天，可免办签证入境。不符合免签条件人员（或计划工作、留学、单次停留超 30 天）仍需在入境前办妥来华签证。",
+        "対象目的・30日間ルールは継続：上記各国の一般旅券保持者は、商用・観光・親族知人訪問・交流訪問・トランジットの目的で最長30日間ビザなしで入国できます。条件を満たさない場合（30日超の滞在・就労・留学など）は事前ビザ取得が必要です。",
+        "30일 체류 및 허용 목적 유지: 해당 국가 일반 여권 소지자는 상용(비즈니스)·관광·친지 방문·교류 방문·경유 목적으로 최대 30일간 무비자 입국이 가능합니다. 조건에 해당하지 않거나 30일 초과 체류·취업·유학 시에는 입국 전 비자를 발급받아야 합니다."
       ),
       t4(
-        "Passports from the United States, United Kingdom, Canada, and several other countries remain outside the 30-day unilateral list—travelers from these countries should use the 240-hour (10-day) visa-free transit policy or apply for a 10-year L tourist visa.",
-        "美国、英国、加拿大等国护照暂未纳入 30 天单方面免签名单，相关旅客可通过 240 小时（10 天）过境免签或办理 10 年多次 L 旅游签证赴华。",
-        "米国・英国・カナダなどは引き続き30日一方的免除の対象外です。該当パスポートの方は240時間（10日間）トランジット免除または観光ビザ（Lビザ）をご利用ください。",
-        "미국·영국·캐나다 등은 30일 단방 무비자 대상에 포함되지 않으므로, 240시간(10일) 경유 무비자 또는 관광비자(L비자)를 이용해야 합니다."
+        "What About Non-Listed Countries (e.g., United States, Mexico, Indonesia, Vietnam)? The United States remains outside the 30-day unilateral list—US and other non-30-day eligible passports should use China's 240-hour (10-day) visa-free transit policy (57 countries, 65 ports) or apply for a 10-year L tourist visa. Meanwhile, 29 mutual visa-free countries (Singapore, Thailand, Malaysia, UAE, etc.) continue under their permanent bilateral agreements.",
+        "未在名单内的国家（如美国、墨西哥、印尼、越南）：美国护照目前仍不在 30 天单方面免签名单内，美籍及其他非 30 天免签旅客可通过 240 小时（10 天）过境免签（57 国、65 口岸）或办理 10 年多次 L 旅游签证赴华；新加坡、泰国、马来西亚、阿联酋等 29 国则继续适用双边长期互免签证协定。",
+        "対象外の国（米国・メキシコ・インドネシア・ベトナム等）：米国は引き続き30日一方的免除の対象外のため、240時間（10日間）トランジット免除（57カ国・65口岸）または10年L観光ビザをご利用ください。シンガポール・タイ・マレーシア等の29カ国は引き続き恒久的な相互免除協定が適用されます。",
+        "명단 외 국가(미국·멕시코·인도네시아·베트남 등): 미국 여권은 여전히 30일 단방 무비자 대상이 아니므로 240시간(10일) 경유 무비자(57개국·65개 항구) 또는 10년 L 관광비자를 이용해야 합니다. 싱가포르·태국·말레이시아·UAE 등 29개국은 기존 영구 상호 무비자 협정이 그대로 적용됩니다."
       ),
     ],
     whoAffected: t4(
-      "Ordinary passport holders from 50 visa-free countries planning 2026–2027 holidays, family trips, or business visits to mainland China, plus travelers checking whether they need a visa or 240h transit.",
-      "计划在 2026–2027 年赴中国内地旅游、探亲或商务出行的 50 国普通护照持有人，以及需要核验自身是否免签或走 240 小时过境的国际旅客。",
-      "2026〜2027年に中国本土へ観光・ビジネス・帰省で渡航する50カ国の一般旅券保持者、および自身のビザ要否を確認したい旅行者。",
-      "2026~2027년 중국 본토 여행·출장·가족 방문을 계획 중인 50개국 일반 여권 소지자 및 비자 면제 여부를 확인하려는 여행객."
+      "Ordinary passport holders from all 49 extended unilateral visa-free countries (including the UK, Canada, France, Germany, Japan, South Korea, Australia, New Zealand, Russia, Brazil, and Gulf states) planning 2026–2028 trips to mainland China, plus US and other travelers checking 240-hour transit or visa rules.",
+      "计划在 2026–2028 年赴中国内地旅游、经商、探亲或过境的 49 国普通护照持有人（含英、加、法、德、日、韩、澳、新、俄、巴、海湾四国等），以及需核验过境免签或签证条件的其他国籍旅客。",
+      "2026〜2028年に中国本土へ観光・出張・帰省・乗継で渡航する延長対象49カ国（日本・韓国・英国・カナダ・欧州・豪州等）の一般旅券保持者、および米国など他国籍の旅行者。",
+      "2026~2028년 중국 본토 관광·출장·친지 방문·경유를 계획 중인 연장 대상 49개국(한국·일본·영국·캐나다·유럽·호주 등) 일반 여권 소지자 및 미국 등 타 국적 여행객."
     ),
     actionSteps: [
       t4(
-        "Verify your exact passport eligibility and entry conditions in 10 seconds with our Visa-Free & 240-Hour Transit Checker.",
+        "Verify your exact passport tier (30-day unilateral, mutual exemption, or 240-hour transit) in 10 seconds with our Visa-Free & 240-Hour Transit Checker.",
         "先用我们的免签与 240 小时过境检查器，10 秒确认你的护照归属政策与停留天数。",
         "まずは「ビザ免除＆240時間トランジット判定ツール」で、ご自身のパスポート条件を10秒で確認してください。",
         "먼저 무비자 & 240시간 경유 확인기에서 본인 여권의 적용 제도와 체류 가능 일수를 10초 만에 확인하세요."
       ),
       t4(
-        "Ensure your ordinary passport covers your full stay (at least 6 months remaining validity is strongly recommended by airlines) and is not a travel document or emergency passport.",
+        "Confirm you hold an ordinary passport covering your entire stay (airlines strongly recommend 6+ months remaining validity); emergency passports and travel documents do not qualify for unilateral visa-free entry.",
         "确认所持为普通护照且有效期覆盖全程（航司普遍建议剩余 6 个月以上）；临时护照、旅行证等不适用单方面免签。",
         "一般旅券であり滞在期間を十分にカバーしていることを確認してください（航空会社は残存6カ月以上を推奨）。緊急旅券や渡航書は対象外です。",
         "일반 여권인지와 체류 기간을 충분히 넘기는 잔여 유효기간(항공사 기준 6개월 이상 권장)을 확인하세요. 긴급여권·여행증명서는 단방 무비자 대상이 아닙니다."
@@ -285,6 +285,34 @@ export const POLICY_UPDATES: PolicyUpdate[] = [
     toolIds: ["visa-checker"],
     guideSlugs: ["visa-free-countries", "online-arrival-card"],
     faq: [
+      {
+        q: t4(
+          "Until when is China's 49-country 30-day unilateral visa-free policy extended?",
+          "中国对 49 国的 30 天单方面免签政策延期到什么时候？",
+          "中国49カ国の30日一方的ビザ免除はいつまで延長されましたか？",
+          "중국 49개국 30일 단방 무비자 정책은 언제까지 연장되었나요?"
+        ),
+        a: t4(
+          "Per the Ministry of Foreign Affairs notice published on December 1, 2026 (cs.mfa.gov.cn/zyxx/202612/t20261201_12070696.html), the 30-day unilateral visa-free policy for all 49 listed countries—including France, Germany, UK, Canada, Japan, South Korea, Australia, and New Zealand—is extended until 24:00 on December 31, 2028.",
+          "根据中国领事服务网 2026 年 12 月 1 日发布的《关于延长单方面免签政策的通知》，法国、德国、英国、加拿大、日本、韩国、澳大利亚、新西兰等全部 49 国 30 天单方面免签政策均已延期至 2028 年 12 月 31 日 24 时。",
+          "中国外交部領事サービス網の2026年12月1日付公式通知により、フランス・ドイツ・英国・カナダ・日本・韓国・オーストラリア・ニュージーランド等49カ国すべての30日一方的ビザ免除が「2028年12月31日24時」まで延長されました。",
+          "2026년 12월 1일 중국 외교부 영사서비스망 공식 공지에 따라 프랑스·독일·영국·캐나다·일본·한국·호주·뉴질랜드 등 49개국 전체의 30일 단방 무비자 정책이 2028년 12월 31일 24시까지 연장되었습니다."
+        ),
+      },
+      {
+        q: t4(
+          "Are the UK and Canada included in the 49-country extension through 2028?",
+          "英国和加拿大在这份延期至 2028 年的 49 国免签名单里吗？",
+          "英国とカナダも2028年末まで延長された49カ国リストに含まれていますか？",
+          "영국과 캐나다도 2028년까지 연장된 49개국 명단에 포함되어 있나요?"
+        ),
+        a: t4(
+          "Yes! Both the United Kingdom and Canada are explicitly listed in the official 49-country attachment (名单.docx) to the December 1, 2026 MFA notice, extending their 30-day unilateral visa-free entry through December 31, 2028 (24:00).",
+          "在的！2026 年 12 月 1 日外交部公告附件《延长单方面免签政策国家名单（49国）》明确包含英国和加拿大，两国普通护照持有人均可享受 30 天单方面免签至 2028 年 12 月 31 日 24 时。",
+          "はい！2026年12月1日付外交部通知の公式添付リスト（49カ国）に英国・カナダともに明記されており、両国とも2028年12月31日24時まで30日ビザ免除が延長されています。",
+          "네! 2026년 12월 1일 외교부 공지 첨부 공식 49개국 명단에 영국과 캐나다가 모두 명시되어 있어 2028년 12월 31일 24시까지 30일 단방 무비자가 적용됩니다."
+        ),
+      },
       {
         q: t4(
           "Does the 30-day clock include the day I land in China?",
@@ -311,20 +339,6 @@ export const POLICY_UPDATES: PolicyUpdate[] = [
           "可以。与仅限 65 个指定口岸的 240 小时过境免签不同，30 天免签旅客可从全国所有对外开放的航空、水运、铁路及陆路口岸入境，包括深圳各陆路口岸与香港西九龙高铁站。",
           "はい。65口岸に限定される240時間トランジットとは異なり、30日ビザ免除は深圳の陸路国境や香港西九龍駅を含む中国本土のすべての開放口岸から入国できます。",
           "네. 65개 지정 항구로 제한되는 240시간 경유 무비자와 달리, 30일 무비자 대상자는 선전 육로 국경과 홍콩 웨스트카오룽 고속철 역을 포함한 중국 본토의 모든 개방 출입국 항구로 입국할 수 있습니다."
-        ),
-      },
-      {
-        q: t4(
-          "Do I need a hotel invitation letter for 30-day visa-free tourism?",
-          "30 天免签旅游需要邀请函吗？",
-          "30日ビザ免除での観光に招聘状は必要ですか？",
-          "30일 무비자 관광 시 초청장이 필요한가요?"
-        ),
-        a: t4(
-          "No invitation letter is required for tourism, though you should be able to show your hotel booking and onward/return ticket if asked by immigration.",
-          "旅游免签无需邀请函，但建议随身备好酒店预订单与返程/续程机票订单以备边检抽查。",
-          "観光目的であれば招聘状は不要です。ホテル予約確認書と出国航空券を提示できるようにしておけば十分です。",
-          "관광 목적이라면 초청장이 필요하지 않습니다. 다만 입국 심사 시 요청할 수 있으므로 호텔 예약서와 출국 항공권을 준비해 두세요."
         ),
       },
     ],
@@ -356,10 +370,10 @@ export const POLICY_UPDATES: PolicyUpdate[] = [
       "57개국 대상, 24개 성 간 자유 이동, 홍콩 웨스트카오룽 고속철 역 입국 허용 및 선전 육로 국경의 출국 전용 규정 등 240시간 경유 무비자 핵심 변경사항을 정리했습니다."
     ),
     impactSummary: t4(
-      "US, UK, and Canada travelers can now enter by high-speed train from Hong Kong West Kowloon and travel across 24 provinces for 10 days.",
-      "美、英、加等 57 国旅客现可从香港西九龙坐高铁免签过境入境，并在 24 个省区市跨省畅游长达 10 天。",
-      "米・英・加など57カ国の旅行者が、香港西九龍駅から高速鉄道で入国し、24省をまたいで最大10日間滞在できるようになりました。",
-      "미국·영국·캐나다 등 57개국 여행객도 홍콩 웨스트카오룽에서 고속철로 입국해 24개 성을 넘나들며 최대 10일간 여행할 수 있습니다."
+      "US, Mexican, Indonesian, Vietnamese, and other 57-country travelers can enter by high-speed train from Hong Kong West Kowloon and travel across 24 provinces for 10 days.",
+      "美国、墨西哥、印尼、越南等 57 国旅客现可从香港西九龙坐高铁免签过境入境，并在 24 个省区市跨省畅游长达 10 天。",
+      "米国・メキシコ・インドネシア・ベトナムなど57カ国の旅行者が、香港西九龍駅から高速鉄道で入国し、24省をまたいで最大10日間滞在できるようになりました。",
+      "미국·멕시코·인도네시아·베트남 등 57개국 여행객이 홍콩 웨스트카오룽에서 고속철로 입국해 24개 성을 넘나들며 최대 10일간 여행할 수 있습니다."
     ),
     whatChanged: [
       t4(
@@ -388,10 +402,10 @@ export const POLICY_UPDATES: PolicyUpdate[] = [
       ),
     ],
     whoAffected: t4(
-      "Passport holders from the US, UK, Canada, and other non-30-day-visa-free countries who want up to 10 days in China without applying for a visa, especially travelers combining Hong Kong, Macau, Japan, Korea, or Southeast Asia.",
-      "未享受 30 天免签的美国、英国、加拿大等国护照持有人，尤其适合将中国内地与香港、澳门、日韩或东南亚串联的 10 天内行程。",
-      "30日ビザ免除対象外の米国・英国・カナダ国籍の旅行者や、香港・マカオ・日本・韓国・東南アジアと中国本土を組み合わせて最大10日間旅行したい方。",
-      "30일 무비자 대상이 아닌 미국·영국·캐나다 등 여권 소지자 및 홍콩·마카오·한국·일본·동남아와 중국 본토를 묶어 최대 10일간 여행하려는 여행객."
+      "Passport holders from the US, Mexico, Czech Republic, Lithuania, Ukraine, Indonesia, Vietnam, and Kyrgyzstan who are outside the 30-day visa-free list and want up to 10 days in China without applying for a visa (note: UK and Canada now enjoy 30-day unilateral visa-free entry through Dec 31, 2028).",
+      "未享受 30 天免签的美国、墨西哥、捷克、立陶宛、乌克兰、印尼、越南、吉尔吉斯斯坦等国护照持有人，尤其适合将中国内地与香港、澳门、日韩或东南亚串联的 10 天内行程（注：英国与加拿大现已纳入 30 天单方面免签至 2028 年底）。",
+      "30日ビザ免除対象外の米国・メキシコ・チェコ・リトアニア・ウクライナ・インドネシア・ベトナム・キルギス国籍の旅行者（英国・カナダは2028年末まで30日ビザ免除対象）。香港・マカオ・日韓・東南アジアと中国本土を組み合わせて最大10日間旅行したい方に最適です。",
+      "30일 무비자 대상이 아닌 미국·멕시코·체코·리투아니아·우크라이나·인도네시아·베트남·키르기스스탄 여권 소지자(영국·캐나다는 2028년 말까지 30일 무비자 대상) 및 홍콩·마카오·한국·일본·동남아와 중국 본토를 묶어 최대 10일간 여행하려는 여행객."
     ),
     actionSteps: [
       t4(

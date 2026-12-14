@@ -27,10 +27,10 @@ const guide: Guide = {
   readMin: 10,
   keyPoints: [
     t4(
-      "50 countries get 30-day unilateral visa-free entry, including Japan, South Korea, Australia, EU/Schengen, plus the UK and Canada since 17 February 2026.",
-      "50 国享受 30 天单方面免签，包括日本、韩国、澳大利亚及欧洲多国，其中英国和加拿大自 2026 年 2 月 17 日起纳入。",
-      "日本・韓国・豪州・欧州・英加を含む50カ国が30日間の片務ビザ免除対象（観光・商用・親族訪問・乗継）。",
-      "한국·일본·호주·유럽·영국·캐나다 등 50개국 국민은 30일 단방향 무비자 입국 가능 (관광·비즈니스·방문·경유)."
+      "50 countries get 30-day unilateral visa-free entry, including Japan, South Korea, Australia, EU/Schengen, plus the UK and Canada (since 17 February 2026); on 1 December 2026 MFA officially extended all 49 trial countries through 31 December 2028 (24:00).",
+      "50 国享受 30 天单方面免签，包括日本、韩国、澳大利亚、欧洲多国及英国、加拿大（自 2026 年 2 月 17 日起纳入）；中国外交部已于 2026 年 12 月 1 日正式公告将法国等 49 国单方面免签延期至 2028 年 12 月 31 日 24 时。",
+      "日本・韓国・豪州・欧州・英加を含む50カ国が30日間の片務ビザ免除対象（2026年12月1日の外交部通知により49カ国が2028年12月31日24時まで延長確定）。",
+      "한국·일본·호주·유럽·영국·캐나다 등 50개국 국민은 30일 단방향 무비자 입국 가능 (2026년 12월 1일 외교부 공식 공지로 49개국 2028년 12월 31일 24시까지 연장 확정)."
     ),
     t4(
       "29 countries have mutual visa exemption — but many cap you at 90 days in any 180 days.",
@@ -188,11 +188,17 @@ const guide: Guide = {
         {
           type: "callout",
           tone: "tip",
+          title: t4(
+            "Official Extension Confirmed Until Dec 31, 2028 (MFA Notice, Dec 1, 2026)",
+            "官方已延期至 2028 年 12 月 31 日 24 时（外交部 2026-12-01 公告）",
+            "【公式確定】2028年12月31日24時まで延長（2026年12月1日外交部通知）",
+            "[공식 확정] 2028년 12월 31일 24시까지 연장 (2026-12-01 외교부 공지)"
+          ),
           text: t4(
-            "The visa-free period for many countries is a trial policy that China's Ministry of Foreign Affairs usually extends at the end of each year. Check for the latest extension notice before you book.",
-            "很多国家的免签政策属于试行政策，中国外交部通常会在每年年底发布顺延公告。订票前请关注最新的顺延公告。",
-            "多くの国の30日ビザ免除は試行措置となっており、中国外交部が例年年末に延長発表を行います。航空券予約前に最新の延長案内をご確認ください。",
-            "다수 국가의 30일 무비자 정책은 시범 조치로 운영되며 중국 외교부가 보통 매년 연말에 연장 공지를 발표합니다. 항공권 예매 전 최신 연장 공지를 꼭 확인하세요."
+            "On 1 December 2026, China's Ministry of Foreign Affairs officially extended the 30-day unilateral visa-free policy for all 49 listed trial countries—including France, Germany, Spain, Italy, UK, Canada, Japan, South Korea, Australia, New Zealand, Russia, Sweden, Brazil, and Gulf states—until 24:00 on 31 December 2028 (Brunei continues under its separate standing 30-day policy, making 50 unilateral countries in total). Official notice: https://cs.mfa.gov.cn/zyxx/202612/t20261201_12070696.html",
+            "2026 年 12 月 1 日，中国外交部领事服务网正式发布《关于延长单方面免签政策的通知》，将法国、德国、西班牙、意大利、英国、加拿大、日本、韩国、澳大利亚、新西兰、俄罗斯、瑞典、巴西、沙特等全部 49 国的 30 天单方面免签政策延期至 2028 年 12 月 31 日 24 时（叠加上文莱长期单方面 30 天免签共 50 国）。官方原文：https://cs.mfa.gov.cn/zyxx/202612/t20261201_12070696.html",
+            "2026年12月1日、中国外交部領事サービス網は、日本・韓国・フランス・ドイツ・英国・カナダ・豪州・NZ・ロシア・スウェーデン・ブラジル・サウジアラビアなど49カ国の30日一方的ビザ免除措置を「2028年12月31日24時」まで延長すると公式発表しました（常設のブルネイと合わせ計50カ国）。公式原文：https://cs.mfa.gov.cn/zyxx/202612/t20261201_12070696.html",
+            "2026년 12월 1일 중국 외교부 영사서비스망은 한국·일본·프랑스·독일·영국·캐나다·호주·뉴질랜드·러시아·스웨덴·브라질·사우디아라비아 등 49개국에 대한 30일 단방 무비자 정책을 2028년 12월 31일 24시까지 연장한다고 공식 발표했습니다(기존 브루나이 포함 총 50개국). 공식 원문: https://cs.mfa.gov.cn/zyxx/202612/t20261201_12070696.html"
           ),
         },
       ],
@@ -518,10 +524,10 @@ const guide: Guide = {
         "중국 30일 무비자는 현지에서 연장할 수 있나요? 또 무비자 정책은 언제까지인가요?"
       ),
       a: t4(
-        "Two meanings: (1) China's unilateral 30-day visa-free policy has been extended through at least Dec 31, 2026 for most listed countries (check MFA cs.mfa.gov.cn for your exact country's validity). (2) Once inside China on 30-day visa-free entry, stays are normally NOT extendable except for genuine emergencies or humanitarian reasons at the local Exit-Entry Administration Bureau; for trips over 30 days, apply for an L visa in advance.",
-        "分两层意思：（1）政策有效期方面，中国对多数单方面免签国的 30 天免签政策已延续至 2026 年 12 月 31 日（各国具体期限以外交部领事司公告为准）。（2）入境后停留期通常不可直接延期（除非确有紧急/人道事由向当地出入境管理局申请）；若计划连续停留超 30 天，请提前办理 L 字旅游签证。",
-        "2つの意味に分かれます。（1）制度の適用期限：多くの対象国で少なくとも2026年12月31日まで延長されています（国籍別の最新期限は外交部 cs.mfa.gov.cn を確認）。（2）入国後の滞在延長：緊急・人道上のやむを得ない理由で現地出入境管理局に申請する場合を除き、原則延長できません。30日超の連続滞在は事前にLビザを取得してください。",
-        "두 가지로 나뉩니다. (1) 정책 시행 기간: 대부분의 30일 무비자 대상국은 최소 2026년 12월 31일까지 연장되어 있습니다(국가별 정확한 기한은 외교부 cs.mfa.gov.cn 확인). (2) 입국 후 체류 연장: 긴급·인도적 사유로 현지 출입국관리국에 신청하는 예외를 제외하면 원칙적으로 연장이 불가합니다. 30일 초과 체류 일정이라면 미리 L비자를 발급받으세요."
+        "Two meanings: (1) Policy validity: per the MFA notice on 1 December 2026 (cs.mfa.gov.cn/zyxx/202612/t20261201_12070696.html), China officially extended the 30-day unilateral visa-free policy for all 49 listed countries (including France, Germany, UK, Canada, Japan, South Korea, Australia, and New Zealand) until 24:00 on 31 December 2028. (2) Once inside China on 30-day visa-free entry, stays are normally NOT extendable except for genuine emergencies or humanitarian reasons at the local Exit-Entry Administration Bureau; for trips over 30 days, apply for an L visa in advance.",
+        "分两层意思：（1）政策有效期方面，根据中国外交部 2026 年 12 月 1 日发布的《关于延长单方面免签政策的通知》（cs.mfa.gov.cn/zyxx/202612/t20261201_12070696.html），法国、德国、英国、加拿大、日本、韩国、澳大利亚、新西兰等 49 国的 30 天单方面免签政策已统一延期至 2028 年 12 月 31 日 24 时。（2）入境后停留期通常不可直接延期（除非确有紧急/人道事由向当地出入境管理局申请）；若计划连续停留超 30 天，请提前办理 L 字旅游签证。",
+        "2つの意味に分かれます。（1）制度の適用期限：2026年12月1日付の中国外交部公式通知（cs.mfa.gov.cn/zyxx/202612/t20261201_12070696.html）により、日本・韓国・フランス・ドイツ・英国・カナダ・豪州・NZなど49カ国の30日一方的ビザ免除は「2028年12月31日24時」まで延長されました。（2）入国後の滞在延長：緊急・人道上のやむを得ない理由で現地出入境管理局に申請する場合を除き、原則延長できません。30日超の連続滞在は事前にLビザを取得してください。",
+        "두 가지로 나뉩니다. (1) 정책 시행 기간: 2026년 12월 1일 중국 외교부 공식 공지(cs.mfa.gov.cn/zyxx/202612/t20261201_12070696.html)에 따라 한국·일본·프랑스·독일·영국·캐나다·호주·뉴질랜드 등 49개국의 30일 단방 무비자가 2028년 12월 31일 24시까지 연장되었습니다. (2) 입국 후 체류 연장: 긴급·인도적 사유로 현지 출입국관리국에 신청하는 예외를 제외하면 원칙적으로 연장이 불가합니다. 30일 초과 체류 일정이라면 미리 L비자를 발급받으세요."
       ),
     },
     {
@@ -588,10 +594,10 @@ const guide: Guide = {
         "영국·캐나다 시민권자도 중국 무비자 입국이 가능한가요?"
       ),
       a: t4(
-        "Yes. Both countries were added to the 30-day unilateral visa-free list from 17 February 2026. A return ticket to the same country is fine.",
-        "可以。两国均自 2026 年 2 月 17 日起纳入 30 天单方面免签名单，买同一国家的往返票也没问题。",
-        "はい、可能です。両国とも2026年2月17日より30日間片務ビザ免除の対象に追加され、同一国への単純往復航空券でも入国できます。",
-        "네, 가능합니다. 두 국가 모두 2026년 2월 17일부터 30일 단방향 무비자 대상에 포함되어 동일 국가 왕복 항공권으로도 자유롭게 입국할 수 있습니다."
+        "Yes. Both countries were added to the 30-day unilateral visa-free list from 17 February 2026 and were officially extended through 31 December 2028 (24:00) in the 1 December 2026 MFA notice. A direct return ticket to the same country is completely fine.",
+        "可以。两国均自 2026 年 2 月 17 日起纳入 30 天单方面免签名单，并已在 2026 年 12 月 1 日外交部公告中正式延期至 2028 年 12 月 31 日 24 时，买同一国家的直飞往返票完全合规。",
+        "はい、可能です。両国とも2026年2月17日より30日間片務ビザ免除の対象に追加され、2026年12月1日の外交部通知で2028年12月31日24時まで延長されました。同一国への単純往復航空券でも入国できます。",
+        "네, 가능합니다. 두 국가 모두 2026년 2월 17일부터 30일 단방향 무비자 대상에 포함되었고 2026년 12월 1일 외교부 공지로 2028년 12월 31일 24시까지 연장되었습니다. 동일 국가 왕복 항공권으로도 자유롭게 입국할 수 있습니다."
       ),
     },
     {
