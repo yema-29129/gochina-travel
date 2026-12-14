@@ -12,18 +12,18 @@ const guide: Guide = {
     "중국 온라인 입국카드(NIA 12367) 언제 작성하나요? 2026 단계별 가이드"
   ),
   seoTitle: t4(
-    "China Online Arrival Card (NIA 12367): How Many Days in Advance to Fill Out (2026)",
-    "外国人入境卡网上填写提前多久？2026 中国 NIA 12367 在线申报保姆级教程",
-    "中国オンライン入国カード（NIA 12367）いつから入力可能？2026年最新手順",
-    "중국 온라인 입국카드(NIA 12367) 작성 시기 및 방법 총정리 (2026)"
+    "China Online Arrival Card (NIA 12367 / WeChat 12367): How Early to Fill Out (24–72h Before Flight, 2026)",
+    "外国人入境卡网上填写提前多久？2026 中国移民局 NIA 12367 在线申报保姆级教程",
+    "中国オンライン入国カード（NIA 12367）いつから入力可能？出発24〜72時間前・2026最新手順",
+    "중국 온라인 입국카드(NIA 12367) 언제 작성하나요? 출발 24~72시간 전 작성법 (2026)"
   ),
   summary: t4(
-    "Submit China's NIA 12367 Online Arrival Card 24–72 hours before your flight (opens up to 3 months early). Step-by-step screenshots, QR code saving & 7 exempt groups.",
-    "最佳时间为起飞前 24–72 小时（最早可提前 3 个月填报）。详解国家移民管理局 12367 官网/小程序逐屏步骤、保存二维码与 7 类免填人群。",
-    "中国オンライン入国カード（NIA 12367）は出発24〜72時間前（最長3カ月前）から入力可能。QRコード保存手順や空港での代替方法、免除対象7カテゴリーを解説。",
-    "중국 온라인 입국카드(NIA 12367)는 출발 24~72시간 전(최대 3개월 전)부터 작성 가능합니다. QR 코드 저장법, 공항 키오스크 대안 및 면제 대상 7가지 총정리."
+    "Official NIA 12367 (s.nia.gov.cn & Tencent WeChat 12367) Online Arrival Card guide: fill out 24–72 hours before your flight (accepted up to 3 months early). Free portal link, QR receipt saving & 7 exempt groups.",
+    "最佳时间为起飞前 24–72 小时（最早可提前 3 个月填报）。详解国家移民管理局 12367 官网与微信（腾讯）12367 小程序逐屏步骤、保存二维码与 7 类免填人群。",
+    "中国オンライン入国カード（NIA 12367）は出発24〜72時間前（最長3カ月前）から入力可能。公式サイト・WeChat 12367ミニプログラムのQRコード保存手順と免除対象7カテゴリーを解説。",
+    "중국 온라인 입국카드(NIA 12367)는 출발 24~72시간 전(최대 3개월 전)부터 작성 가능합니다. 공식 웹·위챗 12367 미니프로그램 QR 저장법, 공항 키오스크 및 면제 대상 7가지 총정리."
   ),
-  updated: "2026-12-01",
+  updated: "2026-12-15",
   readMin: 6,
   keyPoints: [
     t4(
@@ -88,12 +88,12 @@ const guide: Guide = {
         {
           type: "callout",
           tone: "tip",
-          title: t4("Official portal URL", "官方填报网址", "公式申告ポータルURL", "공식 작성 페이지 URL"),
+          title: t4("Official NIA 12367 Portal & WeChat (Tencent) 12367 Mini-Program", "官方 NIA 12367 网页与微信（腾讯）12367 小程序入口", "公式NIA 12367ポータル＆WeChat（テンセント）12367ミニプログラム", "공식 NIA 12367 웹페이지 및 위챗(텐센트) 12367 미니프로그램"),
           text: t4(
-            "Use the official NIA web portal at https://s.nia.gov.cn/ArrivalCardFillingPC/ or search “移民局 12367” (NIA 12367) inside WeChat or Alipay. The service is 100% free — never pay a third-party website.",
-            "请直接使用国家移民管理局政务服务平台官方网页 https://s.nia.gov.cn/ArrivalCardFillingPC/，或在微信/支付宝搜索“移民局 12367”（NIA 12367）小程序。官方填报完全免费，切勿向任何第三方代填网站付费。",
-            "必ず公式ポータル（https://s.nia.gov.cn/ArrivalCardFillingPC/）またはWeChat／Alipayで「移民局 12367（NIA 12367）」と検索して手続きしてください。公式サービスは完全無料ですので、有料の代行サイトには絶対に入力しないでください。",
-            "반드시 공식 웹페이지(https://s.nia.gov.cn/ArrivalCardFillingPC/)나 위챗·알리페이에서 '移民局 12367(NIA 12367)'을 검색해 이용하세요. 공식 서비스는 100% 무료이므로 유료 대행 사이트에 결제하지 마세요."
+            "Use the official NIA web portal at https://s.nia.gov.cn/ArrivalCardFillingPC/ or search “移民局 12367” (NIA 12367 / Tencent WeChat 12367 mini-program) inside WeChat or Alipay. The service is 100% free — never pay a third-party website.",
+            "请直接使用国家移民管理局政务服务平台官方网页 https://s.nia.gov.cn/ArrivalCardFillingPC/，或在微信/支付宝搜索“移民局 12367”（NIA 12367 / 腾讯微信 12367 小程序）。官方填报完全免费，切勿向任何第三方代填网站付费。",
+            "必ず公式ポータル（https://s.nia.gov.cn/ArrivalCardFillingPC/）またはWeChat（テンセント）／Alipayで「移民局 12367（NIA 12367）」と検索して手続きしてください。公式サービスは完全無料ですので、有料の代行サイトには絶対に入力しないでください。",
+            "반드시 공식 웹페이지(https://s.nia.gov.cn/ArrivalCardFillingPC/)나 위챗(텐센트)·알리페이에서 '移民局 12367(NIA 12367)'을 검색해 이용하세요. 공식 서비스는 100% 무료이므로 유료 대행 사이트에 결제하지 마세요."
           ),
         },
       ],

@@ -12,18 +12,18 @@ const guide: Guide = {
     "중국 택스리펀 완벽 가이드 (2026): 200위안 즉시 환급·DJI·쇼핑 팁"
   ),
   seoTitle: t4(
-    "How Much Is the Tax Refund in China? (2026): 11% Rate (~9% Net Back) & ¥200 Min Spend",
+    "China 200 RMB Tax Refund (2026): 9% Net Back, Instant Alipay Refund & Airport Customs",
     "中国 200 元离境退税与即买即退攻略（2026）：实拿 9%、买大疆、配眼镜与砍价",
     "中国200元免税＆即時還付ガイド（2026）：アリペイで即9%返金・空港税関の注意点",
     "중국 200위안 택스리펀·즉시 환급 가이드 (2026): 알리페이 9% 환급·공항 세관 필수 절차"
   ),
   summary: t4(
-    "China's tourist VAT refund is 11% (minus ~2% fee = ~9% net back) with a ¥200 (~$28) minimum spend per store. Includes instant mall refund via Alipay & DJI examples.",
+    "China 200 RMB minimum tax refund guide (2026): 11% VAT rate minus ~2% agency fee = ~9% net back. Instant mall refund via Alipay, July 2026 paperless rules & airport customs steps.",
     "同一天在同一退税商店满 200 元即可享约 9% 净退税。详解商场即买即退、2026 年 7 月无纸化抽检新政、买大疆/配眼镜省钱攻略与砍价规则。",
     "中国では同一店舗・同日200元（約4,200円）以上の買い物で実質約9%の免税還付が可能。モールでのアリペイ即時還付、2026年7月ペーパーレス化、DJI・30分メガネ購入、空港税関の注意点を日本語で徹底解説。",
     "중국 동일 매장 당일 200위안 이상 구매 시 실수령 약 9% 부가세 환급! 쇼핑몰 알리페이 즉시 환급, 2026년 7월 무종이 간소화, DJI·안경 쇼핑 팁과 공항 세관 확인 절차를 정리했습니다."
   ),
-  updated: "2026-12-01",
+  updated: "2026-12-15",
   readMin: 7,
   keyPoints: [
     t4(

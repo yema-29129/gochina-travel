@@ -18,6 +18,7 @@ import {
 import { href, isLang, LANGS, t4, tx } from "@/lib/i18n";
 import { absUrl, buildMetadata, breadcrumbLd, faqLd } from "@/lib/seo";
 import { CITIES, getCity } from "@/data/cities";
+import { getCityMetro, TRAIN_ROUTES } from "@/data/programmatic";
 import { UI } from "@/data/ui";
 import { FoodList } from "@/components/FoodList";
 import { AffiliateBox } from "@/components/AffiliateBox";
@@ -321,6 +322,42 @@ export default async function CityDetailPage({ params }: P) {
                 <li key={idx}>{tx(item, lang)}</li>
               ))}
             </ul>
+            {(() => {
+              const cityMetro = getCityMetro(city.id);
+              const cityTrains = TRAIN_ROUTES.filter((r) => r.slug.includes(city.id));
+              if (!cityMetro && cityTrains.length === 0) return null;
+              return (
+                <div className="mt-4 flex flex-wrap gap-2 border-t border-slate-100 pt-4">
+                  {cityMetro && (
+                    <Link
+                      href={href(lang, `/metro/${cityMetro.slug}`)}
+                      className="inline-flex items-center gap-1.5 rounded-lg border border-red-200 bg-red-50 px-3 py-1.5 text-xs font-semibold text-red-700 hover:bg-red-100"
+                    >
+                      {tx(
+                        t4(
+                          `${cityMetro.cityName.en} Metro Map (2026)`,
+                          `${cityMetro.cityName.zh}地铁线路图（2026）`,
+                          `${cityMetro.cityName.ja}地下鉄路線図 2026`,
+                          `${cityMetro.cityName.ko} 지하철 노선도 2026`
+                        ),
+                        lang
+                      )}
+                      <ArrowRight className="h-3.5 w-3.5" />
+                    </Link>
+                  )}
+                  {cityTrains.map((r) => (
+                    <Link
+                      key={r.slug}
+                      href={href(lang, `/trains/${r.slug}`)}
+                      className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-semibold text-slate-700 hover:border-red-200 hover:bg-white hover:text-red-600"
+                    >
+                      <TrainFront className="h-3.5 w-3.5 text-slate-500" />
+                      {tx(r.routeName, lang)}
+                    </Link>
+                  ))}
+                </div>
+              );
+            })()}
           </div>
           <div className="rounded-xl border border-slate-200 bg-slate-50 p-5">
             <h2 className="mb-2 text-lg font-bold text-slate-900">{tx(U.nearbyTitle, lang)}</h2>

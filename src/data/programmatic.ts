@@ -657,10 +657,10 @@ export const CITY_METROS: CityMetroSpec[] = [
     cityName: t4("Shanghai", "上海", "上海", "상하이"),
     zhName: "上海地铁",
     seoTitle: t4(
-      "Shanghai Metro Map (2026 English HD): Tap Visa/Mastercard, Pudong Maglev & Airport Link",
+      "Shanghai Metro Map (2026 HD English): 20 Lines, Tap Visa/MC, Maglev & Airport Link",
       "2026 上海地铁线路图高清（中英双语）：拍外卡进站、浦东磁悬浮与市域机场线",
-      "上海地下鉄路線図（2026最新・英語/中国語）：クレカタッチ決済・リニア・浦東空港線",
-      "상하이 지하철 노선도 (2026 최신 한글·영문): 해외카드 태그·푸동 공항철도·알리페이"
+      "上海地下鉄路線図 2026 最新版（日本語・英語）：クレカタッチ決済・リニア・浦東空港線",
+      "상하이 지하철 노선도 2026 최신판: 해외카드 태그·푸동 공항철도·알리페이 QR"
     ),
     summary: t4(
       "Navigate Shanghai's 20-line metro network in 2026: tap foreign Visa/Mastercard directly at gates, ride the 8-min Maglev or 40-min PVG↔SHA Airport Link Line, and use Alipay Transport QR.",
@@ -694,10 +694,10 @@ export const CITY_METROS: CityMetroSpec[] = [
     cityName: t4("Beijing", "北京", "北京", "베이징"),
     zhName: "北京地铁",
     seoTitle: t4(
-      "Beijing Subway Map (2026 English HD): Tap Foreign Visa/Mastercard & Forbidden City Lines",
+      "Beijing Subway Map (2026 HD English): 27 Lines, Tap Visa/MC, Forbidden City & Airport Express",
       "2026 北京地铁线路图高清（中英双语）：全线拍外卡、故宫天安门与双机场快轨",
-      "北京地下鉄路線図（2026最新）：海外クレカタッチ全線対応・故宮・空港線",
-      "베이징 지하철 노선도 (2026 최신): 전 노선 해외카드 태그·자금성·공항철도"
+      "北京地下鉄路線図 2026 最新版（日本語・英語）：全線クレカタッチ・故宮・空港線",
+      "베이징 지하철 노선도 2026 최신판: 전 노선 해외카드 태그·자금성·공항철도"
     ),
     summary: t4(
       "Every Beijing Subway line plus Capital & Daxing Airport Express accepts direct foreign Visa/Mastercard tap-to-ride in 2026. Key tourist lines for Forbidden City, Temple of Heaven & Summer Palace.",
@@ -730,10 +730,10 @@ export const CITY_METROS: CityMetroSpec[] = [
     cityName: t4("Shenzhen", "深圳", "深圳", "선전"),
     zhName: "深圳地铁",
     seoTitle: t4(
-      "Shenzhen Metro Map (2026 English HD): Hong Kong Border Lines, Huaqiangbei & Tap Card",
+      "Shenzhen Metro Map (2026 HD English): 17 Lines, Hong Kong Border, Huaqiangbei & Tap Card",
       "2026 深圳地铁线路图高清（中英双语）：福田/罗湖口岸、华强北与拍外卡指南",
-      "深圳 地下鉄 路線図 2026（最新）：香港国境・華強北・海外クレカタッチ対応",
-      "선전 지하철 노선도 (2026 최신): 홍콩 국경·화창베이·해외카드 태그 승차"
+      "深圳地下鉄路線図 2026 最新版（日本語・英語）：香港国境・華強北・クレカタッチ対応",
+      "선전 지하철 노선도 2026 최신판: 홍콩 국경·화창베이·해외카드 태그 승차"
     ),
     summary: t4(
       "Navigate Shenzhen's 17-line metro in 2026: direct border connections at Luohu (Line 1), Futian Checkpoint (Line 4/10), Shenzhen Bay (Line 13), and Huaqiangbei tech market.",
@@ -766,10 +766,10 @@ export const CITY_METROS: CityMetroSpec[] = [
     cityName: t4("Guangzhou", "广州", "広州", "광저우"),
     zhName: "广州地铁",
     seoTitle: t4(
-      "Guangzhou Metro Map (2026 English HD): Canton Fair, Baiyun Airport & Tap Foreign Card",
+      "Guangzhou Metro Map (2026 HD English): 16 Lines, Canton Fair, Baiyun Airport & Tap Card",
       "2026 广州地铁线路图高清（中英双语）：广交会琶洲、白云机场与拍外卡指南",
-      "広州地下鉄路線図（2026最新）：広交会・白雲空港・海外クレカタッチ対応",
-      "광저우 지하철 노선도 (2026 최신): 캔톤페어·바이윈공항·해외카드 태그 승차"
+      "広州地下鉄路線図 2026 最新版（日本語・英語）：広交会・白雲空港・クレカタッチ対応",
+      "광저우 지하철 노선도 2026 최신판: 캔톤페어·바이윈공항·해외카드 태그 승차"
     ),
     summary: t4(
       "Navigate Guangzhou Metro in 2026: tap foreign Visa/Mastercard directly at gates, reach Canton Fair (Line 8 Xingangdong/Pazhou), Baiyun Airport (Line 3), and Canton Tower.",
@@ -802,10 +802,10 @@ export const CITY_METROS: CityMetroSpec[] = [
     cityName: t4("Chengdu", "成都", "成都", "청두"),
     zhName: "成都地铁",
     seoTitle: t4(
-      "Chengdu Metro Map (2026 English HD): Panda Base, Tianfu Airport Line 18 & Alipay QR",
+      "Chengdu Metro Map (2026 HD English): 16 Lines, Panda Base Line 3 & Tianfu Airport Line 18",
       "2026 成都地铁线路图高清（中英双语）：大熊猫基地、天府机场 18 号线与春熙路",
-      "成都地下鉄路線図（2026最新）：パンダ基地・天府空港18号線・アリペイQR",
-      "청두 지하철 노선도 (2026 최신): 판다 기지·톈푸공항 18호선·알리페이 QR"
+      "成都地下鉄路線図 2026 最新版（日本語・英語）：パンダ基地・天府空港18号線・アリペイQR",
+      "청두 지하철 노선도 2026 최신판: 판다 기지·톈푸공항 18호선·알리페이 QR"
     ),
     summary: t4(
       "Navigate Chengdu's 16-line metro in 2026: ride Line 3 to the Giant Panda Base, Line 18 express from Tianfu Airport (TFU), and activate Alipay Chengdu Metro QR in 10 seconds.",
@@ -908,10 +908,10 @@ export const CITY_METROS: CityMetroSpec[] = [
     cityName: t4("Hangzhou", "杭州", "杭州", "항저우"),
     zhName: "杭州地铁",
     seoTitle: t4(
-      "Hangzhou Metro Map (2026 English HD): West Lake Line 1, Airport Express Line 19 & Alipay",
+      "Hangzhou Metro Map (2026 HD English): 12 Lines, West Lake Line 1 & Airport Express Line 19",
       "2026 杭州地铁线路图高清（中英双语）：西湖 1 号线、萧山机场 19 号线与支付宝扫码",
-      "杭州地下鉄路線図（2026最新）：西湖1号線・蕭山空港19号線・アリペイQR",
-      "항저우 지하철 노선도 (2026 최신): 서호 1호선·샤오산공항 19호선·알리페이 QR"
+      "杭州地下鉄路線図 2026 最新版（日本語・英語）：西湖1号線・蕭山空港19号線・アリペイQR",
+      "항저우 지하철 노선도 2026 최신판: 서호 1호선·샤오산공항 19호선·알리페이 QR"
     ),
     summary: t4(
       "Navigate Hangzhou's 12-line metro in 2026: Line 1 straight to West Lake (Longxiangqiao), Line 19 Airport Express from Xiaoshan Airport (HGH) & Hangzhou East HSR.",

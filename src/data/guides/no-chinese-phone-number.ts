@@ -8,22 +8,22 @@ const guide: Guide = {
   title: t4(
     "Surviving China Without a Chinese (+86) Phone Number (2026 Guide)",
     "没有中国 +86 手机号怎么玩转中国？（2026 实测生存指南）",
-    "中国の電話番号（+86）なしで中国旅行を乗り切る完全ガイド（2026）",
+    "中国の電話番号（+86）なしでも大丈夫？SMS認証・配車・予約の対処法【2026最新】",
     "중국 전화번호(+86) 없이 중국 여행 생존 완벽 가이드 (2026)"
   ),
   seoTitle: t4(
     "Do You Need a Chinese Phone Number (+86) in China? Workarounds & SIM Warning (2026)",
     "2026 去中国旅游需要办 +86 手机号吗？无号避坑攻略与临时卡回收警告",
-    "中国旅行に中国の電話番号（+86）は必要？不要で乗り切る代替手段と短期SIMの注意点",
+    "中国旅行に中国の電話番号は必要？+86なしで乗り切る方法と短期SIMの注意点【2026最新】",
     "중국 여행 시 중국 번호(+86) 꼭 필요할까? 대체 방법과 단기 유심 주의사항 (2026)"
   ),
   summary: t4(
     "Can you travel China without a +86 phone number? Yes—for 95% of your trip. Learn exact workarounds for vending machines, food delivery, free attractions, rural minibuses, plus the recycled-SIM trap.",
     "不办中国 +86 手机号能玩转中国吗？95% 的场景完全可以。一文解决自动售货机、美团/免费景点预约、非高铁地区小巴、酒店前台代劳，以及短期旅游卡被回收的风险警告。",
-    "中国の電話番号（+86）なしでも旅行の95%は問題なし。自販機・デリバリー・無料観光地予約・地方ミニバスの対処法と、短期SIMのSMS失敗・番号再利用リスクを解説。",
+    "中国の電話番号（+86）がなくても中国旅行の95%は問題なし！Alipay・WeChat・DiDi・高鉄の登録法から、SMS認証・自販機・予約で困った時の対処法、短期SIMの番号再利用リスクまで解説。",
     "중국 +86 번호 없이도 여행의 95%는 가능합니다. 자판기·배달·무료 관광지 예약·지방 미니버스 대처법, 호텔 프런트 도움 요청법, 그리고 단기 유심 재활용 경고까지 정리했습니다."
   ),
-  updated: "2026-12-01",
+  updated: "2026-12-15",
   readMin: 8,
   keyPoints: [
     t4(

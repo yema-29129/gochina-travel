@@ -24,4 +24,4 @@ export const SITE = {
   },
 };
 
-export const LAST_UPDATED = "2026-11-24";
+export const LAST_UPDATED = "2026-12-15";

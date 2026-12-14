@@ -7,23 +7,23 @@ const guide: Guide = {
   icon: "map",
   title: t4(
     "How to Rent Shared Bikes in China (HelloRide, Meituan & Qingju)",
-    "中国共享单车攻略（2026）：哈啰、美团、青桔扫码骑行、免押金与防扣调度费",
+    "2026 中国共享单车扫码骑车教程：哈啰、美团、滴滴青桔 3 步免押金解锁",
     "中国シェアサイクル完全ガイド（2026）：アリペイで借り方・料金・駐輪罰金回避",
     "중국 공유자전거 완벽 가이드 (2026): 알리페이·위챗 대여법, 요금 및 반납 벌금 방지"
   ),
   seoTitle: t4(
     "How Foreigners Use Shared Bikes in China (2026): Alipay, Pricing & Parking Fines",
-    "外国人怎么骑中国共享单车（2026）：支付宝微信免押金解锁、价格与防扣调度费申诉",
+    "滴滴青桔/哈啰/美团共享单车怎么扫码骑车？（2026 免押金教程·计费·防扣调度费）",
     "中国シェアサイクルの乗り方（2026）：HelloRide・美団をアリペイで借りる手順と罰金対策",
     "중국 공유자전거 타는 법 (2026): 헬로바이크·메이퇀 알리페이 대여·요금·주차 구역"
   ),
   summary: t4(
     "Unlock blue HelloRide, yellow Meituan and green DiDi Qingju bikes in China for ¥1.5–2 per 30 min using Alipay or WeChat—plus white 'P' parking box rules, fine appeals and best rides.",
-    "外国人/港澳台游客用支付宝或微信免押金解锁蓝色哈啰、黄色美团、青绿色滴滴青桔共享单车，半小时仅 1.5–2 元，附白色 P 区还车、误扣调度费申诉退钱与最美骑行路线。",
+    "3 步搞定蓝色哈啰、黄色美团、青绿色滴滴青桔共享单车扫码骑车方法：支付宝/微信免押金解锁，1.5–2 元/30 分钟，附白色 P 区还车、误扣调度费申诉退钱与最美骑行路线。",
     "中国の青（HelloRide）・黄（美団）・緑（青桔）シェアサイクルをアリペイ・WeChatでデポジット無し・30分1.5〜2元で借りる方法と、15〜30元の駐輪罰金を防ぐルールを解説。",
     "파란 헬로바이크, 노란 메이퇀, 초록 칭쥐 공유자전거를 보증금 없이 알리페이·위챗으로 30분 1.5~2위안에 이용하는 법과 주차 구역 벌금 방지 팁을 정리했습니다."
   ),
-  updated: "2026-11-25",
+  updated: "2026-12-15",
   readMin: 6,
   keyPoints: [
     t4(

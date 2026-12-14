@@ -5,6 +5,7 @@ import { CheckCircle2, Clock, ArrowRight } from "lucide-react";
 import { href, isLang, LANGS, t4, tx } from "@/lib/i18n";
 import { buildMetadata, articleLd, breadcrumbLd, faqLd } from "@/lib/seo";
 import { GUIDES, getGuide } from "@/data/guides";
+import { CITY_METROS, COUNTRY_VISAS, TRAIN_ROUTES } from "@/data/programmatic";
 import { getTool } from "@/data/tools";
 import type { ToolId } from "@/data/types";
 import { UI } from "@/data/ui";
@@ -276,6 +277,88 @@ export default async function GuidePage({ params }: P) {
               </section>
             );
           })()}
+
+          {(slug === "high-speed-trains" || slug === "hong-kong-to-mainland") && (
+            <section className="no-print mt-10 rounded-xl border border-slate-200 bg-white p-5">
+              <h2 className="mb-3 text-lg font-bold text-slate-900">
+                {tx(
+                  t4(
+                    "Popular China Bullet Train Route Guides (2026 Fares & Stations)",
+                    "热门中国高铁路线专页（2026 票价·车程·车站选择）",
+                    "人気の中国新幹線・高速鉄道ルート別ガイド（2026年料金・駅）",
+                    "인기 중국 고속철도 노선별 가이드 (2026 요금·역 선택)"
+                  ),
+                  lang
+                )}
+              </h2>
+              <div className="grid gap-2.5 sm:grid-cols-2">
+                {TRAIN_ROUTES.map((r) => (
+                  <Link
+                    key={r.slug}
+                    href={href(lang, `/trains/${r.slug}`)}
+                    className="flex items-center justify-between rounded-lg border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-sm font-medium text-slate-800 hover:border-red-300 hover:bg-white hover:text-red-600"
+                  >
+                    <span>{tx(r.routeName, lang)}</span>
+                    <ArrowRight className="h-3.5 w-3.5 shrink-0 text-slate-400" />
+                  </Link>
+                ))}
+              </div>
+            </section>
+          )}
+
+          {slug === "metro-didi-maps" && (
+            <section className="no-print mt-10 rounded-xl border border-slate-200 bg-white p-5">
+              <h2 className="mb-3 text-lg font-bold text-slate-900">
+                {tx(
+                  t4(
+                    "City-by-City China Metro Map Guides (2026)",
+                    "热门城市 2026 地铁线路图专页",
+                    "主要都市別 地下鉄路線図ガイド 2026",
+                    "주요 도시별 중국 지하철 노선도 가이드 2026"
+                  ),
+                  lang
+                )}
+              </h2>
+              <div className="flex flex-wrap gap-2">
+                {CITY_METROS.map((m) => (
+                  <Link
+                    key={m.slug}
+                    href={href(lang, `/metro/${m.slug}`)}
+                    className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-sm font-medium text-slate-800 hover:border-red-300 hover:bg-white hover:text-red-600"
+                  >
+                    {tx(m.cityName, lang)} ({m.zhName})
+                  </Link>
+                ))}
+              </div>
+            </section>
+          )}
+
+          {(slug === "visa-free-countries" || slug === "240-hour-transit") && (
+            <section className="no-print mt-10 rounded-xl border border-slate-200 bg-white p-5">
+              <h2 className="mb-3 text-lg font-bold text-slate-900">
+                {tx(
+                  t4(
+                    "Country-by-Country China Visa & Transit Guides (2026)",
+                    "按护照国家查看来华免签与过境指南（2026）",
+                    "国籍別・中国ビザ免除＆トランジットガイド（2026）",
+                    "여권 국적별 중국 무비자·경유 입국 가이드 (2026)"
+                  ),
+                  lang
+                )}
+              </h2>
+              <div className="flex flex-wrap gap-2">
+                {COUNTRY_VISAS.map((c) => (
+                  <Link
+                    key={c.slug}
+                    href={href(lang, `/visa/${c.slug}`)}
+                    className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-sm font-medium text-slate-800 hover:border-red-300 hover:bg-white hover:text-red-600"
+                  >
+                    {tx(c.country, lang)}
+                  </Link>
+                ))}
+              </div>
+            </section>
+          )}
 
           {related.length > 0 && (
             <section className="mt-12">

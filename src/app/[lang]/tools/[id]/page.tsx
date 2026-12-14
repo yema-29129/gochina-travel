@@ -2,10 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight } from "lucide-react";
-import { href, isLang, LANGS, tx } from "@/lib/i18n";
+import { href, isLang, LANGS, t4, tx } from "@/lib/i18n";
 import { absUrl, buildMetadata, breadcrumbLd } from "@/lib/seo";
 import { TOOLS, getTool } from "@/data/tools";
 import { getGuide } from "@/data/guides";
+import { CITY_METROS } from "@/data/programmatic";
 import { UI } from "@/data/ui";
 import { PageHeader } from "@/components/PageHeader";
 import { IconBox } from "@/components/IconBox";
@@ -64,6 +65,57 @@ export default async function ToolPage({ params }: P) {
           <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7">
             <ToolRenderer id={tool.id} lang={lang} />
           </div>
+          {tool.id === "china-metro-maps" && (
+            <section className="mt-8 rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
+              <h2 className="mb-3 text-lg font-bold text-slate-900">
+                {tx(
+                  t4(
+                    "Top 8 City Metro Map Guides (2026 Airport Lines & Tap-to-Ride)",
+                    "8 大热门城市 2026 地铁专页（机场线·拍外卡·景点直达）",
+                    "主要8都市 地下鉄路線図ガイド 2026（空港線・クレカタッチ対応）",
+                    "중국 주요 8대 도시 지하철 노선도 가이드 2026 (공항선·해외카드 태그)"
+                  ),
+                  lang
+                )}
+              </h2>
+              <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
+                {CITY_METROS.map((m) => (
+                  <Link
+                    key={m.slug}
+                    href={href(lang, `/metro/${m.slug}`)}
+                    className="flex items-center justify-between rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-sm font-semibold text-slate-800 transition hover:border-red-300 hover:bg-white hover:text-red-600"
+                  >
+                    <span>
+                      {tx(m.cityName, lang)}{" "}
+                      <span className="text-xs font-normal text-slate-500">({m.linesCount})</span>
+                    </span>
+                    <ArrowRight className="h-3.5 w-3.5 text-slate-400" />
+                  </Link>
+                ))}
+              </div>
+            </section>
+          )}
+          {tool.id === "powerbank-airport" && (
+            <div className="mt-6 rounded-xl border border-amber-200 bg-amber-50/70 p-4">
+              <Link
+                href={href(lang, "/updates/china-domestic-flight-ccc-power-bank-rule")}
+                className="flex items-center justify-between gap-3 text-sm font-semibold text-amber-950 hover:text-red-700"
+              >
+                <span>
+                  {tx(
+                    t4(
+                      "Read the full 2026 CAAC Domestic Flight Power Bank Limit (100Wh & Mandatory Oval CCC Logo) Policy",
+                      "查看完整 2026 中国民航国内航班充电宝 3C（CCC）标志与 100Wh 限制新政解读",
+                      "2026年中国国内線モバイルバッテリー100Wh＆CCC認証マーク義務化の詳細解説を読む",
+                      "2026 중국 국내선 보조배터리 100Wh·CCC 인증 의무화 정책 전문 보기"
+                    ),
+                    lang
+                  )}
+                </span>
+                <ArrowRight className="h-4 w-4 shrink-0" />
+              </Link>
+            </div>
+          )}
           <AdSlot lang={lang} slot="inArticle" />
         </div>
         <aside className="space-y-4 lg:self-start">
