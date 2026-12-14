@@ -96,18 +96,18 @@ export default async function ToolPage({ params }: P) {
             </section>
           )}
           {tool.id === "powerbank-airport" && (
-            <div className="mt-6 rounded-xl border border-amber-200 bg-amber-50/70 p-4">
+            <div className="mt-6 rounded-xl border border-red-200 bg-red-50/60 p-4">
               <Link
-                href={href(lang, "/updates/china-domestic-flight-ccc-power-bank-rule")}
-                className="flex items-center justify-between gap-3 text-sm font-semibold text-amber-950 hover:text-red-700"
+                href={href(lang, "/updates/china-domestic-flight-ccc-powerbank-rule")}
+                className="flex items-center justify-between gap-3 text-sm font-semibold text-red-950 hover:text-red-700"
               >
                 <span>
                   {tx(
                     t4(
-                      "Read the full 2026 CAAC Domestic Flight Power Bank Limit (100Wh & Mandatory Oval CCC Logo) Policy",
-                      "查看完整 2026 中国民航国内航班充电宝 3C（CCC）标志与 100Wh 限制新政解读",
-                      "2026年中国国内線モバイルバッテリー100Wh＆CCC認証マーク義務化の詳細解説を読む",
-                      "2026 중국 국내선 보조배터리 100Wh·CCC 인증 의무화 정책 전문 보기"
+                      "BREAKING (Dec 2026): Read the CAAC 2027 Power Bank Rule Upgrade (International Outbound Flights, In-Flight Ban & GB 47372-2026)",
+                      "重点速报（2026年12月）：查看民航局充电宝新规升级详解（国际始发航班扩围、机上全程禁用与 2027 新国标）",
+                      "【2026年12月速報】中国民航局モバイルバッテリー新規定案（国際線拡大・機内全面禁止・2027年新基準）を読む",
+                      "[2026년 12월 속보] 중국 민항국 보조배터리 규정 강화안 (국제선 확대·기내 전면 금지·2027 신국가표준) 보기"
                     ),
                     lang
                   )}

@@ -10,6 +10,7 @@ export interface SerializedUpdate {
   slug: string;
   date: string;
   dateLabel: string;
+  featured?: boolean;
   tag: string;
   tagTone: PolicyUpdate["tagTone"];
   title: string;
@@ -69,6 +70,7 @@ export function UpdatesFeedClient({ lang, items }: { lang: Lang; items: Serializ
     lang
   );
   const sourceLabel = tx(t4("Source", "官方来源", "公式ソース", "공식 출처"), lang);
+  const featuredLabel = tx(t4("Featured Alert", "重点推荐", "注目速報", "핵심 추천"), lang);
 
   return (
     <div className="space-y-5">
@@ -132,18 +134,27 @@ export function UpdatesFeedClient({ lang, items }: { lang: Lang; items: Serializ
           {shown.map((item) => (
             <article
               key={item.slug}
-              className="group flex flex-col gap-3 p-4 transition hover:bg-slate-50/80 sm:flex-row sm:items-start sm:gap-5 sm:px-6 sm:py-4"
+              className={`group flex flex-col gap-3 p-4 transition sm:flex-row sm:items-start sm:gap-5 sm:px-6 sm:py-4 ${
+                item.featured ? "bg-red-50/45 hover:bg-red-50/75" : "hover:bg-slate-50/80"
+              }`}
             >
               {/* Left Column: Date + Tag */}
-              <div className="flex shrink-0 items-center gap-2 sm:w-36 sm:flex-col sm:items-start sm:gap-1.5">
+              <div className="flex shrink-0 flex-wrap items-center gap-2 sm:w-36 sm:flex-col sm:items-start sm:gap-1.5">
                 <time dateTime={item.date} className="font-mono text-xs font-semibold text-slate-500">
                   {item.dateLabel}
                 </time>
-                <span
-                  className={`inline-flex items-center rounded-full border px-2.5 py-0.5 text-[11px] font-semibold ${TAG_STYLES[item.tagTone]}`}
-                >
-                  {item.tag}
-                </span>
+                <div className="flex flex-wrap items-center gap-1.5">
+                  {item.featured && (
+                    <span className="inline-flex items-center rounded-full bg-red-600 px-2 py-0.5 text-[10px] font-bold text-white">
+                      {featuredLabel}
+                    </span>
+                  )}
+                  <span
+                    className={`inline-flex items-center rounded-full border px-2.5 py-0.5 text-[11px] font-semibold ${TAG_STYLES[item.tagTone]}`}
+                  >
+                    {item.tag}
+                  </span>
+                </div>
               </div>
 
               {/* Right Column: Title + 1-line impact + Official Source */}

@@ -106,6 +106,7 @@ export default async function UpdatesIndexPage({ params }: P) {
               slug: item.slug,
               date: item.date,
               dateLabel: formatDate(item.date, lang),
+              featured: Boolean(item.featured),
               tag: tx(item.tag, lang),
               tagTone: item.tagTone,
               title: tx(item.title, lang),

@@ -23,14 +23,14 @@ const guide: Guide = {
     "海外で買ったAnker等のモバイルバッテリーは国際線で中国へ持ち込めても、楕円形の中国CCCマークがないと国内線保安検査で確実に没収されます。事前チェック法とLCCの無料受託0kgの罠を解説。",
     "해외에서 산 앤커(Anker) 보조배터리는 국제선으로 중국에 들고 들어올 수 있지만, 중국 타원형 CCC 마크가 없으면 국내선 보안검색에서 압수됩니다. 사전 점검법과 저가항공 0kg 수하물 함정을 확인하세요."
   ),
-  updated: "2026-11-24",
+  updated: "2026-12-15",
   readMin: 6,
   keyPoints: [
     t4(
-      "Domestic CCC Ban (Since June 2025): Power banks without a crisp Chinese oval CCC mark are confiscated at China domestic flight security — even if ≤ 100 Wh.",
-      "国内航段严查 CCC 标（2025 年 6 月起）：没有清晰中国椭圆形 CCC 标志的充电宝一律禁止带上中国国内航班，即使容量 ≤ 100 Wh 也会被没收。",
-      "国内線のCCC規制（2025年6月〜）：鮮明な中国楕円形CCCマークがないモバイルバッテリーは、100Wh以下であっても中国国内線の保安検査で一律没収されます。",
-      "국내선 CCC 단속 (2025년 6월~): 선명한 중국 타원형 CCC 마크가 없는 보조배터리는 100Wh 이하라도 중국 국내선 보안검색에서 무조건 압수됩니다."
+      "Domestic CCC Ban (Active Now) + Dec 2026 CAAC Draft Upgrade: Power banks without a crisp Chinese oval CCC mark are confiscated on China domestic flights even if ≤100Wh (max 2 units, carry-on only). CAAC's Dec 11, 2026 draft further proposes expanding checks to international flights departing China, banning ALL in-flight use (keep switch OFF), and adopting China's GB 47372-2026 standard in 2027.",
+      "国内航段 CCC 严查（现行）+ 2026 年 12 月民航局新规升级草案：无清晰椭圆 CCC 标的充电宝在国内航班安检一律禁带（≤100Wh、每人限带 2 个、严禁托运）；民航局 12 月 11 日最新征求意见稿更拟将要求扩至境内始发国际/地区航班、明确机上全程禁用且开关须关闭，并拟在 2027 年衔接新国标 GB 47372-2026。",
+      "国内線CCC規制（現行）＋2026年12月CAAC強化案：鮮明な中国楕円CCCマークがないバッテリーは100Wh以下でも国内線で没収対象（1人2個まで・機内持込のみ）。2026年12月11日の改正案では中国発国際線への拡大・機内使用全面禁止（電源OFF）・2027年新基準GB 47372-2026導入も提案中です。",
+      "국내선 CCC 단속(현행) + 2026년 12월 CAAC 강화안: 선명한 중국 타원형 CCC 마크가 없으면 100Wh 이하라도 국내선에서 압수됩니다(1인 최대 2개·기내 휴대만 가능). 2026년 12월 11일 개정안에서는 중국 출발 국제선 확대, 기내 사용 전면 금지(전원 OFF), 2027년 신국가표준(GB 47372-2026) 도입도 추진 중입니다."
     ),
     t4(
       "Easy $14 Fix: Leave expensive overseas Anker/Belkin (CE/FCC/UL only) banks at home, or buy a CCC Xiaomi fast-charging bank in China for ¥79–¥129 (~$11–$18 USD).",
