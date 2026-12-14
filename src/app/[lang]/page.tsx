@@ -267,6 +267,7 @@ export default async function HomePage({ params }: P) {
     "@type": "Organization",
     name: SITE.name,
     url: SITE.url,
+    sameAs: SITE.socials.map((s) => s.url),
   };
 
   return (

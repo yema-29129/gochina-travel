@@ -124,6 +124,24 @@ export function Footer({ lang }: { lang: Lang }) {
                 </span>
               </div>
             </div>
+            <div className="mt-4 pt-3 border-t border-slate-800">
+              <div className="mb-2 text-[11px] font-semibold uppercase tracking-wider text-slate-500">
+                {tx(t4("Follow & Community", "官方社媒与社区", "公式SNS・コミュニティ", "공식 SNS · 커뮤니티"), lang)}
+              </div>
+              <div className="flex flex-wrap gap-1.5">
+                {SITE.socials.map((s) => (
+                  <a
+                    key={s.name}
+                    href={s.url}
+                    target="_blank"
+                    rel="noopener noreferrer me"
+                    className="rounded-md border border-slate-700 bg-slate-800/80 px-2.5 py-1 text-xs font-medium text-slate-200 transition hover:border-red-400 hover:bg-slate-800 hover:text-white"
+                  >
+                    {s.name}
+                  </a>
+                ))}
+              </div>
+            </div>
           </div>
           {FOOTER_COLS.map((c) => (
             <div key={c.titleKey}>
