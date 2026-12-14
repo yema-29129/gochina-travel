@@ -873,6 +873,128 @@ export const POLICY_UPDATES: PolicyUpdate[] = [
       },
     ],
   },
+  {
+    slug: "china-apostille-consular-legalisation-rules",
+    date: "2026-07-13",
+    tag: t4("Document & Law", "公文与法规", "公文書・法規", "공문서·법규"),
+    tagTone: "sky",
+    sourceName: t4(
+      "Ministry of Foreign Affairs — Consular Legalisation / Apostillisation to China",
+      "中国领事服务网《送中国使用的公文书的领事认证书/附加证明书手续》",
+      "中国外交部領事サービス網「中国向け公文書のアポスティーユ・領事認証手続き」",
+      "중국 외교부 영사서비스망 「중국 제출 공문서 아포스티유·영사확인 절차」"
+    ),
+    sourceUrl: "https://cs.mfa.gov.cn/lh/lsrz_149494/lzg/202607/t20260713_11981406.html",
+    journeyStep: "visa",
+    title: t4(
+      "China Apostille, Consular Legalisation, Entry Laws & Business Expat Official Handbooks (2026 Guide)",
+      "外交部来华公文认证、海牙附加证明书（Apostille）、涉外法规与商务人士指引全梳理",
+      "中国向けアポスティーユ・領事認証、出入国管理法＆ビジネス駐在公式ガイド総まとめ",
+      "중국 제출 공문서 아포스티유·영사확인, 출입국 법규 및 비즈니스 주재원 공식 가이드 총정리"
+    ),
+    seoTitle: t4(
+      "China Apostille & Consular Legalisation Rules (2026): MFA Official Guide, e-Apostille & Expat Handbooks",
+      "2026 外交部送中国公文书海牙附加证明书与领事认证新规：电子核查、涉外法规与商务指引",
+      "中国アポスティーユ・領事認証公式ルール（2026）：電子申請・出入国法・駐在ガイドまとめ",
+      "중국 아포스티유·영사확인 공식 규정 (2026): 전자신청·출입국법·비즈니스 생활 지침"
+    ),
+    summary: t4(
+      "Official MFA framework for foreign public documents used in mainland China (1-step Hague Apostille vs. 2-step Consular Legalisation), e-Apostille & online verification portals, plus plain-English China entry laws and business expat handbooks.",
+      "全面解读中国领事服务网「外国公民来华」三大核心板块：送中国公文书 1 步海牙附加证明书 vs 2 步领事认证、电子附加证明书与在线核查系统，以及外国人必知出入境法规与商务人士在华工作生活指引。",
+      "中国外交部「外国公民来華」の3大公式セクションを実用ガイド化：ハーグ締約国向け1段階アポスティーユ vs 非締約国2段階領事認証、e-Apostille＆オンライン照会、出入国法ルール、ビジネス駐在ハンドブック。",
+      "중국 외교부 '외국인 방중' 3대 핵심 공식 섹션을 실전 가이드로 정리했습니다: 헤이그 1단계 아포스티유 vs 비협약국 2단계 영사확인, e-Apostille 및 진위 확인, 출입국 법규, 비즈니스 주재원 근무·생활 지침."
+    ),
+    impactSummary: t4(
+      "Hague member documents (US, UK, Canada, Australia, Japan, Korea, EU) only need 1 Apostille—no Chinese embassy visit. Tourists don't need this, but Z-visa, marriage & business expats save weeks.",
+      "海牙缔约国（美/英/加/澳/日/韩/欧等）公文书只需本国 1 步附加证明书即可直用中国内地，免跑中国使领馆；普通游客无需办理，工作/结婚/商务人士可省 2–4 周。",
+      "ハーグ締約国（日・韓・米・英・加・豪・EU等）の公文書は自国アポスティーユ1回のみで中国本土で有効。観光は不要、就労・国際結婚・駐在の方は2〜4週間短縮できます。",
+      "헤이그 협약국(한국·일본·미국·영국·캐나다·호주·EU 등) 공문서는 자국 아포스티유 1회만으로 중국 본토에서 바로 사용 가능—관광객은 불필요, 취업·결혼·주재원은 2~4주 절약!"
+    ),
+    whatChanged: [
+      t4(
+        "Hague Apostille Member Countries (1-Step): Official documents issued by Apostille Convention members (120+ countries including the US, UK, Canada, Australia, Japan, South Korea, Singapore, and EU states) can be used directly in mainland China after receiving a single Apostille from that country's competent authority—no Chinese Embassy legalisation required.",
+        "海牙缔约国 1 步直用：120+ 缔约国（含美、英、加、澳、日、韩、新加坡及欧盟各国）出具、送中国内地使用的公文书，经本国主管机关办理「附加证明书（Apostille）」后即可直接使用，无需再办中国驻外使领馆领事认证。",
+        "ハーグ締約国は1段階で完結：日本・韓国・米国・英国・カナダ・豪州・シンガポール・EUなど120以上の締約国発行書類は、自国当局のアポスティーユのみで中国本土でそのまま使用可能（中国大使館認証不要）。",
+        "헤이그 협약국 1단계 간소화: 한국·일본·미국·영국·캐나다·호주·싱가포르·EU 등 120여 개 협약국 발급 공문서는 자국 관할 기관의 아포스티유만 받으면 중국 대사관 영사확인 없이 중국 본토에서 바로 사용할 수 있습니다."
+      ),
+      t4(
+        "Non-Member Countries & Bilateral Exceptions (2-Step): Documents from non-member states (e.g., Thailand, Malaysia, Vietnam, UAE, Qatar) and India (bilateral non-application with China) still require home-country Foreign Ministry authentication followed by Chinese Embassy/Consulate legalisation.",
+        "非缔约国与双边例外仍走 2 步：泰国、马来西亚、越南、阿联酋、卡塔尔等非缔约国，以及与中国互不适用公约的印度，其公文书仍须先经本国主管机关认证，再由中国驻当地使领馆办理领事认证。",
+        "非締約国・例外は2段階認証：タイ・マレーシア・ベトナム・UAE・カタール等の非締約国および中国と相互不適用のインドは、引き続き現地外務省＋中国大使館の2段階領事認証が必要です。",
+        "비협약국 및 예외 국가는 2단계 유지: 태국·말레이시아·베트남·UAE·카타르 등 비협약국과 중국과 협약 미적용 국가인 인도는 기존대로 자국 외교부 + 주재 중국 대사관 영사확인이 필요합니다."
+      ),
+      t4(
+        "e-Apostille & Online Verification: China MFA provides an e-Apostille Online Application Platform (consular.mfa.gov.cn/APOSTILLE/) for eligible Chinese documents going abroad, plus an instant Legalization/Apostille Verification System (consular.mfa.gov.cn/VERIFY/#/hcRzYyAdSgcx).",
+        "电子申办与官方验真：送国外使用的中国公文书现已上线「电子附加证明书在线申办平台」（consular.mfa.gov.cn/APOSTILLE/），所有中国签发证书均可在官方「在线核查系统」（consular.mfa.gov.cn/VERIFY/#/hcRzYyAdSgcx）随时验真。",
+        "電子申請＆オンライン真偽照会：中国公文書を海外で使う向けの「e-Apostilleオンライン申請」（consular.mfa.gov.cn/APOSTILLE/）および真偽照会システム（consular.mfa.gov.cn/VERIFY/#/hcRzYyAdSgcx）が公式稼働中。",
+        "전자 신청 및 진위 검증: 중국 공문서 해외 제출용 '전자 아포스티유 플랫폼'(consular.mfa.gov.cn/APOSTILLE/)과 실시간 진위 확인 시스템(consular.mfa.gov.cn/VERIFY/#/hcRzYyAdSgcx)이 공식 운영 중입니다."
+      ),
+      t4(
+        "Official Legal & Business Expat Handbooks Published: MFA's Visiting China portal also consolidates China's Exit and Entry Administration Law, Foreigner Regulations, Guide to Payment Services in China, and Guide to Working and Living in China for Business Expatriates—all distilled into our 3 new plain-English guides below.",
+        "同步配套涉外法规与商务指引：外交部「外国公民来华」频道还汇总了《出境入境管理法》《外国人入境出境管理条例》《在华支付指南》及《外国商务人士在华工作生活指引》，我们已全部拆解为下方 3 篇实操攻略。",
+        "出入国法・ビジネス駐在公式ガイドも一挙整理：外交部の「外国公民来華」セクションで公開されている出入国管理法・決済ガイド・ビジネス駐在ガイドも、下の3本の日本語解説ガイドにわかりやすくまとめました。",
+        "출입국 법령·비즈니스 주재원 공식 핸드북 동시 정리: 외교부 '외국인 방중' 채널의 출입국관리법, 결제 가이드, 외국 비즈니스 인사 근무·생활 지침도 아래 3편의 실전 한국어 가이드로 알기 쉽게 정리했습니다."
+      ),
+    ],
+    whoAffected: t4(
+      "Foreigners moving to China for work (Z visa), marriage/family reunion (Q1/S1), study, property/inheritance POAs, or setting up a company—plus business travelers and expats wanting clear rules on China's laws, +86 SIMs, banking, and taxes. Short-term tourists do NOT need an Apostille.",
+      "计划来华工作（Z 签）、结婚探亲（Q1/S1）、留学、处理涉华房产/继承委托或设立外企的外籍人士，以及需要了解中国出入境红线、开卡办税的外国商务人士（普通短期游客无需办理公文认证）。",
+      "中国への就労赴任（Zビザ）・国際結婚/家族帯同・留学・不動産委任状・法人設立を行う方、および中国の出入国ルールや生活インフラを把握したいビジネス渡航者（短期観光はアポスティーユ不要）。",
+      "중국 취업(Z비자)·결혼/가족초청·유학·부동산 위임장·법인 설립을 준비 중인 외국인과 중국 출입국 법규·생활 정착 절차가 필요한 비즈니스 방문객 및 주재원(단기 관광객은 아포스티유 불필요)."
+    ),
+    actionSteps: [
+      t4(
+        "Check whether your issuing country is a Hague Apostille member (and remember India is an exception with China) in our complete China Apostille & Legalisation Guide before paying any agency.",
+        "花钱找代办前，先在我们的《海牙附加证明书与领事认证攻略》核对文件签发国是否属海牙缔约国（特别注意印度与中国互不适用）。",
+        "代行業者に依頼する前に、下の「中国アポスティーユ・領事認証ガイド」で発行国がハーグ締約国か（インド例外に注意）を確認しましょう。",
+        "대행사에 비용을 내기 전에 먼저 아래 '중국 아포스티유·영사확인 가이드'에서 발급국의 헤이그 협약 여부(인도 예외 주의)를 확인하세요."
+      ),
+      t4(
+        "Confirm with your Chinese employer, school, or bureau whether they need a paper Apostille original and a locally stamped Chinese translation.",
+        "提前向中国接收单位确认是否必须提交纸质原件，以及是否要求到中国境内找有资质翻译公司盖章翻译。",
+        "中国側の提出先（会社・学校・公安局等）に、紙原本が必要か・中国国内での公認翻訳が必要かを事前確認してください。",
+        "중국 제출처(회사·학교·공안국 등)에 종이 원본이 필수인지, 중국 현지 공인 번역본이 필요한지 사전에 확인하세요."
+      ),
+      t4(
+        "Review China's Entry & Exit Laws Guide (24h police registration, ¥500/day overstay rule, carrying your passport) and Business Expat First-30-Day Playbook before arrival.",
+        "登机前顺手看完《外国人必知的中国出入境法律红线》与《外国商务人士在华工作生活全指南》，一次理清 24 小时住宿登记、+86 手机卡、银行开户与完税汇款流程。",
+        "渡航前に「中国出入国法ガイド」と「ビジネス駐在30日ガイド」も合わせて確認し、24時間宿泊登録・+86 SIM・口座開設・納税証明の流れを把握しておきましょう。",
+        "출국 전 '중국 출입국 법규 가이드'와 '비즈니스·주재원 첫 30일 가이드'도 함께 확인해 24시간 주숙등기, +86 유심, 은행 계좌, 납세증명 절차를 미리 익혀 두세요."
+      ),
+    ],
+    toolIds: ["visa-checker", "payment-fee-calculator"],
+    guideSlugs: ["china-apostille-legalisation", "china-entry-exit-laws-foreigners", "working-living-china-business-expats"],
+    faq: [
+      {
+        q: t4(
+          "Do tourists entering China visa-free need an Apostille?",
+          "免签去中国旅游需要办海牙附加证明书（Apostille）吗？",
+          "ビザ免除で中国観光に行く場合、アポスティーユは必要ですか？",
+          "무비자로 중국 관광을 갈 때 아포스티유가 필요한가요?"
+        ),
+        a: t4(
+          "No. Apostilles and consular legalisation are only for submitting official civil, academic, criminal-record, or legal documents (e.g., work permits, marriage registration, property POAs) to authorities in China.",
+          "完全不需要。海牙附加证明书和领事认证仅用于向中国政府、用人单位、法院或银行提交学历、无犯罪、结婚/出生证或委托书等正式公文书。",
+          "不要です。アポスティーユ・領事認証は、就労ビザ・婚姻届・不動産委任状などの公文書を中国当局へ提出する場合のみ必要です。",
+          "전혀 필요 없습니다. 아포스티유와 영사확인은 취업허가·혼인신고·부동산 위임장 등 공식 공문서를 중국 기관에 제출할 때만 필요합니다."
+        ),
+      },
+      {
+        q: t4(
+          "Where is China's official online verification system for Apostilles?",
+          "中国签发的附加证明书或领事认证书在哪里在线查真伪？",
+          "中国発行のアポスティーユ・領事認証の真偽照会サイトはどこですか？",
+          "중국 발급 아포스티유·영사확인서 온라인 진위 확인 사이트는 어디인가요?"
+        ),
+        a: t4(
+          "Use the official MFA Legalization/Apostille Verification System at https://consular.mfa.gov.cn/VERIFY/#/hcRzYyAdSgcx (and apply for Chinese e-Apostilles at https://consular.mfa.gov.cn/APOSTILLE/).",
+          "请访问中国外交部官方「领事认证/附加证明书在线核查系统」：https://consular.mfa.gov.cn/VERIFY/#/hcRzYyAdSgcx（电子附加证明书在线申办入口：https://consular.mfa.gov.cn/APOSTILLE/）。",
+          "中国外交部公式オンライン照会システム（https://consular.mfa.gov.cn/VERIFY/#/hcRzYyAdSgcx）から確認できます（電子申請は https://consular.mfa.gov.cn/APOSTILLE/）。",
+          "중국 외교부 공식 진위 확인 시스템(https://consular.mfa.gov.cn/VERIFY/#/hcRzYyAdSgcx)에서 확인하실 수 있습니다(전자 신청은 https://consular.mfa.gov.cn/APOSTILLE/)."
+        ),
+      },
+    ],
+  },
 ];
 
 /** All policy updates sorted newest-first. */

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import type { ReactNode } from "react";
 import { ArrowRight, Info, Lightbulb, AlertTriangle, OctagonAlert } from "lucide-react";
 import { href, Lang, tx } from "@/lib/i18n";
 import type { Block } from "@/data/types";
@@ -33,6 +34,44 @@ const TONE = {
   danger: { cls: "border-red-200 border-l-4 border-l-red-600 bg-red-50/40 text-red-950", Icon: OctagonAlert, ic: "text-red-600" },
 };
 
+/** Render plain guide text with clickable https:// links and **bold** spans. */
+function RichText({ text }: { text: string }) {
+  const tokenRe = /(https?:\/\/[^\s<>"'）)，。；、]+|\*\*[^*]+\*\*)/g;
+  const parts = text.split(tokenRe);
+  return (
+    <>
+      {parts.map((part, idx): ReactNode => {
+        if (!part) return null;
+        if (part.startsWith("http://") || part.startsWith("https://")) {
+          const clean = part.replace(/[.,;:!?)]+$/, "");
+          const trail = part.slice(clean.length);
+          return (
+            <span key={idx}>
+              <a
+                href={clean}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="break-all font-medium text-red-700 underline underline-offset-2 hover:text-red-800"
+              >
+                {clean}
+              </a>
+              {trail}
+            </span>
+          );
+        }
+        if (part.startsWith("**") && part.endsWith("**") && part.length > 4) {
+          return (
+            <strong key={idx} className="font-semibold text-slate-900">
+              {part.slice(2, -2)}
+            </strong>
+          );
+        }
+        return part;
+      })}
+    </>
+  );
+}
+
 export function Blocks({ blocks, lang }: { blocks: Block[]; lang: Lang }) {
   return (
     <>
@@ -46,14 +85,14 @@ export function Blocks({ blocks, lang }: { blocks: Block[]; lang: Lang }) {
 function BlockView({ b, lang }: { b: Block; lang: Lang }) {
   switch (b.type) {
     case "p":
-      return <p className="my-4 leading-relaxed text-slate-700">{tx(b.text, lang)}</p>;
+      return <p className="my-4 leading-relaxed text-slate-700"><RichText text={tx(b.text, lang)} /></p>;
     case "list":
       return (
         <ul className="my-4 space-y-2">
           {b.items.map((it, i) => (
             <li key={i} className="flex gap-2.5 leading-relaxed text-slate-700">
               <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-slate-400" />
-              <span>{tx(it, lang)}</span>
+              <span><RichText text={tx(it, lang)} /></span>
             </li>
           ))}
         </ul>
@@ -66,7 +105,7 @@ function BlockView({ b, lang }: { b: Block; lang: Lang }) {
               <span className="absolute -left-[35px] top-0.5 flex h-6 w-6 items-center justify-center rounded-full bg-slate-900 text-xs font-bold text-white">
                 {i + 1}
               </span>
-              <span>{tx(it, lang)}</span>
+              <span><RichText text={tx(it, lang)} /></span>
             </li>
           ))}
         </ol>
@@ -118,7 +157,7 @@ function BlockView({ b, lang }: { b: Block; lang: Lang }) {
                               : "text-slate-700"
                       }`}
                     >
-                      {tx(cell, lang)}
+                      <RichText text={tx(cell, lang)} />
                     </td>
                   ))}
                 </tr>
@@ -135,7 +174,7 @@ function BlockView({ b, lang }: { b: Block; lang: Lang }) {
           <t.Icon className={`mt-0.5 h-5 w-5 shrink-0 ${t.ic}`} />
           <div className="text-sm leading-relaxed">
             {b.title && <div className="mb-1 font-bold text-slate-900">{tx(b.title, lang)}</div>}
-            <div>{tx(b.text, lang)}</div>
+            <div><RichText text={tx(b.text, lang)} /></div>
           </div>
         </div>
       );

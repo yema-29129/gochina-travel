@@ -7,6 +7,8 @@ import chinaTouristVisaL from "./china-tourist-visa-l";
 import specialVisaFree from "./special-visa-free";
 import onlineArrivalCard from "./online-arrival-card";
 import arrivalImmigration from "./arrival-immigration";
+import chinaApostilleLegalisation from "./china-apostille-legalisation";
+import chinaEntryExitLawsForeigners from "./china-entry-exit-laws-foreigners";
 // Money & Internet
 import alipayWechatPay from "./alipay-wechat-pay";
 import atmCashDcc from "./atm-cash-dcc";
@@ -37,6 +39,7 @@ import whatToPackForChina from "./what-to-pack-for-china";
 import attractionTickets from "./attraction-tickets";
 import whenToGo from "./when-to-go";
 import safetyHealth from "./safety-health";
+import workingLivingChinaBusinessExpats from "./working-living-china-business-expats";
 
 export const GUIDES: Guide[] = [
   visaFreeCountries,
@@ -45,6 +48,8 @@ export const GUIDES: Guide[] = [
   specialVisaFree,
   onlineArrivalCard,
   arrivalImmigration,
+  chinaApostilleLegalisation,
+  chinaEntryExitLawsForeigners,
   alipayWechatPay,
   atmCashDcc,
   sendingMoneyToChina,
@@ -71,6 +76,7 @@ export const GUIDES: Guide[] = [
   attractionTickets,
   whenToGo,
   safetyHealth,
+  workingLivingChinaBusinessExpats,
 ];
 
 export const getGuide = (slug: string) => GUIDES.find((g) => g.slug === slug);

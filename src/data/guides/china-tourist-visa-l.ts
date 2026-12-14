@@ -230,7 +230,7 @@ const guide: Guide = {
       ),
     },
   ],
-  related: ["visa-free-countries", "240-hour-transit", "hotels-in-china", "arrival-immigration"],
+  related: ["visa-free-countries", "240-hour-transit", "china-apostille-legalisation", "china-entry-exit-laws-foreigners"],
 };
 
 export default guide;
