@@ -2,15 +2,42 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
-import { Globe, Menu, X, Megaphone, ChevronRight } from "lucide-react";
-import { LANGS, LANG_LABEL, Lang, href, t4, tx } from "@/lib/i18n";
+import { useEffect, useRef, useState } from "react";
+import { Globe, Menu, X, Megaphone, ChevronRight, Check } from "lucide-react";
+import { LANGS, Lang, href, t4, tx } from "@/lib/i18n";
 import { UI } from "@/data/ui";
+
+const LANG_MENU_NAMES: Record<Lang, { native: string; code: string }> = {
+  en: { native: "English", code: "EN" },
+  zh: { native: "中文", code: "ZH" },
+  ja: { native: "日本語", code: "JA" },
+  ko: { native: "한국어", code: "KO" },
+};
 
 export function Header({ lang }: { lang: Lang }) {
   const t = UI[lang];
   const pathname = usePathname() || `/${lang}`;
   const [open, setOpen] = useState(false);
+  const [langOpen, setLangOpen] = useState(false);
+  const langMenuRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!langOpen) return;
+    const onPointerDown = (e: MouseEvent) => {
+      if (langMenuRef.current && !langMenuRef.current.contains(e.target as Node)) {
+        setLangOpen(false);
+      }
+    };
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setLangOpen(false);
+    };
+    document.addEventListener("mousedown", onPointerDown);
+    document.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.removeEventListener("mousedown", onPointerDown);
+      document.removeEventListener("keydown", onKeyDown);
+    };
+  }, [langOpen]);
 
   const links = [
     { path: "/visa", label: t.nav.visa },
@@ -63,24 +90,71 @@ export function Header({ lang }: { lang: Lang }) {
           </nav>
 
           <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
-            <div className="flex shrink-0 items-center rounded-lg border border-slate-200 p-0.5">
-              <Globe className="ml-1.5 mr-0.5 hidden h-4 w-4 text-slate-500 sm:block" />
-              {LANGS.map((l) => (
-                <Link
-                  key={l}
-                  href={switchTo(l)}
-                  hrefLang={l === "zh" ? "zh-CN" : l}
-                  className={`whitespace-nowrap rounded-md px-1.5 py-1 text-[11px] font-semibold sm:px-2 sm:text-sm ${l === lang ? "bg-slate-900 text-white" : "text-slate-600 hover:bg-slate-100"}`}
+            <div ref={langMenuRef} className="relative">
+              <button
+                type="button"
+                aria-label={tx(t4("Switch language", "切换语言", "言語を切り替え", "언어 변경"), lang)}
+                title={`${tx(t4("Language", "语言", "言語", "언어"), lang)}: ${LANG_MENU_NAMES[lang].native}`}
+                aria-haspopup="menu"
+                aria-expanded={langOpen}
+                onClick={() => {
+                  setLangOpen((v) => !v);
+                  setOpen(false);
+                }}
+                className={`flex h-9 w-9 items-center justify-center rounded-lg border transition ${
+                  langOpen
+                    ? "border-slate-900 bg-slate-900 text-white"
+                    : "border-slate-200 bg-white text-slate-700 hover:border-slate-300 hover:bg-slate-50 hover:text-slate-900"
+                }`}
+              >
+                <Globe className="h-[18px] w-[18px]" />
+              </button>
+
+              {langOpen && (
+                <div
+                  role="menu"
+                  aria-label={tx(t4("Language options", "语言列表", "言語一覧", "언어 선택"), lang)}
+                  className="absolute right-0 top-full z-50 mt-2 w-44 overflow-hidden rounded-xl border border-slate-200 bg-white p-1.5 shadow-lg shadow-slate-900/10"
                 >
-                  {LANG_LABEL[l]}
-                </Link>
-              ))}
+                  <div className="px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-slate-400">
+                    {tx(t4("Language", "选择语言", "言語を選択", "언어 선택"), lang)}
+                  </div>
+                  {LANGS.map((l) => {
+                    const active = l === lang;
+                    return (
+                      <Link
+                        key={l}
+                        role="menuitem"
+                        href={switchTo(l)}
+                        hrefLang={l === "zh" ? "zh-CN" : l}
+                        onClick={() => setLangOpen(false)}
+                        className={`flex items-center justify-between rounded-lg px-2.5 py-2 text-sm transition ${
+                          active
+                            ? "bg-red-50 font-semibold text-red-700"
+                            : "font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900"
+                        }`}
+                      >
+                        <span className="flex items-center gap-2">
+                          <span className="w-6 text-[11px] font-bold tracking-wide text-slate-400">
+                            {LANG_MENU_NAMES[l].code}
+                          </span>
+                          <span>{LANG_MENU_NAMES[l].native}</span>
+                        </span>
+                        {active && <Check className="h-4 w-4 text-red-600" />}
+                      </Link>
+                    );
+                  })}
+                </div>
+              )}
             </div>
             <button
               type="button"
               aria-label="Menu"
-              onClick={() => setOpen(!open)}
-              className="shrink-0 rounded-lg border border-slate-200 p-2 lg:hidden"
+              onClick={() => {
+                setOpen(!open);
+                setLangOpen(false);
+              }}
+              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-50 lg:hidden"
             >
               {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
             </button>
