@@ -22,13 +22,10 @@ export const SITE = {
     sidebar: process.env.NEXT_PUBLIC_ADSENSE_SLOT_SIDEBAR || "",
     footer: process.env.NEXT_PUBLIC_ADSENSE_SLOT_FOOTER || "",
   },
-  /** Official social channels (used in Footer & Organization JSON-LD sameAs). */
+  /** Official travel-vertical social channels (used in Footer & Organization JSON-LD sameAs). */
   socials: [
-    { name: "X", url: "https://x.com/JohnnyM95177361" },
-    { name: "Threads", url: "https://www.threads.com/@johnny.mashuya" },
-    { name: "Facebook", url: "https://www.facebook.com/profile.php?id=61597264305091" },
-    { name: "Reddit", url: "https://www.reddit.com/user/Curious_Ad5500/" },
     { name: "Naver Blog", url: "https://blog.naver.com/junhotrip26" },
+    { name: "Reddit", url: "https://www.reddit.com/user/Curious_Ad5500/" },
   ] as const,
 };
 
