@@ -1,5 +1,4 @@
 import type { Metadata, Viewport } from "next";
-import Script from "next/script";
 import { notFound } from "next/navigation";
 import "../globals.css";
 import { HTML_LANG, LANGS, isLang } from "@/lib/i18n";
@@ -50,8 +49,6 @@ export default async function LangLayout({
   const { lang } = await params;
   if (!isLang(lang)) notFound();
 
-  const enableAdsense = process.env.NEXT_PUBLIC_ENABLE_ADSENSE === "true" && !!SITE.adsenseClient;
-
   return (
     <html lang={HTML_LANG[lang]}>
       <head>
@@ -75,13 +72,11 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());`,
           }}
         />
-        {enableAdsense && (
-          <Script
-            id="adsense"
+        {SITE.adsenseClient && (
+          <script
             async
-            strategy="afterInteractive"
-            crossOrigin="anonymous"
             src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${SITE.adsenseClient}`}
+            crossOrigin="anonymous"
           />
         )}
         <script
