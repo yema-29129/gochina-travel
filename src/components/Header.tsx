@@ -110,42 +110,46 @@ export function Header({ lang }: { lang: Lang }) {
                 <Globe className="h-[18px] w-[18px]" />
               </button>
 
-              {langOpen && (
-                <div
-                  role="menu"
-                  aria-label={tx(t4("Language options", "语言列表", "言語一覧", "언어 선택"), lang)}
-                  className="absolute right-0 top-full z-50 mt-2 w-44 overflow-hidden rounded-xl border border-slate-200 bg-white p-1.5 shadow-lg shadow-slate-900/10"
-                >
-                  <div className="px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-slate-400">
-                    {tx(t4("Language", "选择语言", "言語を選択", "언어 선택"), lang)}
-                  </div>
-                  {LANGS.map((l) => {
-                    const active = l === lang;
-                    return (
-                      <Link
-                        key={l}
-                        role="menuitem"
-                        href={switchTo(l)}
-                        hrefLang={l === "zh" ? "zh-CN" : l}
-                        onClick={() => setLangOpen(false)}
-                        className={`flex items-center justify-between rounded-lg px-2.5 py-2 text-sm transition ${
-                          active
-                            ? "bg-red-50 font-semibold text-red-700"
-                            : "font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900"
-                        }`}
-                      >
-                        <span className="flex items-center gap-2">
-                          <span className="w-6 text-[11px] font-bold tracking-wide text-slate-400">
-                            {LANG_MENU_NAMES[l].code}
-                          </span>
-                          <span>{LANG_MENU_NAMES[l].native}</span>
-                        </span>
-                        {active && <Check className="h-4 w-4 text-red-600" />}
-                      </Link>
-                    );
-                  })}
+              <div
+                role="menu"
+                aria-hidden={!langOpen}
+                aria-label={tx(t4("Language options", "语言列表", "言語一覧", "언어 선택"), lang)}
+                className={`absolute right-0 top-full z-50 mt-2 w-44 origin-top-right overflow-hidden rounded-xl border border-slate-200 bg-white p-1.5 shadow-lg shadow-slate-900/10 transition duration-150 ${
+                  langOpen
+                    ? "pointer-events-auto visible scale-100 opacity-100"
+                    : "pointer-events-none invisible scale-95 opacity-0"
+                }`}
+              >
+                <div className="px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-slate-400">
+                  {tx(t4("Language", "选择语言", "言語を選択", "언어 선택"), lang)}
                 </div>
-              )}
+                {LANGS.map((l) => {
+                  const active = l === lang;
+                  return (
+                    <Link
+                      key={l}
+                      role="menuitem"
+                      tabIndex={langOpen ? 0 : -1}
+                      href={switchTo(l)}
+                      hrefLang={l === "zh" ? "zh-Hans" : l}
+                      onClick={() => setLangOpen(false)}
+                      className={`flex items-center justify-between rounded-lg px-2.5 py-2 text-sm transition ${
+                        active
+                          ? "bg-red-50 font-semibold text-red-700"
+                          : "font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900"
+                      }`}
+                    >
+                      <span className="flex items-center gap-2">
+                        <span className="w-6 text-[11px] font-bold tracking-wide text-slate-400">
+                          {LANG_MENU_NAMES[l].code}
+                        </span>
+                        <span>{LANG_MENU_NAMES[l].native}</span>
+                      </span>
+                      {active && <Check className="h-4 w-4 text-red-600" />}
+                    </Link>
+                  );
+                })}
+              </div>
             </div>
             <button
               type="button"
