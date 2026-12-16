@@ -102,6 +102,65 @@ export default async function PrivacyPage({ params }: P) {
             <p className="mt-2 leading-relaxed text-slate-700">{tx(s.p, lang)}</p>
           </section>
         ))}
+        <section className="rounded-xl border border-slate-200 bg-slate-50 p-6 text-sm leading-relaxed text-slate-700">
+          <h2 className="text-base font-bold text-slate-900">
+            {tx(
+              t4(
+                "Google Advertising & Privacy Controls",
+                "Google 广告与隐私管理官方入口",
+                "Google 広告・プライバシー設定公式リンク",
+                "Google 광고 및 개인정보 설정 공식 링크"
+              ),
+              lang
+            )}
+          </h2>
+          <ul className="mt-3 list-disc space-y-2 pl-5">
+            <li>
+              <a
+                href="https://policies.google.com/technologies/partner-sites"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-medium text-red-700 underline underline-offset-2 hover:text-red-800"
+              >
+                {tx(
+                  t4(
+                    "How Google uses data when you use our partners' sites or apps",
+                    "Google 如何在您使用合作伙伴网站或应用时使用数据",
+                    "Google のサービスを使用するサイトやアプリから収集した情報の Google による使用",
+                    "파트너 사이트 또는 앱을 사용할 때 Google에서 데이터를 사용하는 방식"
+                  ),
+                  lang
+                )}
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://adssettings.google.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-medium text-red-700 underline underline-offset-2 hover:text-red-800"
+              >
+                {tx(
+                  t4("Google Ads Settings (Opt out of personalized ads)", "Google 广告设置（管理或退出个性化广告）", "Google 広告設定（パーソナライズ広告の管理・無効化）", "Google 광고 설정 (맞춤형 광고 관리 및 해제)"),
+                  lang
+                )}
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.aboutads.info/choices/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-medium text-red-700 underline underline-offset-2 hover:text-red-800"
+              >
+                {tx(
+                  t4("Digital Advertising Alliance (aboutads.info) Opt-Out", "第三方广告退出工具（aboutads.info）", "第三者配信広告のオプトアウト（aboutads.info）", "제3자 맞춤형 광고 수신 거부 (aboutads.info)"),
+                  lang
+                )}
+              </a>
+            </li>
+          </ul>
+        </section>
       </div>
     </>
   );

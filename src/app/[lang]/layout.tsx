@@ -97,22 +97,7 @@ gtag('js', new Date());`,
             }}
           />
         )}
-        <script
-          data-noptimize="1"
-          data-cfasync="false"
-          data-wpfc-render="false"
-          data-no-defer="1"
-          data-cmp-ab="2"
-          dangerouslySetInnerHTML={{
-            __html: `(function () {
-  var script = document.createElement("script");
-  script.async = 1;
-  script.setAttribute("data-cmp-ab","2");
-  script.src = 'https://emrldtp.cc/NjA2Mjk0.js?t=606294';
-  document.head.appendChild(script);
-})();`,
-          }}
-        />
+        {/* Third-party Travelpayouts emrldtp.cc script paused during Google AdSense review (returned HTTP 403). */}
       </head>
       <body className="min-h-screen bg-slate-50 text-slate-900 antialiased">
         {lang === "zh" && (
