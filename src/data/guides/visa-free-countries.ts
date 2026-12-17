@@ -279,19 +279,19 @@ const guide: Guide = {
     {
       id: "hainan-and-regional",
       heading: t4(
-        "Bonus: Hainan Island 30-day visa-free (61 countries) & cruise/tour schemes",
-        "补充福利：海南岛 61 国 30 天免签与邮轮/港澳团免签",
-        "おまけ：海南島30日間ビザ免除（61カ国）＆クルーズ・港澳ツアー免除",
-        "추가 혜택: 하이난 61개국 30일 무비자 및 크루즈·홍콩/마카오 단체 무비자"
+        "Bonus: Hainan Island 30-day visa-free (81 countries / 108 total) & cruise/tour schemes",
+        "补充福利：海南岛 81 国 30 天免签（叠加共 108 国）与邮轮/港澳团免签",
+        "おまけ：海南島30日間ビザ免除（81カ国／計108カ国）＆クルーズ・港澳ツアー免除",
+        "추가 혜택: 하이난 81개국 30일 무비자(총 108개국) 및 크루즈·홍콩/마카오 단체 무비자"
       ),
       blocks: [
         {
           type: "p",
           text: t4(
-            "Even if your passport is NOT on the nationwide 30-day list (for example, the USA, Indonesia, Vietnam, the Philippines, Ukraine or Kazakhstan), you can still visit tropical Hainan Island (Sanya & Haikou) visa-free for up to 30 days under Hainan's dedicated 61-country policy—no tour group required!",
-            "即使你的护照不在全国 30 天免签名单上（例如美国、印度尼西亚、越南、菲律宾、乌克兰、哈萨克斯坦等），依然可以凭海南专属的 61 国免签政策，个人直接免签飞往海南岛（三亚/海口）停留最长 30 天——无需跟团！",
-            "全国の30日ビザ免除リストに入っていない国籍（米国・インドネシア・ベトナム・フィリピン・ウクライナ・カザフスタン等）でも、海南島独自の61カ国ビザ免除を使えば、ツアー参加不要の個人旅行で三亜・海口へ最長30日間ビザなし滞在できます。",
-            "전국 30일 무비자 대상국이 아닌 여권(예: 미국, 인도네시아, 베트남, 필리핀, 우크라이나, 카자흐스탄 등)이라도 하이난 전용 61개국 무비자 정책을 이용하면 패키지 투어 없이 개인 여행으로 싼야·하이커우에 최대 30일간 무비자로 머물 수 있습니다."
+            "Even if your passport is NOT on the nationwide 30-day list (for example, the USA, Indonesia, Vietnam, the Philippines, Laos, Nepal, Jordan, Jamaica or Ukraine), you can still visit tropical Hainan Island (Sanya & Haikou) visa-free for up to 30 days under Hainan's dedicated 81-country policy (expanded by 20 countries on Dec 18, 2026; 108 total with nationwide policies)—no tour group required!",
+            "即使你的护照不在全国 30 天免签名单上（例如美国、印度尼西亚、越南、菲律宾、老挝、尼泊尔、约旦、牙买加、乌克兰等），依然可以凭海南专属 81 国免签政策（2026 年 12 月 18 日起新增 20 国；叠加全国免签共 108 国），个人直接免签飞往海南岛（三亚/海口）停留最长 30 天——无需跟团！",
+            "全国の30日ビザ免除リストに入っていない国籍（米国・インドネシア・ベトナム・フィリピン・ラオス・ネパール・ヨルダン等）でも、2026年12月18日に20カ国追加された海南島独自の81カ国ビザ免除（全国枠込み108カ国）を使えば、ツアー不要の個人旅行で三亜・海口へ最長30日間ビザなし滞在できます。",
+            "전국 30일 무비자 대상국이 아닌 여권(예: 미국, 인도네시아, 베트남, 필리핀, 라오스, 네팔, 요르단 등)이라도 2026년 12월 18일 20개국이 추가된 하이난 전용 81개국 무비자(총 108개국)로 패키지 투어 없이 개인 여행으로 싼야·하이커우에 최대 30일간 무비자로 머물 수 있습니다."
           ),
         },
         {
@@ -304,10 +304,10 @@ const guide: Guide = {
             [
               t4("Hainan 30-Day Visa-Free", "海南岛 30 天免签", "海南島30日間ビザ免除", "하이난 30일 무비자"),
               t4(
-                "61 countries (including USA, UK, Canada, EU, Russia, Japan, Korea, Australia, Indonesia, Vietnam, Philippines, etc.). Must arrive at a Hainan port (Haikou HAK / Sanya SYX) and stay strictly within Hainan Province.",
-                "覆盖 61 国（含美、英、加、欧盟、俄、日、韩、澳、印尼、越南、菲律宾等）。须从海口/三亚等海南口岸入境，且活动范围严格限定在海南省内，不可直接飞往内地其他省份。",
-                "61カ国対象（米・英・加・EU・露・日・韓・豪・インドネシア・ベトナム・フィリピン等）。海口（HAK）・三亜（SYX）など海南省の口岸から入国し、滞在・行動は海南省内に厳格限定。",
-                "61개국 대상(미국·영국·캐나다·EU·러시아·한국·일본·호주·인도네시아·베트남·필리핀 등). 하이커우(HAK)·싼야(SYX) 등 하이난 입국항으로 입국해야 하며 활동 범위가 하이난성 내로 엄격히 제한됩니다."
+                "81 dedicated countries from Dec 18, 2026 (108 total with nationwide visa-free — incl. USA, Indonesia, Vietnam, Philippines, Laos, Nepal, Jordan, Jamaica, Bolivia, Tanzania, etc.). Enter via Haikou (HAK)/Sanya (SYX) and stay within Hainan Province (24h transit via Guangzhou Baiyun Airport CAN allowed from Feb 1, 2027).",
+                "2026 年 12 月 18 日起专项覆盖 81 国（叠加全国免签共 108 国，含美、印尼、越、菲、老挝、尼泊尔、约旦、牙买加、玻利维亚、坦桑尼亚等）。须经海口/三亚等海南口岸入境并限海南省内停留（2027 年 2 月 1 日起允许经广州白云机场 24 小时中转）。",
+                "2026年12月18日より専用81カ国対象（全国枠込み108カ国：米・インドネシア・ベトナム・フィリピン・ラオス・ネパール等）。海口（HAK）・三亜（SYX）から入国し海南省内限定滞在（2027年2月1日より広州白雲空港24時間乗継可）。",
+                "2026년 12월 18일부터 전용 81개국(총 108개국: 미국·인도네시아·베트남·필리핀·라오스·네팔 등). 하이커우(HAK)·싼야(SYX) 입국 및 하이난성 내 체류 한정(2027년 2월 1일부터 광저우 바이윈 공항 24시간 경유 허용)."
               ),
             ],
             [

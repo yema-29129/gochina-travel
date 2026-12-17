@@ -33,6 +33,142 @@ export interface PolicyUpdate {
 
 export const POLICY_UPDATES: PolicyUpdate[] = [
   {
+    slug: "hainan-visa-free-expanded-81-countries-2026",
+    date: "2026-12-17",
+    tag: t4("Visa Policy", "签证政策", "ビザ政策", "비자 정책"),
+    tagTone: "emerald",
+    sourceName: t4(
+      "National Immigration Administration (NIA) — 6 Hainan FTP Measures (Dec 17, 2026)",
+      "中国国家移民管理局《支持高标准建设海南自由贸易港 6 项政策措施》（2026-12-17）",
+      "中国国家移民管理局（NIA）「海南自由貿易港6項支援措置」（2026-12-17）",
+      "중국 국가이민관리국(NIA) 「하이난 자유무역항 6대 지원 조치」 (2026-12-17)"
+    ),
+    sourceUrl: "https://en.nia.gov.cn/",
+    journeyStep: "visa",
+    title: t4(
+      "Hainan Adds 20 New 30-Day Visa-Free Countries (Now 81 Dedicated / 108 Total) + Guangzhou Airport Transit",
+      "官宣：12 月 18 日起新增 20 国免签入境海南（专项扩至 81 国 / 叠加共 108 国），2027 年 2 月可经广州中转",
+      "【速報】海南島30日ビザ免除に20カ国追加（計81カ国／全国枠込み108カ国）＋広州白雲空港経由に対応",
+      "[속보] 12월 18일부터 하이난 30일 무비자 20개국 추가 (전용 81개국·총 108개국) + 광저우 공항 경유 허용"
+    ),
+    seoTitle: t4(
+      "Hainan Visa-Free Expanded by 20 Countries (Dec 18, 2026): Full 81-Country List & 6 NIA Measures",
+      "2026 年 12 月 18 日起新增 20 国免签入境海南：81 国完整名单、180 天医疗停留与广州中转新规",
+      "海南島ビザ免除20カ国追加（2026年12月18日〜）：全81カ国・広州空港経由・医療180日滞在まとめ",
+      "하이난 30일 무비자 20개국 확대 (2026년 12월 18일 시행): 81개국 명단·광저우 경유·의료 180일 체류"
+    ),
+    summary: t4(
+      "On Dec 17, 2026, China's NIA announced 6 major Hainan Free Trade Port measures: adding 20 new countries to Hainan's 30-day visa-free list from Dec 18 (81 dedicated / 108 total), e-channel exit clearance, 180-day Boao medical stays, and Guangzhou Baiyun Airport (CAN) 24h transit starting Feb 1, 2027.",
+      "2026 年 12 月 17 日，国家移民管理局发布支持高标准建设海南自贸港 6 项新政：12 月 18 日起新增摩尔多瓦、老挝、尼泊尔、约旦、瓦努阿图等 20 国 30 天免签入境海南（专项增至 81 国、叠加全国免签达 108 国），并配套快捷通道出境、博鳌 180 天医疗停留及 2027 年 2 月起经广州白云机场 24 小时中转入出境。",
+      "2026年12月17日、中国国家移民管理局（NIA）は海南自由貿易港向け6大新措置を発表。12月18日よりモルドバ・ラオス・ネパール・ヨルダン等20カ国を海南30日ビザ免除に追加（専用81カ国／全国枠込み108カ国）、自動化ゲート出国・医療180日滞在・2027年2月からの広州白雲空港経由に対応します。",
+      "2026년 12월 17일 중국 국가이민관리국(NIA)은 하이난 자유무역항 6대 신정책을 발표했습니다. 12월 18일부터 몰도바·라오스·네팔·요르단 등 20개국을 하이난 30일 무비자에 추가(전용 81개국·총 108개국)하고, 자동출국심사·보아오 180일 의료 체류 및 2027년 2월 광저우 바이윈 공항 24시간 경유를 도입합니다."
+    ),
+    impactSummary: t4(
+      "Effective Dec 18, 2026: 20 more countries get 30-day visa-free entry to Hainan (now 81 dedicated / 108 total), plus from Feb 1, 2027 Hainan visa-free travelers can connect via Guangzhou Baiyun Airport (CAN) within 24 hours.",
+      "2026 年 12 月 18 日起生效：海南 30 天免签新增 20 国至 81 国（叠加全国免签共 108 国）；2027 年 2 月 1 日起还允许经广州白云机场 24 小时内中转往返海南！",
+      "2026年12月18日施行：海南30日ビザ免除に20カ国追加（計81カ国／全国枠込み108カ国）。さらに2027年2月1日からは広州白雲空港（CAN）での24時間以内乗継入出国も可能に！",
+      "2026년 12월 18일 시행: 하이난 30일 무비자 20개국 추가(전용 81개국·총 108개국) + 2027년 2월 1일부터는 광저우 바이윈 공항(CAN) 24시간 경유 입출국까지 허용됩니다!"
+    ),
+    whatChanged: [
+      t4(
+        "20 New Countries Added (Effective Dec 18, 2026): Moldova, Laos, Timor-Leste, Nepal, Jordan, Vanuatu, Papua New Guinea, Cook Islands, Micronesia, Niue, Nauru, Kiribati, Trinidad and Tobago, Nicaragua, Bolivia, Guyana, Jamaica, Tunisia, Tanzania, and Zambia. Ordinary passport holders can stay up to 30 days in Hainan Province for tourism, business, visits, family visits, exhibitions, medical care, or sports—bringing Hainan's dedicated list to 81 countries (and 108 countries total when combined with China's nationwide visa-free policies).",
+        "新增 20 国免签入境海南（2026 年 12 月 18 日起实施）：摩尔多瓦、老挝、东帝汶、尼泊尔、约旦、瓦努阿图、巴布亚新几内亚、库克群岛、密克罗尼西亚、纽埃、瑙鲁、基里巴斯、特立尼达和多巴哥、尼加拉瓜、玻利维亚、圭亚那、牙买加、突尼斯、坦桑尼亚、赞比亚。持普通护照来华旅游、商贸、访问、探亲、会展、医疗、体育竞技可自海南开放口岸免签停留 30 天；调整后海南专项免签增至 81 国，叠加全国性免签共 108 国可免签入境海南。",
+        "20カ国を新規追加（2026年12月18日〜）：モルドバ、ラオス、東ティモール、ネパール、ヨルダン、バヌアツ、パプアニューギニア、クック諸島、ミクロネシア、ニウエ、ナウル、キリバス、トリニダード・トバゴ、ニカラグア、ボリビア、ガイアナ、ジャマイカ、チュニジア、タンザニア、ザンビア。一般旅券で観光・商用・親族訪問・展示会・医療・スポーツ目的で最大30日間海南省にビザなし滞在可能（海南専用81カ国・全国枠込み計108カ国）。",
+        "20개국 신규 추가 (2026년 12월 18일 시행): 몰도바, 라오스, 동티모르, 네팔, 요르단, 바누아투, 파푸아뉴기니, 쿡 제도, 미크로네시아, 니우에, 나우루, 키리바시, 트리니다드 토바고, 니카라과, 볼리비아, 가이아나, 자메이카, 튀니지, 탄자니아, 잠비아. 일반 여권으로 관광·상용·친지 방문·전시·의료·스포츠 목적 최대 30일 하이난 무비자 체류 가능(전용 81개국·전국 무비자 합산 총 108개국)."
+      ),
+      t4(
+        "Faster Border Clearance & Crew Change (Effective Dec 18, 2026): Foreigners holding e-passports who have already registered fingerprints and facial biometrics upon entry can use fast e-channels when exiting Hainan ports; eligible HK/Macau/Taiwan and Mainland residents can use face-scan smart e-channels. Foreign ship crew transferring via another Hainan port within 24 hours receive streamlined temporary entry permits.",
+        "快捷通关与外籍船员换班便利（2026 年 12 月 18 日起实施）：持电子护照入境且已留存指纹、面相信息的外国人，自海南开放口岸出境时可直接走边检快捷通道；符合条件的港澳台及内地居民可使用智能快捷通道“刷脸”通行；24 小时内异地换班离境的外籍船员免办停留证件。",
+        "自動化ゲート出国＆船員交代簡素化（2026年12月18日〜）：IC旅券で入国時に指紋・顔情報を登録済みの外国人は海南口岸の出国時に自動化ゲートを利用可能。24時間以内に海南他港から離境する外国船員の手続きも簡素化されます。",
+        "자동출국심사 및 외국인 선원 교대 간소화 (2026년 12월 18일 시행): 전자여권 입국 시 지문·안면 정보를 등록한 외국인은 하이난 출국 시 자동심사대를 이용할 수 있으며, 24시간 내 하이난 타 항구 출국 선원의 절차도 간소화됩니다."
+      ),
+      t4(
+        "180-Day Medical Tourism Stay in Boao Lecheng (Effective Dec 18, 2026): Foreign patients visiting the Boao Lecheng International Medical Tourism Pilot Zone or designated Hainan hospitals with international departments can apply for a stay permit or private-affairs visa for up to 180 days per stay within Hainan—plus up to 2 accompanying caregivers.",
+        "海南就医体检最长停留 180 天（2026 年 12 月 18 日起实施）：前往海南博鳌乐城国际医疗旅游先行区及指定涉外医疗机构就医体检的外国人，原停留期不够时可凭医院证明申办停留证件或换发私人事务签证，单次最长 180 天（限海南省内），并允许最多 2 名陪护人员随同办理。",
+        "博鰲楽城などでの医療滞在最大180日（2026年12月18日〜）：博鰲楽城国際医療観光先行区や指定医療機関での治療・健診で長期滞在が必要な場合、医療機関証明により海南省内限定で最大180日の滞在許可・私事ビザへ切替可能（付き添い2名まで同伴可）。",
+        "보아오 러청 등 하이난 의료 체류 최대 180일 (2026년 12월 18일 시행): 보아오 러청 국제의료관광선행구 및 지정 국제의료기관 진료·검진 외국인은 병원 증명서로 하이난 내 최대 180일 체류 허가·사적 용무 비자 전환이 가능합니다(보호자 최대 2인 동반 가능)."
+      ),
+      t4(
+        "Guangzhou Baiyun Airport (CAN) Transit Corridor & Digital Service Code (Effective Feb 1, 2027): Starting February 1, 2027, Hainan visa-free travelers will be allowed to land at Guangzhou Baiyun International Airport (CAN), clear immigration, and catch a domestic flight to Hainan within 24 hours (and exit either directly from Hainan or back via CAN within 24 hours). Hainan will also pilot a voluntary digital Entry-Exit Document Service Code for smoother hotel, transport, and banking checks.",
+        "经广州白云机场 24 小时中转海南 + 证件服务码试点（2027 年 2 月 1 日起实施）：适用海南免签的外国人届时可先飞抵广州白云国际机场（CAN）办理入境，并在 24 小时内转乘国内航班赴海南停留 30 天，离境时既可从海南直出，也可经广州白云机场 24 小时内中转出境；同期试点外籍“出入境证件服务码”便利住宿、交通与金融场景。",
+        "広州白雲空港（CAN）経由24時間乗継＆電子サービスコード（2027年2月1日〜）：海南ビザ免除対象者が広州白雲国際空港から入国し、24時間以内に国内線で海南へ移動して30日滞在（出国も海南直出または広州24時間経由可）できるようになり、交通・ホテル・金融で使える出入国証件サービスコードも試験導入されます。",
+        "광저우 바이윈 공항(CAN) 24시간 경유 및 디지털 서비스 코드 시범 운영 (2027년 2월 1일 시행): 하이난 무비자 대상 외국인이 광저우 바이윈 공항으로 입국해 24시간 내 국내선으로 하이난에 이동·30일 체류(출국도 하이난 직출국 또는 광저우 24시간 경유 가능)할 수 있게 되며, 교통·숙박·금융용 출입국 서비스 코드도 시범 도입됩니다."
+      ),
+    ],
+    whoAffected: t4(
+      "Ordinary passport holders from the 20 newly added countries (Moldova, Laos, Nepal, Jordan, Jamaica, Bolivia, Tanzania, Pacific island nations, etc.) and all 81 Hainan visa-free countries (including US, Indonesia, Philippines, Vietnam, Ukraine) planning Sanya/Haikou beach holidays, Boao medical trips, or 2027 flights connecting via Guangzhou.",
+      "摩尔多瓦、老挝、尼泊尔、约旦、牙买加、玻利维亚、坦桑尼亚及太平洋岛国等 20 个新增国家公民，以及美国、印尼、菲律宾、越南、乌克兰等全部 81 国（叠加全国共 108 国）计划赴三亚/海口度假、博鳌就医或 2027 年经广州中转海南的国际旅客。",
+      "新規追加20カ国（モルドバ・ラオス・ネパール・ヨルダン・ジャマイカ等）および米国・インドネシア・ベトナム・フィリピン等を含む海南対象81カ国（全国枠込み108カ国）の旅行者・医療渡航者・広州経由予定者。",
+      "신규 추가 20개국(몰도바·라오스·네팔·요르단·자메이카 등)과 미국·인도네시아·베트남·필리핀 등 하이난 81개국(전국 무비자 포함 총 108개국) 여행객 및 보아오 의료 방문객·2027년 광저우 경유 예정자."
+    ),
+    actionSteps: [
+      t4(
+        "Check your passport tier: If you are on Hainan's 81-country list (but not China's nationwide 30-day list), remember your stay is restricted to Hainan Province only—do NOT book onward domestic flights to Shanghai or Beijing without a visa or valid 240h transit route.",
+        "先确认你的护照属于哪一档：若仅适用海南 81 国专项免签（不在全国 30 天免签名单内），停留范围严格限定在海南省内，切勿在无签证情况下自行购买三亚飞上海/北京等内地机票。",
+        "パスポート条件を確認：海南81カ国枠のみ対象（全国30日免除対象外）の場合、滞在は海南省内限定です。ビザや240時間乗継条件なしで上海・北京行き国内線を予約しないでください。",
+        "여권 자격 확인: 하이난 81개국 전용 무비자만 해당하는 경우(전국 30일 무비자 미대상) 체류 범위가 하이난성 내로 엄격히 제한되므로 상하이·베이징행 국내선을 별도 비자 없이 예매하면 안 됩니다."
+      ),
+      t4(
+        "Before Feb 1, 2027, fly directly into Haikou (HAK) or Sanya (SYX) (or connect via Hong Kong/Macau/overseas); from Feb 1, 2027 onward, connecting via Guangzhou Baiyun Airport (CAN) within 24 hours is officially allowed.",
+        "2027 年 2 月 1 日之前请直飞海口（HAK）/三亚（SYX）或经香港/澳门/海外转机入境；2027 年 2 月 1 日起可合规经广州白云机场（CAN）24 小时内中转往返海南。",
+        "2027年1月末までは海口（HAK）・三亜（SYX）へ直行または香港・海外経由で入国してください。2027年2月1日以降は広州白雲空港（CAN）24時間以内乗継が解禁されます。",
+        "2027년 1월 말까지는 하이커우(HAK)·싼야(SYX) 직항 또는 홍콩·해외 경유로 입국해야 하며, 2027년 2월 1일부터 광저우 바이윈 공항(CAN) 24시간 내 경유가 공식 허용됩니다."
+      ),
+      t4(
+        "Fill out the free NIA 12367 Online Arrival Card 24–72 hours before departure, prepare your return flight and Hainan hotel booking, and set up Alipay/WeChat Pay before boarding.",
+        "出发前 24–72 小时提前填好免费的 NIA 12367 网上入境卡，备好返程机票与海南酒店确认单，并提前绑好支付宝/微信外卡。",
+        "出発24〜72時間前に無料のNIA 12367オンライン入国カードを申請し、帰国便・海南ホテル予約確認書とアリペイ/WeChatPayを準備しておきましょう。",
+        "출발 24~72시간 전 무료 NIA 12367 온라인 입국카드를 작성하고 귀국 항공권·하이난 호텔 예약서와 알리페이·위챗페이를 미리 준비하세요."
+      ),
+    ],
+    toolIds: ["visa-checker"],
+    guideSlugs: ["special-visa-free", "visa-free-countries", "online-arrival-card"],
+    faq: [
+      {
+        q: t4(
+          "Which 20 new countries were added to Hainan's 30-day visa-free policy on Dec 18, 2026?",
+          "2026 年 12 月 18 日起新增免签入境海南的 20 个国家是哪些？",
+          "2026年12月18日に海南島30日ビザ免除へ追加された20カ国はどこですか？",
+          "2026년 12월 18일 하이난 30일 무비자에 새로 추가된 20개국은 어디인가요?"
+        ),
+        a: t4(
+          "The 20 newly added countries are: Moldova, Laos, Timor-Leste, Nepal, Jordan, Vanuatu, Papua New Guinea, Cook Islands, Micronesia, Niue, Nauru, Kiribati, Trinidad and Tobago, Nicaragua, Bolivia, Guyana, Jamaica, Tunisia, Tanzania, and Zambia—bringing Hainan's dedicated list from 61 to 81 countries (108 total including nationwide visa-free policies).",
+          "新增 20 国完整名单为：摩尔多瓦、老挝、东帝汶、尼泊尔、约旦、瓦努阿图、巴布亚新几内亚、库克群岛、密克罗尼西亚、纽埃、瑙鲁、基里巴斯、特立尼达和多巴哥、尼加拉瓜、玻利维亚、圭亚那、牙买加、突尼斯、坦桑尼亚、赞比亚。调整后海南专项免签达 81 国，叠加全国性免签共 108 国。",
+          "新規20カ国はモルドバ、ラオス、東ティモール、ネパール、ヨルダン、バヌアツ、パプアニューギニア、クック諸島、ミクロネシア、ニウエ、ナウル、キリバス、トリニダード・トバゴ、ニカラグア、ボリビア、ガイアナ、ジャマイカ、チュニジア、タンザニア、ザンビアです（計81カ国／全国枠込み108カ国）。",
+          "신규 20개국은 몰도바, 라오스, 동티모르, 네팔, 요르단, 바누아투, 파푸아뉴기니, 쿡 제도, 미크로네시아, 니우에, 나우루, 키리바시, 트리니다드 토바고, 니카라과, 볼리비아, 가이아나, 자메이카, 튀니지, 탄자니아, 잠비아입니다(전용 81개국·총 108개국)."
+        ),
+      },
+      {
+        q: t4(
+          "Can Hainan visa-free travelers fly via Guangzhou Baiyun Airport (CAN) now?",
+          "适用海南免签的外国人现在就能经广州白云机场转机去海南吗？",
+          "海南ビザ免除の旅行者は今すぐ広州白雲空港経由で海南へ行けますか？",
+          "하이난 무비자 여행객은 지금 바로 광저우 바이윈 공항을 경유해 갈 수 있나요?"
+        ),
+        a: t4(
+          "Starting February 1, 2027! While the 20-country expansion takes effect on December 18, 2026, the Guangzhou Baiyun International Airport (CAN) 24-hour transit entry/exit measure for Hainan visa-free travelers begins on February 1, 2027.",
+          "该项措施将于 2027 年 2 月 1 日起正式实施！注意区分时间点：新增 20 国免签、快捷通道出境与 180 天医疗停留自 2026 年 12 月 18 日起实施；经广州白云机场 24 小时中转入出境与出入境证件服务码试点自 2027 年 2 月 1 日起实施。",
+          "2027年2月1日から開始です！20カ国追加・自動化ゲート出国・180日医療滞在は2026年12月18日開始ですが、広州白雲空港24時間乗継と電子サービスコードは2027年2月1日開始ですので日程にご注意ください。",
+          "2027년 2월 1일부터 시행됩니다! 20개국 추가·자동출국심사·180일 의료 체류는 2026년 12월 18일부터, 광저우 바이윈 공항 24시간 경유와 서비스 코드 시범 운영은 2027년 2월 1일부터 적용됩니다."
+        ),
+      },
+      {
+        q: t4(
+          "Can I still leave Hainan for Shanghai or Beijing on the Hainan-only 81-country visa-free policy?",
+          "凭海南 81 国专项免签入境后，可以坐飞机去上海或北京吗？",
+          "海南81カ国専用ビザ免除で入国後、上海や北京へ移動できますか？",
+          "하이난 81개국 전용 무비자로 입국한 뒤 상하이나 베이징으로 이동할 수 있나요?"
+        ),
+        a: t4(
+          "No (unless your passport separately qualifies for China's nationwide 30-day visa-free policy or you hold a Chinese visa). The Hainan-only visa-free scheme restricts your stay strictly within Hainan Province (except 24-hour airport transit via Guangzhou Baiyun starting Feb 1, 2027).",
+          "不可以（除非你的护照本身同时符合中国全国性 30 天免签政策或持有中国签证）。海南专项免签的活动范围仍严格限定在海南省行政区域内（2027 年 2 月起仅额外允许经广州白云机场 24 小时内中转入出境）。",
+          "いいえ（全国30日ビザ免除対象国または中国ビザ所持者を除く）。海南専用ビザ免除の滞在範囲は海南省内に限定されます（2027年2月以降は広州白雲空港24時間乗継のみ追加許可）。",
+          "아니요(전국 30일 무비자 대상 국적이거나 중국 비자가 별도로 있는 경우 제외). 하이난 전용 무비자는 하이난성 내 체류로 제한됩니다(2027년 2월부터 광저우 바이윈 공항 24시간 환승만 추가 허용)."
+        ),
+      },
+    ],
+  },
+  {
     slug: "canton-fair-2027-spring-autumn-dates-visa",
     date: "2026-12-05",
     tag: t4("Trade & Events", "展会与商旅", "展示会・ビジネス", "전시회·비즈니스"),

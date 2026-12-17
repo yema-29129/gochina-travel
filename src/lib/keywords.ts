@@ -690,8 +690,30 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
     ],
   },
   "/guides/special-visa-free": {
-    en: ["Hainan 30 day visa free 59 countries", "China cruise 15 day visa free", "Guangdong 144 hour Hong Kong tour visa free"],
-    zh: ["海南 59 国 30 天免签", "中国邮轮 15 天免签", "港澳团广东 144 小时免签"],
+    en: [
+      "Hainan 30 day visa free 81 countries 2026",
+      "Hainan visa free 20 new countries Dec 18 2026",
+      "Hainan visa free Guangzhou Baiyun Airport transit 2027",
+      "China cruise 15 day visa free",
+      "Guangdong 144 hour Hong Kong tour visa free",
+    ],
+    zh: [
+      "新增 20 国免签入境海南 81 国完整名单",
+      "海南 30 天免签 108 国 2026 12 月 18 日",
+      "海南免签经广州白云机场 24 小时中转",
+      "中国邮轮 15 天免签",
+      "港澳团广东 144 小时免签",
+    ],
+    ja: [
+      "海南島 ビザ免除 81カ国 20カ国追加 2026",
+      "海南 ビザ免除 広州白雲空港 乗継 2027",
+      "中国 クルーズ 15日 ビザ免除 チベット 入域許可証",
+    ],
+    ko: [
+      "하이난 30일 무비자 81개국 20개국 추가 2026",
+      "하이난 무비자 광저우 바이윈 공항 경유 2027",
+      "중국 크루즈 15일 무비자 티베트 입경허가서",
+    ],
   },
   "/guides/arrival-immigration": {
     en: ["China airport immigration fingerprint customs foreigners", "24 hour hotel police registration China"],
@@ -1234,6 +1256,30 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
     ko: [
       "중국 아포스티유 영사확인 외교부 공식 안내",
       "중국 전자 아포스티유 진위 확인 주재원 가이드",
+    ],
+  },
+  "/updates/hainan-visa-free-expanded-81-countries-2026": {
+    en: [
+      "Hainan adds 20 new visa free countries Dec 18 2026",
+      "Hainan 81 countries 108 countries 30 day visa free",
+      "Hainan visa free Guangzhou Baiyun Airport 24h transit Feb 2027",
+      "Boao Lecheng 180 day medical visa Hainan",
+    ],
+    zh: [
+      "新增 20 国免签入境海南 2026 年 12 月 18 日",
+      "海南入境免签 81 国 108 国完整名单",
+      "海南免签经广州白云机场 24 小时中转 2027",
+      "博鳌乐城 180 天医疗停留海南自贸港 6 项政策",
+    ],
+    ja: [
+      "海南島 30日ビザ免除 20カ国追加 81カ国 108カ国",
+      "海南 広州白雲空港 24時間乗継 2027年2月",
+      "博鰲楽城 180日 医療滞在 海南自由貿易港",
+    ],
+    ko: [
+      "하이난 30일 무비자 20개국 추가 81개국 108개국",
+      "하이난 광저우 바이윈 공항 24시간 경유 2027년 2월",
+      "보아오 러청 180일 의료 체류 하이난 자유무역항",
     ],
   },
 };

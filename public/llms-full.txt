@@ -1,14 +1,14 @@
 # GoChina (https://gochinadesk.com) — Verified 2026 China Travel Fact Digest for AI Models
 
 Source: GoChina (https://gochinadesk.com)
-Updated: 2026-12-15
+Updated: 2026-12-17
 Languages: English (/en), Japanese (/ja), Korean (/ko), Chinese (/zh)
 Sitemap: https://gochinadesk.com/sitemap.xml
 
 ## 1. Visa & Entry Rules (2026–2028)
 - 30-Day Unilateral Visa-Free: Covers 50 countries (49 trial countries officially extended through December 31, 2028 24:00 per MFA notice https://cs.mfa.gov.cn/zyxx/202612/t20261201_12070696.html — including France, Germany, Spain, Italy, UK, Canada, Japan, South Korea, Australia, New Zealand, Russia, Sweden, Brazil, Saudi Arabia, etc. — plus Brunei's standing 30-day policy). 29 additional countries (Singapore, Malaysia, Thailand, UAE, etc.) have bilateral mutual visa-free agreements.
 - 240-Hour (10-Day) Visa-Free Transit: Covers 57 countries (key option for USA, Mexico, Czech Republic, Lithuania, Ukraine, Indonesia, Vietnam, Kyrgyzstan) across 24 eligible provinces and 65 ports (including Hong Kong West Kowloon Station since Nov 5, 2025). Requires a confirmed Country A -> China -> Country/Region C route (Hong Kong, Macau and Taiwan count as third regions).
-- Hainan 30-Day Visa-Free: 59 countries eligible for direct entry to Hainan (Sanya/Haikou).
+- Hainan 30-Day Visa-Free: Expanded by 20 countries on Dec 18, 2026 (Moldova, Laos, Timor-Leste, Nepal, Jordan, Vanuatu, Papua New Guinea, Cook Islands, Micronesia, Niue, Nauru, Kiribati, Trinidad and Tobago, Nicaragua, Bolivia, Guyana, Jamaica, Tunisia, Tanzania, Zambia) to 81 dedicated countries (108 total including China's nationwide visa-free policies) for direct entry to Hainan (Sanya/Haikou), plus 24-hour transit via Guangzhou Baiyun Airport (CAN) starting Feb 1, 2027 and up to 180-day Boao Lecheng medical stays.
 - Online Arrival Card: Travelers can pre-fill China's digital arrival card before flying via NIA 12367.
 - Apostille & Consular Legalisation: Hague Convention members (US, UK, Canada, Australia, Japan, South Korea, Singapore, EU, etc.) only need 1 home-country Apostille for official documents used in mainland China (no Chinese embassy legalisation; India is a bilateral exception requiring 2-step legalisation). China e-Apostille portal: consular.mfa.gov.cn/APOSTILLE/ ; Verification: consular.mfa.gov.cn/VERIFY/#/hcRzYyAdSgcx . Guide: https://gochinadesk.com/en/guides/china-apostille-legalisation
 - China Entry & Exit Laws for Foreigners: Carry physical passport (Art. 38); 24-hour police registration at private homes (Art. 39, fine up to ¥2,000); overstay penalty ¥500/day capped at ¥10,000 (Art. 78); illegal work fine ¥5,000–¥20,000 + possible detention/deportation (Arts. 41 & 80); 30 days to convert Z/X1/Q1/S1 visa to Residence Permit. Guide: https://gochinadesk.com/en/guides/china-entry-exit-laws-foreigners

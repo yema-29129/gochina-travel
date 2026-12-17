@@ -23,14 +23,14 @@ const guide: Guide = {
     "海南島30日間・クルーズ15日間・香港/マカオ発144時間の地域限定ビザ免除の仕組みに加え、必須となるチベット入域許可証の取得ルールや新疆の開放都市・辺境エリアの注意点を解説。",
     "하이난 30일, 크루즈 15일, 홍콩·마카오발 144시간 지역 무비자 제도 이용법과 필수 티베트 입경허가서 규정, 신장 개방 도시 및 국경 지역 출입 안내를 정리했습니다."
   ),
-  updated: "2026-11-24",
-  readMin: 6,
+  updated: "2026-12-17",
+  readMin: 7,
   keyPoints: [
     t4(
-      "Hainan 30-day visa-free covers 61 countries (including the US, UK, France, Russia, Indonesia and Vietnam), but is strictly limited to Hainan Province.",
-      "海南 30 天免签覆盖 61 个国家（含美、英、法、俄、印尼、越南等），但活动范围严格限定在海南省内。",
-      "海南島30日間ビザ免除は61か国（米・英・仏・露・インドネシア・ベトナムなどを含む）が対象ですが、滞在範囲は海南省内に厳格に限定されます。",
-      "하이난 30일 무비자는 61개국(미국·영국·프랑스·러시아·인도네시아·베트남 등 포함)을 대상으로 하지만, 체류 범위는 하이난성 내로 엄격히 제한됩니다."
+      "Hainan 30-day visa-free expanded by 20 new countries from Dec 18, 2026 to 81 dedicated countries (108 total with China's nationwide visa-free policies)—covering the US, Indonesia, Vietnam, Philippines, Laos, Nepal, Jordan, Jamaica, etc., strictly within Hainan Province (with Guangzhou Baiyun 24h transit starting Feb 1, 2027).",
+      "2026 年 12 月 18 日起，海南 30 天免签新增 20 国扩至 81 国（叠加全国免签共 108 国，含美国、印尼、越南、菲律宾、老挝、尼泊尔、约旦、牙买加等），活动范围限海南省内（2027 年 2 月 1 日起允许经广州白云机场 24 小时中转）。",
+      "2026年12月18日より海南島30日ビザ免除に20カ国追加され計81カ国（全国枠込み108カ国）へ拡大。滞在は海南省内限定（2027年2月1日からは広州白雲空港24時間乗継も解禁）。",
+      "2026년 12월 18일부터 하이난 30일 무비자에 20개국이 추가되어 전용 81개국(전국 무비자 포함 총 108개국)으로 확대되었습니다. 하이난성 내 체류 한정(2027년 2월 1일부터 광저우 바이윈 공항 24시간 경유 허용)."
     ),
     t4(
       "Foreign tour groups of 2+ arriving by cruise ship get 15 days visa-free via 13 cruise ports and can travel to coastal provinces and as far as Beijing.",
@@ -89,16 +89,16 @@ const guide: Guide = {
               t4("Hainan Visa-Free", "海南入境免签", "海南島ビザ免除", "하이난 입국 무비자"),
               t4("30 days", "30 天", "30日間", "30일"),
               t4(
-                "Ordinary passport holders from 61 countries",
-                "61 国普通护照持有人",
-                "対象61か国の一般旅券所持者",
-                "61개국 일반 여권 소지자"
+                "Ordinary passport holders from 81 countries (108 total with nationwide visa-free)",
+                "81 国普通护照持有人（叠加全国免签共 108 国）",
+                "対象81か国の一般旅券所持者（全国枠込み計108か国）",
+                "81개국 일반 여권 소지자 (전국 무비자 포함 총 108개국)"
               ),
               t4(
-                "Hainan Province only (no other mainland provinces)",
-                "仅限海南省全域（不可前往中国大陆其他省份）",
-                "海南省全域のみ（中国本土の他省への移動は不可）",
-                "하이난성 전역만 가능 (중국 본토 타 지역 이동 불가)"
+                "Hainan Province only (plus 24h transit via Guangzhou Baiyun Airport from Feb 1, 2027)",
+                "仅限海南省全域（2027 年 2 月 1 日起可经广州白云机场 24 小时中转）",
+                "海南省全域のみ（2027年2月1日より広州白雲空港24時間経由可）",
+                "하이난성 전역만 가능 (2027년 2월 1일부터 광저우 바이윈 공항 24시간 경유 허용)"
               ),
             ],
             [
@@ -150,19 +150,35 @@ const guide: Guide = {
     {
       id: "hainan-30-day",
       heading: t4(
-        "Hainan 30-day visa-free (61 countries)",
-        "海南 30 天入境免签（61 国）",
-        "海南島30日間ビザ免除（対象61か国）",
-        "하이난 30일 입국 무비자 (61개국)"
+        "Hainan 30-day visa-free (81 countries — expanded Dec 18, 2026)",
+        "海南 30 天入境免签（81 国 · 2026 年 12 月 18 日新增 20 国）",
+        "海南島30日間ビザ免除（81か国・2026年12月18日に20カ国追加）",
+        "하이난 30일 입국 무비자 (81개국 · 2026년 12월 18일 20개국 추가)"
       ),
       blocks: [
         {
           type: "p",
           text: t4(
-            "Ordinary passport holders from 61 countries — including the United States, United Kingdom, France, Russia, Indonesia and Vietnam — can fly directly or connect via Hong Kong into Haikou Meilan (HAK) or Sanya Phoenix (SYX) and stay in Hainan Province for up to 30 days without a visa (for tourism, business, visiting family, medical care, exhibitions or sports — no tour group required).",
-            "包括美国、英国、法国、俄罗斯、印度尼西亚、越南等在内的 61 国普通护照持有人，可直飞或经香港/澳门/第三国转机飞抵海口美兰（HAK）或三亚凤凰（SYX）机场，免签在海南省内停留最长 30 天（涵盖旅游、商贸、访问、探亲、医疗、会展、体育竞技，个人即可免签，无需跟团）。",
-            "米国・英国・フランス・ロシア・インドネシア・ベトナムなどを含む61か国の一般旅券所持者は、直行便または香港・マカオ・第三国経由で海口美蘭（HAK）または三亜鳳凰（SYX）空港へ入国し、最大30日間ビザなしで海南省に滞在できます。観光・商談・親族訪問・医療・展示会・スポーツ大会などが対象で、ツアー参加不要の個人旅行でも利用可能です。",
-            "미국·영국·프랑스·러시아·인도네시아·베트남 등 61개국 일반 여권 소지자는 직항 또는 홍콩·마카오·제3국 경유편으로 하이커우 메이란(HAK) 또는 싼야 펑황(SYX) 공항에 입국해 최대 30일간 무비자로 하이난성에 체류할 수 있습니다. 관광·비즈니스·친지 방문·의료·전시·스포츠 등이 대상이며 단체 여행 없이 개인도 이용 가능합니다."
+            "Effective December 18, 2026, China's National Immigration Administration added 20 new countries to Hainan's dedicated 30-day visa-free list—bringing it to 81 countries (108 countries total when combined with China's nationwide visa-free policies). Ordinary passport holders can enter via Haikou Meilan (HAK) or Sanya Phoenix (SYX) and stay in Hainan Province for up to 30 days for tourism, business, visits, family visits, exhibitions, medical care, or sports (no tour group required). Starting February 1, 2027, eligible travelers may also connect via Guangzhou Baiyun International Airport (CAN) within 24 hours!",
+            "自 2026 年 12 月 18 日起，国家移民管理局新增 20 国免签入境海南，海南专项 30 天免签国家增至 81 国（叠加全国性免签政策共 108 国可免签入境海南）。上述国家普通护照持有人可直飞或经港澳/海外转机抵海口美兰（HAK）或三亚凤凰（SYX）机场，免签在海南省内停留最长 30 天（涵盖旅游、商贸、访问、探亲、医疗、会展、体育竞技，个人即可免签，无需跟团）。2027 年 2 月 1 日起，还将允许适用海南免签的外国人经广州白云国际机场（CAN）24 小时内中转入出境！",
+            "2026年12月18日より中国国家移民管理局（NIA）が海南30日ビザ免除に20カ国を追加し、海南専用は81カ国（全国枠込み計108カ国）に拡大しました。海口美蘭（HAK）や三亜鳳凰（SYX）空港から入国し、観光・商用・親族訪問・医療・展示会・スポーツ目的で最大30日間個人でもビザなし滞在可能。2027年2月1日からは広州白雲国際空港（CAN）での24時間以内乗継入出国にも対応します。",
+            "2026년 12월 18일부터 중국 국가이민관리국(NIA)이 하이난 30일 무비자에 20개국을 추가해 전용 81개국(전국 무비자 포함 총 108개국)으로 확대되었습니다. 하이커우 메이란(HAK) 또는 싼야 펑황(SYX) 공항으로 입국해 관광·상용·친지 방문·의료·전시·스포츠 목적 최대 30일간 개인 무비자 체류가 가능하며, 2027년 2월 1일부터는 광저우 바이윈 공항(CAN) 24시간 경유 입출국도 허용됩니다."
+          ),
+        },
+        {
+          type: "callout",
+          tone: "tip",
+          title: t4(
+            "Dec 18, 2026 & Feb 1, 2027 Hainan Upgrades (6 NIA Measures)",
+            "2026-12-18 与 2027-02-01 海南免签 6 项升级要点",
+            "2026年12月18日・2027年2月1日 海南6大アップデート",
+            "2026-12-18 및 2027-02-01 하이난 6대 업그레이드 핵심"
+          ),
+          text: t4(
+            "(1) +20 new countries from Dec 18, 2026: Moldova, Laos, Timor-Leste, Nepal, Jordan, Vanuatu, Papua New Guinea, Cook Islands, Micronesia, Niue, Nauru, Kiribati, Trinidad and Tobago, Nicaragua, Bolivia, Guyana, Jamaica, Tunisia, Tanzania, Zambia. (2) Biometric e-passport holders can use fast e-channels when exiting Hainan. (3) Boao Lecheng & designated medical tourists can extend stays up to 180 days (+ up to 2 caregivers). (4) From Feb 1, 2027: 24-hour transit entry/exit via Guangzhou Baiyun Airport (CAN) + digital Entry-Exit Document Service Code pilot.",
+            "① 2026 年 12 月 18 日起新增 20 国：摩尔多瓦、老挝、东帝汶、尼泊尔、约旦、瓦努阿图、巴布亚新几内亚、库克群岛、密克罗尼西亚、纽埃、瑙鲁、基里巴斯、特立尼达和多巴哥、尼加拉瓜、玻利维亚、圭亚那、牙买加、突尼斯、坦桑尼亚、赞比亚；② 电子护照已采生物信息者可走海南快捷通道出境；③ 博鳌乐城及指定医院就医体检可办最长 180 天停留（含最多 2 名陪护）；④ 2027 年 2 月 1 日起允许经广州白云机场（CAN）24 小时中转入出境并试点证件服务码。",
+            "① 2026年12月18日より20カ国追加（モルドバ・ラオス・東ティモール・ネパール・ヨルダン等）；② 生体情報登録済みIC旅券は海南出国時に自動化ゲート利用可；③ 博鰲楽城等での医療滞在は最大180日延長可（付き添い2名まで）；④ 2027年2月1日より広州白雲空港（CAN）24時間乗継＆電子サービスコード開始。",
+            "① 2026년 12월 18일 20개국 추가(몰도바·라오스·동티모르·네팔·요르단 등), ② 생체정보 등록 전자여권은 하이난 출국 시 자동심사대 이용 가능, ③ 보아오 러청 등 의료 방문객 최대 180일 연장(보호자 2인 동반), ④ 2027년 2월 1일부터 광저우 바이윈 공항(CAN) 24시간 경유 및 서비스 코드 시범 시행."
           ),
         },
         {
@@ -170,43 +186,57 @@ const guide: Guide = {
           head: [
             t4("Region", "地区", "地域", "지역"),
             t4(
-              "All 61 Eligible Countries for Hainan 30-Day Visa-Free",
-              "海南 30 天免签全部 61 国完整名单",
-              "海南島30日間ビザ免除 対象61か国一覧",
-              "하이난 30일 무비자 대상 61개국 전체 목록"
+              "All 81 Eligible Countries for Hainan 30-Day Visa-Free",
+              "海南 30 天免签全部 81 国完整名单",
+              "海南島30日間ビザ免除 対象81か国一覧",
+              "하이난 30일 무비자 대상 81개국 전체 목록"
             ),
           ],
           rows: [
             [
-              t4("Europe (40)", "欧洲（40 国）", "ヨーロッパ（40か国）", "유럽 (40개국)"),
+              t4("Europe (41)", "欧洲（41 国）", "ヨーロッパ（41か国）", "유럽 (41개국)"),
               t4(
-                "Albania, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, Russia, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, Ukraine, United Kingdom",
-                "阿尔巴尼亚、奥地利、白俄罗斯、比利时、波黑、保加利亚、克罗地亚、塞浦路斯、捷克、丹麦、爱沙尼亚、芬兰、法国、德国、希腊、匈牙利、冰岛、爱尔兰、意大利、拉脱维亚、立陶宛、卢森堡、马耳他、摩纳哥、黑山、荷兰、北马其顿、挪威、波兰、葡萄牙、罗马尼亚、俄罗斯、塞尔维亚、斯洛伐克、斯洛文尼亚、西班牙、瑞典、瑞士、乌克兰、英国",
-                "アルバニア、オーストリア、ベラルーシ、ベルギー、ボスニア・ヘルツェゴビナ、ブルガリア、クロアチア、キプロス、チェコ、デンマーク、エストニア、フィンランド、フランス、ドイツ、ギリシャ、ハンガリー、アイスランド、アイルランド、イタリア、ラトビア、リトアニア、ルクセンブルク、マルタ、モナコ、モンテネグロ、オランダ、北マケドニア、ノルウェー、ポーランド、ポルトガル、ルーマニア、ロシア、セルビア、スロバキア、スロベニア、スペイン、スウェーデン、スイス、ウクライナ、英国",
-                "알바니아, 오스트리아, 벨라루스, 벨기에, 보스니아 헤르체고비나, 불가리아, 크로아티아, 키프로스, 체코, 덴마크, 에스토니아, 핀란드, 프랑스, 독일, 그리스, 헝가리, 아이슬란드, 아일랜드, 이탈리아, 라트비아, 리투아니아, 룩셈부르크, 몰타, 모나코, 몬테네그로, 네덜란드, 북마케도니아, 노르웨이, 폴란드, 포르투갈, 루마니아, 러시아, 세르비아, 슬로바키아, 슬로베니아, 스페인, 스웨덴, 스위스, 우크라이나, 영국"
+                "Albania, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Moldova (new), Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, Russia, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, Ukraine, United Kingdom",
+                "阿尔巴尼亚、奥地利、白俄罗斯、比利时、波黑、保加利亚、克罗地亚、塞浦路斯、捷克、丹麦、爱沙尼亚、芬兰、法国、德国、希腊、匈牙利、冰岛、爱尔兰、意大利、拉脱维亚、立陶宛、卢森堡、马耳他、摩尔多瓦（新增）、摩纳哥、黑山、荷兰、北马其顿、挪威、波兰、葡萄牙、罗马尼亚、俄罗斯、塞尔维亚、斯洛伐克、斯洛文尼亚、西班牙、瑞典、瑞士、乌克兰、英国",
+                "アルバニア、オーストリア、ベラルーシ、ベルギー、ボスニア・ヘルツェゴビナ、ブルガリア、クロアチア、キプロス、チェコ、デンマーク、エストニア、フィンランド、フランス、ドイツ、ギリシャ、ハンガリー、アイスランド、アイルランド、イタリア、ラトビア、リトアニア、ルクセンブルク、マルタ、モルドバ（新規）、モナコ、モンテネグロ、オランダ、北マケドニア、ノルウェー、ポーランド、ポルトガル、ルーマニア、ロシア、セルビア、スロバキア、スロベニア、スペイン、スウェーデン、スイス、ウクライナ、英国",
+                "알바니아, 오스트리아, 벨라루스, 벨기에, 보스니아 헤르체고비나, 불가리아, 크로아티아, 키프로스, 체코, 덴마크, 에스토니아, 핀란드, 프랑스, 독일, 그리스, 헝가리, 아이슬란드, 아일랜드, 이탈리아, 라트비아, 리투아니아, 룩셈부르크, 몰타, 몰도바(신규), 모나코, 몬테네그로, 네덜란드, 북마케도니아, 노르웨이, 폴란드, 포르투갈, 루마니아, 러시아, 세르비아, 슬로바키아, 슬로베니아, 스페인, 스웨덴, 스위스, 우크라이나, 영국"
               ),
             ],
             [
-              t4("Asia (13)", "亚洲（13 国）", "アジア（13か国）", "아시아 (13개국)"),
+              t4("Asia (17)", "亚洲（17 国）", "アジア（17か国）", "아시아 (17개국)"),
               t4(
-                "Brunei, Indonesia, Japan, Kazakhstan, Kyrgyzstan, Malaysia, Philippines, Qatar, Singapore, South Korea, Thailand, United Arab Emirates, Vietnam",
-                "文莱、印度尼西亚、日本、哈萨克斯坦、吉尔吉斯斯坦、马来西亚、菲律宾、卡塔尔、新加坡、韩国、泰国、阿联酋、越南",
-                "ブルネイ、インドネシア、日本、カザフスタン、キルギス、マレーシア、フィリピン、カタール、シンガポール、韓国、タイ、アラブ首長国連邦、ベトナム",
-                "브루나이, 인도네시아, 일본, 카자흐스탄, 키르기스스탄, 말레이시아, 필리핀, 카타르, 싱가포르, 한국, 태국, 아랍에미리트, 베트남"
+                "Brunei, Indonesia, Japan, Jordan (new), Kazakhstan, Kyrgyzstan, Laos (new), Malaysia, Nepal (new), Philippines, Qatar, Singapore, South Korea, Thailand, Timor-Leste (new), United Arab Emirates, Vietnam",
+                "文莱、印度尼西亚、日本、约旦（新增）、哈萨克斯坦、吉尔吉斯斯坦、老挝（新增）、马来西亚、尼泊尔（新增）、菲律宾、卡塔尔、新加坡、韩国、泰国、东帝汶（新增）、阿联酋、越南",
+                "ブルネイ、インドネシア、日本、ヨルダン（新規）、カザフスタン、キルギス、ラオス（新規）、マレーシア、ネパール（新規）、フィリピン、カタール、シンガポール、韓国、タイ、東ティモール（新規）、アラブ首長国連邦、ベトナム",
+                "브루나이, 인도네시아, 일본, 요르단(신규), 카자흐스탄, 키르기스스탄, 라오스(신규), 말레이시아, 네팔(신규), 필리핀, 카타르, 싱가포르, 한국, 태국, 동티모르(신규), 아랍에미리트, 베트남"
               ),
             ],
             [
-              t4("Americas (6)", "美洲（6 国）", "米州（6か国）", "아메리카 (6개국)"),
+              t4("Americas (11)", "美洲（11 国）", "米州（11か国）", "아메리카 (11개국)"),
               t4(
-                "Argentina, Brazil, Canada, Chile, Mexico, United States",
-                "阿根廷、巴西、加拿大、智利、墨西哥、美国",
-                "アルゼンチン、ブラジル、カナダ、チリ、メキシコ、米国",
-                "아르헨티나, 브라질, 캐나다, 칠레, 멕시코, 미국"
+                "Argentina, Bolivia (new), Brazil, Canada, Chile, Guyana (new), Jamaica (new), Mexico, Nicaragua (new), Trinidad and Tobago (new), United States",
+                "阿根廷、玻利维亚（新增）、巴西、加拿大、智利、圭亚那（新增）、牙买加（新增）、墨西哥、尼加拉瓜（新增）、特立尼达和多巴哥（新增）、美国",
+                "アルゼンチン、ボリビア（新規）、ブラジル、カナダ、チリ、ガイアナ（新規）、ジャマイカ（新規）、メキシコ、ニカラグア（新規）、トリニダード・トバゴ（新規）、米国",
+                "아르헨티나, 볼리비아(신규), 브라질, 캐나다, 칠레, 가이아나(신규), 자메이카(신규), 멕시코, 니카라과(신규), 트리니다드 토바고(신규), 미국"
               ),
             ],
             [
-              t4("Oceania (2)", "大洋洲（2 国）", "オセアニア（2か国）", "오세아니아 (2개국)"),
-              t4("Australia, New Zealand", "澳大利亚、新西兰", "オーストラリア、ニュージーランド", "호주, 뉴질랜드"),
+              t4("Oceania (9)", "大洋洲（9 国）", "オセアニア（9か国）", "오세아니아 (9개국)"),
+              t4(
+                "Australia, Cook Islands (new), Kiribati (new), Micronesia (new), Nauru (new), New Zealand, Niue (new), Papua New Guinea (new), Vanuatu (new)",
+                "澳大利亚、库克群岛（新增）、基里巴斯（新增）、密克罗尼西亚（新增）、瑙鲁（新增）、新西兰、纽埃（新增）、巴布亚新几内亚（新增）、瓦努阿图（新增）",
+                "オーストラリア、クック諸島（新規）、キリバス（新規）、ミクロネシア（新規）、ナウル（新規）、ニュージーランド、ニウエ（新規）、パプアニューギニア（新規）、バヌアツ（新規）",
+                "호주, 쿡 제도(신규), 키리바시(신규), 미크로네시아(신규), 나우루(신규), 뉴질랜드, 니우에(신규), 파푸아뉴기니(신규), 바누아투(신규)"
+              ),
+            ],
+            [
+              t4("Africa (3)", "非洲（3 国）", "アフリカ（3か国）", "아프리카 (3개국)"),
+              t4(
+                "Tanzania (new), Tunisia (new), Zambia (new)",
+                "坦桑尼亚（新增）、突尼斯（新增）、赞比亚（新增）",
+                "タンザニア（新規）、チュニジア（新規）、ザンビア（新規）",
+                "탄자니아(신규), 튀니지(신규), 잠비아(신규)"
+              ),
             ],
           ],
         },
@@ -367,10 +397,10 @@ const guide: Guide = {
         "하이난 30일 무비자로 입국한 뒤 싼야에서 상하이로 갈 수 있나요?"
       ),
       a: t4(
-        "No. The Hainan 61-country visa-free policy restricts you to Hainan Province only. To visit Shanghai as well, you must enter under the nationwide 30-day visa-free policy (if eligible), a regular Chinese visa, or a qualifying 240-hour transit itinerary.",
-        "不能。海南 61 国免签政策仅限在海南省内停留。如果你想顺道去上海，必须符合全国 30 天免签资格、持常规中国签证，或按合规的 240 小时过境免签路线入境。",
-        "いいえ。海南61か国ビザ免除は海南省内のみの滞在に限定されます。上海も訪れたい場合は、全国対象の30日間ビザ免除（対象国籍の場合）、通常の中国ビザ、または条件を満たす240時間トランジット免除で入国する必要があります。",
-        "아니요. 하이난 61개국 무비자 제도는 하이난성 내 체류만 허용합니다. 상하이도 함께 방문하려면 전국 30일 무비자(대상 국적), 일반 중국 비자, 또는 조건에 맞는 240시간 경유 무비자 일정으로 입국해야 합니다."
+        "No. The Hainan 81-country visa-free policy restricts you to Hainan Province only (plus 24-hour airport transit via Guangzhou Baiyun Airport starting Feb 1, 2027). To visit Shanghai as well, you must enter under the nationwide 30-day visa-free policy (if eligible), a regular Chinese visa, or a qualifying 240-hour transit itinerary.",
+        "不能。海南 81 国专项免签政策仅限在海南省内停留（2027 年 2 月 1 日起仅新增经广州白云机场 24 小时中转）。如果你想顺道去上海，必须符合全国 30 天免签资格、持常规中国签证，或按合规的 240 小时过境免签路线入境。",
+        "いいえ。海南81か国ビザ免除は海南省内のみの滞在に限定されます（2027年2月1日より広州白雲空港24時間乗継のみ追加許可）。上海も訪れたい場合は、全国対象の30日間ビザ免除（対象国籍の場合）、通常の中国ビザ、または条件を満たす240時間トランジット免除で入国する必要があります。",
+        "아니요. 하이난 81개국 무비자 제도는 하이난성 내 체류만 허용합니다(2027년 2월 1일부터 광저우 바이윈 공항 24시간 경유만 추가 허용). 상하이도 함께 방문하려면 전국 30일 무비자(대상 국적), 일반 중국 비자, 또는 조건에 맞는 240시간 경유 무비자 일정으로 입국해야 합니다."
       ),
     },
     {

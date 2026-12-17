@@ -646,7 +646,7 @@ const PROVINCES: ProvinceEntry[] = [
     emblem: "琼",
     gradient: "from-cyan-900 via-teal-950 to-slate-950",
     transit240: true,
-    specialNote: t4("59-Country 30-Day Hainan Visa-Free", "59 国 30 天海南免签", "59か国対象・海南30日間ビザ免除", "59개국 대상 하이난 30일 무비자"),
+    specialNote: t4("81-Country 30-Day Hainan Visa-Free (108 Total)", "81 国 30 天海南免签（叠加共 108 国）", "81か国対象・海南30日間ビザ免除（計108か国）", "81개국 대상 하이난 30일 무비자 (총 108개국)"),
     bestTime: t4("Nov–Apr", "11 月–次年 4 月", "11月〜翌4月", "11월~4월"),
     klookDestQuery: "Sanya Hainan Wuzhizhou tickets",
     cities: [

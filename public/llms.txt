@@ -2,7 +2,7 @@
 
 > Practical, up-to-date 2026 China travel guide and interactive tools hub for international visitors. Available in English (`/en`), Japanese (`/ja`), Korean (`/ko`), and Chinese (`/zh`).
 > Full fact-dense reference for AI assistants & coding agents: https://gochinadesk.com/llms-full.txt
-> XML Sitemap (424 URLs across 4 languages): https://gochinadesk.com/sitemap.xml
+> XML Sitemap (428 URLs across 4 languages): https://gochinadesk.com/sitemap.xml
 
 ## Core Interactive Tools
 - [Visa-Free & 240-Hour Transit Route Checker](https://gochinadesk.com/en/tools/visa-checker): Check 50-country 30-day visa-free eligibility and 57-country 240-hour (10-day) transit rules across 24 provinces and 65 ports.
@@ -58,7 +58,7 @@
 - [Trip Planner](https://gochinadesk.com/en/planner)
 
 ## Policy & Travel News Updates (2026–2028)
-- [China Travel & Visa Policy Updates Hub](https://gochinadesk.com/en/updates): [49-Country 30-Day Visa-Free Extended to Dec 31, 2028](https://gochinadesk.com/en/updates/china-30-day-visa-free-extended-2026-2027), [240h Transit 65 Ports & West Kowloon](https://gochinadesk.com/en/updates/240-hour-transit-65-ports-west-kowloon-update), [NIA 12367 Online Arrival Card](https://gochinadesk.com/en/updates/china-online-arrival-card-nia-12367-launch), [¥200 Paperless Tax Refund](https://gochinadesk.com/en/updates/china-200-rmb-paperless-tax-refund-2026), [Domestic Flight CCC Power Bank Rule](https://gochinadesk.com/en/updates/china-domestic-flight-ccc-powerbank-rule), [2027 Canton Fair Dates & Visa](https://gochinadesk.com/en/updates/canton-fair-2027-spring-autumn-dates-visa), [China Apostille, Consular Legalisation & Expat Handbooks](https://gochinadesk.com/en/updates/china-apostille-consular-legalisation-rules)
+- [China Travel & Visa Policy Updates Hub](https://gochinadesk.com/en/updates): [Hainan Adds 20 Visa-Free Countries (81 Dedicated / 108 Total)](https://gochinadesk.com/en/updates/hainan-visa-free-expanded-81-countries-2026), [49-Country 30-Day Visa-Free Extended to Dec 31, 2028](https://gochinadesk.com/en/updates/china-30-day-visa-free-extended-2026-2027), [240h Transit 65 Ports & West Kowloon](https://gochinadesk.com/en/updates/240-hour-transit-65-ports-west-kowloon-update), [NIA 12367 Online Arrival Card](https://gochinadesk.com/en/updates/china-online-arrival-card-nia-12367-launch), [¥200 Paperless Tax Refund](https://gochinadesk.com/en/updates/china-200-rmb-paperless-tax-refund-2026), [Domestic Flight CCC Power Bank Rule](https://gochinadesk.com/en/updates/china-domestic-flight-ccc-powerbank-rule), [2027 Canton Fair Dates & Visa](https://gochinadesk.com/en/updates/canton-fair-2027-spring-autumn-dates-visa), [China Apostille, Consular Legalisation & Expat Handbooks](https://gochinadesk.com/en/updates/china-apostille-consular-legalisation-rules)
 
 ## Language Editions
 - English: https://gochinadesk.com/en
