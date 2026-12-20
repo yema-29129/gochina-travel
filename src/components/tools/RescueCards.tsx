@@ -621,7 +621,7 @@ export default function RescueCards({ lang }: { lang: Lang }) {
         <h2 className="mb-3 flex items-center gap-2 text-lg font-bold text-slate-900">
           <Phone className="h-5 w-5 text-red-600" /> {T(U.emergTitle)}
         </h2>
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+        <div className="grid grid-cols-2 gap-3 lg:grid-cols-5">
           {EMERGENCY_NUMBERS.map((e) => (
             <a
               key={e.num}

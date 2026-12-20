@@ -222,35 +222,49 @@ export default async function CityDetailPage({ params }: P) {
 
         {/* Airports Table */}
         <section>
-          <h2 className="mb-4 flex items-center gap-2 text-2xl font-bold text-slate-900">
+          <h2 className="mb-3 flex items-center gap-2 text-2xl font-bold text-slate-900">
             <Plane className="h-6 w-6 text-red-600" /> {tx(U.airportsTitle, lang)}
           </h2>
-          <div className="overflow-x-auto rounded-xl border border-slate-200 bg-white">
-            <table className="w-full min-w-[680px] border-collapse text-left text-sm">
-              <thead className="border-b border-slate-200 bg-slate-50 text-xs uppercase text-slate-600">
-                <tr>
-                  <th className="px-4 py-3 font-semibold">{tx(U.colAirport, lang)}</th>
-                  <th className="px-4 py-3 font-semibold">{tx(U.colDist, lang)}</th>
-                  <th className="px-4 py-3 font-semibold">{tx(U.colTransfer, lang)}</th>
-                  <th className="px-4 py-3 font-semibold">{tx(U.colTrap, lang)}</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-slate-200">
-                {city.airports.map((a) => (
-                  <tr key={a.code} className="align-top">
-                    <td className="px-4 py-3.5">
-                      <span className="inline-block rounded bg-slate-900 px-2 py-0.5 font-mono text-xs font-bold text-white">
-                        {a.code}
-                      </span>
-                      <div className="mt-1 font-semibold text-slate-900">{tx(a.name, lang)}</div>
-                    </td>
-                    <td className="whitespace-nowrap px-4 py-3.5 text-slate-700">{tx(a.distance, lang)}</td>
-                    <td className="px-4 py-3.5 text-slate-700">{tx(a.transfer, lang)}</td>
-                    <td className="px-4 py-3.5 text-amber-900">{tx(a.trap, lang)}</td>
+          <div className="mb-1.5 flex items-center justify-end text-xs font-medium text-slate-500 sm:hidden">
+            {tx(
+              t4(
+                "← Swipe left/right to see full table →",
+                "← 左右滑动查看完整表格 →",
+                "← 左右にスワイプして全体を表示 →",
+                "← 좌우로 밀어서 전체 표 보기 →"
+              ),
+              lang
+            )}
+          </div>
+          <div className="relative">
+            <div className="overflow-x-auto rounded-xl border border-slate-200 bg-white">
+              <table className="w-full min-w-[680px] border-collapse text-left text-sm">
+                <thead className="border-b border-slate-200 bg-slate-50 text-xs uppercase text-slate-600">
+                  <tr>
+                    <th className="px-4 py-3 font-semibold">{tx(U.colAirport, lang)}</th>
+                    <th className="px-4 py-3 font-semibold">{tx(U.colDist, lang)}</th>
+                    <th className="px-4 py-3 font-semibold">{tx(U.colTransfer, lang)}</th>
+                    <th className="px-4 py-3 font-semibold">{tx(U.colTrap, lang)}</th>
                   </tr>
-                ))}
-              </tbody>
-            </table>
+                </thead>
+                <tbody className="divide-y divide-slate-200">
+                  {city.airports.map((a) => (
+                    <tr key={a.code} className="align-top">
+                      <td className="px-4 py-3.5">
+                        <span className="inline-block rounded bg-slate-900 px-2 py-0.5 font-mono text-xs font-bold text-white">
+                          {a.code}
+                        </span>
+                        <div className="mt-1 font-semibold text-slate-900">{tx(a.name, lang)}</div>
+                      </td>
+                      <td className="whitespace-nowrap px-4 py-3.5 text-slate-700">{tx(a.distance, lang)}</td>
+                      <td className="px-4 py-3.5 text-slate-700">{tx(a.transfer, lang)}</td>
+                      <td className="px-4 py-3.5 text-amber-900">{tx(a.trap, lang)}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <div className="pointer-events-none absolute inset-y-0 right-0 w-6 rounded-r-xl bg-gradient-to-l from-white/90 to-transparent sm:hidden" />
           </div>
         </section>
 
@@ -286,32 +300,46 @@ export default async function CityDetailPage({ params }: P) {
               <Ticket className="h-4 w-4" /> {tx(U.alarmCta, lang)} <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
-          <div className="overflow-x-auto rounded-xl border border-slate-200 bg-white">
-            <table className="w-full min-w-[760px] border-collapse text-left text-sm">
-              <thead className="border-b border-slate-200 bg-slate-50 text-xs uppercase text-slate-600">
-                <tr>
-                  <th className="px-4 py-3 font-semibold">{tx(U.colSight, lang)}</th>
-                  <th className="px-4 py-3 font-semibold">{tx(U.colTicket, lang)}</th>
-                  <th className="px-4 py-3 font-semibold">{tx(U.colBooking, lang)}</th>
-                  <th className="px-4 py-3 font-semibold">{tx(U.colTime, lang)}</th>
-                  <th className="px-4 py-3 font-semibold">{tx(U.colTip, lang)}</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-slate-200">
-                {city.attractions.map((at) => (
-                  <tr key={at.zh} className="align-top">
-                    <td className="px-4 py-3.5">
-                      <div className="font-bold text-slate-900">{tx(at.name, lang)}</div>
-                      <div className="text-xs text-slate-500">{at.zh}</div>
-                    </td>
-                    <td className="whitespace-nowrap px-4 py-3.5 font-medium text-slate-800">{tx(at.ticket, lang)}</td>
-                    <td className="px-4 py-3.5 text-slate-700">{tx(at.booking, lang)}</td>
-                    <td className="whitespace-nowrap px-4 py-3.5 text-slate-700">{tx(at.time, lang)}</td>
-                    <td className="px-4 py-3.5 text-slate-600">{tx(at.tip, lang)}</td>
+          <div className="mb-1.5 flex items-center justify-end text-xs font-medium text-slate-500 sm:hidden">
+            {tx(
+              t4(
+                "← Swipe left/right to see full table →",
+                "← 左右滑动查看完整表格 →",
+                "← 左右にスワイプして全体を表示 →",
+                "← 좌우로 밀어서 전체 표 보기 →"
+              ),
+              lang
+            )}
+          </div>
+          <div className="relative">
+            <div className="overflow-x-auto rounded-xl border border-slate-200 bg-white">
+              <table className="w-full min-w-[760px] border-collapse text-left text-sm">
+                <thead className="border-b border-slate-200 bg-slate-50 text-xs uppercase text-slate-600">
+                  <tr>
+                    <th className="min-w-[160px] px-4 py-3 font-semibold">{tx(U.colSight, lang)}</th>
+                    <th className="min-w-[200px] px-4 py-3 font-semibold">{tx(U.colTicket, lang)}</th>
+                    <th className="min-w-[200px] px-4 py-3 font-semibold">{tx(U.colBooking, lang)}</th>
+                    <th className="whitespace-nowrap px-4 py-3 font-semibold">{tx(U.colTime, lang)}</th>
+                    <th className="min-w-[200px] px-4 py-3 font-semibold">{tx(U.colTip, lang)}</th>
                   </tr>
-                ))}
-              </tbody>
-            </table>
+                </thead>
+                <tbody className="divide-y divide-slate-200">
+                  {city.attractions.map((at) => (
+                    <tr key={at.zh} className="align-top">
+                      <td className="px-4 py-3.5">
+                        <div className="font-bold text-slate-900">{tx(at.name, lang)}</div>
+                        <div className="text-xs text-slate-500">{at.zh}</div>
+                      </td>
+                      <td className="px-4 py-3.5 font-medium tabular-nums text-slate-800">{tx(at.ticket, lang)}</td>
+                      <td className="px-4 py-3.5 text-slate-700">{tx(at.booking, lang)}</td>
+                      <td className="whitespace-nowrap px-4 py-3.5 text-slate-700">{tx(at.time, lang)}</td>
+                      <td className="px-4 py-3.5 text-slate-600">{tx(at.tip, lang)}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <div className="pointer-events-none absolute inset-y-0 right-0 w-6 rounded-r-xl bg-gradient-to-l from-white/90 to-transparent sm:hidden" />
           </div>
           {city.id === "zhangjiajie" ? (
             <div className="mt-4 rounded-xl border border-emerald-200 bg-emerald-50/70 p-4 text-sm text-emerald-950">

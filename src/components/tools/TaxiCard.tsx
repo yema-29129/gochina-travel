@@ -273,12 +273,19 @@ export default function TaxiCard({ lang }: { lang: Lang }) {
   const convertedAddr = convertJpToSimplifiedZh(address);
   const hasJpKanjiToConvert = convertedName !== name || convertedAddr !== address;
   const cardZh = `师傅您好！请打表（按计价器收费）送我去这个地址：\n${lines.join("\n")}\n谢谢！`;
+  const cleanEnAddr = lines
+    .join(", ")
+    .replace(/（/g, " (")
+    .replace(/）/g, ")")
+    .replace(/\s+\)/g, ")")
+    .replace(/\s+/g, " ")
+    .trim();
   const cardMeaning =
     lang === "zh"
       ? undefined
       : tx(
           t4(
-            `Hello driver! Please use the meter and take me to this address: ${lines.join(", ")}. Thank you!`,
+            `Hello driver! Please use the meter and take me to this address: ${cleanEnAddr}. Thank you!`,
             "",
             `運転手さん、こんにちは！メーターを使ってこちらの住所までお願いします：${lines.join(" / ")}。ありがとうございます！`,
             `기사님 안녕하세요! 미터기를 켜고 이 주소로 가 주세요: ${lines.join(", ")}. 감사합니다!`

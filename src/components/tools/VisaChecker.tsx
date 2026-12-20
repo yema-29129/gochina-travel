@@ -737,13 +737,13 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
                 type="date"
                 value={arrDate}
                 onChange={(e) => setArrDate(e.target.value)}
-                className="rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 focus:border-red-500 focus:outline-none"
+                className="w-full max-w-full min-w-0 rounded-lg border border-slate-300 px-2.5 py-2 text-sm text-slate-900 focus:border-red-500 focus:outline-none sm:px-3"
               />
               <input
                 type="time"
                 value={arrTime}
                 onChange={(e) => setArrTime(e.target.value)}
-                className="rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 focus:border-red-500 focus:outline-none"
+                className="w-full max-w-full min-w-0 rounded-lg border border-slate-300 px-2.5 py-2 text-sm text-slate-900 focus:border-red-500 focus:outline-none sm:px-3"
               />
             </div>
           </div>
@@ -764,13 +764,13 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
                 type="date"
                 value={depDate}
                 onChange={(e) => setDepDate(e.target.value)}
-                className="rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 focus:border-red-500 focus:outline-none"
+                className="w-full max-w-full min-w-0 rounded-lg border border-slate-300 px-2.5 py-2 text-sm text-slate-900 focus:border-red-500 focus:outline-none sm:px-3"
               />
               <input
                 type="time"
                 value={depTime}
                 onChange={(e) => setDepTime(e.target.value)}
-                className="rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 focus:border-red-500 focus:outline-none"
+                className="w-full max-w-full min-w-0 rounded-lg border border-slate-300 px-2.5 py-2 text-sm text-slate-900 focus:border-red-500 focus:outline-none sm:px-3"
               />
             </div>
           </div>

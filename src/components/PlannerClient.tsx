@@ -150,7 +150,7 @@ export function PlannerClient({ lang }: { lang: Lang }) {
                 key={d.value}
                 type="button"
                 onClick={() => setDuration(d.value)}
-                className={`rounded-lg border px-3.5 py-2.5 text-left text-sm font-semibold transition ${
+                className={`break-keep rounded-lg border px-3 py-2.5 text-left text-sm font-semibold transition ${
                   duration === d.value
                     ? "border-red-500 bg-red-50 text-red-700"
                     : "border-slate-200 bg-white text-slate-700 hover:border-slate-300"
@@ -234,7 +234,7 @@ export function PlannerClient({ lang }: { lang: Lang }) {
                       key={c}
                       type="button"
                       onClick={() => setCurrency(c)}
-                      className={`min-h-[40px] sm:min-h-[36px] rounded-md px-3 py-1.5 transition ${
+                      className={`inline-flex min-h-[40px] items-center justify-center rounded-md px-3 py-1.5 transition sm:min-h-[36px] ${
                         currency === c ? "bg-slate-900 text-white" : "text-slate-600 hover:bg-slate-100 hover:text-slate-900"
                       }`}
                     >
@@ -243,7 +243,22 @@ export function PlannerClient({ lang }: { lang: Lang }) {
                   ))}
                 </div>
               </div>
-              <div className="mt-2 font-bold text-slate-900">{displayBudget}</div>
+              <div className="mt-2 break-keep font-bold tabular-nums text-slate-900">
+                {(() => {
+                  const idx = displayBudget.indexOf(" (");
+                  const idxJa = displayBudget.indexOf("（");
+                  const splitAt = idx > 0 ? idx : idxJa > 0 ? idxJa : -1;
+                  if (splitAt > 0) {
+                    return (
+                      <>
+                        <span className="whitespace-nowrap">{displayBudget.slice(0, splitAt)}</span>{" "}
+                        <span className="font-semibold text-slate-700">{displayBudget.slice(splitAt).trim()}</span>
+                      </>
+                    );
+                  }
+                  return displayBudget;
+                })()}
+              </div>
             </div>
           </div>
           <div className="flex items-start gap-2.5 rounded-lg bg-emerald-50 p-3.5 text-sm">

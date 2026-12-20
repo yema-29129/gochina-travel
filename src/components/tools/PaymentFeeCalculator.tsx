@@ -249,8 +249,16 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
                 const v = Math.max(0, Number(e.target.value));
                 setCny(Number((v * rate).toFixed(2)));
               }}
-              className="mt-1.5 w-full rounded-lg border border-slate-300 px-3 py-2.5 text-base font-bold text-slate-900 focus:border-red-500 focus:outline-none"
+              className="mt-1.5 w-full rounded-lg border border-slate-300 px-3 py-2.5 text-base font-bold tabular-nums text-slate-900 focus:border-red-500 focus:outline-none"
             />
+            <p className="mt-1 text-xs font-medium tabular-nums text-slate-500">
+              {tx(t4("Entered:", "输入读数：", "入力金額：", "입력 금액:"), lang)}{" "}
+              <span className="font-semibold text-slate-700">
+                {currency.code === "KRW"
+                  ? formatKRW(homeEquivalentInput)
+                  : formatCurrencyAmount(homeEquivalentInput, currency.code, currency.symbol, lang)}
+              </span>
+            </p>
           </div>
 
           <div>
@@ -403,7 +411,7 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
               lang
             )}
           </div>
-          <div className="mt-1 text-2xl font-bold text-slate-900">{formatCNY(calc.tApp, lang, 2)}</div>
+          <div className="mt-1 text-xl font-bold tabular-nums break-words text-slate-900 sm:text-2xl">{formatCNY(calc.tApp, lang, 2)}</div>
           <div className="mt-1 text-xs text-slate-500">
             {calc.rApp > 0
               ? tx(
@@ -439,7 +447,7 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
               lang
             )}
           </div>
-          <div className="mt-1 text-2xl font-bold text-slate-900">{formatCNY(calc.tFinal, lang, 2)}</div>
+          <div className="mt-1 text-xl font-bold tabular-nums break-words text-slate-900 sm:text-2xl">{formatCNY(calc.tFinal, lang, 2)}</div>
           <div className="mt-1 text-xs text-slate-500">
             {tx(
               t4(
@@ -465,7 +473,7 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
               lang
             )}
           </div>
-          <div className="mt-1 text-2xl font-bold text-slate-900">
+          <div className="mt-1 text-xl font-bold tabular-nums break-words text-slate-900 sm:text-2xl">
             {lang === "ja" && currency.code === "JPY" ? "約" : ""}
             {formatCurrencyAmount(calc.tHome, currency.code, currency.symbol, lang)}
           </div>
@@ -490,7 +498,7 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
               lang
             )}
           </div>
-          <div className={`mt-1 text-2xl font-bold ${calc.fWaste > 0 ? "text-red-700" : "text-emerald-700"}`}>
+          <div className={`mt-1 text-xl font-bold tabular-nums break-words sm:text-2xl ${calc.fWaste > 0 ? "text-red-700" : "text-emerald-700"}`}>
             {lang === "ja" && currency.code === "JPY"
               ? `${formatJPY(calc.fWaste / calc.E, { approx: true, lang })}`
               : formatCNY(calc.fWaste, lang, 2)}

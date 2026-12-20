@@ -454,6 +454,18 @@ function formatTzLabel(tz: string, lang: Lang): string {
 }
 
 function renderTimeWithNoWrapTz(str: string) {
+  // Split nicely between Korean/Japanese weekday+date and time (오전/오후/午前/午後) while keeping timezone atomic
+  const koSplit = str.match(/^(.*요일)\s+((?:오전|오후)\s*\d{1,2}:\d{2})\s+((?:GMT[+-]\d+(?::\d+)?|UTC[+-]\d+(?::\d+)?|[A-Z]{2,5}))$/);
+  if (koSplit) {
+    return (
+      <>
+        <span className="inline-block">{koSplit[1]}</span>{" "}
+        <span className="inline-block whitespace-nowrap">
+          {koSplit[2]} {koSplit[3]}
+        </span>
+      </>
+    );
+  }
   const m = str.match(/^(.*?)(\s+(?:GMT[+-]\d+(?::\d+)?|UTC[+-]\d+(?::\d+)?|[A-Z]{2,5}))$/);
   if (!m) return str;
   return (
@@ -680,8 +692,8 @@ export default function TicketAlarm({ lang }: { lang: Lang }) {
           )}
         </h2>
 
-        <div className="mt-4 grid gap-4 md:grid-cols-3">
-          <div>
+        <div className="mt-4 grid gap-4 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1.3fr]">
+          <div className="min-w-0 md:col-span-2 lg:col-span-1">
             <label className="block text-sm font-semibold text-slate-800">
               {tx(
                 t4(
@@ -696,7 +708,7 @@ export default function TicketAlarm({ lang }: { lang: Lang }) {
             <select
               value={attractionId}
               onChange={(e) => setAttractionId(e.target.value)}
-              className="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900 focus:border-red-500 focus:outline-none"
+              className="mt-1.5 w-full min-w-0 rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900 focus:border-red-500 focus:outline-none"
             >
               {ATTRACTIONS.map((a) => (
                 <option key={a.id} value={a.id}>
@@ -704,9 +716,13 @@ export default function TicketAlarm({ lang }: { lang: Lang }) {
                 </option>
               ))}
             </select>
+            <p className="mt-1.5 text-xs font-medium text-slate-600 break-keep">
+              {tx(t4("Selected:", "当前选中：", "選択中：", "선택한 관광지:"), lang)}{" "}
+              <span className="font-semibold text-slate-900">{tx(attraction.name, lang)}</span>
+            </p>
           </div>
 
-          <div>
+          <div className="min-w-0">
             <label className="block text-sm font-semibold text-slate-800">
               {tx(
                 t4(
@@ -722,11 +738,11 @@ export default function TicketAlarm({ lang }: { lang: Lang }) {
               type="date"
               value={visitDate}
               onChange={(e) => setVisitDate(e.target.value)}
-              className="mt-1.5 w-full rounded-lg border border-slate-300 px-3 py-2.5 text-sm text-slate-900 focus:border-red-500 focus:outline-none"
+              className="mt-1.5 w-full max-w-full min-w-0 rounded-lg border border-slate-300 px-3 py-2.5 text-sm text-slate-900 focus:border-red-500 focus:outline-none"
             />
           </div>
 
-          <div>
+          <div className="min-w-0">
             <label className="block text-sm font-semibold text-slate-800">
               {tx(
                 t4(
@@ -741,7 +757,7 @@ export default function TicketAlarm({ lang }: { lang: Lang }) {
             <select
               value={userTz}
               onChange={(e) => setUserTz(e.target.value)}
-              className="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900 focus:border-red-500 focus:outline-none"
+              className="mt-1.5 w-full min-w-0 rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900 focus:border-red-500 focus:outline-none"
             >
               {tzOptions.map((tz) => (
                 <option key={tz} value={tz}>
