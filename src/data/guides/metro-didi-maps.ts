@@ -12,18 +12,18 @@ const guide: Guide = {
     "중국 도시 이동 완벽 가이드: 지도·중국 지하철 노선도·알리페이 지하철·디디 (2026)"
   ),
   seoTitle: t4(
-    "Getting Around China (2026): Apple Maps, AMap Global, Metro Cards & DiDi Foreign Card Setup",
-    "2026 中国城市出行攻略：苹果地图、高德英文版、地铁拍外卡与滴滴绑外卡教程",
-    "中国 地下鉄 荷物検査・乗り方＆地図・DiDiガイド（2026）：アリペイ・クレカ決済対応",
-    "중국 지하철 노선도·알리페이 지하철 타는법 & 고덕지도·디디 가이드 (2026)"
+    "Google Maps in China vs. Apple Maps, AMap, DiDi & Subway Guide (2026)",
+    "2026 中国城市出行攻略：谷歌地图替代（苹果/高德英文版）、地铁拍外卡与滴滴绑外卡教程",
+    "中国Googleマップ代替（Appleマップ・高徳地図）＆地下鉄・DiDi完全ガイド（2026）",
+    "중국 구글 지도 대체(애플·고덕지도) & 중국 지하철 노선도·알리페이 디디 가이드 (2026)"
   ),
   summary: t4(
-    "Skip Google Maps and street-hailing headaches. Navigate accurately in English, tap Visa/Mastercard on subways, pass metro X-ray checks smoothly, and pay DiDi with a foreign card inside Alipay.",
+    "Why Google Maps fails in China and what works instead: Apple Maps & AMap Global in English, DiDi China inside Alipay, and contactless subway tap.",
     "告别谷歌地图偏移与路边拦车烦恼：用苹果地图或高德英文版精准导航、拍外卡或支付宝坐地铁、轻松通过地铁安检，并在支付宝内绑外卡叫滴滴（无需 +86 号码）。",
     "中国の地下鉄の乗り方と毎回必須の荷物検査（X線・液体チェック）、高徳地図(AMap)・Appleマップの使い方、アリペイ内DiDiの配車方法まで2026年最新ルールを解説。",
     "중국 지하철 노선도와 알리페이 지하철 QR·해외카드 태그 방법, 매번 필수인 지하철 보안검색, 고덕지도(AMap)·애플지도 및 알리페이 디디 호출법까지 한 번에 정리."
   ),
-  updated: "2026-12-01",
+  updated: "2026-12-20",
   readMin: 6,
   keyPoints: [
     t4(

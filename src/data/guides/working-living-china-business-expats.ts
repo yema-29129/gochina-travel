@@ -12,18 +12,18 @@ const guide: Guide = {
     "중국 비즈니스·주재원 근무 및 생활 완벽 가이드 (2026): 첫 30일 결제·유심·은행·비자·세금 체크리스트"
   ),
   seoTitle: t4(
-    "Working & Living in China as a Foreigner (2026): Payments, +86 SIM, Bank Account, Work Permit & Tax",
-    "2026 外国商务人士在华工作生活指引：支付绑卡、办 +86 手机号、开银行卡、工作居留与税务汇款攻略",
-    "中国ビジネス駐在・生活完全ガイド（2026）：決済ガイド・+86 SIM・中国銀行口座・工作許可・所得税",
-    "중국 주재원·비즈니스 생활 가이드 (2026): 결제·현지 유심·은행 계좌·취업허가·세금 및 해외송금"
+    "China Work Visa (Z) & Living in China (2026): Payments, +86 SIM, Bank & Tax",
+    "2026 外国商务人士在华工作生活指引：Z 字工作签、支付绑卡、+86 手机号、开银行卡与税务汇款",
+    "中国就労ビザ（Z）＆駐在・生活完全ガイド（2026）：決済・+86 SIM・銀行口座・工作許可・所得税",
+    "중국 취업비자(Z) & 주재원 생활 가이드 (2026): 결제·현지 유심·은행 계좌·취업허가·세금"
   ),
   summary: t4(
-    "Practical 2026 playbook based on China's official Guide for Business Expatriates & Guide to Payment Services: Day-1 payments, +86 SIM, local bank account, Work & Residence Permits, Five-Star Card, IIT tax & remitting salary abroad.",
+    "China work visa (Z) & expat setup guide (2026): Day-1 payments, +86 SIM, local bank account, Residence Permit, Five-Star Card & remitting salary.",
     "基于中国官方《外国商务人士在华工作生活指引》与《在华支付指南》整理的 2026 实操版：首日支付绑卡、办 +86 手机卡、开本地银行卡、Z 签换居留许可与五星卡、183 天个税与合法薪资汇出全流程。",
     "中国公式「外国ビジネス人士在華工作生活ガイド」「在華決済ガイド」をベースに実務目線で再構成。初日の決済設定、+86携帯契約、中国銀行口座開設、工作・居留許可、五星カード、183日税制と給与海外送金まで網羅。",
     "중국 공식 '외국 비즈니스 인사 재화 근무·생활 지침'과 '중국 결제 서비스 가이드'를 실전형으로 재구성했습니다. 첫날 결제 설정, +86 유심, 현지 은행 계좌, 취업·거류허가, 오성카드, 183일 세법과 급여 해외송금 총정리."
   ),
-  updated: "2026-12-15",
+  updated: "2026-12-20",
   readMin: 11,
   keyPoints: [
     t4(

@@ -171,6 +171,9 @@ export function Footer({ lang }: { lang: Lang }) {
           {(["about", "contact", "privacy", "terms", "disclaimer"] as const).map((k) => (
             <Link key={k} href={href(lang, `/${k}`)} className="hover:text-white">{t.footerLinks[k]}</Link>
           ))}
+          <Link href={href(lang, "/for-agents")} className="text-slate-400 hover:text-white">
+            {tx(t4("AI / Agent Guide", "AI / 智能体指南", "AI / エージェントガイド", "AI / 에이전트 가이드"), lang)}
+          </Link>
         </div>
         <p className="mt-4 text-xs leading-relaxed text-slate-500">
           © 2026 {SITE.name}. {t.disclaimerShort}

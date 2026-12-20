@@ -12,18 +12,18 @@ const guide: Guide = {
     "중국 240시간 경유 무비자 완벽 가이드 (2026): 65개 입국항·홍콩 고속철 주의·TIMATIC 카드"
   ),
   seoTitle: t4(
-    "China 240-Hour Visa-Free Transit Rules (2026): US Citizens, 65 Ports, HK Rail & TIMATIC Card",
+    "China Transit Visa & 240-Hour Visa-Free Rules (2026): US Citizens, 65 Ports & TIMATIC Card",
     "2026 中国 240 小时过境免签规则：65 口岸全表、香港西九龙能出不能进与值机救命卡",
     "中国240時間ビザ免除トランジット完全解説（2026）：A→中国→Cルール・全65口岸・空港提示カード",
     "중국 240시간 무비자 경유 규정 (2026): A→중국→C 조건·65개 입국항·공항 체크인 카드"
   ),
   summary: t4(
-    "China's 240-hour visa-free transit explained: A→China→C rule, all 65 ports, interactive Airline Check-In TIMATIC Rescue Card, Hong Kong West Kowloon entry vs exit trap, and Urumqi technical-stop ban.",
+    "China transit visa & 240-hour visa-free rules (2026): A→China→C routing, all 65 ports, HK West Kowloon rail rules, and our TIMATIC check-in card.",
     "中国 240 小时过境免签终极实操：A→中国→C 规则、65 个口岸全表、一键全屏航司值机 TIMATIC 救命卡、香港西九龙能出不能进暗雷与国内经停禁区。",
     "中国240時間（10日間）トランジットビザ免除の完全ガイド。A→中国→Cルール、全65口岸、空港チェックイン拒否を防ぐTIMATIC提示カード、香港西九龍駅の入出国ルールまで網羅。",
     "중국 240시간(10일) 경유 무비자 실전 가이드: A→중국→C 규정, 65개 입국항, 공항 체크인 거부 방지 TIMATIC 카드, 홍콩 서구룡역 출입국 함정까지 완벽 정리."
   ),
-  updated: "2026-11-25",
+  updated: "2026-12-20",
   readMin: 13,
   keyPoints: [
     t4(

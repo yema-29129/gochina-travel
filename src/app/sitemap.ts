@@ -21,6 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/tools", priority: 0.9, freq: "weekly" },
     { path: "/updates", priority: 0.9, freq: "weekly" },
     { path: "/planner", priority: 0.8, freq: "monthly" },
+    { path: "/for-agents", priority: 0.5, freq: "monthly" },
     { path: "/about", priority: 0.4, freq: "yearly" },
     { path: "/contact", priority: 0.4, freq: "yearly" },
   ];

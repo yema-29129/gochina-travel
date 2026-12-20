@@ -32,4 +32,4 @@ export const SITE = {
   ] as const,
 };
 
-export const LAST_UPDATED = "2026-12-17";
+export const LAST_UPDATED = "2026-12-20";

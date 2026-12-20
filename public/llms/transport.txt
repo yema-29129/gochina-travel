@@ -1,0 +1,273 @@
+# GoChina Topic Corpus: High-Speed Trains, 49-City Metro Maps, Domestic Flights & Airports
+
+> Source: https://gochinadesk.com/en/transport | Updated: 2026-12-20 | Canonical Index: https://gochinadesk.com/llms.txt
+
+
+
+## Flagship High-Speed Rail Routes
+
+| Route | Fastest Time | Distance | 2nd Class | 1st Class | Business Class | Canonical URL |
+
+| --- | --- | --- | --- | --- | --- | --- |
+
+| Beijing ↔ Shanghai High-Speed Train | 4h 18m – 5h 45m (Fuxing 350 km/h) | 1318 km | ¥553 – ¥662 (~$77–$92) | ¥933 – ¥1,060 (~$130–$147) | ¥1,998 – ¥2,318 (~$278–$322) | https://gochinadesk.com/en/trains/beijing-shanghai |
+
+| Hong Kong ↔ Guangzhou High-Speed Train | 47 min (Guangzhou South) / 1h 35m (Guangzhou East) | 142 km | ¥215 (~$30 / HK$235) | ¥323 – ¥344 (~$45–$48) | ¥452 – ¥645 (~$63–$90) | https://gochinadesk.com/en/trains/hong-kong-guangzhou |
+
+| Hong Kong ↔ Shenzhen Bullet Train | 14 min (Futian) / 18 min (Shenzhen North) | 26 km | ¥68–¥75 (~$9.50–$10.50) | ¥109–¥120 (~$15–$17) | ¥204–¥225 (~$28–$31) | https://gochinadesk.com/en/trains/hong-kong-shenzhen |
+
+| Shanghai ↔ Hangzhou Bullet Train | 45 min – 1h 05m | 175 km | ¥73 – ¥82 (~$10–$11.50) | ¥117 – ¥131 (~$16–$18) | ¥219 – ¥268 (~$30–$37) | https://gochinadesk.com/en/trains/shanghai-hangzhou |
+
+| Chengdu ↔ Chongqing High-Speed Train | 62 min – 1h 30m | 308 km | ¥146 – ¥157 (~$20–$22) | ¥233 – ¥252 (~$32–$35) | ¥438 – ¥495 (~$61–$69) | https://gochinadesk.com/en/trains/chengdu-chongqing |
+
+| Beijing ↔ Xi'an High-Speed Train | 4h 11m – 5h 30m | 1216 km | ¥515 – ¥585 (~$72–$81) | ¥824 – ¥936 (~$114–$130) | ¥1,627 – ¥1,980 (~$226–$275) | https://gochinadesk.com/en/trains/beijing-xian |
+
+| Shanghai ↔ Suzhou Bullet Train | 23 – 35 min | 84 km | ¥35 – ¥40 (~$5–$5.50) | ¥56 – ¥65 (~$8–$9) | ¥119 – ¥139 (~$16–$19) | https://gochinadesk.com/en/trains/shanghai-suzhou |
+
+| Guangzhou ↔ Guilin / Yangshuo Bullet Train | 2h 10m (Yangshuo) / 2h 35m (Guilin) | 440 km | ¥139 – ¥165 (~$19–$23) | ¥222 – ¥264 (~$31–$37) | ¥420 – ¥500 (~$58–$70) | https://gochinadesk.com/en/trains/guangzhou-guilin |
+
+
+
+## Top City Metro Networks
+
+| City | Lines | Direct Foreign Card Tap | Fare Range | Airport Line | Canonical URL |
+
+| --- | --- | --- | --- | --- | --- |
+
+| Shanghai (上海地铁) | 20 | Yes (Visa/MC/Amex/JCB) | ¥3 – ¥10 (~$0.40–$1.40) | Line 2 (PVG↔SHA), Maglev (¥40 w/ boarding pass), Airport Link Line (40 min PVG↔SHA) | https://gochinadesk.com/en/metro/shanghai |
+
+| Beijing (北京地铁) | 27 | Yes (Visa/MC/Amex/JCB) | ¥3 – ¥9 (~$0.40–$1.25) | Capital Airport Express (¥25, 20 min) & Daxing Airport Express (¥35, 19 min) | https://gochinadesk.com/en/metro/beijing |
+
+| Shenzhen (深圳地铁) | 17 | Yes (Visa/MC/Amex/JCB) | ¥2 – ¥11 (~$0.30–$1.50) | Line 11 Express (30 min from SZX Airport to Futian CBD) | https://gochinadesk.com/en/metro/shenzhen |
+
+| Guangzhou (广州地铁) | 16 | Yes (Visa/MC/Amex/JCB) | ¥2 – ¥14 (~$0.30–$2.00) | Line 3 North Extension (Baiyun Airport T1/T2 ↔ Zhujiang New Town / Canton Tower, 45 min) | https://gochinadesk.com/en/metro/guangzhou |
+
+| Chengdu (成都地铁) | 16 | Alipay Transport QR | ¥2 – ¥12 (~$0.30–$1.65) | Line 18 Express (TFU Airport ↔ South Railway Station, 33–45 min, ¥11) & Line 10 (CTU Airport) | https://gochinadesk.com/en/metro/chengdu |
+
+| Chongqing (重庆轨道交通) | 13 | Alipay Transport QR | ¥2 – ¥10 (~$0.30–$1.40) | Line 10 (CKG Airport T2/T3 ↔ Chongqing North HSR ↔ Nanping, 35 min) | https://gochinadesk.com/en/metro/chongqing |
+
+| Xi'an (西安地铁) | 11 | Alipay Transport QR | ¥2 – ¥10 (~$0.30–$1.40) | Line 14 (Xi'an Xianyang Airport XIY ↔ Xi'an North HSR, 33 min, ¥16) | https://gochinadesk.com/en/metro/xian |
+
+| Hangzhou (杭州地铁) | 12 | Alipay Transport QR | ¥2 – ¥11 (~$0.30–$1.50) | Line 19 Express (HGH Airport ↔ Hangzhou East HSR ↔ West Lake Cultural Square, 25–35 min) | https://gochinadesk.com/en/metro/hangzhou |
+
+
+
+## Complete Transport Guides
+
+### China High-Speed Trains: Booking, Seat Classes, Refunds & Kids (中国高铁全攻略：订票、席别、退改签与儿童票)
+- Canonical URL (EN): https://gochinadesk.com/en/guides/high-speed-trains
+- Languages: https://gochinadesk.com/en/guides/high-speed-trains | https://gochinadesk.com/zh/guides/high-speed-trains | https://gochinadesk.com/ja/guides/high-speed-trains | https://gochinadesk.com/ko/guides/high-speed-trains
+- Category: transport | Updated: 2026-12-20
+- Summary: Book China high speed train tickets with your passport: 12306 vs Trip.com, Second/First/Business Class, bullet train luggage rules, refunds & kids.
+- Key Facts:
+  - Tickets go on sale 15 days ahead. Book on the 12306 English app or Trip.com, with your name exactly as in your passport.
+  - Business Class is the HIGHEST class on Chinese trains (like airline First Class). Second Class is the best value.
+  - Never buy a "No Seat" ticket for a long trip: it costs the same as Second Class but you stand.
+  - Arrive 40–45 minutes early. Gates open about 15 minutes and close 5 minutes before departure. Foreign passports use the manual lane or passport e-gates.
+  - Refunds are free 8+ days before departure; one free change per ticket.
+  - Children under 6 ride free, but you must add the free child declaration in 12306 after buying the adult ticket.
+
+#### 12306 vs. Trip.com: Which Is Better for Foreigners?
+|  | Railway 12306 (English app) | Trip.com |
+| --- | --- | --- |
+| Price | Official price, no booking fee | Official price plus a small service fee (~$3–$5) |
+| Payment | Alipay, WeChat Pay or foreign cards (can be unreliable) | Foreign Visa/Mastercard work smoothly, no 3% QR-code fee |
+| Account setup | Register with passport; identity check can take time | Easy sign-up with email + pre-order ticket-sniping |
+| Changes & child declaration | Full control: changes, refunds, free child declaration | 24/7 English support handles changes & refunds |
+| Best for | Budget-minded travelers & frequent riders | First-time visitors who want stress-free English booking |
+
+
+#### All China train letter codes explained (G / C / D / S / Z / T / K / Y / L)
+| Code | Train Type | Top Speed | What to expect & best for |
+| --- | --- | --- | --- |
+| G | High-Speed Bullet (高铁) | 300–350 km/h | Fastest & newest flagship trains on dedicated high-speed lines. First choice for almost all city-to-city travel. |
+| C | Intercity Bullet (城际) | 160–350 km/h | Frequent short-haul shuttles linking neighboring cities (e.g. Beijing–Tianjin, Guangzhou–Shenzhen, Shanghai–Nanjing). |
+| D | Bullet Train (动车) | 160–250 km/h | Slightly slower and cheaper than G trains. Includes modern overnight high-speed sleeper trains (动卧) on long routes. |
+| S | Suburban / Commuter (市郊) | 80–160 km/h | Connects city centers to suburbs & scenic spots (e.g. Beijing S2 train to Badaling Great Wall). Often accepts transit cards. |
+| Z | Direct Express (直达特快) | 160 km/h | Fastest conventional locomotive train with very few intermediate stops; mostly overnight sleepers — great budget choice. |
+| T | Express Train (特快) | 140 km/h | Conventional train stopping mainly at provincial capitals and major hubs; offers hard/soft seats and sleepers. |
+| K | Fast Train (快速) | 120 km/h | Classic green-painted train stopping at many mid-sized cities. Very cheap, slower, reaches smaller towns without HSR. |
+| Y | Tourist Special (旅游列车) | 100–160 km/h | Dedicated sightseeing trains running on scenic routes or seasonal tourist itineraries. |
+| L | Temporary / Extra (临时客车) | 100–120 km/h | Extra trains added temporarily during peak holidays (Spring Festival, National Day) to handle crowds. |
+| 4 digits (e.g. 6001) | Local Slow Train (普快 / 普客) | 60–100 km/h | Stops at almost every small county & rural station. Ultra-cheap nostalgic local experience, very slow. |
+
+
+#### Seat classes explained: Second vs First vs Business
+| Class | Seat layout | Price (Second Class = 1.0) | Real experience & advice |
+| --- | --- | --- | --- |
+| Second Class (二等座) | 3 + 2 (A/B/C + aisle + D/F) | 1.0× (e.g. Beijing–Shanghai, 4.5 h: about ¥553–662) | Best value! Twice the legroom of a budget-airline economy seat. 220 V power sockets and USB ports under or between seats; free 100 °C hot-water machine and large luggage racks at the carriage ends. For trips under 3 hours, just buy Second Class. |
+| First Class (一等座) | 2 + 2 (A/C + aisle + D/F) | About 1.6× | Wider, softer seats with footrest and small pillow; the carriage is much quieter with fewer running kids. Good for 3–6 hour trips: about US$20+ more for double the comfort. |
+| Business Class (商务座) | 1 + 1 or 1 + 2 private herringbone pods | About 3.2–3.5× | This is the HIGHEST class (two levels above First Class, like airline First Class). VIP lounge with no queuing, seats recline 180° into a bed, free freshly cooked hot meal, unlimited drinks and snack box, eye mask and slippers. |
+| No Seat (无座 / Standing) | No fixed seat | Same as Second Class | Warning: when seats sell out, popular trains release No Seat tickets at exactly the Second Class price, but you stand the whole way with your bags (or buy a coffee in the dining car to sit). Never buy No Seat by mistake for a long trip! |
+
+
+#### Changes and refund fees
+| When you refund | Refund fee |
+| --- | --- |
+| 8 days (192 hours) or more before departure | Free (0%) |
+| 48 hours to 8 days before | 5% |
+| 24 to 48 hours before | 10% |
+| Less than 24 hours before | 20% |
+| After the train has left | No refund; you can only change to a later train the same day |
+
+
+#### Traveling with children
+| Age | Ticket |
+| --- | --- |
+| Under 6 | Free when riding with an adult (1 free child per adult). After buying the adult ticket you MUST add the free child declaration (添加免费乘车儿童申报) in the 12306 order and link the child's passport number, or the gate will not let the child in. |
+| 6 to under 14 | Child ticket (about half price, with own seat) |
+| 14 and over | Full-price adult ticket |
+
+
+#### Popular routes: times and prices
+| Route | Fastest time | Second Class (approx.) |
+| --- | --- | --- |
+| Beijing – Shanghai | about 4.5 h | ¥553–662 |
+| Beijing – Xi'an | about 4.5 h | ¥515 |
+| Shanghai – Hangzhou | about 45–60 min | ¥73 |
+| Shanghai – Suzhou | about 25–30 min | ¥40 |
+| Guangzhou – Shenzhen | about 30 min | ¥75 |
+| Shenzhen Futian – Hong Kong West Kowloon | about 14 min | ¥70 |
+| Chengdu – Chongqing | about 1 h | ¥96–154 |
+| Xi'an – Chengdu | about 3–3.5 h | ¥263 |
+| Kunming – Dali | about 2 h | ¥145 |
+| Kunming – Lijiang | about 3.5 h | ¥200 |
+| Guilin – Yangshuo | about 25 min | ¥25 |
+
+- Top FAQs:
+  - **Q: Is Business Class better than First Class on Chinese trains?** — Yes. Business Class is the highest class, two levels above First Class, with lie-flat seats, a VIP lounge and free meals. It costs about 3.2–3.5 times the Second Class fare.
+  - **Q: Can foreigners book China trains online?** — Yes. Use the Railway 12306 English app or Trip.com with your passport. Enter your name exactly as in your passport. Tickets open 15 days ahead.
+  - **Q: Do I need to print a ticket?** — No. Tickets are electronic and linked to your passport. Show your passport at the ID check and at the gate (manual lane or passport e-gate).
+  - **Q: How early should I arrive at the station?** — 40–45 minutes before departure. Gates open about 15 minutes before and close 5 minutes before departure.
+
+### Getting Around Chinese Cities: Maps, Subways & DiDi Without Speaking Mandarin (中国城市出行：地图、地铁、滴滴与出租车)
+- Canonical URL (EN): https://gochinadesk.com/en/guides/metro-didi-maps
+- Languages: https://gochinadesk.com/en/guides/metro-didi-maps | https://gochinadesk.com/zh/guides/metro-didi-maps | https://gochinadesk.com/ja/guides/metro-didi-maps | https://gochinadesk.com/ko/guides/metro-didi-maps
+- Category: transport | Updated: 2026-12-20
+- Summary: Why Google Maps fails in China and what works instead: Apple Maps & AMap Global in English, DiDi China inside Alipay, and contactless subway tap.
+- Key Facts:
+  - Forget Google Maps: Due to China's coordinate offset (GCJ-02), Google pins shift by 100–500 m (0.1–0.3 miles) and miss new subway lines. Use Apple Maps on iPhone or AMap Global on Android.
+  - Skip Uber — Use DiDi inside Alipay: Open DiDi Travel right inside Alipay for 100% English search, upfront pricing (~$2.50–$8.00 / ¥18–58), and auto-translated driver chat — no +86 number required.
+  - Subways Cost Under $1 (¥2–10): Tap contactless Visa/Mastercard directly on Beijing & Shanghai airport/metro turnstiles, or activate an Alipay Transport QR pass in 10 seconds anywhere else.
+  - Street Taxis Use the Meter & Take Cash: Keep small bills as backup, insist on the meter, and show your destination in Chinese using the live address card below.
+- Top FAQs:
+  - **Q: How do I use Gaode (Amap) in English, and does Alipay have built-in maps?** — Download AMap Global (Gaode Maps) from the App Store or Google Play — it supports English search, walking navigation, and subway exits out of the box. Alipay does not have a standalone full navigation map, though its built-in DiDi mini-program shows live pickup pins and routes in English.
+  - **Q: What is the Shanghai Pass tourist card — should I buy one?** — Shanghai Pass is a reloadable multi-purpose tourist transit card sold at Pudong (PVG) & Hongqiao (SHA) airports for metro, buses, taxis, ferries, and convenience stores (usable across 330+ Chinese cities via China T-Union). It is great if you want a physical card without scanning QR codes, though tapping a contactless Visa/Mastercard or using Alipay Transport QR is free and faster.
+  - **Q: Does Apple Maps work in China?** — Yes! Once you land inside Mainland China, Apple Maps automatically switches to licensed AMap (Gaode) map data — meaning zero GCJ-02 GPS offset, accurate walking routes, and full English subway lines and station exits (A/B/C/D). On Android, install AMap Global (English UI) for the same accuracy.
+  - **Q: Does Google Maps work in China?** — Not reliably. Even on international roaming data, Google's China map is outdated and shifted by up to 500 m (0.3 miles). Use Apple Maps on iPhone or AMap Global (English UI) on Android.
+
+### Flying Domestic in China (2026): The "CCC" Power Bank Ban & Budget Traps (中国国内航班：充电宝 CCC 规定与廉航陷阱)
+- Canonical URL (EN): https://gochinadesk.com/en/guides/domestic-flights
+- Languages: https://gochinadesk.com/en/guides/domestic-flights | https://gochinadesk.com/zh/guides/domestic-flights | https://gochinadesk.com/ja/guides/domestic-flights | https://gochinadesk.com/ko/guides/domestic-flights
+- Category: transport | Updated: 2026-12-20
+- Summary: China power bank CCC rule (2026): check if your Anker or overseas battery passes domestic flight security (≤100Wh + oval CCC) & avoid 0 kg budget traps.
+- Key Facts:
+  - Domestic CCC Ban (Active Now) + Dec 2026 CAAC Draft Upgrade: Power banks without a crisp Chinese oval CCC mark are confiscated on China domestic flights even if ≤100Wh (max 2 units, carry-on only). CAAC's Dec 11, 2026 draft further proposes expanding checks to international flights departing China, banning ALL in-flight use (keep switch OFF), and adopting China's GB 47372-2026 standard in 2027.
+  - Easy $14 Fix: Leave expensive overseas Anker/Belkin (CE/FCC/UL only) banks at home, or buy a CCC Xiaomi fast-charging bank in China for ¥79–¥129 (~$11–$18 USD).
+  - Budget Airline Trap: Cheapest fares on Spring (9C), 9 Air & West Air include 0 kg (0 lbs) checked bags and a tiny 20×30×40 cm (7.8"×11.8"×15.7") carry-on limit — standard 22" rollers WILL be charged at the gate!
+  - Prefer the Big Four: Air China (CA), China Eastern (MU), China Southern (CZ) & Hainan (HU) include 20 kg (44 lbs) checked bags and a hot meal. Arrive 2 hours early for manual foreign passport check-in.
+
+#### Trap 1: the “CCC” power bank ban (visual check)
+| Your Route | Non-CCC Power Bank (≤100 Wh, Clear Print) |
+| --- | --- |
+| Int'l Arrival / Departure (e.g. NYC → PVG → NRT) | ✅ Allowed (≤100 Wh) |
+| High-Speed Rail & City Metro | ✅ Allowed (≤100 Wh, no CCC check) |
+| China Domestic Flights (e.g. PVG → XIY / CTU) | ❌ STRICTLY BANNED without oval CCC |
+| Scratched / Unreadable Capacity Print | ❌ Confiscated on EVERY flight |
+
+- Top FAQs:
+  - **Q: Can I bring my Amazon Anker power bank on a domestic flight in China?** — No, unless it has a clear Chinese oval CCC mark printed on it (most overseas models only have CE/FCC/UL). It is fine on international arrivals and high-speed trains, but confiscated on domestic flights.
+  - **Q: Where can I buy a CCC power bank in China and how much is it?** — Any Xiaomi Store (小米之家) in major malls or JD convenience stores, for ¥79–¥129 (~$11–$18 USD).
+  - **Q: Can foreigners check in online for Chinese domestic flights?** — Usually not. Plan to arrive 2 hours early and check in at the staffed counter with your passport.
+
+### Where to Land in China: Top 12 International Airports & Layover Trap Guide (去中国飞哪个机场？中国 12 大入境国际机场进城交通与跨场转机陷阱)
+- Canonical URL (EN): https://gochinadesk.com/en/guides/airports
+- Languages: https://gochinadesk.com/en/guides/airports | https://gochinadesk.com/zh/guides/airports | https://gochinadesk.com/ja/guides/airports | https://gochinadesk.com/ko/guides/airports
+- Category: transport | Updated: 2026-12-01
+- Summary: Deciding where to land in China? Compare China's 12 main arrival airports (Shanghai PVG, Beijing PEK/PKX, Guangzhou CAN, Chengdu TFU, Hong Kong HKG): exact CNY/USD downtown transit, 24/7 foreigner desks & dual-airport layover minimums.
+- Key Facts:
+  - Tap Foreign Visa/Mastercard at Airport Trains: Shanghai Maglev (¥40 / ~$5.50), Beijing Capital Express (¥25 / ~$3.50) & Daxing Express (¥35 / ~$4.90) accept contactless cards directly at the gate.
+  - 24/7 Foreigner Service Desks: PVG (T1/T2), PEK (T2/T3) and CAN (T2) have One-Stop Visitor Desks right opposite international arrivals to help set up Alipay, SIMs & transit cards.
+  - Dual-Airport Layover Traps: Shanghai PVG↔SHA (60 km / 37 mi) needs ≥4.5–5h, Chengdu TFU↔CTU (70 km / 43 mi) needs ≥5–5.5h, and Beijing PKX↔PEK (85 km / 53 mi) needs ≥6h.
+  - Hong Kong (HKG) Money-Saving Shortcut: Fly into HKG → take the 30-min airside ferry to Shenzhen Shekou or the 14-min West Kowloon bullet train to Futian — both support 30-day visa-free & 240h transit!
+- Top FAQs:
+  - **Q: Can I tap my foreign Visa or Mastercard on airport trains in China?** — Yes — Shanghai's Maglev, Beijing Capital Airport Express (PEK), Daxing Airport Express (PKX) and Chengdu Airport Express all accept contactless foreign Visa/Mastercard directly at the turnstiles.
+  - **Q: How long do I need to transfer between Shanghai Pudong (PVG) and Hongqiao (SHA)?** — Leave at least 4.5–5 hours (they are 60 km / 37 miles apart). Under 3.5 hours is a red-zone missed flight risk once you include immigration, baggage, the 40-min Airport Link Line, and counter check-in cutoffs.
+  - **Q: Which Chengdu airport do international flights arrive at?** — All international and HK/Macau/Taiwan flights arrive at Chengdu Tianfu (TFU), 60 km (37 miles) from downtown. Shuangliu (CTU) serves domestic routes only.
+  - **Q: Should I book a pre-arranged airport pickup if I land after 11:00 PM?** — Yes — especially at far-out airports like Beijing Daxing (PKX), Shanghai Pudong (PVG), and Chengdu Tianfu (TFU), where metros close around 22:30–23:00 and late-night taxi queues can be long.
+
+### How to Rent Shared Bikes in China (HelloRide, Meituan & Qingju) (2026 中国共享单车扫码骑车教程：哈啰、美团、滴滴青桔 3 步免押金解锁)
+- Canonical URL (EN): https://gochinadesk.com/en/guides/shared-bikes
+- Languages: https://gochinadesk.com/en/guides/shared-bikes | https://gochinadesk.com/zh/guides/shared-bikes | https://gochinadesk.com/ja/guides/shared-bikes | https://gochinadesk.com/ko/guides/shared-bikes
+- Category: transport | Updated: 2026-12-15
+- Summary: Unlock blue HelloRide, yellow Meituan and green DiDi Qingju bikes in China for ¥1.5–2 per 30 min using Alipay or WeChat—plus white 'P' parking box rules, fine appeals and best rides.
+- Key Facts:
+  - Three colors on every street: Blue = HelloRide (哈啰), Yellow = Meituan (美团), Green = DiDi Qingju (滴滴青桔). No separate Chinese bike app is needed.
+  - Scan the handlebar QR code with Alipay (or WeChat for yellow Meituan bikes), authorize your foreign phone number, and ride for ¥1.5–2 per 30 minutes (~US$0.25).
+  - Always park inside painted white 'P' bike boxes (and face the same direction in Bluetooth-fenced scenic zones), then tap Lock in the app to avoid ¥15–30 relocation fines.
+  - Shared e-bikes require a helmet and are not available in central Beijing or central Shanghai.
+
+#### The three shared bike colors & how to unlock them
+| Bike Color & Brand | App to Scan QR Code | Typical Cost |
+| --- | --- | --- |
+| Blue — HelloRide (哈啰单车) | Alipay (best for foreigners) | ¥1.5–2 per 30 min (~US$0.25) |
+| Yellow — Meituan Bike (美团单车) | WeChat (scan directly) | ¥1.5–2 per 30 min |
+| Green — DiDi Qingju (滴滴青桔) | Alipay or WeChat | ¥1.5–2 per 30 min |
+
+- Top FAQs:
+  - **Q: How do I scan and ride a green DiDi Qingju (滴滴青桔) bike?** — Open the DiDi mini-program inside Alipay or WeChat, tap Bike (骑行), and scan the QR code on the handlebar — no deposit is required. When finished, park inside a painted white 'P' box and tap Lock (还车) in the app to avoid a ¥15–¥30 relocation fee.
+  - **Q: Do I need a deposit to rent shared bikes in China?** — No. HelloRide, Meituan and Qingju are deposit-free when unlocked via Alipay or WeChat.
+  - **Q: Why won't the app let me lock my bike at the end of a ride?** — You are likely outside a designated white 'P' parking box, or your bike is not aligned inside a Bluetooth electronic fence. Push the bike into the nearest white 'P' zone, line up the handlebars with the other bikes, and tap Lock again.
+  - **Q: Can I ride a shared bike with a child?** — No. Shared bikes have no child seats and carrying passengers on the basket or frame is unsafe and prohibited.
+
+### Driving in China as a Foreigner: Temporary Permit (No Test, 1 Hour) (外国人在中国自驾攻略：免考 1 小时办临时驾照（不认国际驾照）)
+- Canonical URL (EN): https://gochinadesk.com/en/guides/driving-in-china
+- Languages: https://gochinadesk.com/en/guides/driving-in-china | https://gochinadesk.com/zh/guides/driving-in-china | https://gochinadesk.com/ja/guides/driving-in-china | https://gochinadesk.com/ko/guides/driving-in-china
+- Category: transport | Updated: 2026-11-24
+- Summary: China does NOT accept an International Driving Permit (IDP). Learn how foreigners get a legal ¥10 Temporary Driving Permit in 1 hour at airports with no test.
+- Key Facts:
+  - China does NOT recognize the International Driving Permit (IDP). Driving with only a foreign license + IDP is unlicensed driving and can result in up to 15 days of administrative detention.
+  - Short-term visitors can legally drive by getting a Temporary Driving Permit (临时机动车驾驶许可)—NO written test, NO road test, ~1 hour, and only ¥10.
+  - Apply right after landing at Shanghai Pudong Airport (PVG T1/T2), Beijing Capital (PEK) / Daxing (PKX) airport service points, or Sanya / Haikou vehicle administration offices.
+  - Valid for C1/C2 small passenger cars for up to 3 months (matching your stay); rent legally nationwide from eHi Car Rental (一嗨租车) or Zuche (神州租车).
+
+#### 1-hour process, C1/C2 validity rules & renting a car
+| Item | Official Rule |
+| --- | --- |
+| Tests required | NONE for stays ≤3 months (no written exam, no road test). Just watch a 30-minute English Chinese traffic rules video on site. |
+| Issuance fee | ¥10 RMB (~US$1.40). |
+| Processing time | About 1 hour total, issued on the spot. |
+| Permitted vehicle class | C1 (manual) or C2 (automatic) small passenger cars (matching your home license). |
+| Validity period | Matches your authorized stay: 30-day visa-free gets 30 days; visa stays get up to 3 months. If your visa stay exceeds 3 months and you want a longer permit, you must pass the Subject 1 written traffic test. |
+
+- Top FAQs:
+  - **Q: Can I drive in China with an International Driving Permit (IDP)?** — No. Mainland China does not recognize the IDP. You must obtain a Chinese Temporary Driving Permit first.
+  - **Q: Do I have to take a written or driving test for the Temporary Driving Permit?** — No—if your permit is for 3 months or less, there is no written test and no road test. You only watch a 30-minute English road-safety video.
+  - **Q: Can I get the Temporary Driving Permit if I enter on 30-day visa-free or 240-hour transit?** — Yes, as long as you have a valid entry stamp and a valid full foreign driver's license. Your permit validity will match your permitted stay (e.g. 30 days for 30-day visa-free).
+  - **Q: Which car rental companies in China accept foreign tourists?** — eHi Car Rental (一嗨租车) and Zuche (神州租车) are the largest nationwide chains that accept foreigners holding a passport and Chinese Temporary Driving Permit.
+
+### Hong Kong to Mainland China Border Crossing & 240h Transit Guide (2026) (香港到中国内地通关与 240 小时过境免签完全指南（2026 最新）)
+- Canonical URL (EN): https://gochinadesk.com/en/guides/hong-kong-to-mainland
+- Languages: https://gochinadesk.com/en/guides/hong-kong-to-mainland | https://gochinadesk.com/zh/guides/hong-kong-to-mainland | https://gochinadesk.com/ja/guides/hong-kong-to-mainland | https://gochinadesk.com/ko/guides/hong-kong-to-mainland
+- Category: transport | Updated: 2026-12-01
+- Summary: How to cross from Hong Kong to Mainland China in 2026: West Kowloon HSR Juxtaposed Control (now a 240h transit entry port!), Luohu/Futian/Shenzhen Bay land ports, HKG SkyPier ferry to Shekou, customs, and eSIM/Alipay handover.
+- Key Facts:
+  - Major update: Hong Kong West Kowloon High-Speed Rail Station became an eligible 240-hour visa-free transit ENTRY port on Nov 5, 2025—just remember your onward ticket out of Mainland China must go to a third country/region (NOT back to Hong Kong).
+  - Land crossings (Luohu, Futian, Huanggang, Shenzhen Bay, Gongbei) are EXIT-ONLY for 240h transit—you cannot enter on 240h transit there, though they work smoothly for 30-day visa-free passports and L tourist visas.
+  - Landing at HKG Airport and heading straight to Shenzhen/Guangzhou? Take the SkyPier Ferry to Shenzhen Shekou Port airside—you skip Hong Kong immigration completely, bags transfer automatically, and Shekou allows 240h transit entry.
+  - Use a Greater China (Mainland + HK + Macau) roaming eSIM so your data switches automatically at the border, and switch from Octopus Card + Google Maps in HK to Alipay + Amap/Apple Maps once in Shenzhen.
+
+#### Every Hong Kong–Mainland border crossing compared (2026 rules)
+| Border Port | Transport & Time | 240h Transit ENTRY? | 30-Day Visa-Free / L Visa? | Best For |
+| --- | --- | --- | --- | --- |
+| West Kowloon HSR (西九龙站) | Bullet train: 14 min to Shenzhen, 47 min to Guangzhou | YES (added Nov 5, 2025!) | YES | Fastest & cleanest route to Shenzhen, Guangzhou, Guilin, Shanghai, Beijing |
+| HKG SkyPier Ferry → Shekou (海天快船→蛇口) | 30 min ferry directly from HKG airside | YES (Shekou Port) | YES | Landing at HKG Airport and going straight to Shenzhen without entering HK |
+| Luohu (罗湖) / Futian (福田) | Hong Kong MTR East Rail Line directly to Shenzhen Metro | NO (Exit-only for 240h) | YES | Budget-friendly day trips to Shenzhen for 30-day visa-free or L-visa holders |
+| Huanggang (皇岗) / Shenzhen Bay (深圳湾) | Cross-border buses & private MPVs (Huanggang is 24/7!) | NO (Exit-only for 240h) | YES | Late-night crossings (Huanggang) or west Shenzhen/Nanshan access |
+| Gongbei (拱北) / HZMB Bridge (港珠澳大桥) | Walk from Macau (Gongbei) or shuttle bus across bridge | NO for Gongbei; HZMB is eligible entry port (Nov 2025) | YES | Combining Hong Kong + Macau + Zhuhai/Guangzhou loop |
+
+- Top FAQs:
+  - **Q: Can I enter Mainland China on the 240-hour visa-free transit via Hong Kong West Kowloon HSR?** — Yes! Effective November 5, 2025, West Kowloon High-Speed Rail Station was added as an official 240-hour visa-free transit entry port. Just make sure you hold a confirmed onward ticket leaving Mainland China to a third country/region (NOT back to Hong Kong) within 240 hours.
+  - **Q: Can I use Luohu or Futian land crossing for 240-hour visa-free transit?** — No—Luohu, Futian, Huanggang, Shenzhen Bay, and Gongbei are EXIT-ONLY for 240-hour transit (you can leave Mainland China through them, but cannot enter on 240h transit). To enter on 240h transit from Hong Kong, use West Kowloon HSR, HKG SkyPier Ferry to Shekou/Nansha/Pazhou, HZMB Zhuhai Port, or fly into a mainland airport.
+  - **Q: Do I need a Hong Kong visa if I take the HKG Airport SkyPier Ferry to Shenzhen?** — No! You stay completely inside HKG's international airside transit zone—you never pass Hong Kong immigration and never touch your checked baggage until you arrive at Shenzhen Shekou Port.
+  - **Q: How early should I arrive at Hong Kong West Kowloon Station before my train?** — Plan to arrive 45–60 minutes before departure on normal days, and 75 minutes if you are applying for a 240-hour transit permit or traveling on a Friday evening/holiday weekend. Gates close strictly 15 minutes before departure.

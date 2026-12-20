@@ -12,18 +12,18 @@ const guide: Guide = {
     "중국 온라인 입국카드(NIA 12367) 언제 작성하나요? 2026 단계별 가이드"
   ),
   seoTitle: t4(
-    "China Online Arrival Card (NIA 12367 / WeChat 12367): How Early to Fill Out (24–72h Before Flight, 2026)",
+    "China Arrival Card Online (2026): How Early to Fill Out (24–72h Before Flight)",
     "外国人入境卡网上填写提前多久？2026 中国移民局 NIA 12367 在线申报保姆级教程",
     "中国オンライン入国カード（NIA 12367）いつから入力可能？出発24〜72時間前・2026最新手順",
     "중국 온라인 입국카드(NIA 12367) 언제 작성하나요? 출발 24~72시간 전 작성법 (2026)"
   ),
   summary: t4(
-    "Official NIA 12367 (s.nia.gov.cn & Tencent WeChat 12367) Online Arrival Card guide: fill out 24–72 hours before your flight (accepted up to 3 months early). Free portal link, QR receipt saving & 7 exempt groups.",
+    "Submit your China arrival card online 24–72 hours before flight via the official free portal or WeChat 12367: step-by-step QR guide & 7 exempt groups.",
     "最佳时间为起飞前 24–72 小时（最早可提前 3 个月填报）。详解国家移民管理局 12367 官网与微信（腾讯）12367 小程序逐屏步骤、保存二维码与 7 类免填人群。",
     "中国オンライン入国カード（NIA 12367）は出発24〜72時間前（最長3カ月前）から入力可能。公式サイト・WeChat 12367ミニプログラムのQRコード保存手順と免除対象7カテゴリーを解説。",
     "중국 온라인 입국카드(NIA 12367)는 출발 24~72시간 전(최대 3개월 전)부터 작성 가능합니다. 공식 웹·위챗 12367 미니프로그램 QR 저장법, 공항 키오스크 및 면제 대상 7가지 총정리."
   ),
-  updated: "2026-12-15",
+  updated: "2026-12-20",
   readMin: 6,
   keyPoints: [
     t4(

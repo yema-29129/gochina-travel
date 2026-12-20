@@ -12,18 +12,18 @@ const guide: Guide = {
     "중국 여행 추천 시기 (2026–2027) & 꼭 피해야 할 4대 연휴 캘린더"
   ),
   seoTitle: t4(
-    "Best Time to Visit China (2026–2027): Month-by-Month Weather & 4 Blackout Holidays",
+    "Best Time to Visit China (2026–2027): Month-by-Month Weather & Blackout Holidays",
     "什么时候去中国旅游最好（2026–2027）：1–12 月天气与四大客流黑名单假期",
     "中国旅行ベストシーズン（2026・2027年）：月別天気と国慶節・春節など混雑回避ガイド",
     "중국 여행 가기 좋은 시기 (2026–2027): 월별 날씨와 국경절·노동절·춘절 피하기"
   ),
   summary: t4(
-    "Plan your 2026–2027 China trip around the 4 crowd blackout periods (National Day, Labor Day, CNY, Summer), compare month-by-month weather (Jan–Dec), and avoid South China winter heating & 150 ml spray traps.",
+    "Find the best time to visit China in 2026–2027: month-by-month weather (Jan–Dec) and 4 blackout holidays (National Day, Labor Day, CNY & summer).",
     "避开中国四大客流高峰期（国庆、五一、春节春运、暑假高温），速查全年 1–12 月天气与最佳城市，附南方冬季无暖气与夏季防晒喷雾禁带提醒。",
     "国慶節・労働節・春節・夏休みの4大混雑期を回避し、春・秋のベストシーズンを狙うための2026〜2027年中国旅行カレンダー。月別天気や南部冬の暖房事情も網羅。",
     "국경절·노동절·춘절·여름방학 4대 극성수기를 피하고 봄·가을 최적의 시기를 고르는 2026–2027 중국 여행 가이드. 1~12월 월별 날씨와 짐 싸기 주의사항까지 정리했습니다."
   ),
-  updated: "2026-11-25",
+  updated: "2026-12-20",
   readMin: 7,
   keyPoints: [
     t4(

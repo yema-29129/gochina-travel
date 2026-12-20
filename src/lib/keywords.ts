@@ -7,12 +7,12 @@ import type { Lang } from "./i18n";
 const DEFAULT_KEYWORDS: Record<Lang, string[]> = {
   en: [
     "China travel guide 2026",
-    "travel to China as a foreigner",
-    "China visa free countries 2026",
-    "China 240 hour visa free transit",
-    "Alipay foreign credit card China",
-    "China international roaming eSIM",
-    "China high speed train foreigners",
+    "China visa free",
+    "China transit visa",
+    "China eSIM",
+    "China VPN",
+    "how to pay in China",
+    "China high speed train",
   ],
   zh: [
     "2026 外国人来华旅游指南",
@@ -136,10 +136,10 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
   },
   "/tools/visa-checker": {
     en: [
-      "China 240 hour visa free transit checker",
+      "China visa free",
+      "China transit visa",
       "China 240 hour visa free transit rules for US citizens",
       "Does Hong Kong count as a third country for China transit visa",
-      "Can you visit Jiuzhaigou or Pingyao on China 240 hour transit",
       "China 30 day visa free eligibility calculator",
     ],
     zh: [
@@ -189,12 +189,12 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
   },
   "/tools/esim-calculator": {
     en: [
-      "best China roaming eSIM 2026",
-      "china esim whatsapp",
-      "Singapore routing China eSIM TikTok ChatGPT",
-      "how much eSIM data do I need for China 50GB",
-      "US iPhone 14 15 16 17 eSIM only China",
-      "do I need a +86 Chinese phone number as a tourist",
+      "China VPN",
+      "China eSIM",
+      "best eSIM for China",
+      "WhatsApp in China",
+      "does iMessage work in China",
+      "how much eSIM data do I need for China",
     ],
     zh: [
       "2026 中国国际漫游 eSIM 推荐",
@@ -232,7 +232,7 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
     ],
   },
   "/tools/currency-converter": {
-    en: ["USD to Yuan converter", "CNY to USD converter China travel", "Chinese Yuan exchange rate calculator", "RMB to EUR GBP AUD JPY KRW"],
+    en: ["CNY to USD", "CNY to USD exchange rate", "RMB to USD converter", "Chinese Yuan exchange rate calculator"],
     zh: ["人民币美元汇率换算器", "中国旅游人民币换算", "外币兑换点汇率参考"],
     ja: ["中国元 日本円 換算", "人民元 両替 レート"],
     ko: ["중국 화폐 환율", "위안화 원화 환율 계산기"],
@@ -289,11 +289,12 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
   },
   "/tools/powerbank-airport": {
     en: [
-      "China domestic flight power bank 3C CCC certification rule",
-      "will my Anker power bank be confiscated in China",
-      "Shanghai PVG to SHA airport transfer minimum time",
-      "Chengdu TFU to CTU airport transfer time",
-      "Beijing PKX to PEK transfer time",
+      "China power bank",
+      "CCC power bank",
+      "China power bank CCC",
+      "Anker power bank China flight",
+      "China approved power bank",
+      "Shanghai PVG to SHA airport transfer time",
     ],
     zh: [
       "中国国内航班充电宝 3C CCC 认证新规",
@@ -324,10 +325,11 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
   },
   "/tools/app-checker": {
     en: [
-      "does WhatsApp work in China checker",
-      "which apps work in China 2026",
-      "China app compatibility checker roaming eSIM vs hotel Wi-Fi",
-      "Google Maps Instagram ChatGPT DeepSeek in China",
+      "WhatsApp in China",
+      "does WhatsApp work in China",
+      "does iMessage work in China",
+      "Google Maps in China",
+      "China VPN vs eSIM app checker",
     ],
     zh: [
       "中国可用海外 App 查询工具",
@@ -408,11 +410,11 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
   },
   "/guides/240-hour-transit": {
     en: [
-      "transit through Mainland China 240 hour visa free",
-      "China 240 hour visa free transit rules for US citizens 2026 port list",
-      "65 ports China 240 hour visa free transit Mohan Yunnan",
-      "Hong Kong West Kowloon train 240 hour transit entry exit",
-      "China 240 hour transit airline check in TIMATIC denied boarding",
+      "China transit visa",
+      "China 240 hour visa free transit rules for US citizens",
+      "65 ports China 240 hour visa free transit",
+      "Hong Kong West Kowloon train 240 hour transit",
+      "China transit visa airline check in TIMATIC",
     ],
     zh: [
       "2026 中国 240 小时过境免签 65 口岸全表",
@@ -433,13 +435,11 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
   },
   "/guides/online-arrival-card": {
     en: [
-      "china arrival card how many days in advance",
-      "China arrival card 2026",
-      "How early to fill out China NIA 12367 arrival card",
-      "Chinese arrival card online form",
-      "How to fill out China Online Arrival Card before flight",
-      "China NIA 12367 online arrival card",
-      "China digital arrival card QR code 2026",
+      "China arrival card",
+      "China arrival card how many days in advance",
+      "China arrival card online",
+      "when to submit China arrival card",
+      "how early can I fill out China arrival card",
     ],
     zh: [
       "外国人入境卡网上填写提前多久",
@@ -459,21 +459,14 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
   },
   "/guides/alipay-wechat-pay": {
     en: [
-      "Alipay with US credit card 2026",
-      "WeChat credit card foreign Visa Mastercard",
-      "weixin scan qr code charge on credit card",
-      "Alipay for foreigners 2026",
-      "China payment app for tourists",
-      "WeChat Pay international foreign credit card",
-      "can I set up Alipay outside China before travel",
-      "how to set up Alipay and WeChat Pay with US UK credit card",
-      "Alipay declined my Visa card in China fix",
-      "Alipay 200 RMB 3% fee rule explained",
-      "Alipay TourCard vs direct foreign credit card",
-      "nihao china scheme",
-      "你好中国 tour card",
-      "wechat account blocked tourist",
-      "wechat scan qr code verification",
+      "how to pay in China",
+      "Alipay in China",
+      "WeChat Pay in China",
+      "how to use Apple Pay in China",
+      "Alipay 200 RMB 3% fee",
+      "Alipay with foreign credit card 2026",
+      "Alipay declined Visa card fix",
+      "Nihao China TourCard",
     ],
     zh: [
       "2026 支付宝微信绑定外国信用卡教程",
@@ -540,13 +533,12 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
   },
   "/guides/high-speed-trains": {
     en: [
-      "12306 vs trip.com",
-      "China high speed train classes explained Business vs First vs Second Class",
-      "Railway 12306 vs Trip.com best way for foreigners to book China bullet trains",
-      "China bullet train passport e-gate boarding",
-      "China high speed train refund fee rules",
-      "china high speed train 28 inch suitcase",
-      "sf express luggage delivery china",
+      "China high speed train",
+      "China train tickets",
+      "China bullet train",
+      "12306 vs Trip.com",
+      "China high speed train classes Business First Second",
+      "China high speed train luggage limit",
     ],
     zh: [
       "12306 vs trip.com",
@@ -558,9 +550,12 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
   },
   "/guides/domestic-flights": {
     en: [
-      "China domestic flight power bank 3C CCC certification rule for foreigners",
-      "Spring Airlines 9C baggage limit China",
-      "foreign passport check in China domestic flight",
+      "China power bank",
+      "China power bank CCC",
+      "CCC power bank",
+      "Anker power bank China flight",
+      "China approved power bank",
+      "China domestic flight baggage limit",
     ],
     zh: [
       "中国国内航班充电宝 3C 禁飞令",
@@ -658,19 +653,18 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
     zh: ["外国人来华实用工具箱", "240小时免签检查 eSIM计算器 全国地铁图"],
   },
   "/planner": {
-    en: ["China trip itinerary planner 2026", "7 day 10 day 14 day China bullet train itinerary generator"],
+    en: ["China itinerary", "China itinerary planner 2026", "Beijing Shanghai Xi'an Chengdu itinerary", "10 day 14 day China high speed train itinerary"],
     zh: ["2026 中国自由行行程规划器", "7天10天14天中国高铁路线生成器"],
   },
   "/guides/visa-free-countries": {
     en: [
-      "visa free China 2026",
-      "China 30 day visa free countries list 2026",
-      "China visa free extension 2026",
-      "China visa Australia 30 day visa free",
-      "China entry documents required tourists",
+      "China visa free",
+      "China visa free countries",
+      "visa free to China",
+      "China Canada visa free",
+      "China UK visa free 2028",
       "valid 10 year China visa in expired passport",
-      "China 30 day visa free Hong Kong visa run",
-      "China 24 hour police registration Airbnb friends home",
+      "China 24 hour police registration",
     ],
     zh: [
       "2026 中国 30 天单方面免签国家名单",
@@ -721,27 +715,23 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
   },
   "/guides/internet-esim": {
     en: [
-      "china esim whatsapp",
-      "does WhatsApp work in China with an eSIM",
-      "China internet guide roaming eSIM 2026",
-      "how to use Google WhatsApp Instagram in China roaming eSIM",
-      "China local SIM vs roaming eSIM",
+      "China VPN",
+      "China eSIM",
+      "best eSIM for China",
+      "WhatsApp in China",
+      "does iMessage work in China",
+      "VPN for China vs roaming eSIM",
     ],
-    zh: ["2026 中国国际漫游 eSIM 上网指南", "中国 eSIM 能用 WhatsApp 吗", "外国人在中国怎么用 Google WhatsApp"],
+    zh: ["2026 中国国际漫游 eSIM 上网指南", "中国 VPN 与漫游 eSIM 对比", "iMessage WhatsApp 在中国能用吗"],
   },
   "/guides/metro-didi-maps": {
     en: [
-      "does apple maps work in china",
-      "Gaode in English AMap Global China",
-      "does Alipay have maps DiDi maps China",
-      "China metro map English",
-      "Shanghai Pass tourist transit card",
-      "getting around Chinese cities foreigners 2026",
-      "DiDi foreign credit card Alipay China",
-      "Apple Maps AMap Global English China",
-      "DiDi in Alipay without +86 number",
+      "Google Maps in China",
+      "Apple Maps in China",
+      "AMap China",
+      "DiDi China",
+      "how to use Google Maps offline China",
       "China subway tap foreign Visa Mastercard",
-      "didi premier vs express",
     ],
     zh: ["2026 中国城市出行攻略", "高德地图英文版设置", "上海交通卡 Shanghai Pass", "支付宝内免+86叫滴滴", "中国地铁拍境外外卡城市", "中国地铁安检规定"],
     ja: [
@@ -1280,6 +1270,27 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
       "하이난 30일 무비자 20개국 추가 81개국 108개국",
       "하이난 광저우 바이윈 공항 24시간 경유 2027년 2월",
       "보아오 러청 180일 의료 체류 하이난 자유무역항",
+    ],
+  },
+  "/for-agents": {
+    en: [
+      "GoChina AI Agent Guide",
+      "China travel llms.txt OpenAPI JSON Feed",
+      "China visa transit payment machine readable data",
+      "GEO AI crawler documentation gochinadesk.com",
+    ],
+    zh: [
+      "GoChina AI 智能体接入指南",
+      "中国旅游数据 llms.txt OpenAPI JSON Feed",
+      "中国免签过境支付结构化知识库",
+    ],
+    ja: [
+      "GoChina AIエージェント接続ガイド",
+      "中国旅行データ llms.txt OpenAPI JSON Feed",
+    ],
+    ko: [
+      "GoChina AI 에이전트 연동 가이드",
+      "중국 여행 데이터 llms.txt OpenAPI JSON Feed",
     ],
   },
 };

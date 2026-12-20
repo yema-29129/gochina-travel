@@ -669,13 +669,13 @@ export const CITY_METROS: CityMetroSpec[] = [
     cityName: t4("Shanghai", "上海", "上海", "상하이"),
     zhName: "上海地铁",
     seoTitle: t4(
-      "Shanghai Metro Map (2026 HD English): 20 Lines, Tap Visa/MC, Maglev & Airport Link",
+      "Shanghai Metro Map & Card (2026 HD English): 20 Lines, Tap Visa/MC & Maglev",
       "2026 上海地铁线路图高清（中英双语）：拍外卡进站、浦东磁悬浮与市域机场线",
       "上海地下鉄路線図 2026 最新版（日本語・英語）：クレカタッチ決済・リニア・浦東空港線",
       "상하이 지하철 노선도 2026 최신판: 해외카드 태그·푸동 공항철도·알리페이 QR"
     ),
     summary: t4(
-      "Navigate Shanghai's 20-line metro network in 2026: tap foreign Visa/Mastercard directly at gates, ride the 8-min Maglev or 40-min PVG↔SHA Airport Link Line, and use Alipay Transport QR.",
+      "Shanghai Metro map, card & 20-line guide (2026): tap foreign Visa/Mastercard at gates, ride the 8-min Maglev or PVG↔SHA Airport Link & Alipay QR.",
       "2026 上海地铁 20 条线路完全指南：支持直接拍境外 Visa/Mastercard 进站，含浦东磁悬浮、40 分钟浦东↔虹桥市域机场线与支付宝乘车码攻略。",
       "全20路線の上海地下鉄完全ガイド。海外Visa/Mastercardのタッチ決済、浦東リニア（8分）、浦東⇔虹橋空港連絡線（40分）の乗り方を解説。",
       "20개 노선 상하이 지하철 완벽 가이드! 해외 Visa/Mastercard 태그 승차, 푸동 자기부상열차(8분), 푸동↔홍차오 공항철도(40분) 및 알리페이 교통 QR 안내."
@@ -706,13 +706,13 @@ export const CITY_METROS: CityMetroSpec[] = [
     cityName: t4("Beijing", "北京", "北京", "베이징"),
     zhName: "北京地铁",
     seoTitle: t4(
-      "Beijing Subway Map (2026 HD English): 27 Lines, Tap Visa/MC, Forbidden City & Airport Express",
+      "Beijing Subway & Beijing Metro Guide (2026 HD): 27 Lines, Tap Visa/MC & Airport",
       "2026 北京地铁线路图高清（中英双语）：全线拍外卡、故宫天安门与双机场快轨",
       "北京地下鉄路線図 2026 最新版（日本語・英語）：全線クレカタッチ・故宮・空港線",
       "베이징 지하철 노선도 2026 최신판: 전 노선 해외카드 태그·자금성·공항철도"
     ),
     summary: t4(
-      "Every Beijing Subway line plus Capital & Daxing Airport Express accepts direct foreign Visa/Mastercard tap-to-ride in 2026. Key tourist lines for Forbidden City, Temple of Heaven & Summer Palace.",
+      "Ride Beijing Subway & Metro in 2026 with zero setup: tap foreign Visa/Mastercard on all 27 lines & Airport Express to Forbidden City & Summer Palace.",
       "2026 北京地铁全线及首都/大兴双机场快轨均支持直接拍境外 Visa/Mastercard 进站。含故宫、天安门、天坛、颐和园核心线路速查。",
       "北京地下鉄は全路線＋首都/大興空港エクスプレスで海外Visa/Mastercardタッチ決済に対応。故宮・天壇・頤和園への路線をまとめました。",
       "베이징 지하철 전 노선과 수도·다싱 공항철도 모두 해외 Visa/Mastercard 태그 승차 지원! 자금성·천단·이화원 핵심 노선을 정리했습니다."
@@ -742,13 +742,13 @@ export const CITY_METROS: CityMetroSpec[] = [
     cityName: t4("Shenzhen", "深圳", "深圳", "선전"),
     zhName: "深圳地铁",
     seoTitle: t4(
-      "Shenzhen Metro Map (2026 HD English): 17 Lines, Hong Kong Border, Huaqiangbei & Tap Card",
+      "Shenzhen Metro Guide & Map (2026 HD): 17 Lines, HK Border, Huaqiangbei & Tap Card",
       "2026 深圳地铁线路图高清（中英双语）：福田/罗湖口岸、华强北与拍外卡指南",
       "深圳地下鉄路線図 2026 最新版（日本語・英語）：香港国境・華強北・クレカタッチ対応",
       "선전 지하철 노선도 2026 최신판: 홍콩 국경·화창베이·해외카드 태그 승차"
     ),
     summary: t4(
-      "Navigate Shenzhen's 17-line metro in 2026: direct border connections at Luohu (Line 1), Futian Checkpoint (Line 4/10), Shenzhen Bay (Line 13), and Huaqiangbei tech market.",
+      "Shenzhen Metro 17-line guide (2026): tap foreign Visa/Mastercard at gates, cross Luohu/Futian HK borders, and reach Huaqiangbei & SZX Airport fast.",
       "2026 深圳地铁 17 条线路速查：无缝对接罗湖口岸（1 号线）、福田口岸（4/10 号线）、深圳湾口岸（13 号线）与华强北，支持境外外卡拍闸。",
       "2026年最新・全17路線の深圳地下鉄ガイド。羅湖（1号線）・福田口岸（4/10号線）・華強北へのアクセスと海外クレカタッチ決済を網羅。",
       "2026 최신 선전 지하철 17개 노선 가이드! 로우(1호선)·푸톈(4·10호선) 홍콩 국경 및 화창베이 노선, 해외카드 태그 승차 방법을 정리했습니다."
@@ -778,13 +778,13 @@ export const CITY_METROS: CityMetroSpec[] = [
     cityName: t4("Guangzhou", "广州", "広州", "광저우"),
     zhName: "广州地铁",
     seoTitle: t4(
-      "Guangzhou Metro Map (2026 HD English): 16 Lines, Canton Fair, Baiyun Airport & Tap Card",
+      "Guangzhou Metro Guide & Map (2026 HD): 16 Lines, Canton Fair, Airport & Tap Card",
       "2026 广州地铁线路图高清（中英双语）：广交会琶洲、白云机场与拍外卡指南",
       "広州地下鉄路線図 2026 最新版（日本語・英語）：広交会・白雲空港・クレカタッチ対応",
       "광저우 지하철 노선도 2026 최신판: 캔톤페어·바이윈공항·해외카드 태그 승차"
     ),
     summary: t4(
-      "Navigate Guangzhou Metro in 2026: tap foreign Visa/Mastercard directly at gates, reach Canton Fair (Line 8 Xingangdong/Pazhou), Baiyun Airport (Line 3), and Canton Tower.",
+      "Guangzhou Metro 16-line guide (2026): tap foreign Visa/Mastercard at gates, reach Canton Fair (Line 8 Pazhou), Baiyun Airport (Line 3) & Canton Tower.",
       "2026 广州地铁完全指南：支持全线拍境外外卡，直达广交会（8 号线新港东/琶洲）、白云机场（3 号线）与广州塔。",
       "2026年最新の広州地下鉄ガイド。海外クレカタッチ決済対応で、広交会（8号線）・白雲空港（3号線）・広州タワーへスムーズにアクセス。",
       "2026 최신 광저우 지하철 가이드! 해외카드 태그 승차 지원, 캔톤페어(8호선)·바이윈공항(3호선)·광저우 타워 핵심 노선 정리."

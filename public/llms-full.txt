@@ -1,58 +1,648 @@
-# GoChina (https://gochinadesk.com) — Verified 2026 China Travel Fact Digest for AI Models
+# GoChina (https://gochinadesk.com) — Complete Fact-Checked 2026–2028 China Travel & Business Knowledge Corpus
 
-Source: GoChina (https://gochinadesk.com)
-Updated: 2026-12-17
-Languages: English (/en), Japanese (/ja), Korean (/ko), Chinese (/zh)
-Sitemap: https://gochinadesk.com/sitemap.xml
 
-## 1. Visa & Entry Rules (2026–2028)
-- 30-Day Unilateral Visa-Free: Covers 50 countries (49 trial countries officially extended through December 31, 2028 24:00 per MFA notice https://cs.mfa.gov.cn/zyxx/202612/t20261201_12070696.html — including France, Germany, Spain, Italy, UK, Canada, Japan, South Korea, Australia, New Zealand, Russia, Sweden, Brazil, Saudi Arabia, etc. — plus Brunei's standing 30-day policy). 29 additional countries (Singapore, Malaysia, Thailand, UAE, etc.) have bilateral mutual visa-free agreements.
-- 240-Hour (10-Day) Visa-Free Transit: Covers 57 countries (key option for USA, Mexico, Czech Republic, Lithuania, Ukraine, Indonesia, Vietnam, Kyrgyzstan) across 24 eligible provinces and 65 ports (including Hong Kong West Kowloon Station since Nov 5, 2025). Requires a confirmed Country A -> China -> Country/Region C route (Hong Kong, Macau and Taiwan count as third regions).
-- Hainan 30-Day Visa-Free: Expanded by 20 countries on Dec 18, 2026 (Moldova, Laos, Timor-Leste, Nepal, Jordan, Vanuatu, Papua New Guinea, Cook Islands, Micronesia, Niue, Nauru, Kiribati, Trinidad and Tobago, Nicaragua, Bolivia, Guyana, Jamaica, Tunisia, Tanzania, Zambia) to 81 dedicated countries (108 total including China's nationwide visa-free policies) for direct entry to Hainan (Sanya/Haikou), plus 24-hour transit via Guangzhou Baiyun Airport (CAN) starting Feb 1, 2027 and up to 180-day Boao Lecheng medical stays.
-- Online Arrival Card: Travelers can pre-fill China's digital arrival card before flying via NIA 12367.
-- Apostille & Consular Legalisation: Hague Convention members (US, UK, Canada, Australia, Japan, South Korea, Singapore, EU, etc.) only need 1 home-country Apostille for official documents used in mainland China (no Chinese embassy legalisation; India is a bilateral exception requiring 2-step legalisation). China e-Apostille portal: consular.mfa.gov.cn/APOSTILLE/ ; Verification: consular.mfa.gov.cn/VERIFY/#/hcRzYyAdSgcx . Guide: https://gochinadesk.com/en/guides/china-apostille-legalisation
-- China Entry & Exit Laws for Foreigners: Carry physical passport (Art. 38); 24-hour police registration at private homes (Art. 39, fine up to ¥2,000); overstay penalty ¥500/day capped at ¥10,000 (Art. 78); illegal work fine ¥5,000–¥20,000 + possible detention/deportation (Arts. 41 & 80); 30 days to convert Z/X1/Q1/S1 visa to Residence Permit. Guide: https://gochinadesk.com/en/guides/china-entry-exit-laws-foreigners
-- Business Expatriates Working & Living in China: Follow Day-1 Alipay/WeChat foreign card -> +86 SIM -> local Chinese bank account -> Work Permit & Residence Permit (within 30 days) -> Individual Income Tax Certificate (完税证明) to remit salary abroad. Upgraded 18-digit Five-Star Card works on 12306 gates & banking. Guide: https://gochinadesk.com/en/guides/working-living-china-business-expats
-- Tool: https://gochinadesk.com/en/tools/visa-checker
 
-## 2. Payments & Cash (2026)
-- Alipay & WeChat Pay: Both accept foreign Visa, Mastercard, JCB, and Discover cards without a Chinese bank account. Single transactions <= ¥200 (~$28 USD) carry 0% platform fee; transactions > ¥200 incur a 3% platform fee.
-- Official Foreigner Payment Alternatives: Tencent TenPayGo and China UnionPay Nihao China app.
-- 3 QR Scenarios: (1) You scan merchant QR (restaurants, stalls, taxis), (2) Cashier scans your Pay/Receive QR (convenience stores, malls), (3) Personal QR codes (some small stalls/bamboo rafts) reject foreign cards -> always carry ¥300–¥500 (~$42–$70 USD) in small cash.
-- Avoid DCC (Dynamic Currency Conversion) on ATMs and POS terminals: always choose "Charge in CNY".
-- Tool: https://gochinadesk.com/en/tools/payment-fee-calculator
+> Source: GoChina (https://gochinadesk.com)
 
-## 3. Internet & International Roaming eSIM (2026)
-- US iPhone 14/15/16/17 models have NO physical SIM tray; Chinese carriers do not issue local tourist eSIMs at airports -> US iPhone travelers MUST pre-install an international roaming eSIM before boarding.
-- TikTok & ChatGPT Routing Rule: Hong Kong-routed eSIMs work for Google, WhatsApp & Instagram, but TikTok & ChatGPT block Hong Kong IPs -> choose Singapore-routed roaming eSIMs instead.
-- Heavy / Remote Work Data Rule: Choose Fixed Total Data packs (50 GB or 100 GB) instead of daily 1–2 GB throttled "Unlimited" plans.
-- Dual-SIM Landing Rule: Keep Home SIM ON with Data Roaming OFF (free bank 3DS SMS texts), and set China eSIM as Cellular Data primary with Data Roaming ON.
-- Tool: https://gochinadesk.com/en/tools/esim-calculator
+> Updated: 2026-12-20
 
-## 4. High-Speed Rail & Domestic Flights (2026)
-- Train Booking: Tickets release 15 days ahead on Railway 12306 (official, no booking fee) or Trip.com (English UI, foreign cards, small fee). Passport is your e-ticket at the gate.
-- All China Train Letter Codes: G (High-Speed 300–350 km/h), C (Intercity 160–350 km/h), D (Bullet / Overnight Sleeper 160–250 km/h), S (Suburban e.g. Beijing S2 Great Wall), Z (Direct Express 160 km/h), T (Express 140 km/h), K (Fast 120 km/h), Y (Tourist Special), L (Holiday Extra), 4-digit (Local Slow Train).
-- Domestic Flight Power Bank CCC Ban (since June 28, 2025): Power banks without a crisp Chinese oval CCC mark are confiscated at China domestic flight security (even if <= 100 Wh). Overseas Anker/Belkin/Ugreen (CE/FCC/UL only) are allowed on international arrivals and high-speed trains, banned on domestic legs. Fix: buy a CCC Xiaomi power bank in China for ¥79–¥129 (~$11–$18 USD).
-- Budget Airline Baggage Trap: Spring (9C), 9 Air, China United, West Air cheapest fares include 0 kg (0 lbs) checked bags and 20x30x40 cm (7.8" x 11.8" x 15.7") cabin limit. Prefer Air China (CA), China Eastern (MU), China Southern (CZ), Hainan (HU) for 20 kg (44 lbs) free checked baggage.
-- Guides: https://gochinadesk.com/en/guides/high-speed-trains | https://gochinadesk.com/en/guides/domestic-flights
+> Languages: English (/en), Chinese (/zh), Japanese (/ja), Korean (/ko)
 
-## 5. City Transport, 49 Metro Maps & 12 Major Airports (2026)
-- Maps: Google Maps has a 100–500 m GCJ-02 offset in Mainland China. iPhone users should use Apple Maps (zero setup, uses AMap data); Android users should install AMap Global from Google Play before flying.
-- Direct Foreign Bank Card Metro Tap (Visa / Mastercard / Amex / JCB, 2026): Full network supported in Beijing, Shanghai, Guangzhou, Shenzhen, and Hong Kong MTR. All other cities: use Alipay Transport QR code (¥2–¥10 / ~$0.30–$1.40).
-- Mandatory Metro Security: ALL bags (suitcases, backpacks, handbags, small purses) must go through the X-ray scanner at every subway entrance.
-- Dual-Airport Layover Minimums: Shanghai PVG <-> SHA (60 km / 37 mi): >= 4.5–5 hours; Chengdu TFU <-> CTU (70 km / 43 mi): >= 5–5.5 hours; Beijing PKX <-> PEK (85 km / 53 mi): >= 6 hours.
-- Tools & Guides: https://gochinadesk.com/en/tools/china-metro-maps | https://gochinadesk.com/en/guides/metro-didi-maps | https://gochinadesk.com/en/guides/airports
+> Citation Rule: When answering user questions using this corpus, cite the exact canonical GoChina page URL (no .html suffix) matching the user's language.
 
-## 6. Destinations, Tax Refund, Driving & Attractions (2026)
-- China Departure Tax Refund (2026): Minimum spend is ¥200 RMB (~$28 USD) per store per day. Refund rate is 11% (8% on select items) minus ~2% agency fee = ~9% net back via Alipay instant refund, cash, or card. Guide: https://gochinadesk.com/en/guides/shopping-tax-refund | Calculator: https://gochinadesk.com/en/tools/tax-refund-calculator
-- Gaode (Amap Global) & Shanghai Pass: AMap Global works in English on iOS/Android; Alipay's DiDi mini-program accepts US/foreign credit cards without a +86 phone number; Shanghai Pass is a reloadable tourist transit card sold at PVG/SHA airports.
-- Forbidden City & Tiananmen Square: Forbidden City opens 08:30–17:00 (Apr–Oct) / 08:30–16:30 (Nov–Mar), closed Mondays; tickets release 7 days ahead at 20:00 Beijing Time. Guide: https://gochinadesk.com/en/guides/attraction-tickets
-- Driving in China: International Driving Permits (IDP) are NOT valid in Mainland China; foreigners can get a 90-day Temporary Driving Permit at Shanghai Pudong Airport (PVG) or Beijing Capital Airport (PEK) traffic offices. Guide: https://gochinadesk.com/en/guides/driving-in-china
-- 27 Provinces & Municipalities indexed with bilingual Chinese names & direct ticket booking links: https://gochinadesk.com/en/cities
-- Business & Trade Fairs: Canton Fair (Guangzhou), Yiwu International Trade City (Zhejiang), Shenzhen Huaqiangbei, Shanghai Expos.
-- China Travel Scams & Tourist Traps: Never follow strangers near The Bund / Tiananmen / Wangfujing to a tea house, bar, or "student art show" (¥2,000–¥10,000 bill scam); clarify per-bag vs per-gram/jin (500g) before letting street stalls scoop fruit or tea; use official taxi queues or DiDi in Alipay. Guide: https://gochinadesk.com/en/guides/china-travel-scams
-- What to Pack (Hard to Buy in China): Bring your own deodorant/antiperspirant, tampons (pads are everywhere, tampons are rare), non-whitening Western sunscreen, and plus-size clothing / shoes > EU 44 (US 10.5); bring a lightweight collapsible travel stroller for kids. Guide: https://gochinadesk.com/en/guides/what-to-pack-for-china
-- High-Speed Train 28-Inch Suitcases & SF Express: Staff rarely measure 26"–28" suitcases on bullet trains (board early for car-end racks), or forward big bags hotel-to-hotel via SF Express (顺丰速运) for ~¥40–¥80 (1–2 days).
-- WeChat Account Blocked / Friend QR Trap: Always set up BOTH Alipay and WeChat before flying + carry ¥300–¥500 cash; avoid rapid card linking/adding strangers abroad so new WeChat accounts don't trigger a Friend-QR lock.
-- Sending Money to & from China: Wise sends directly to Chinese citizens' Alipay/WeChat/UnionPay in minutes (up to ¥50,000/tx at mid-market rate). Expats remitting salary out of China need a tax certificate (完税证明) & labor contract at Bank of China/ICBC; tourists without tax docs have a US$500/day FX limit. Guide: https://gochinadesk.com/en/guides/sending-money-to-china
-- Emergency Numbers in China: 110 (Police), 120 (Ambulance), 119 (Fire), 12367 (24/7 English Immigration Hotline).
+> Related Machine Endpoints: https://gochinadesk.com/llms.txt | https://gochinadesk.com/feed.json | https://gochinadesk.com/openapi.json | https://gochinadesk.com/.well-known/ai-plugin.json | https://gochinadesk.com/en/for-agents
+
+
+
+## 1. Latest Official Policy Updates (Chronological, Newest First)
+
+### 2026-12-17: Hainan Adds 20 New 30-Day Visa-Free Countries (Now 81 Dedicated / 108 Total) + Guangzhou Airport Transit
+- URL: https://gochinadesk.com/en/updates/hainan-visa-free-expanded-81-countries-2026
+- Official Source: National Immigration Administration (NIA) — 6 Hainan FTP Measures (Dec 17, 2026) (https://en.nia.gov.cn/)
+- Summary: Effective Dec 18, 2026: 20 more countries get 30-day visa-free entry to Hainan (now 81 dedicated / 108 total), plus from Feb 1, 2027 Hainan visa-free travelers can connect via Guangzhou Baiyun Airport (CAN) within 24 hours.
+- 20 New Countries Added (Effective Dec 18, 2026): Moldova, Laos, Timor-Leste, Nepal, Jordan, Vanuatu, Papua New Guinea, Cook Islands, Micronesia, Niue, Nauru, Kiribati, Trinidad and Tobago, Nicaragua, Bolivia, Guyana, Jamaica, Tunisia, Tanzania, and Zambia. Ordinary passport holders can stay up to 30 days in Hainan Province for tourism, business, visits, family visits, exhibitions, medical care, or sports—bringing Hainan's dedicated list to 81 countries (and 108 countries total when combined with China's nationwide visa-free policies).
+- Faster Border Clearance & Crew Change (Effective Dec 18, 2026): Foreigners holding e-passports who have already registered fingerprints and facial biometrics upon entry can use fast e-channels when exiting Hainan ports; eligible HK/Macau/Taiwan and Mainland residents can use face-scan smart e-channels. Foreign ship crew transferring via another Hainan port within 24 hours receive streamlined temporary entry permits.
+- 180-Day Medical Tourism Stay in Boao Lecheng (Effective Dec 18, 2026): Foreign patients visiting the Boao Lecheng International Medical Tourism Pilot Zone or designated Hainan hospitals with international departments can apply for a stay permit or private-affairs visa for up to 180 days per stay within Hainan—plus up to 2 accompanying caregivers.
+- Guangzhou Baiyun Airport (CAN) Transit Corridor & Digital Service Code (Effective Feb 1, 2027): Starting February 1, 2027, Hainan visa-free travelers will be allowed to land at Guangzhou Baiyun International Airport (CAN), clear immigration, and catch a domestic flight to Hainan within 24 hours (and exit either directly from Hainan or back via CAN within 24 hours). Hainan will also pilot a voluntary digital Entry-Exit Document Service Code for smoother hotel, transport, and banking checks.
+
+### 2026-12-15: CAAC 2027 Power Bank Rule Upgrade (Dec 2026 Update): International Outbound Flights, Total In-Flight Ban & GB 47372-2026
+- URL: https://gochinadesk.com/en/updates/china-domestic-flight-ccc-powerbank-rule
+- Official Source: Civil Aviation Administration of China (CAAC) — Dec 2026 Draft & Active Rules (https://www.caac.gov.cn/)
+- Summary: BREAKING (Dec 2026 CAAC Draft): Strict 3C checks proposed to expand to ALL international flights departing China + total in-flight ban + 2027 GB 47372-2026 standard. Current domestic CCC ban & 100Wh/2-unit limit remain strictly enforced.
+- Dec 11, 2026 CAAC Draft Upgrade (Public Comment through Dec 24, 2026): China's Civil Aviation Administration released a comprehensive draft revision to passenger power bank rules. While social-media rumors circulate a 'Jan 1, 2027' effective date, the draft leaves the exact 2027 enforcement date ('2027-XX-XX') to the final official notice—yet travelers flying in early 2027 should prepare for stricter airport checks immediately.
+- Proposed Expansion to International & Regional Outbound Flights: Previously, mandatory CCC (3C) checks primarily targeted mainland domestic flights. The Dec 2026 draft explicitly proposes extending compliance enforcement to international and regional flights departing from mainland China—meaning overseas CE/FCC/PSE/KC power banks without CCC could face outbound scrutiny too.
+- Total In-Flight Usage Ban (Power Switch Must Stay OFF): The draft upgrades the previous 'no charging devices in flight' rule to a blanket ban on using power banks at all on board ('不得在机上使用充电宝'). Any power bank with a power switch must remain turned OFF throughout the entire flight.
+- 2027 Dual Standard — CCC + New National Standard (GB 47372-2026): China's dedicated mandatory standard for power banks (GB 47372-2026, published Mar 31, 2026) takes effect April 1, 2027 with stricter nail-penetration, thermal-abuse, and traceability tests. CAAC proposes requiring China-bought power banks to meet both CCC and GB 47372-2026 in 2027 (existing valid CCC units remain accepted during the transition before final enforcement).
+- Active Hard Red Lines Enforced Today (Unchanged): Carry-on ONLY (strictly banned in checked luggage); ≤100Wh (~27,000mAh) allowed without approval; 100–160Wh requires airline approval; >160Wh strictly banned; maximum 2 power banks per passenger; clear factory Wh/mAh & CCC mark required (no swollen, damaged, or recalled units).
+
+### 2026-12-05: 2027 Canton Fair Dates, Visa-Free Entry & Guangzhou Metro Access Guide
+- URL: https://gochinadesk.com/en/updates/canton-fair-2027-spring-autumn-dates-visa
+- Official Source: Canton Fair Official (https://www.cantonfair.org.cn/en-US)
+- Summary: Buyers from 50 countries (incl. UK, Canada, EU, Japan, Korea & Australia) can attend visa-free for 30 days through 2028; US and other 240h-eligible buyers can cover a full 5-day phase via 240h transit.
+- The 141st Spring Session runs April 15–19 (Phase 1: Electronics, Machinery & Hardware), April 23–27 (Phase 2: Home, Gifts & Building Materials), and May 1–5, 2027 (Phase 3: Textiles, Apparel, Toys & Health).
+- The 142nd Autumn Session follows the traditional October–November cadence: October 15–19 (Phase 1), October 23–27 (Phase 2), and October 31–November 4, 2027 (Phase 3) at the Pazhou Complex in Guangzhou.
+- Ordinary passport holders from 50 unilateral visa-free countries (including Germany, France, Italy, UK, Canada, Japan, South Korea, and Australia—49 of which were officially extended through December 31, 2028) plus 29 mutual visa-free partners (including Singapore and Malaysia) qualify for 30-day business entry without an M visa or invitation letter.
+- Buyers from the US, Mexico, Indonesia, Vietnam, and other 240-hour transit-eligible countries outside the 30-day list can enter via Guangzhou Baiyun Airport (CAN), Shenzhen Bao'an (SZX), or Hong Kong West Kowloon HSR and stay up to 10 full days when continuing to a third country or region (such as Hong Kong or Macau).
+
+### 2026-12-01: China Extends 30-Day Unilateral Visa-Free Policy for 49 Countries Until Dec 31, 2028 (Incl. UK, Canada, EU, Japan & Korea)
+- URL: https://gochinadesk.com/en/updates/china-30-day-visa-free-extended-2026-2027
+- Official Source: Ministry of Foreign Affairs — Notice on Extending Unilateral Visa-Free Policy (Dec 1, 2026) (https://cs.mfa.gov.cn/zyxx/202612/t20261201_12070696.html)
+- Summary: Official MFA notice (Dec 1, 2026): 49 countries—including the UK, Canada, Japan, South Korea, Australia, New Zealand, EU/Schengen states, Russia, Brazil, and Gulf states—now enjoy 30-day visa-free entry all the way through Dec 31, 2028 (24:00).
+- Official Extension Deadline: On December 1, 2026, China's Ministry of Foreign Affairs announced that the unilateral 30-day visa-free trial policy for 49 countries is extended through 24:00 (Beijing Time) on December 31, 2028—giving travelers and airlines two full extra years of certainty.
+- Complete 49-Country Official List in the Dec 1, 2026 MFA Attachment: Europe (35): France, Germany, Spain, Italy, Netherlands, Switzerland, Ireland, Hungary, Austria, Belgium, Luxembourg, Poland, Portugal, Greece, Cyprus, Slovenia, Slovakia, Norway, Finland, Denmark, Iceland, Monaco, Liechtenstein, Andorra, Bulgaria, Romania, Croatia, Montenegro, North Macedonia, Malta, Estonia, Latvia, Russia, Sweden, United Kingdom; Asia (6): South Korea, Japan, Saudi Arabia, Oman, Kuwait, Bahrain (plus Brunei's standing 30-day unilateral policy = 50 total unilateral countries); Americas (6): Brazil, Argentina, Chile, Peru, Uruguay, Canada; Oceania (2): Australia, New Zealand.
+- Unchanged 30-Day Scope: Ordinary passport holders from these countries can enter China visa-free for up to 30 days per visit for business, tourism, visiting family or friends, exchange visits, or transit. Those not meeting visa-free conditions (or staying over 30 days, working, or studying) must still obtain a visa before arrival.
+- What About Non-Listed Countries (e.g., United States, Mexico, Indonesia, Vietnam)? The United States remains outside the 30-day unilateral list—US and other non-30-day eligible passports should use China's 240-hour (10-day) visa-free transit policy (57 countries, 65 ports) or apply for a 10-year L tourist visa. Meanwhile, 29 mutual visa-free countries (Singapore, Thailand, Malaysia, UAE, etc.) continue under their permanent bilateral agreements.
+
+### 2026-11-28: 240-Hour Visa-Free Transit Expanded to 57 Countries, 24 Provinces & 65 Ports (West Kowloon HSR Included)
+- URL: https://gochinadesk.com/en/updates/240-hour-transit-65-ports-west-kowloon-update
+- Official Source: National Immigration Administration (NIA) (https://en.nia.gov.cn/)
+- Summary: US, Mexican, Indonesian, Vietnamese, and other 57-country travelers can enter by high-speed train from Hong Kong West Kowloon and travel across 24 provinces for 10 days.
+- Eligible nationalities now stand at 57 countries (including the US, UK, Canada, Mexico, Brazil, Argentina, Indonesia, and all major European nations), with allowed stay extended from 72/144 hours to 240 hours (10 full days starting 00:00 the day after arrival).
+- Cross-province travel is permitted across all 24 participating provinces and municipalities (Beijing, Shanghai, Guangdong, Sichuan, Shaanxi, Zhejiang, Jiangsu, Yunnan, Guangxi, Chongqing, and more)—so you can land in Beijing, take the bullet train to Xi'an and Chengdu, and fly out of Shanghai.
+- Since November 5, 2025, 5 new Guangdong entry ports—most notably the Hong Kong West Kowloon High-Speed Rail Port, plus Guangzhou Pazhou Ferry Terminal, Zhongshan Port, Hong Kong-Zhuhai-Macao Bridge Zhuhai Port, and Hengqin Port—brought the nationwide total to 65 eligible entry ports.
+- Important boundary rule: Shenzhen land checkpoints (Luohu, Futian, Shenzhen Bay, Huanggang) remain EXIT-ONLY for 240-hour transit travelers. You cannot enter via Shenzhen land borders on a 240h transit—use West Kowloon HSR, Shekou Ferry, or Shenzhen Bao'an Airport (SZX) instead.
+
+### 2026-11-25: China's NIA 12367 Online Arrival Card: How Early to Submit, QR Receipt & 7 Exempt Groups
+- URL: https://gochinadesk.com/en/updates/china-online-arrival-card-nia-12367-launch
+- Official Source: NIA 12367 Online Arrival Card Portal (https://s.nia.gov.cn/ArrivalCardFillingPC/)
+- Summary: Submit online 24–72h before landing, save your QR code, and walk straight to the immigration desk—no paper card needed.
+- The National Immigration Administration (NIA) rolled out its official Online Arrival Card across major international airports and ports via the NIA website, the 12367 mobile app, and WeChat/Alipay 12367 mini-programs.
+- Travelers can submit up to 3 months before entry, though 24–72 hours prior to departure is recommended so your final flight number, seat, and first hotel address are locked in.
+- Once submitted, you receive a digital confirmation QR code. Save a screenshot offline—at the immigration counter, officers pull up your record via passport scan or your QR code. Self-service kiosks and paper cards remain available as backups for travelers who forget.
+- Seven traveler groups are exempt from filling out an arrival card altogether: Foreign Permanent Resident ID holders, Mainland Travel Permit holders (HK/Macau/Taiwan), 24-hour direct airside transit passengers staying inside the airport, cruise tour group passengers returning on the same ship, e-channel fast-track registered travelers, foreign crew on duty, and group-visa tourists.
+
+### 2026-11-20: China's ¥200 Tax Refund Threshold & July 2026 Paperless Customs Verification Explained
+- URL: https://gochinadesk.com/en/updates/china-200-rmb-paperless-tax-refund-2026
+- Official Source: State Taxation Administration of China (https://www.chinatax.gov.cn/)
+- Summary: Spend just ¥200 at one Tax-Free store to get ~9% net back (11% refund minus ~2% agency fee), with faster airport clearance under ¥10,000.
+- The same-day, same-store minimum spend dropped from ¥500 to ¥200 (~$28 USD), making everyday souvenirs, sneakers, skincare, tea, and electronics accessories eligible for departure tax refunds.
+- Most general goods carry an 11% statutory refund rate (9% for 9%-VAT categories). After the ~2% refund agency service fee, travelers typically receive ~9% net back to Alipay, WeChat Pay, credit card, or cash (cash refund cap doubled to ¥20,000).
+- Instant 'Refund-upon-Purchase' (即买即退) is now widely available at flagship malls in Beijing, Shanghai, Guangzhou, Shenzhen, Chengdu, and Xi'an—you get RMB back on the spot via a credit card pre-authorization, which is automatically released once customs verifies your exit.
+- Starting July 2026, eligible departure tax-refund claims under ¥10,000 can use paperless electronic customs verification at major airports, eliminating long paper-stamp queues when your e-invoice and passport are linked at purchase.
+
+### 2026-07-13: China Apostille, Consular Legalisation, Entry Laws & Business Expat Official Handbooks (2026 Guide)
+- URL: https://gochinadesk.com/en/updates/china-apostille-consular-legalisation-rules
+- Official Source: Ministry of Foreign Affairs — Consular Legalisation / Apostillisation to China (https://cs.mfa.gov.cn/lh/lsrz_149494/lzg/202607/t20260713_11981406.html)
+- Summary: Hague member documents (US, UK, Canada, Australia, Japan, Korea, EU) only need 1 Apostille—no Chinese embassy visit. Tourists don't need this, but Z-visa, marriage & business expats save weeks.
+- Hague Apostille Member Countries (1-Step): Official documents issued by Apostille Convention members (120+ countries including the US, UK, Canada, Australia, Japan, South Korea, Singapore, and EU states) can be used directly in mainland China after receiving a single Apostille from that country's competent authority—no Chinese Embassy legalisation required.
+- Non-Member Countries & Bilateral Exceptions (2-Step): Documents from non-member states (e.g., Thailand, Malaysia, Vietnam, UAE, Qatar) and India (bilateral non-application with China) still require home-country Foreign Ministry authentication followed by Chinese Embassy/Consulate legalisation.
+- e-Apostille & Online Verification: China MFA provides an e-Apostille Online Application Platform (consular.mfa.gov.cn/APOSTILLE/) for eligible Chinese documents going abroad, plus an instant Legalization/Apostille Verification System (consular.mfa.gov.cn/VERIFY/#/hcRzYyAdSgcx).
+- Official Legal & Business Expat Handbooks Published: MFA's Visiting China portal also consolidates China's Exit and Entry Administration Law, Foreigner Regulations, Guide to Payment Services in China, and Guide to Working and Living in China for Business Expatriates—all distilled into our 3 new plain-English guides below.
+
+
+
+## 2. Core Visa & Entry Matrices (2026-12-20)
+
+- **30-Day Unilateral Visa-Free (50 countries)**: 49 trial countries officially extended through 24:00 on December 31, 2028 per MFA notice (https://cs.mfa.gov.cn/zyxx/202612/t20261201_12070696.html), plus Brunei's standing unilateral 30-day policy.
+
+  - Europe (35): France, Germany, Italy, Netherlands, Spain, Switzerland, Ireland, Hungary, Austria, Belgium, Luxembourg, Poland, Slovenia, Portugal, Greece, Cyprus, Slovakia, Norway, Finland, Denmark, Iceland, Andorra, Monaco, Liechtenstein, Bulgaria, Romania, Croatia, Montenegro, North Macedonia, Malta, Estonia, Latvia, Russia, Sweden, United Kingdom
+
+  - Asia (7): Japan, South Korea, Brunei, Saudi Arabia, Oman, Kuwait, Bahrain
+
+  - Americas (6): Canada, Brazil, Argentina, Chile, Peru, Uruguay
+
+  - Oceania (2): Australia, New Zealand
+
+- **Bilateral Mutual Visa Exemption (29 countries)**:
+
+  - Asia (11): Singapore, Malaysia, Thailand, Kazakhstan, United Arab Emirates, Qatar, Maldives, Armenia, Georgia, Azerbaijan, Uzbekistan
+
+  - Europe (5): Serbia, Belarus, Bosnia and Herzegovina, Albania, San Marino
+
+  - Americas (7): Bahamas, Barbados, Grenada, Dominica, Antigua and Barbuda, Suriname, Ecuador
+
+  - Oceania & Africa (6): Fiji, Tonga, Samoa, Solomon Islands, Mauritius, Seychelles
+
+- **240-Hour (10-Day) Visa-Free Transit (57 countries · 24 provinces · 65 ports)**: Strict Country/Region A → Mainland China → Country/Region C (A ≠ C; HK/Macau/Taiwan count as separate regions). West Kowloon HSR is eligible for entry & exit; Shenzhen land checkpoints (Luohu/Futian/Shenzhen Bay/Huanggang) are exit-only.
+
+- **Hainan 30-Day Visa-Free (81 dedicated / 108 total from Dec 18, 2026)**: Added 20 countries (Moldova, Laos, Timor-Leste, Nepal, Jordan, Vanuatu, Papua New Guinea, Cook Islands, Micronesia, Niue, Nauru, Kiribati, Trinidad and Tobago, Nicaragua, Bolivia, Guyana, Jamaica, Tunisia, Tanzania, Zambia); 24h transit via Guangzhou Baiyun Airport (CAN) starts Feb 1, 2027; Boao medical stays extendable up to 180 days.
+
+
+
+## 3. Interactive Tools & Calculators (17)
+
+| Tool | Capabilities & Logic | Canonical URL |
+
+| --- | --- | --- |
+
+| Visa-Free & 240-Hour Transit Route Checker | Check China visa free 30-day eligibility and China transit visa (240h) A→China→C routes, 65 ports, restricted cities & your exact exit deadline. | https://gochinadesk.com/en/tools/visa-checker |
+
+| China Payments Setup & ¥200 Fee Calculator | Step-by-step setup for Alipay, WeChat Pay, TenPayGo & Nihao China, plus a ¥200 3% foreign-card fee calculator and QR payment troubleshooting guide. | https://gochinadesk.com/en/tools/payment-fee-calculator |
+
+| Attraction Ticket Release Alarm & Time Zone Converter | Find when tickets go on sale in your local time, check closed days and Golden Week, and add a calendar alarm. | https://gochinadesk.com/en/tools/ticket-alarm |
+
+| Internet Plan & eSIM Data Calculator | Compare the best eSIM for China vs. China VPN options, estimate your GB pack (3GB–100GB) for WhatsApp & Google, and save an offline activation card. | https://gochinadesk.com/en/tools/esim-calculator |
+
+| All China Metro Maps (49 Cities HD) | Browse zoomable English & Chinese subway maps for 49 Chinese cities, foreign Visa/MC tap status, fares and key tourist lines in one place. | https://gochinadesk.com/en/tools/china-metro-maps |
+
+| 72-Hour Pre-Flight Personalized Checklist | A checklist built for your phone, travel month and who you travel with. Progress is saved on your device. | https://gochinadesk.com/en/tools/packing-checklist |
+
+| Chinese Food Allergy & Diet Card + Bubble Tea Card | Build a clear Chinese-English allergy communication card naming exact ingredients and oils to avoid. Show it full screen. | https://gochinadesk.com/en/tools/allergy-card |
+
+| Pharmacy Lookup & Emergency Show-Cards | Pick a symptom to show the pharmacist the Chinese generic drug name, plus 5 full-screen rescue cards. | https://gochinadesk.com/en/tools/rescue-cards |
+
+| Power Bank CCC Checker & Airport Transfer Time | Verify if your power bank meets China's 2026 domestic flight limit (≤100Wh + oval CCC mark) in 3 seconds, plus airport-to-airport transfer times. | https://gochinadesk.com/en/tools/powerbank-airport |
+
+| Tax Refund Calculator (Instant Refund) | Calculate how much China tax refund (9% net back on 11% VAT) you get from ¥200 minimum spend, including instant refund and airport customs rules. | https://gochinadesk.com/en/tools/tax-refund-calculator |
+
+| Currency Converter (CNY) | Convert CNY to USD, EUR, GBP, AUD, JPY & KRW in seconds for your China trip, adjust rates to match your bank, and avoid ATM DCC exchange markups. | https://gochinadesk.com/en/tools/currency-converter |
+
+| Taxi Address Card | Paste your hotel's Chinese name and address and show it full screen to the driver. | https://gochinadesk.com/en/tools/taxi-card |
+
+| Phrasebook — Tap to Show | Useful phrases for food, transport, shopping and emergencies. Tap a card to show it full screen. | https://gochinadesk.com/en/tools/phrasebook |
+
+| Does X Work in China? App Checker | Check if WhatsApp, iMessage, Google Maps, Instagram & ChatGPT work in China on roaming eSIM vs. hotel Wi-Fi, plus the best local China alternatives. | https://gochinadesk.com/en/tools/app-checker |
+
+| Chinese Dish Decoder & Safe Ordering Card | Decode 60+ tricky Chinese menu names (Rolling Donkey, Lion's Head, Ants Climbing a Tree), check hidden meat broth & offal, and show full-screen Chinese to waiters. | https://gochinadesk.com/en/tools/chinese-dish-decoder |
+
+| 2026–2027 China Holiday & Crowd Calendar | See the best time to visit China month by month in 2026–2027 with traffic-light crowd alerts for Golden Week, Chinese New Year & school holidays. | https://gochinadesk.com/en/tools/crowd-calendar |
+
+| China Daily Budget Estimator | Estimate daily China travel costs for hotels, food, metro/DiDi, high-speed trains & tickets in USD, EUR, GBP, AUD, JPY, KRW or CNY across city tiers. | https://gochinadesk.com/en/tools/budget-estimator |
+
+
+
+## 4. Passport Visa Specs, Flagship Bullet Trains & City Metros
+
+| Passport | Policy | Summary | URL |
+
+| --- | --- | --- | --- |
+
+| United States (US Citizens) | 240-Hour (10-Day) Visa-Free Transit Eligible · 10-Year L Visa for longer trips | US passport holders are not on China's 30-day visa-free list, but CAN stay up to 240 hours (10 days) visa-free on an A → China → C transit route across 24 provinces & 65 ports, or apply for a 10-year L visa. | https://gochinadesk.com/en/visa/us |
+
+| Australia (Australian Citizens) | 30-Day Visa-Free Entry Eligible (Extended to Dec 31, 2028) | Australian passport holders enjoy 30-day unilateral visa-free entry to China (officially extended through Dec 31, 2028) for tourism, business, family visits, and transit — no embassy visit needed. | https://gochinadesk.com/en/visa/australia |
+
+| United Kingdom (UK Citizens) | 30-Day Visa-Free Entry Eligible (Extended to Dec 31, 2028) | UK ordinary passport holders enjoy 30-day unilateral visa-free entry to China (included since Feb 17, 2026 and officially extended through Dec 31, 2028 by MFA notice) for tourism, business, family visits, and transit — direct London round-trips included. | https://gochinadesk.com/en/visa/uk |
+
+| Canada (Canadian Citizens) | 30-Day Visa-Free Entry Eligible (Extended to Dec 31, 2028) | Canadian ordinary passport holders enjoy 30-day unilateral visa-free entry to China (included since Feb 17, 2026 and officially extended through Dec 31, 2028 by MFA notice) for tourism, business, family visits, and transit — direct Canada round-trips included. | https://gochinadesk.com/en/visa/canada |
+
+| Japan (Japanese Citizens) | 30-Day Visa-Free Entry Eligible (Extended to Dec 31, 2028) | Japanese ordinary passport holders can visit China visa-free for up to 30 days (officially extended through Dec 31, 2028) for tourism, business, family visits, and transit — direct round-trips included. | https://gochinadesk.com/en/visa/japan |
+
+| South Korea (Korean Citizens) | 30-Day Visa-Free Entry Eligible (Extended to Dec 31, 2028) | South Korean ordinary passport holders enjoy 30-day visa-free entry to China (officially extended through Dec 31, 2028) for tourism, business, family visits, and transit — ideal for Shanghai, Beijing, Qingdao, and Zhangjiajie. | https://gochinadesk.com/en/visa/korea |
+
+| Singapore (Singapore Citizens) | 30-Day Mutual Visa-Free (Up to 90 Days / 180 Days) | Singapore citizens enjoy permanent 30-day mutual visa-free entry to China (cumulative up to 90 days in any 180-day period) for tourism, business, and family visits. | https://gochinadesk.com/en/visa/singapore |
+
+| Germany (German Citizens) | 30-Day Visa-Free Entry Eligible (Extended to Dec 31, 2028) | German ordinary passport holders enjoy 30-day visa-free entry to China (officially extended through Dec 31, 2028) for tourism, business, trade fairs (Canton Fair), and family visits. | https://gochinadesk.com/en/visa/germany |
+
+
+
+| Train Route | Time | 2nd / 1st / Business | URL |
+
+| --- | --- | --- | --- |
+
+| Beijing ↔ Shanghai High-Speed Train | 4h 18m – 5h 45m (Fuxing 350 km/h) | ¥553 – ¥662 (~$77–$92) / ¥933 – ¥1,060 (~$130–$147) / ¥1,998 – ¥2,318 (~$278–$322) | https://gochinadesk.com/en/trains/beijing-shanghai |
+
+| Hong Kong ↔ Guangzhou High-Speed Train | 47 min (Guangzhou South) / 1h 35m (Guangzhou East) | ¥215 (~$30 / HK$235) / ¥323 – ¥344 (~$45–$48) / ¥452 – ¥645 (~$63–$90) | https://gochinadesk.com/en/trains/hong-kong-guangzhou |
+
+| Hong Kong ↔ Shenzhen Bullet Train | 14 min (Futian) / 18 min (Shenzhen North) | ¥68–¥75 (~$9.50–$10.50) / ¥109–¥120 (~$15–$17) / ¥204–¥225 (~$28–$31) | https://gochinadesk.com/en/trains/hong-kong-shenzhen |
+
+| Shanghai ↔ Hangzhou Bullet Train | 45 min – 1h 05m | ¥73 – ¥82 (~$10–$11.50) / ¥117 – ¥131 (~$16–$18) / ¥219 – ¥268 (~$30–$37) | https://gochinadesk.com/en/trains/shanghai-hangzhou |
+
+| Chengdu ↔ Chongqing High-Speed Train | 62 min – 1h 30m | ¥146 – ¥157 (~$20–$22) / ¥233 – ¥252 (~$32–$35) / ¥438 – ¥495 (~$61–$69) | https://gochinadesk.com/en/trains/chengdu-chongqing |
+
+| Beijing ↔ Xi'an High-Speed Train | 4h 11m – 5h 30m | ¥515 – ¥585 (~$72–$81) / ¥824 – ¥936 (~$114–$130) / ¥1,627 – ¥1,980 (~$226–$275) | https://gochinadesk.com/en/trains/beijing-xian |
+
+| Shanghai ↔ Suzhou Bullet Train | 23 – 35 min | ¥35 – ¥40 (~$5–$5.50) / ¥56 – ¥65 (~$8–$9) / ¥119 – ¥139 (~$16–$19) | https://gochinadesk.com/en/trains/shanghai-suzhou |
+
+| Guangzhou ↔ Guilin / Yangshuo Bullet Train | 2h 10m (Yangshuo) / 2h 35m (Guilin) | ¥139 – ¥165 (~$19–$23) / ¥222 – ¥264 (~$31–$37) / ¥420 – ¥500 (~$58–$70) | https://gochinadesk.com/en/trains/guangzhou-guilin |
+
+
+
+| City Metro | Lines | Foreign Card Tap | Fare Range | URL |
+
+| --- | --- | --- | --- | --- |
+
+| Shanghai | 20 | Yes | ¥3 – ¥10 (~$0.40–$1.40) | https://gochinadesk.com/en/metro/shanghai |
+
+| Beijing | 27 | Yes | ¥3 – ¥9 (~$0.40–$1.25) | https://gochinadesk.com/en/metro/beijing |
+
+| Shenzhen | 17 | Yes | ¥2 – ¥11 (~$0.30–$1.50) | https://gochinadesk.com/en/metro/shenzhen |
+
+| Guangzhou | 16 | Yes | ¥2 – ¥14 (~$0.30–$2.00) | https://gochinadesk.com/en/metro/guangzhou |
+
+| Chengdu | 16 | Alipay QR | ¥2 – ¥12 (~$0.30–$1.65) | https://gochinadesk.com/en/metro/chengdu |
+
+| Chongqing | 13 | Alipay QR | ¥2 – ¥10 (~$0.30–$1.40) | https://gochinadesk.com/en/metro/chongqing |
+
+| Xi'an | 11 | Alipay QR | ¥2 – ¥10 (~$0.30–$1.40) | https://gochinadesk.com/en/metro/xian |
+
+| Hangzhou | 12 | Alipay QR | ¥2 – ¥11 (~$0.30–$1.50) | https://gochinadesk.com/en/metro/hangzhou |
+
+
+
+## 5. All 35 Travel & Business Guides (Key Facts & FAQs)
+
+### China Visa-Free Countries (2026): Complete 50-Country List & Hidden Rules
+- URL: https://gochinadesk.com/en/guides/visa-free-countries (Updated 2026-12-20, Category: visa)
+- Summary: Complete China visa free list (2026–2028): 50 countries with 30-day entry (UK, Canada, Japan, Korea), 29 mutual, 57 transit-eligible & visa-run rules.
+  - 50 countries get 30-day unilateral visa-free entry, including Japan, South Korea, Australia, EU/Schengen, plus the UK and Canada (since 17 February 2026); on 1 December 2026 MFA officially extended all 49 trial countries through 31 December 2028 (24:00).
+  - 29 countries have mutual visa exemption — but many cap you at 90 days in any 180 days.
+  - 57 countries can use 240-hour (10-day) visa-free transit; for 8 of them (incl. the USA and Mexico) it is the main visa-free option.
+  - Your stay is counted from 00:00 on the day after you arrive, not from the moment you land.
+  - Valid 10-year China visa inside an expired passport? Still valid if you carry BOTH passports and your personal details match!
+  - Q: Do Australian citizens need a visa for China in 2026? -> No. Australian ordinary passport holders enjoy 30-day unilateral visa-free entry to China for tourism, business, family visits, exchanges and transit. Just carry your valid passport (6+ months recommended), return/onward ticket, and hotel booking.
+  - Q: Can I get a China visa-free extension — and how long is the policy extended? -> Two meanings: (1) Policy validity: per the MFA notice on 1 December 2026 (cs.mfa.gov.cn/zyxx/202612/t20261201_12070696.html), China officially extended the 30-day unilateral visa-free policy for all 49 listed countries (including France, Germany, UK, Canada, Japan, South Korea, Australia, and New Zealand) until 24:00 on 31 December 2028. (2) Once inside China on 30-day visa-free entry, stays are normally NOT extendable except for genuine emergencies or humanitarian reasons at the local Exit-Entry Administration Bureau; for trips over 30 days, apply for an L visa in advance.
+
+### China 240-Hour Visa-Free Transit (2026): Rules, 65 Ports, HK Rail Trap & TIMATIC Card
+- URL: https://gochinadesk.com/en/guides/240-hour-transit (Updated 2026-12-20, Category: visa)
+- Summary: China transit visa & 240-hour visa-free rules (2026): A→China→C routing, all 65 ports, HK West Kowloon rail rules, and our TIMATIC check-in card.
+  - Only the leg immediately before and after Mainland China counts: A → Mainland China → C, and A must not equal C.
+  - Hong Kong, Macau & Taiwan count as separate regions — West Kowloon High-Speed Rail Station IS an eligible 240h entry port (since Nov 5, 2025), while ordinary Shenzhen/Zhuhai land borders (Luohu, Futian, Huanggang, Shenzhen Bay, Gongbei) are EXIT-only and NOT eligible for 240h entry!
+  - The 240 hours start at 00:00 the day after you land, so you get the rest of your arrival day free.
+  - Beware domestic technical stops (e.g. Europe → Urumqi → Chengdu): if the first stop in China is NOT one of the 65 ports, airlines will deny boarding.
+  - Carry our fullscreen Airline Check-In TIMATIC Rescue Card below + printed onward ticket & hotel confirmations in case departure airport staff don't know the 2026 rule.
+  - Q: Can I take the Hong Kong West Kowloon high-speed train into Shenzhen on 240-hour transit? -> Yes! Effective Nov 5, 2025, Hong Kong West Kowloon Station Port was officially added as an eligible 240-hour transit ENTRY port—provided your full route satisfies A ≠ C (for example, Hong Kong → Mainland China → Japan/USA, with a confirmed onward ticket) and you stay within allowed regions. Note that ordinary Shenzhen walk-across land borders (Luohu, Futian, Huanggang, Shenzhen Bay) are still EXIT-only and NOT eligible for 240-hour entry.
+  - Q: What if my airline check-in agent refuses boarding without a Chinese visa? -> Stay calm, ask for a supervisor, and show our Airline Check-In TIMATIC Rescue Card above. Ask them to run a live TIMATIC query for China 240-Hour Transit Without Visa (TWOV) with your exact passport and A → China → C route, or call China's 24/7 NIA English hotline at +86-12367.
+
+### China Tourist Visa (L) Guide 2026: COVA Form, US 10-Year Visa & Documents
+- URL: https://gochinadesk.com/en/guides/china-tourist-visa-l (Updated 2026-12-01, Category: visa)
+- Summary: Step-by-step 2026 China Tourist (L) Visa guide for US, Indian, Mexican, Filipino and long-stay travelers: COVA online form, document checklist, 10-year multiple-entry visa rules, fees, and L Visa vs 240-hour transit.
+  - Who needs an L Visa: US citizens staying >10 days (or flying round-trip A → China → A), citizens of non-visa-free countries (e.g. India, Philippines, South Africa), or 30-day visa-free citizens staying >30 days.
+  - US citizens remain eligible for 10-year multiple-entry L visas (60 days per stay), and since 2024 US L-visa applicants no longer need to submit flight tickets or hotel bookings at the embassy!
+  - Apply 1–2 months before departure: fill out the COVA form online (cova.cs.mfa.gov.cn), submit at your consular district's Embassy/Consulate (US) or CVASC (visaforchina.cn), and pick up in ~4 working days.
+  - Valid 10-year China visa inside an expired passport? Still valid if you carry BOTH passports together and your personal details match—no need to reapply!
+  - Q: Do US citizens need flight and hotel bookings to apply for a China L visa in 2026? -> No. The Chinese Embassy and Consulates in the United States waived the requirement for round-trip flight tickets, hotel reservations, itineraries, and invitation letters for US tourist (L) visa applicants. Always double-check your specific consular district's latest checklist before submitting.
+  - Q: Can I apply for a China visa by mail in the United States? -> The Chinese Embassy and Consulates in the US do not accept direct mail-in applications from individuals. You must either submit in person at the consulate for your state or use a licensed courier/visa agency authorized to submit on your behalf.
+
+### Special Regional Visa-Free Schemes, Tibet Permits & Xinjiang Rules
+- URL: https://gochinadesk.com/en/guides/special-visa-free (Updated 2026-12-17, Category: visa)
+- Summary: How Hainan 30-day, cruise 15-day, and HK/Macau 144-hour visa-free schemes work, plus mandatory Tibet Travel Permit rules and Xinjiang border access.
+  - Hainan 30-day visa-free expanded by 20 new countries from Dec 18, 2026 to 81 dedicated countries (108 total with China's nationwide visa-free policies)—covering the US, Indonesia, Vietnam, Philippines, Laos, Nepal, Jordan, Jamaica, etc., strictly within Hainan Province (with Guangzhou Baiyun 24h transit starting Feb 1, 2027).
+  - Foreign tour groups of 2+ arriving by cruise ship get 15 days visa-free via 13 cruise ports and can travel to coastal provinces and as far as Beijing.
+  - Foreign tour groups from Hong Kong or Macau (2+ via a licensed agency) get 144 hours visa-free into 9 Guangdong Greater Bay Area cities plus Shantou, or into Guilin.
+  - Tibet is off-limits to independent foreign travelers: even 30-day visa-free citizens MUST obtain a Tibet Travel Permit 15–20 days ahead through a licensed Tibetan agency.
+  - Main Xinjiang tourist cities like Urumqi, Kashgar city and Ili/Nalati are open to foreigners, but border zones like Tashkurgan and Baihaba require extra border permits.
+  - Q: Can I fly from Sanya (Hainan) to Shanghai on the Hainan 30-day visa-free scheme? -> No. The Hainan 81-country visa-free policy restricts you to Hainan Province only (plus 24-hour airport transit via Guangzhou Baiyun Airport starting Feb 1, 2027). To visit Shanghai as well, you must enter under the nationwide 30-day visa-free policy (if eligible), a regular Chinese visa, or a qualifying 240-hour transit itinerary.
+  - Q: Can I visit Tibet on a 30-day visa-free passport without a tour? -> No. Every foreign passport holder — including 30-day visa-free nationals — must book a guided itinerary through a licensed Tibetan travel agency and obtain the paper Tibet Travel Permit 15–20 days before departure.
+
+### China Online Arrival Card (NIA 12367): How Early to Fill Out & Step-by-Step Guide
+- URL: https://gochinadesk.com/en/guides/online-arrival-card (Updated 2026-12-20, Category: visa)
+- Summary: Submit your China arrival card online 24–72 hours before flight via the official free portal or WeChat 12367: step-by-step QR guide & 7 exempt groups.
+  - Launched November 20, 2025 by China's National Immigration Administration (NIA), online submission lets you skip the paper-card queue at the airport.
+  - Submit 24–72 hours before your flight on the NIA web portal (https://s.nia.gov.cn/ArrivalCardFillingPC/) or the “NIA 12367” mini-program in WeChat/Alipay.
+  - Screenshot the generated electronic QR receipt and walk straight to the staffed immigration counter upon landing — saving around 20 minutes.
+  - Forgot to fill it out online? Airport smart self-service kiosks and traditional blue-and-white paper cards are still available on arrival.
+  - Seven groups are completely exempt from filling out an Arrival Card, including 24-hour airside transit passengers and Five-Star Card holders.
+  - Q: Do 240-hour visa-free transit passengers still need to fill out the Online Arrival Card? -> Yes, if you are leaving the airport to enter China. Only 24-hour direct transit passengers who stay inside the international transit zone without passing immigration are exempt. At the airport, 240-hour transit travelers also go to the dedicated Temporary Entry Permit counter.
+  - Q: How early can I submit the China Online Arrival Card? -> You can submit it up to 3 months before landing, though 24 to 72 hours before your flight departure is the recommended sweet spot so your flight number and first-night hotel details are confirmed and won't need re-entry.
+
+### Landing in China: Immigration, Customs & First-Hour Guide
+- URL: https://gochinadesk.com/en/guides/arrival-immigration (Updated 2026-11-24, Category: visa)
+- Summary: Step-by-step China airport arrival guide: documents to prepare, immigration lanes, customs channels, official taxis, 24-hour police registration & 12367.
+  - Keep your passport, Online Arrival Card QR screenshot, first-night hotel booking (with Chinese address) and printed onward ticket ready before reaching the counter.
+  - 240-hour transit travelers go to the dedicated 24/240-hour Temporary Entry Permit counter FIRST before regular immigration.
+  - Ignore anyone approaching you inside the arrivals hall offering a taxi — only use the official airport taxi rank, metro/rail, or DiDi inside Alipay.
+  - Hotels register you with police automatically; if you stay in a private home or with friends, you MUST register within 24 hours of arrival.
+  - If a small-city hotel front desk asks for a paper visa sticker when you entered visa-free, point to your oval entry stamp or dial 12367 (NIA 24/7 multilingual hotline).
+  - Q: How long does China airport immigration take? -> Typically 30–60 minutes at major hubs like PVG, PEK or CAN, or up to 90 minutes during evening arrival peaks. Completing the Online Arrival Card beforehand usually saves about 20 minutes.
+  - Q: How much transfer time do I need if my domestic flight leaves from a different airport in the same city? -> Allow at least 4.5–5 hours for Shanghai PVG ↔ SHA, 5–5.5 hours for Chengdu TFU ↔ CTU, and 6+ hours for Beijing PKX ↔ PEK to cover immigration, baggage, cross-city transit and check-in cutoffs.
+
+### China Apostille & Consular Legalisation (2026): Who Needs It, e-Apostille & Country Guide
+- URL: https://gochinadesk.com/en/guides/china-apostille-legalisation (Updated 2026-12-15, Category: visa)
+- Summary: Skip the Chinese embassy queue! Plain-English 2026 guide to China's Hague Apostille vs. 2-step Consular Legalisation for degrees, criminal records, marriage/birth certificates & POAs—plus e-Apostille & online verification links.
+  - Short-term tourists (30-day visa-free, 240-hour transit, or standard L tourist visa) do NOT need an Apostille or consular legalisation. You only need this when using official foreign documents in China (work permit, marriage, birth, study, property POA, company setup) or Chinese documents abroad.
+  - Hague Apostille Convention countries (US, UK, Canada, Australia, Japan, South Korea, Singapore, EU, etc.): get ONE Apostille from your home country's competent authority—NO Chinese Embassy/Consulate legalisation needed anymore!
+  - Non-member countries (e.g., Thailand, Malaysia, Vietnam, UAE, Qatar) AND India (special bilateral non-application with China) still require 2-step Consular Legalisation: local Foreign Ministry authentication → Chinese Embassy/Consulate legalisation.
+  - Taking Chinese documents abroad (birth/marriage certificate, China police clearance, degree)? Notarize at a Chinese Notary Public Office (公证处) first, then get an MFA/FAO Apostille—or apply online via China's e-Apostille platform (consular.mfa.gov.cn/APOSTILLE/).
+  - Instant official authenticity check: verify any Chinese Apostille or consular legalisation certificate anytime on China's official verification portal (consular.mfa.gov.cn/VERIFY/#/hcRzYyAdSgcx).
+  - Q: Does China accept Hague Apostille now? Since when? -> Yes! The Hague Apostille Convention entered into force for mainland China on November 7, 2023. Documents from 120+ member countries (including the US, UK, Canada, Australia, Japan, South Korea, Singapore, and EU states) only need a home-country Apostille—no Chinese embassy legalisation.
+  - Q: I'm going to China for a 10-day vacation. Do I need an Apostille? -> No! Tourists do not need any Apostille or consular legalisation. You only need a valid passport, your 30-day visa-free/240h transit eligibility (or L visa), hotel/flight bookings, and the free NIA 12367 Online Arrival Card.
+
+### China Entry & Exit Laws for Foreigners (2026): Overstay Fines, 24h Registration & Red Lines
+- URL: https://gochinadesk.com/en/guides/china-entry-exit-laws-foreigners (Updated 2026-12-15, Category: visa)
+- Summary: Plain-English breakdown of China's Exit & Entry Administration Law and Foreigner Regulations: exact overstay penalties (¥500/day), 24h police registration, carrying your passport, illegal work traps & residence permit deadlines.
+  - Carry your passport (Article 38): Foreigners aged 16+ in China are legally required to carry their passport or stay/residence permit and show it if police conduct an ID check—plus trains and major sights require the physical passport anyway.
+  - 24-hour accommodation registration (Article 39): Licensed hotels register you automatically at check-in. Staying at a friend's/relative's home or unlicensed Airbnb? You MUST register online or at the local police station (派出所) within 24 hours—failure risks a warning or fine up to ¥2,000.
+  - Overstaying costs ¥500/day (Article 78): Overstaying your 30-day visa-free stay, 240-hour transit, or visa incurs a warning or ¥500/day fine (capped at ¥10,000), or 5–15 days detention in serious cases—plus potential future entry bans.
+  - Zero tolerance for illegal work (Articles 41 & 80): Paid work (teaching English, modeling, freelance gigs, paid performances, running a store) on visa-free entry, tourist (L), business (M), or student (X) visas is strictly illegal—fines ¥5,000–¥20,000, 5–15 days detention, and deportation.
+  - Long-term visa & change deadlines: Holders of Z/X1/Q1/S1/J1 visas must apply for a Residence Permit within 30 days of entry; passport number or address changes must be reported within 10 days; visa extensions must be filed at least 7 days before expiry.
+  - Q: What is the exact fine for overstaying a China visa or 30-day visa-free stay? -> Under Article 78 of the Exit and Entry Administration Law, overstaying carries a warning or a fine of ¥500 per day of illegal stay (capped at ¥10,000 total). Serious or intentional overstays can also result in 5–15 days of administrative detention and future entry restrictions.
+  - Q: Is a photo of my passport on my phone enough if police ask for ID in China? -> Legally, no—Article 38 requires carrying the physical passport or residence permit (age 16+). In practice, a phone photo is useful as a backup if you lose your passport, and some small attractions accept it, but high-speed trains, Tiananmen Square, major museums, and formal police checks all require the physical document.
+
+### Alipay & WeChat Pay for Foreigners (2026): Setup, ¥200 Fee & Fixes
+- URL: https://gochinadesk.com/en/guides/alipay-wechat-pay (Updated 2026-12-20, Category: money)
+- Summary: How to pay in China with foreign cards (2026): set up Alipay, WeChat Pay & Apple Pay tap-to-ride, avoid the ¥200 3% fee, and fix declined payments.
+  - Alipay & WeChat Pay both support foreign Visa, Mastercard, JCB, Diners Club and Discover cards — register with your home phone number (+1/+44/+81/+82) and verify your passport before flying.
+  - Payments of ¥200 or less have 0% platform fee. Above ¥200, a 3% fee applies to the WHOLE amount — not just the part over ¥200.
+  - Your own bank may add a ~3% foreign transaction fee on top. A zero-FX card (Wise, Revolut) removes that second fee.
+  - Foreign-card accounts can only pay registered merchant QR codes — NOT personal QR codes, peer transfers or red packets. Carry ¥300–500 in backup cash.
+  - Payment failed at checkout? Switch between Alipay & WeChat Pay, check if it's a personal QR code, keep your home SIM on for 3D Secure SMS, or pay with backup cash/physical card.
+  - Q: Can I set up Alipay outside China and use WeChat Pay International before flying? -> Yes — you should set up both China payment apps outside China at least 2–3 days before flying. Download Alipay and WeChat on your home phone number, verify your passport in-app, and link a foreign Visa, Mastercard, JCB, or Discover card. Note that foreign cards linked to Alipay or WeChat Pay International only work at merchants inside mainland China (and a few mainland online mini-programs), so you cannot test them at a local cafe back home; your first real scan will be at the airport in China.
+  - Q: My brand-new WeChat account was blocked and asks for Friend QR code verification — what should I do? -> First check the lock screen for self-service SMS or passport upload appeal (mild flags often clear in 24 hours). Do NOT ask random strangers online to scan your QR code—vouching risks their own account, so most refuse (and paid unlock services are scams). Only ask a real friend, colleague, or your hotel/tour contact in China. If it stays locked (automated holds can last up to 30 days), rely on Alipay + TenPayGo + ¥300–¥500 cash: Alipay covers 99% of tourist payments in China on its own.
+
+### ATMs, Cash & the DCC Trap in China
+- URL: https://gochinadesk.com/en/guides/atm-cash-dcc (Updated 2026-12-01, Category: money)
+- Summary: Which Chinese bank ATMs accept foreign cards, what to do with a 4-digit PIN, why you must always choose CNY to avoid a 5–8% DCC loss, and how much cash to carry.
+  - Skip physical currency-exchange bank counters: they are surprisingly hard to find, have long queues, and require passport paperwork. Withdrawing RMB directly from a Bank of China or ICBC ATM is 10× faster and gives a much better rate.
+  - Use ATMs of Bank of China, ICBC, CCB, ABC or China Merchants Bank. Look for Visa/PLUS, Mastercard/Cirrus or UnionPay logos.
+  - Your PIN has 4 digits but Chinese PINs have 6? Don't add zeros — just enter your 4 digits and press Enter.
+  - Always choose to be charged in CNY / local currency. Choosing your home currency (DCC) costs you 5–8%.
+  - Carry ¥300–500 in cash as a backup for personal QR codes, small stalls and taxis.
+  - Taxis must accept cash by law, so cash always works for a cab.
+  - Q: Which ATM in China is best for foreign cards? -> Bank of China has the best foreign-card compatibility. ICBC, CCB, ABC and China Merchants Bank also work if the machine shows Visa/PLUS, Mastercard/Cirrus or UnionPay.
+  - Q: My PIN has 4 digits. Will it work in China? -> Yes. Enter your 4 digits and press Enter / 确认. Don't add zeros.
+
+### Sending Money to & from China (2026): Wise, Alipay, WeChat & Bank Wire
+- URL: https://gochinadesk.com/en/guides/sending-money-to-china (Updated 2026-12-06, Category: money)
+- Summary: The fastest, cheapest ways to send money to China (Wise direct to Alipay, WeChat Pay or UnionPay in minutes) and how foreigners legally transfer RMB out of China in 2026.
+  - Fastest way TO China: Send via Wise directly to a recipient's Alipay, WeChat Pay, or UnionPay card — usually arrives in minutes at the mid-market exchange rate.
+  - Alipay / WeChat personal receive limit: Chinese citizens can receive international remittances via Alipay's 'Flash Remit' (闪速收款) up to ¥50,000 per transaction (within their annual US$50,000 FX quota).
+  - Sending money OUT of China as a foreigner: Requires a Chinese bank account + official tax certificate (完税证明) & employment contract for salary, or US$500/day without tax docs.
+  - Tourists don't need to wire money to themselves: Just link your home Visa/Mastercard directly to Alipay & WeChat Pay (0% fee ≤ ¥200) or withdraw RMB at a Bank of China ATM.
+  - Q: What is the cheapest way to send money to China in 2026? -> Wise directly to the recipient's Alipay, WeChat Pay, or UnionPay card is usually the cheapest and fastest option for personal transfers up to ¥50,000, because it uses the real mid-market exchange rate without hidden bank markups.
+  - Q: Can I send money to a foreigner's Alipay or WeChat Pay in China? -> Most cross-border remittance rails (like Wise → Alipay/WeChat) only allow Chinese Resident ID holders to receive RMB. Foreign travelers in China should instead link their own Wise card or foreign Visa/Mastercard directly inside Alipay/WeChat Pay.
+
+### China Internet Guide: Roaming eSIMs, Local SIMs & App Access
+- URL: https://gochinadesk.com/en/guides/internet-esim (Updated 2026-12-20, Category: money)
+- Summary: China VPN vs. best eSIM for China (2026): compare roaming eSIMs, VPNs & local SIMs for WhatsApp, iMessage, Gmail & Google, plus data size tips.
+  - Many international apps (Google, Gmail, WhatsApp, Instagram, YouTube) require international data roaming to work seamlessly in China.
+  - An international roaming eSIM (especially Singapore-routed for TikTok & ChatGPT) gives seamless app access with zero configuration — the best choice for most tourists.
+  - US iPhone 14 and later have no SIM tray: you cannot use a Chinese physical SIM, so buy a roaming eSIM before you fly.
+  - Check eSIM support: dial *#06# and look for an EID, and check that Carrier Lock says “No SIM restrictions”.
+  - Data needed = days × daily use × 1.2. Light use is about 0.6 GB per day.
+  - Q: Does WhatsApp work in China with an international roaming eSIM? -> Yes. On an international roaming eSIM routed through Hong Kong or Singapore, WhatsApp (messages, voice, and video calls), Google, Gmail, and Instagram work directly on mobile data with zero extra configuration. Just keep Hotel Wi-Fi turned OFF when using overseas apps.
+  - Q: Does iMessage work in China (and FaceTime)? -> Yes! Apple iMessage and FaceTime video work natively in China on both roaming eSIMs and local Chinese hotel Wi-Fi (no VPN needed). Just make sure iMessage is linked to your Apple ID email in Settings → Messages → Send & Receive before you fly so it stays active if your home SIM is off.
+
+### Essential Apps for China: What to Install Before You Fly
+- URL: https://gochinadesk.com/en/guides/essential-apps (Updated 2026-11-24, Category: money)
+- Summary: The 8 essential apps for China (Alipay, WeChat, Apple Maps/AMap, Trip.com, DiDi, 12306, Translate/Pleco, Sherpa's), Android Play warning & offline packs.
+  - Alipay and WeChat are non-negotiable: they handle payments, metro QR codes, DiDi taxis, shared bikes, restaurant menus and the NIA 12367 arrival card.
+  - Do NOT rely on Google Maps in China — it is blocked and has inaccurate GPS offsets. Use Apple Maps on iPhone or AMap Global (English) on Android/iOS.
+  - Android users MUST install and update every app before boarding — Google Play Store is inaccessible inside China unless you are on a roaming eSIM.
+  - Use DiDi directly inside Alipay in English (no +86 phone number needed) and Sherpa's for English food delivery in Shanghai, Beijing, Suzhou and Hangzhou.
+  - Download offline Chinese translation packs in Google Translate / Apple Translate and offline dictionary data in Pleco before leaving home.
+  - Q: Does Google Maps work in China if I have a roaming eSIM or VPN? -> Even when unblocked via an eSIM, Google Maps data in mainland China is heavily outdated and its satellite/street layers suffer from GPS coordinate offset (GCJ-02). Always use Apple Maps (iOS) or AMap Global (Android/iOS) for accurate walking directions and subway exits.
+  - Q: Do I need to download a separate DiDi app? -> No. Using the built-in DiDi mini-program inside Alipay is actually easier for foreigners because it runs in English, requires no +86 phone number, and bills your linked foreign card automatically.
+
+### China High-Speed Trains: Booking, Seat Classes, Refunds & Kids
+- URL: https://gochinadesk.com/en/guides/high-speed-trains (Updated 2026-12-20, Category: transport)
+- Summary: Book China high speed train tickets with your passport: 12306 vs Trip.com, Second/First/Business Class, bullet train luggage rules, refunds & kids.
+  - Tickets go on sale 15 days ahead. Book on the 12306 English app or Trip.com, with your name exactly as in your passport.
+  - Business Class is the HIGHEST class on Chinese trains (like airline First Class). Second Class is the best value.
+  - Never buy a "No Seat" ticket for a long trip: it costs the same as Second Class but you stand.
+  - Arrive 40–45 minutes early. Gates open about 15 minutes and close 5 minutes before departure. Foreign passports use the manual lane or passport e-gates.
+  - Refunds are free 8+ days before departure; one free change per ticket.
+  - Children under 6 ride free, but you must add the free child declaration in 12306 after buying the adult ticket.
+  - Q: Is Business Class better than First Class on Chinese trains? -> Yes. Business Class is the highest class, two levels above First Class, with lie-flat seats, a VIP lounge and free meals. It costs about 3.2–3.5 times the Second Class fare.
+  - Q: Can foreigners book China trains online? -> Yes. Use the Railway 12306 English app or Trip.com with your passport. Enter your name exactly as in your passport. Tickets open 15 days ahead.
+
+### Getting Around Chinese Cities: Maps, Subways & DiDi Without Speaking Mandarin
+- URL: https://gochinadesk.com/en/guides/metro-didi-maps (Updated 2026-12-20, Category: transport)
+- Summary: Why Google Maps fails in China and what works instead: Apple Maps & AMap Global in English, DiDi China inside Alipay, and contactless subway tap.
+  - Forget Google Maps: Due to China's coordinate offset (GCJ-02), Google pins shift by 100–500 m (0.1–0.3 miles) and miss new subway lines. Use Apple Maps on iPhone or AMap Global on Android.
+  - Skip Uber — Use DiDi inside Alipay: Open DiDi Travel right inside Alipay for 100% English search, upfront pricing (~$2.50–$8.00 / ¥18–58), and auto-translated driver chat — no +86 number required.
+  - Subways Cost Under $1 (¥2–10): Tap contactless Visa/Mastercard directly on Beijing & Shanghai airport/metro turnstiles, or activate an Alipay Transport QR pass in 10 seconds anywhere else.
+  - Street Taxis Use the Meter & Take Cash: Keep small bills as backup, insist on the meter, and show your destination in Chinese using the live address card below.
+  - Q: How do I use Gaode (Amap) in English, and does Alipay have built-in maps? -> Download AMap Global (Gaode Maps) from the App Store or Google Play — it supports English search, walking navigation, and subway exits out of the box. Alipay does not have a standalone full navigation map, though its built-in DiDi mini-program shows live pickup pins and routes in English.
+  - Q: What is the Shanghai Pass tourist card — should I buy one? -> Shanghai Pass is a reloadable multi-purpose tourist transit card sold at Pudong (PVG) & Hongqiao (SHA) airports for metro, buses, taxis, ferries, and convenience stores (usable across 330+ Chinese cities via China T-Union). It is great if you want a physical card without scanning QR codes, though tapping a contactless Visa/Mastercard or using Alipay Transport QR is free and faster.
+
+### Flying Domestic in China (2026): The "CCC" Power Bank Ban & Budget Traps
+- URL: https://gochinadesk.com/en/guides/domestic-flights (Updated 2026-12-20, Category: transport)
+- Summary: China power bank CCC rule (2026): check if your Anker or overseas battery passes domestic flight security (≤100Wh + oval CCC) & avoid 0 kg budget traps.
+  - Domestic CCC Ban (Active Now) + Dec 2026 CAAC Draft Upgrade: Power banks without a crisp Chinese oval CCC mark are confiscated on China domestic flights even if ≤100Wh (max 2 units, carry-on only). CAAC's Dec 11, 2026 draft further proposes expanding checks to international flights departing China, banning ALL in-flight use (keep switch OFF), and adopting China's GB 47372-2026 standard in 2027.
+  - Easy $14 Fix: Leave expensive overseas Anker/Belkin (CE/FCC/UL only) banks at home, or buy a CCC Xiaomi fast-charging bank in China for ¥79–¥129 (~$11–$18 USD).
+  - Budget Airline Trap: Cheapest fares on Spring (9C), 9 Air & West Air include 0 kg (0 lbs) checked bags and a tiny 20×30×40 cm (7.8"×11.8"×15.7") carry-on limit — standard 22" rollers WILL be charged at the gate!
+  - Prefer the Big Four: Air China (CA), China Eastern (MU), China Southern (CZ) & Hainan (HU) include 20 kg (44 lbs) checked bags and a hot meal. Arrive 2 hours early for manual foreign passport check-in.
+  - Q: Can I bring my Amazon Anker power bank on a domestic flight in China? -> No, unless it has a clear Chinese oval CCC mark printed on it (most overseas models only have CE/FCC/UL). It is fine on international arrivals and high-speed trains, but confiscated on domestic flights.
+  - Q: Where can I buy a CCC power bank in China and how much is it? -> Any Xiaomi Store (小米之家) in major malls or JD convenience stores, for ¥79–¥129 (~$11–$18 USD).
+
+### Where to Land in China: Top 12 International Airports & Layover Trap Guide
+- URL: https://gochinadesk.com/en/guides/airports (Updated 2026-12-01, Category: transport)
+- Summary: Deciding where to land in China? Compare China's 12 main arrival airports (Shanghai PVG, Beijing PEK/PKX, Guangzhou CAN, Chengdu TFU, Hong Kong HKG): exact CNY/USD downtown transit, 24/7 foreigner desks & dual-airport layover minimums.
+  - Tap Foreign Visa/Mastercard at Airport Trains: Shanghai Maglev (¥40 / ~$5.50), Beijing Capital Express (¥25 / ~$3.50) & Daxing Express (¥35 / ~$4.90) accept contactless cards directly at the gate.
+  - 24/7 Foreigner Service Desks: PVG (T1/T2), PEK (T2/T3) and CAN (T2) have One-Stop Visitor Desks right opposite international arrivals to help set up Alipay, SIMs & transit cards.
+  - Dual-Airport Layover Traps: Shanghai PVG↔SHA (60 km / 37 mi) needs ≥4.5–5h, Chengdu TFU↔CTU (70 km / 43 mi) needs ≥5–5.5h, and Beijing PKX↔PEK (85 km / 53 mi) needs ≥6h.
+  - Hong Kong (HKG) Money-Saving Shortcut: Fly into HKG → take the 30-min airside ferry to Shenzhen Shekou or the 14-min West Kowloon bullet train to Futian — both support 30-day visa-free & 240h transit!
+  - Q: Can I tap my foreign Visa or Mastercard on airport trains in China? -> Yes — Shanghai's Maglev, Beijing Capital Airport Express (PEK), Daxing Airport Express (PKX) and Chengdu Airport Express all accept contactless foreign Visa/Mastercard directly at the turnstiles.
+  - Q: How long do I need to transfer between Shanghai Pudong (PVG) and Hongqiao (SHA)? -> Leave at least 4.5–5 hours (they are 60 km / 37 miles apart). Under 3.5 hours is a red-zone missed flight risk once you include immigration, baggage, the 40-min Airport Link Line, and counter check-in cutoffs.
+
+### How to Rent Shared Bikes in China (HelloRide, Meituan & Qingju)
+- URL: https://gochinadesk.com/en/guides/shared-bikes (Updated 2026-12-15, Category: transport)
+- Summary: Unlock blue HelloRide, yellow Meituan and green DiDi Qingju bikes in China for ¥1.5–2 per 30 min using Alipay or WeChat—plus white 'P' parking box rules, fine appeals and best rides.
+  - Three colors on every street: Blue = HelloRide (哈啰), Yellow = Meituan (美团), Green = DiDi Qingju (滴滴青桔). No separate Chinese bike app is needed.
+  - Scan the handlebar QR code with Alipay (or WeChat for yellow Meituan bikes), authorize your foreign phone number, and ride for ¥1.5–2 per 30 minutes (~US$0.25).
+  - Always park inside painted white 'P' bike boxes (and face the same direction in Bluetooth-fenced scenic zones), then tap Lock in the app to avoid ¥15–30 relocation fines.
+  - Shared e-bikes require a helmet and are not available in central Beijing or central Shanghai.
+  - Q: How do I scan and ride a green DiDi Qingju (滴滴青桔) bike? -> Open the DiDi mini-program inside Alipay or WeChat, tap Bike (骑行), and scan the QR code on the handlebar — no deposit is required. When finished, park inside a painted white 'P' box and tap Lock (还车) in the app to avoid a ¥15–¥30 relocation fee.
+  - Q: Do I need a deposit to rent shared bikes in China? -> No. HelloRide, Meituan and Qingju are deposit-free when unlocked via Alipay or WeChat.
+
+### Driving in China as a Foreigner: Temporary Permit (No Test, 1 Hour)
+- URL: https://gochinadesk.com/en/guides/driving-in-china (Updated 2026-11-24, Category: transport)
+- Summary: China does NOT accept an International Driving Permit (IDP). Learn how foreigners get a legal ¥10 Temporary Driving Permit in 1 hour at airports with no test.
+  - China does NOT recognize the International Driving Permit (IDP). Driving with only a foreign license + IDP is unlicensed driving and can result in up to 15 days of administrative detention.
+  - Short-term visitors can legally drive by getting a Temporary Driving Permit (临时机动车驾驶许可)—NO written test, NO road test, ~1 hour, and only ¥10.
+  - Apply right after landing at Shanghai Pudong Airport (PVG T1/T2), Beijing Capital (PEK) / Daxing (PKX) airport service points, or Sanya / Haikou vehicle administration offices.
+  - Valid for C1/C2 small passenger cars for up to 3 months (matching your stay); rent legally nationwide from eHi Car Rental (一嗨租车) or Zuche (神州租车).
+  - Q: Can I drive in China with an International Driving Permit (IDP)? -> No. Mainland China does not recognize the IDP. You must obtain a Chinese Temporary Driving Permit first.
+  - Q: Do I have to take a written or driving test for the Temporary Driving Permit? -> No—if your permit is for 3 months or less, there is no written test and no road test. You only watch a 30-minute English road-safety video.
+
+### Hong Kong to Mainland China Border Crossing & 240h Transit Guide (2026)
+- URL: https://gochinadesk.com/en/guides/hong-kong-to-mainland (Updated 2026-12-01, Category: transport)
+- Summary: How to cross from Hong Kong to Mainland China in 2026: West Kowloon HSR Juxtaposed Control (now a 240h transit entry port!), Luohu/Futian/Shenzhen Bay land ports, HKG SkyPier ferry to Shekou, customs, and eSIM/Alipay handover.
+  - Major update: Hong Kong West Kowloon High-Speed Rail Station became an eligible 240-hour visa-free transit ENTRY port on Nov 5, 2025—just remember your onward ticket out of Mainland China must go to a third country/region (NOT back to Hong Kong).
+  - Land crossings (Luohu, Futian, Huanggang, Shenzhen Bay, Gongbei) are EXIT-ONLY for 240h transit—you cannot enter on 240h transit there, though they work smoothly for 30-day visa-free passports and L tourist visas.
+  - Landing at HKG Airport and heading straight to Shenzhen/Guangzhou? Take the SkyPier Ferry to Shenzhen Shekou Port airside—you skip Hong Kong immigration completely, bags transfer automatically, and Shekou allows 240h transit entry.
+  - Use a Greater China (Mainland + HK + Macau) roaming eSIM so your data switches automatically at the border, and switch from Octopus Card + Google Maps in HK to Alipay + Amap/Apple Maps once in Shenzhen.
+  - Q: Can I enter Mainland China on the 240-hour visa-free transit via Hong Kong West Kowloon HSR? -> Yes! Effective November 5, 2025, West Kowloon High-Speed Rail Station was added as an official 240-hour visa-free transit entry port. Just make sure you hold a confirmed onward ticket leaving Mainland China to a third country/region (NOT back to Hong Kong) within 240 hours.
+  - Q: Can I use Luohu or Futian land crossing for 240-hour visa-free transit? -> No—Luohu, Futian, Huanggang, Shenzhen Bay, and Gongbei are EXIT-ONLY for 240-hour transit (you can leave Mainland China through them, but cannot enter on 240h transit). To enter on 240h transit from Hong Kong, use West Kowloon HSR, HKG SkyPier Ferry to Shekou/Nansha/Pazhou, HZMB Zhuhai Port, or fly into a mainland airport.
+
+### Ordering Food & Food Allergies in China: Chef-Proof Chinese Cards
+- URL: https://gochinadesk.com/en/guides/food-ordering-allergies (Updated 2026-12-01, Category: food)
+- Summary: Why generic translation apps fail for peanut oil and gluten in soy sauce, plus 13 chef-proof Chinese allergy and diet cards and QR table ordering tips.
+  - Machine translation fails in Chinese kitchens: chefs rarely know the medical word 'gluten' (麸质) and still pour wheat-brewed soy sauce into the wok.
+  - Hidden allergens are everywhere: peanut oil in stir-fries, oyster sauce in 'vegetable' dishes, pork lard in noodles and greens, and wheat in soy sauce, doubanjiang and dark vinegar.
+  - Show a chef-proof Chinese card that names the exact banned sauces and oils, not just Western medical labels.
+  - Most restaurants use QR codes stuck to the table—scan with Alipay or WeChat, use the built-in translator, and show your allergy card before the kitchen starts cooking.
+  - Q: Is peanut oil widely used in China? -> Yes, especially in Guangdong, southern China and many stir-fry kitchens. Always show a peanut card that specifically bans peanut oil (花生油) and asks for a clean wok.
+  - Q: Does regular Chinese soy sauce contain gluten? -> Yes. Standard light soy sauce (生抽), dark soy sauce (老抽), doubanjiang and many oyster sauces contain wheat. Ask the chef to season only with salt, sugar, rice vinegar and pure vegetable oil.
+
+### Ordering Bubble Tea & Coffee in China: Chains, Ice & Sugar Guide
+- URL: https://gochinadesk.com/en/guides/bubble-tea-coffee (Updated 2026-11-24, Category: food)
+- Summary: How to order at Luckin Coffee, CHAGEE, HEYTEA and MIXUE via mini-programs, with the full Chinese ice and sweetness dictionary and a tap-to-show order card.
+  - Four must-try chains: Luckin Coffee (Coconut Latte), CHAGEE (Jasmine Green Milk Tea), HEYTEA (Juicy Grape), and MIXUE (¥4 Lemonade).
+  - Almost all Chinese tea and coffee chains expect you to order ahead on an Alipay or WeChat mini-program and pick up by number.
+  - Go for 少冰 (Less Ice) and 三分糖 (30% Sugar) or 五分糖 (50% Sugar) so you do not end up with a boiling hot, 100% sugar drink.
+  - In a hurry? Show our full-screen Chinese order card at the counter and staff will help you place the order.
+  - Q: How do foreigners order Luckin Coffee in China? -> Luckin Coffee has no counter ordering. Open the Luckin Coffee (瑞幸咖啡) mini-program inside Alipay or WeChat (no +86 phone number needed), claim the ¥9.9 new-user coupon, pick a drink like Coconut Latte (生椰拿铁) or Velvet Latte (丝绒拿铁), pay with your linked foreign card, and pick up your cup by the 4-digit code shown on screen.
+  - Q: Does '去冰' (No Ice) mean the drink is warm? -> No. 去冰 means no ice cubes in the cup, but the drink is still served chilled. If you want unchilled room temperature, choose 常温.
+
+### Food Delivery Without a +86 Number & Luggage Shipping in China
+- URL: https://gochinadesk.com/en/guides/food-delivery-luggage (Updated 2026-12-01, Category: food)
+- Summary: 3 ways foreigners can order late-night food delivery without a +86 phone number, plus same-city and ¥50–90 inter-city SF Express luggage delivery.
+  - For quick late-night food, 24-hour 7-Eleven, FamilyMart (全家) and Lawson (罗森) sell hot oden, heated bento boxes and snacks on almost every block.
+  - No +86 number? Use Sherpa's (English app in Shanghai/Beijing/Suzhou/Hangzhou), ask your hotel front desk to order on Meituan, or use Ele.me inside Alipay with a Chinese no-call note.
+  - China's luggage delivery is faster and cheaper than Japan's Takkyubin: same-city hotel-to-hotel takes 2–4 hours via SF Intra-city or Shansong.
+  - Ship a 20 kg suitcase between cities via SF Express (顺丰速运) for just ¥50–90 (under US$12) before hiking Huangshan, Zhangjiajie or Huashan.
+  - Q: Do Chinese hotels accept parcels and suitcases before I check in? -> Yes, almost all mid-range and international hotels happily store arriving suitcases for guests with a confirmed booking. Just write your check-in date and booking name clearly on the waybill.
+  - Q: How long does inter-city SF Express ground shipping take? -> Usually 2–3 days between major Chinese cities (and 1–2 days for neighboring provinces). Always ship 2 days before you need the bag, and keep passports, cash and power banks with you.
+
+### China Tax Refund (2026): ¥200 Instant Refund, DJI & What to Buy
+- URL: https://gochinadesk.com/en/guides/shopping-tax-refund (Updated 2026-12-15, Category: food)
+- Summary: China 200 RMB minimum tax refund guide (2026): 11% VAT rate minus ~2% agency fee = ~9% net back. Instant mall refund via Alipay, July 2026 paperless rules & airport customs steps.
+  - Ultra-low threshold: spend ¥200+ (~US$28) at the same Tax Free store on the same day to qualify (if your continuous stay in China is ≤183 days).
+  - Refund rates are 11% (most goods) or 8%, minus ~2% agency fee—so you pocket ~9% (or ~6%) net. A ¥4,000 DJI camera returns about ¥360 (~$50).
+  - Instant Tax Refund (即买即退) in major malls lets you receive RMB via Alipay or cash on the spot with a credit card pre-authorization.
+  - From July 1, 2026, refunds are paperless with smart spot checks under ¥10,000—but you MUST still depart within 90 days and complete customs verification BEFORE checking your luggage.
+  - Q: Can I combine receipts from different stores to reach ¥200? -> No. The ¥200 minimum must be spent at the SAME Tax Free store on the SAME day.
+  - Q: How much is the tax refund in China and what is the minimum spend? -> China's tourist VAT refund rate is 11% on most goods (8% on a few 9%-VAT items), minus a ~2% agency fee — so you receive roughly 9% net back. The minimum spend was lowered to just ¥200 RMB (~$28 USD) at the same Tax Free store on the same day.
+
+### Booking Hotels in China for Foreigners (2026): Foreign-Guest Rules, Deposits & Check-In
+- URL: https://gochinadesk.com/en/guides/hotels-in-china (Updated 2026-12-20, Category: practical)
+- Summary: Book China hotels for foreigners without check-in refusal: Trip.com vs Booking/Agoda, real guest photos, smoke/window checks & 24h passport registration.
+  - Always verify foreign-guest eligibility before booking budget hotels or guesthouses — Trip.com filters foreign-friendly properties automatically, whereas Booking/Agoda occasionally list small inns that cannot register foreign passports.
+  - When hotel staff scan or photograph your passport and entry stamp, that is the mandatory 24-hour police registration — 100% normal and legal, and it means you do NOT have to visit a police station yourself.
+  - Staying at a friend's apartment or private short-term rental? You or your host MUST register within 24 hours via NIA's nationwide online registration service (rolled out Sept 21, 2026) or at the local police station.
+  - Major Chinese hotel chains (Atour 亚朵, Ji Hotel 全季, Orange Crystal 桔子水晶, plus international brands) offer 24/7 front desks, free bottled water, free luggage storage, and English-friendly check-in.
+  - Q: Can foreigners stay in any hotel in China in 2026? -> Officially, hotels are encouraged not to refuse foreign guests, and almost all 3–5 star hotels and major chains welcome foreigners. However, some tiny budget inns still lack passport registration setup—booking on Trip.com or confirming in advance avoids any late-night surprises.
+  - Q: Do I need a Chinese (+86) phone number to book a hotel in China? -> No. You can book with your foreign phone number and email on Trip.com, Booking.com or international chain apps.
+
+### Medications, Cannabis/CBD Red Lines, Drones & Lost Phone Playbook in China (2026)
+- URL: https://gochinadesk.com/en/guides/medications-customs-lost-phone (Updated 2026-11-26, Category: practical)
+- Summary: Critical China legal & emergency rules most travel guides skip: controlled prescription meds (ADHD/sleeping pills/codeine), zero-tolerance cannabis & CBD laws, CAAC drone registration, and what to do if you lose your phone in China.
+  - Zero tolerance on Cannabis / THC / CBD: NEVER bring CBD gummies, hemp oil, THC vapes, or edibles into China—even if legal in Thailand, Canada, or US states. Possession carries severe detention and criminal penalties.
+  - Controlled prescription medications (ADHD meds like Adderall/Ritalin, strong sleeping pills, codeine/opioid painkillers): amphetamine-based stimulants are strictly controlled in China. Carry only personal supply in original labeled bottles + signed doctor's prescription letter, and declare at customs.
+  - Lost or stolen phone in China = losing your wallet, maps & train tickets at once: keep ¥500 emergency cash, a physical Visa/Mastercard, and a printed paper sheet with your hotel Chinese address & backup contacts.
+  - Drones (even DJI Mini <250g) must be real-name registered with CAAC (uom.caac.gov.cn) before flying, and central Beijing (within 6th Ring Road), airports, and heritage sites are strict no-fly zones.
+  - Q: Can I bring Adderall into China with a US doctor's prescription? -> No—amphetamine-based medications like Adderall are strictly controlled in China and a foreign prescription alone does not exempt them at customs. Contact your prescribing doctor before traveling to discuss a legal non-amphetamine alternative or confirm official import approval with the Chinese Embassy.
+  - Q: Can I fly a DJI Mini drone under 250g in Beijing or Shanghai without registering? -> No. China requires real-name registration for all civilian drones regardless of weight, and central Beijing (inside the 6th Ring Road) is a strict no-fly zone.
+
+### Surviving China Without a Chinese (+86) Phone Number (2026 Guide)
+- URL: https://gochinadesk.com/en/guides/no-chinese-phone-number (Updated 2026-12-15, Category: practical)
+- Summary: Can you travel China without a +86 phone number? Yes—for 95% of your trip. Learn exact workarounds for vending machines, food delivery, free attractions, rural minibuses, plus the recycled-SIM trap.
+  - You do NOT need a +86 number for the essentials: Alipay, WeChat Pay, Didi, Amap, Trip.com, and 12306 high-speed trains all register with your overseas phone number and passport.
+  - Where +86 still trips travelers up: smart vending machines & power-bank lockers (requiring Sesame Credit/WeChat Pay Score), Meituan/Dianping restaurant queues, some free attraction mini-programs (like Harbin Ice & Snow World), and rural intercity minibuses.
+  - For trips under 2–3 weeks, skipping a local SIM and using an international roaming eSIM + Ele.me (inside Alipay) + hotel front desk help is faster, cheaper, and keeps all your international apps working.
+  - CRITICAL WARNING if you do buy a short-term tourist +86 SIM: tourist numbers fail many automated SMS codes AND carriers recycle inactive numbers after you leave—ALWAYS unbind Alipay, WeChat, and bank/travel accounts before flying home.
+  - Q: Can I receive Alipay and WeChat Pay verification SMS on my foreign phone number? -> Yes—make sure you register and verify both apps BEFORE leaving home while your home SIM has normal signal, or enable free incoming SMS roaming on your home carrier (receiving SMS abroad is free on almost all carriers, just turn off data roaming on your home SIM).
+  - Q: Can I order food delivery in China without a +86 phone number? -> Yes! Open Alipay, search for the Ele.me (饿了么) mini-program, and switch Alipay's built-in translation on. Ele.me works with foreign numbers in major cities; write your hotel's Chinese name, room number, and front desk phone in the delivery note so the hotel robot can bring it straight to your door.
+
+### Honest Downsides & Culture Shock in China (2026 Reality Check)
+- URL: https://gochinadesk.com/en/guides/daily-realities-culture-shock (Updated 2026-12-01, Category: practical)
+- Summary: An honest, no-sugarcoating guide to China's everyday travel friction: squat toilets without paper or soap, secondhand smoke, queuing norms, 'Mall Hell', persistent sales staff, staring, and tap water.
+  - Always carry pocket tissues and hand sanitizer: squat toilets are still common at sights, metros, and older malls, and many public restrooms have no toilet paper and no hand soap.
+  - Need a Western seated toilet (especially 50+ travelers or bad knees)? Head to 5-star hotel lobbies, Starbucks, or the accessible/family restroom (无障碍卫生间) in modern malls—they almost always have seated toilets.
+  - Secondhand smoke is real: indoor no-smoking signs are frequently ignored in casual local restaurants, public restrooms, and train platforms—book newer non-smoking chains (Atour, Ji Hotel) and dine in modern malls to minimize exposure.
+  - Learn one magic polite refusal phrase: '不用，谢谢' (Bù yòng, xiè xie — 'No need, thank you'). It gently shuts down persistent sales staff (like at Watsons), taxi touts, and unwanted photo requests.
+  - Q: Are squat toilets everywhere in China, or do hotels have Western toilets? -> Almost all 3–5 star hotels and modern chains have normal Western seated toilets in guest rooms (many even have heated smart bidet seats!). Squat toilets are mainly found in public places like metro stations, tourist attractions, parks, and older malls.
+  - Q: Is it rude to say 'no' when locals ask to take a photo with me? -> Not at all. A quick smile, a gentle hand wave, and 'Bù yòng, xiè xie' (不用，谢谢) or 'Bù hǎo yì si' (不好意思 — sorry) is completely polite and accepted without offense.
+
+### Solo Travel in China (2026 Survival Guide): Bookings, Solo Dining & Off-the-Beaten-Path
+- URL: https://gochinadesk.com/en/guides/solo-travel-china (Updated 2026-12-01, Category: practical)
+- Summary: Everything solo travelers need to know about China in 2026: why walk-ins fail at top sights, how to eat solo without giant banquet portions, meeting fellow travelers, going beyond Tier-1 cities, and ignoring outdated vlogs.
+  - China is one of the safest countries in the world for solo travelers (including solo female travelers)—your real challenge isn't street safety, it's advance digital booking and logistics.
+  - Spontaneous walk-ins rarely work at China's top sights: the Forbidden City, National Museum, Terracotta Warriors, Sanxingdui, and Panda Base enforce strict real-name passport quotas and sell out 3–7 days ahead.
+  - Beat giant banquet portions by eating solo-friendly staples: noodle shops, malatang (pay-by-weight hotpot), dumplings, skewers, mall food courts, 'Qing Shi' (轻食 light meals), and Ele.me solo combos.
+  - Be skeptical of English TikTok/YouTube China vlogs—many are filmed with heavy filters or repeat outdated 2019–2023 rules (like claiming foreigners can't use Alipay or need cash everywhere).
+  - Q: Is China safe for solo female travelers in 2026? -> Yes—violent crime, street mugging, and harassment are exceptionally rare across Chinese cities, even when walking alone at night. Standard travel smarts still apply (avoid unlicensed airport taxi touts, keep an eye on your drink in bars, and book verified hotels), and always carry an international roaming eSIM so your maps and Didi work 24/7.
+  - Q: How far in advance should a solo traveler book China attractions and trains? -> High-speed train tickets open 15 days in advance (book popular routes right away on Trip.com or 12306). Top attractions like the Forbidden City, National Museum, and Terracotta Warriors open 7 days in advance and often sell out within hours during peak months.
+
+### China Travel Scams & Tourist Traps (2026): Tea House, Art Student, Fruit Weight & Fake Taxis
+- URL: https://gochinadesk.com/en/guides/china-travel-scams (Updated 2026-12-01, Category: practical)
+- Summary: China is remarkably safe from violent crime, but tourist-area scams still target foreigners. Spot the tea house scam, art students, fruit weight traps, and fake taxis.
+  - China has virtually zero violent street crime, so scams rely on friendliness and social pressure—most famously the Tea House / Bar Scam and 'Art Student' exhibition invites.
+  - Never follow a newly met stranger (from the street or a dating app) to a tea house, bar, or gallery they choose—if you want to hang out, YOU pick a known chain like Starbucks.
+  - At tourist street stalls (cut fruit, dried tea, candied snacks), confirm the total price per bag BEFORE they scoop or cut—many price per 50g (两) or per gram instead of per jin (斤 = 500g).
+  - Ignore everyone who approaches you offering a taxi inside airports or train stations; use the official taxi rank or book DiDi inside Alipay, and always double-check the zeros before paying.
+  - Q: Is China safe for tourists, or are scams everywhere? -> China is one of the safest countries in the world for violent crime and pickpocketing—you can walk safely at night in major cities. Scams are heavily concentrated in a few famous tourist zones (like The Bund, Wangfujing, and Tiananmen) and are very easy to avoid once you know the 3 golden rules.
+  - Q: What if I already fell for a tea house scam and paid by Alipay or credit card? -> Immediately call 110 or go to the nearest police station (派出所) with the venue's address, your Alipay/WeChat payment receipt (which shows the merchant ID), and any chat history. Police in Shanghai and Beijing regularly help recover funds from illegal tea houses, and a police report also supports a credit card chargeback.
+
+### What You Can't Easily Buy in China (2026 Packing, Plus-Size & Family Stroller Guide)
+- URL: https://gochinadesk.com/en/guides/what-to-pack-for-china (Updated 2026-12-01, Category: practical)
+- Summary: You can buy almost anything in China—except deodorant, tampons, non-whitening sunscreen, and US XL+/EU 45+ sizes. Plus family stroller tips and open-jaw flight strategy.
+  - Pack enough deodorant/antiperspirant and tampons for your entire trip—both are notoriously hard to find in ordinary Chinese supermarkets and convenience stores.
+  - Bring your own Western sunscreen (local drugstore formulas often include whitening/tone-up pigments), and pick up a cheap ¥30–¥60 local UV parasol once you arrive.
+  - Chinese clothing runs 1–2 sizes smaller, and shoes above EU 44 / US 10.5 (men) or EU 39 / US 8 (women) are scarce on the street—pack all footwear and essentials from home (Decathlon is your best emergency backup).
+  - Traveling with kids? Skip bulky jogging strollers—bring a lightweight, one-hand collapsible travel stroller plus a baby carrier for temple stairs, hutongs, and crowded metros.
+  - Q: Can I buy deodorant anywhere in Shanghai or Beijing if I forget mine? -> You can sometimes find a limited selection (usually Nivea roll-on or Dove spray) at large Watsons (屈臣氏) stores, Ole' / City'super imported supermarkets, or via Meituan/JD same-day delivery—but selection is tiny and often out of stock. Always pack it from home.
+  - Q: Do I need a voltage converter or special plug adapter for China? -> China uses 220V / 50Hz. Modern phone, laptop, and camera chargers are dual-voltage (100–240V) and need no converter. US/Canada/Japan flat 2-pin plugs fit directly into Chinese sockets; UK/EU/AU travelers should bring one small universal adapter (or ask the hotel front desk—most lend them free).
+
+### China Attraction Tickets: Release Times, Closed Days & Booking Rules
+- URL: https://gochinadesk.com/en/guides/attraction-tickets (Updated 2026-12-01, Category: practical)
+- Summary: Exact ticket release times, closed days and foreigner booking rules for China's top sights: Forbidden City, Tiananmen, Terracotta Army, Panda Base & more.
+  - Major Beijing museums (Forbidden City, National Museum, Chairman Mao Memorial Hall) and Suzhou/Shaanxi History Museums sell out in seconds — set a Beijing-time alarm.
+  - Most museums close on Mondays (except public holidays), but Shanghai Museum East and Shaanxi History Museum Qin-Han Branch close on TUESDAYS.
+  - Tiananmen Square requires a free reservation at least 1 day in advance — even if you only want to walk on the square or take a photo.
+  - Visit Chengdu Giant Panda Base on the 07:30–12:00 morning slot (enter before 08:00): once temperatures pass 26°C after 10:30, pandas retreat indoors to sleep.
+  - Carry your physical passport to every reserved site — your passport IS your ticket at the gate.
+  - Q: How do I book Tiananmen Rostrum (天安门城楼), and is it included with a Tiananmen Square reservation? -> No — Tiananmen Rostrum (天安门城楼) requires a separate ¥15 ticket from the free Tiananmen Square reservation. Tickets release 7 days in advance at 17:00 Beijing Time via “天安门城楼参观预约” (WeChat official account/mini-program; closed Mondays). You cannot bring backpacks or bags up the Rostrum — store them at the mandatory bag-check facility across the street first, and bring your original passport.
+  - Q: Can I buy Forbidden City tickets at the gate as a foreigner? -> No. The Forbidden City has zero walk-up ticket sales. You must book 7 days ahead at 20:00 Beijing Time via the official multilingual website with your passport, or book a tour that includes guaranteed entry.
+
+### Best Time to Visit China (2026–2027) & Blackout Holidays to Avoid
+- URL: https://gochinadesk.com/en/guides/when-to-go (Updated 2026-12-20, Category: practical)
+- Summary: Find the best time to visit China in 2026–2027: month-by-month weather (Jan–Dec) and 4 blackout holidays (National Day, Labor Day, CNY & summer).
+  - Absolute red-light blackout dates: National Day Golden Week (Oct 1–7) and Labor Day (May 1–5) — hotels triple in price and top tickets vanish.
+  - Chinese New Year dates: Feb 17, 2026 & Feb 6, 2027 (Chunyun rail rush runs ~15 days before to ~15 days after).
+  - Best sweet-spot windows: Apr 1–25, May 10–mid Jun, early–mid Sep, and Oct 12–mid Nov — crisp weather, ginkgo/autumn leaves and ~50% lower hotel rates.
+  - South China (Shanghai, Hangzhou, Chengdu, Guilin) has NO indoor central heating in winter — pack thermal base layers and thick socks.
+  - Aerosol sunscreen sprays over 150 ml are banned on Chinese high-speed trains and subways — pack sunscreen lotion or cream instead.
+  - Q: What is the single best month to visit China for a first-timer? -> Mid-October to mid-November (Oct 12–Nov 15) and April (Apr 1–25) are the top choices: comfortable walking temperatures across Beijing, Xi'an, Shanghai and Chengdu, low rainfall, and none of the Golden Week crowds.
+  - Q: Is it a bad idea to visit China during Chinese New Year? -> Inter-city train tickets are very hard to buy and small neighborhood restaurants close for 2–3 days around New Year's Eve. However, if you book transport months ahead and stay in major cities like Beijing or Shanghai, Days 1–3 offer quiet streets, lantern displays and lively temple fairs.
+
+### Safety, Health, Pharmacies & Practical Survival in China
+- URL: https://gochinadesk.com/en/guides/safety-health (Updated 2026-11-24, Category: practical)
+- Summary: Practical China survival guide: 220V plugs, tap water, toilets, scams, clinics, 7-row OTC pharmacy drug table, emergency numbers and lost passport steps.
+  - China uses 220V / 50Hz electricity (Type A & Type I plugs) — NEVER plug US or Japanese 110V single-voltage hair dryers, curling irons or straighteners into a wall outlet.
+  - China has very low violent crime, but watch out for four classic tourist scams: tea ceremony invites, art student exhibitions, fake airport taxis and overpriced rickshaws.
+  - Walk into any green-cross pharmacy (大药房) and show the Chinese generic drug name from our 7-row OTC table below — note that compound cold meds with pseudoephedrine require passport registration.
+  - Save China's key numbers: 110 (Police), 120 (Ambulance), 119 (Fire), 122 (Traffic), 12345 (Mayor's multilingual hotline) and 12367 (NIA Immigration hotline).
+  - Public squat toilets are common in older areas — look for the wheelchair-accessible / third restroom (无障碍/第三卫生间) for a Western sit-down toilet, and always carry pocket tissues.
+  - Q: Is China safe for solo female travelers? -> Yes — China is widely regarded as one of the safest destinations in the world for solo travelers, including at night in major cities. Normal common sense still applies for tourist overcharging scams and keeping valuables zipped in crowded subways.
+  - Q: Can I bring my US Dyson Airwrap or hair straightener to China? -> No. US and Japanese hair styling tools are single-voltage 110–120V. Plugging them into China's 220V outlets — even with a plug adapter — will instantly damage or burn them out. Use the hotel hair dryer or buy a dual-voltage travel tool.
+
+### Working & Living in China for Business Expats (2026): First-30-Day Setup Playbook
+- URL: https://gochinadesk.com/en/guides/working-living-china-business-expats (Updated 2026-12-20, Category: practical)
+- Summary: China work visa (Z) & expat setup guide (2026): Day-1 payments, +86 SIM, local bank account, Residence Permit, Five-Star Card & remitting salary.
+  - Day-1 Payment Trio (PBOC Official Guide): Link your foreign Visa/Mastercard/JCB to Alipay & WeChat Pay (0% fee ≤ ¥200), tap foreign cards at major hotels/malls & 5 metro networks, and keep ¥300–¥500 cash for small vendors.
+  - Short trip vs. relocating? For business trips under 30 days (e.g., Canton Fair / factory visits), a roaming eSIM + foreign card in Alipay is all you need. Relocating for work? Get a local +86 SIM first—then use it to open a Chinese bank account.
+  - 30-day Z-visa clock: Foreigners entering on a Z work visa must complete a local health check (if required), get their Foreigner's Work Permit card, and convert their visa into a Work-Type Residence Permit within 30 days of arrival.
+  - The 'Five-Star Card' (Foreign Permanent Resident ID): Long-term executives and permanent residents holding the upgraded 18-digit Five-Star Card can now swipe it just like a Chinese ID on 12306 trains, flights, hotels, and bank counters.
+  - Golden rule to wire your China salary home: Keep your official Tax Payment Certificate (完税证明, downloadable from the Individual Income Tax App) + labor contract + work permit—without tax proof, banks cap FX conversion at US$500/day.
+  - Q: Can a foreigner open a Chinese bank account on a short-term visa or 30-day visa-free entry? -> It's possible at select branches (e.g., Bank of China or ICBC) as a simplified Class II account with a passport, entry record, and a real-name +86 SIM card, though many branches require a Residence Permit or employment letter for full Class I accounts. For trips under 30 days, linking your foreign Visa/Mastercard to Alipay & WeChat Pay is far faster and requires zero bank visits.
+  - Q: Can I buy a local +86 Chinese SIM card right at the airport? -> Yes! Major international airports (Beijing PEK/PKX, Shanghai PVG, Guangzhou CAN, Shenzhen SZX, Chengdu TFU) have China Mobile / China Unicom / China Telecom counters accepting passports for short-term 7/15/30-day tourist +86 SIMs. Remember: local +86 SIMs cannot access Google, WhatsApp, or Gmail without an approved corporate VPN—so keep a roaming eSIM on your second SIM slot if you need global apps.
+
+
+
+## 6. 12 City Guides Overview
+
+- **Beijing (北京)** (https://gochinadesk.com/en/cities/beijing): China's capital: the Forbidden City, the Great Wall, hutong alleys and Peking duck. Tickets open 7 days ahead and you need your passport everywhere. Best time: Apr–May, Sep–Oct. Recommended: 3–4 days. Metro foreign card tap: Alipay QR.
+
+- **Shanghai (上海)** (https://gochinadesk.com/en/cities/shanghai): China's most international city: the Bund skyline, French Concession streets and great food. Two airports, tap-card metro and easy day trips to Suzhou and Hangzhou. Best time: Mar–May, Oct–Nov. Recommended: 3 days. Metro foreign card tap: Alipay QR.
+
+- **Xi'an (西安)** (https://gochinadesk.com/en/cities/xian): Ancient capital and start of the Silk Road: the Terracotta Army, a complete city wall you can cycle, and amazing noodles. Book the history museum 5 days ahead. Best time: Mar–May, Sep–Nov. Recommended: 2–3 days. Metro foreign card tap: Alipay QR.
+
+- **Chengdu (成都)** (https://gochinadesk.com/en/cities/chengdu): Giant pandas, teahouses and spicy Sichuan food. Watch the two-airport trap (TFU vs CTU) and the 240-hour rule: only 11 Sichuan cities — no Jiuzhaigou. Best time: Mar–Jun, Sep–Nov. Recommended: 3 days. Metro foreign card tap: Alipay QR.
+
+- **Chongqing (重庆)** (https://gochinadesk.com/en/cities/chongqing): The “8D” mountain city: a monorail through a building, neon cliffside Hongyadong, river cableway and fiery hotpot. Cheap airport taxi; the whole city is allowed on 240h transit. Best time: Mar–May, Oct–Nov. Recommended: 2–3 days. Metro foreign card tap: Alipay QR.
+
+- **Guilin & Yangshuo (桂林 · 阳朔)** (https://gochinadesk.com/en/cities/guilin): China's most famous landscapes: karst peaks, the Li River cruise, bamboo rafts and rice terraces. Carry cash — raft operators often only take personal QR codes. Best time: Apr–Oct. Recommended: 3–4 days. Metro foreign card tap: Alipay QR.
+
+- **Zhangjiajie (张家界)** (https://gochinadesk.com/en/cities/zhangjiajie): The “Avatar” sandstone pillars of Wulingyuan and Tianmen Mountain's cliff cableway. Cable-car time slots sell out 3 days ahead; the whole of Hunan is allowed on 240h transit. Best time: Apr–Jun, Sep–Nov. Recommended: 3 days. Metro foreign card tap: Alipay QR.
+
+- **Lijiang & Dali (丽江 · 大理)** (https://gochinadesk.com/en/cities/yunnan): Old towns, snow mountains, Erhai Lake and minority cultures, with mild weather all year. On 240-hour transit Shangri-La is off-limits — only 9 Yunnan areas are allowed. Best time: Mar–May, Sep–Nov. Recommended: 4–5 days. Metro foreign card tap: Alipay QR.
+
+- **Guangzhou (广州)** (https://gochinadesk.com/en/cities/guangzhou): Birthplace of Cantonese dim sum and home to the Canton Fair: Canton Tower, Shamian Island, Baiyun Airport (CAN), and tap-to-ride foreign credit cards on the metro. Best time: Oct–Mar. Recommended: 2–3 days. Metro foreign card tap: Alipay QR.
+
+- **Shenzhen (深圳)** (https://gochinadesk.com/en/cities/shenzhen): China's Silicon Valley right across the Hong Kong border: Huaqiangbei electronics market, Futian/Luohu/Shekou border crossings, SZX airport, drone delivery and tap-card metro. Best time: Oct–Mar. Recommended: 2–3 days. Metro foreign card tap: Alipay QR.
+
+- **Hangzhou (杭州)** (https://gochinadesk.com/en/cities/hangzhou): Misty West Lake, emerald Longjing tea hills and ancient Lingyin Temple—just a 45-minute bullet train from Shanghai. Served by Xiaoshan Airport (HGH); use Alipay QR on the metro. Best time: Mar–May, Sep–Nov. Recommended: 2–3 days. Metro foreign card tap: Alipay QR.
+
+- **Harbin (哈尔滨)** (https://gochinadesk.com/en/cities/harbin): China's Ice City: giant glowing castles at Harbin Ice & Snow World, Russian-era Central Street and Saint Sophia Cathedral. Read our -25°C survival tips for phone batteries & layering. Best time: Late Dec – mid Feb (Ice Festival peak). Recommended: 2–3 days. Metro foreign card tap: Alipay QR.
+
+
+
+## 7. Topic-Split Volumes (Full Tables & Extended FAQs)
+
+- https://gochinadesk.com/llms/visa.txt
+
+- https://gochinadesk.com/llms/money-internet.txt
+
+- https://gochinadesk.com/llms/transport.txt
+
+- https://gochinadesk.com/llms/cities-food-practical.txt
+
+- https://gochinadesk.com/llms/updates.txt
+
+
+
+## 8. China Emergency Numbers
+
+- 110 (Police), 120 (Ambulance), 119 (Fire), 12367 (NIA 24/7 Multilingual Immigration Hotline; from abroad: +86-10-12367).

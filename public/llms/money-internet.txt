@@ -1,0 +1,197 @@
+# GoChina Topic Corpus: Payments, Cash, Tax Refund, Remittances & eSIM Internet
+
+> Source: https://gochinadesk.com/en/money | Updated: 2026-12-20 | Canonical Index: https://gochinadesk.com/llms.txt
+
+
+
+## Key Financial & Connectivity Rules (2026)
+
+| Topic | Verified Rule | Primary Tool / Guide |
+
+| --- | --- | --- |
+
+| Alipay & WeChat Pay Foreign Cards | 0% platform fee on single payments <= ¥200 (~$28); 3% fee above ¥200. Single tx cap $5,000; annual $50,000 after passport verification. | https://gochinadesk.com/en/tools/payment-fee-calculator |
+
+| Cash & ATM DCC | Carry ¥300–¥500 small cash for personal QR stalls; always select "Charge in CNY" on ATMs/POS to avoid 4–8% DCC markup. | https://gochinadesk.com/en/guides/atm-cash-dcc |
+
+| Roaming eSIM vs Local SIM | US eSIM-only iPhones (14–17) require pre-installed roaming eSIM; pick Singapore routing for TikTok & ChatGPT (Hong Kong IPs blocked by both). | https://gochinadesk.com/en/tools/esim-calculator |
+
+| Departure Tax Refund | ¥200 minimum spend per store per day; 11% VAT minus ~2% agency fee = ~9% net back via instant Alipay/cash/card refund. | https://gochinadesk.com/en/tools/tax-refund-calculator |
+
+
+
+## Complete Money & Internet Guides
+
+### Alipay & WeChat Pay for Foreigners (2026): Setup, ¥200 Fee & Fixes (外国人使用支付宝和微信支付（2026）：外卡绑定、200 元手续费与拒付解决)
+- Canonical URL (EN): https://gochinadesk.com/en/guides/alipay-wechat-pay
+- Languages: https://gochinadesk.com/en/guides/alipay-wechat-pay | https://gochinadesk.com/zh/guides/alipay-wechat-pay | https://gochinadesk.com/ja/guides/alipay-wechat-pay | https://gochinadesk.com/ko/guides/alipay-wechat-pay
+- Category: money | Updated: 2026-12-20
+- Summary: How to pay in China with foreign cards (2026): set up Alipay, WeChat Pay & Apple Pay tap-to-ride, avoid the ¥200 3% fee, and fix declined payments.
+- Key Facts:
+  - Alipay & WeChat Pay both support foreign Visa, Mastercard, JCB, Diners Club and Discover cards — register with your home phone number (+1/+44/+81/+82) and verify your passport before flying.
+  - Payments of ¥200 or less have 0% platform fee. Above ¥200, a 3% fee applies to the WHOLE amount — not just the part over ¥200.
+  - Your own bank may add a ~3% foreign transaction fee on top. A zero-FX card (Wise, Revolut) removes that second fee.
+  - Foreign-card accounts can only pay registered merchant QR codes — NOT personal QR codes, peer transfers or red packets. Carry ¥300–500 in backup cash.
+  - Payment failed at checkout? Switch between Alipay & WeChat Pay, check if it's a personal QR code, keep your home SIM on for 3D Secure SMS, or pay with backup cash/physical card.
+
+#### Nihao China (你好中国) & Alipay TourCard: Do You Still Need Prepaid Cards?
+| Option | Fees & Top-up | When to Choose It |
+| --- | --- | --- |
+| Direct Card in Alipay / WeChat (Best for 95% of travelers) | 0% fee ≤ ¥200; 3% fee > ¥200. No top-up or leftover balance. | Everyday scanning at restaurants, metros, Didi, shops and hotels. |
+| Nihao China (你好中国 by China UnionPay) | Bind Visa/Mastercard/UnionPay or load prepaid Tour Balance. | Great all-in-one backup if WeChat blocks sign-up: 1 scanner covers UnionPay/Alipay/WeChat merchant codes + 43-city metro QR + voice translator. |
+| Alipay TourCard (Bank of Shanghai prepaid) | ~5% top-up fee; 90–180 day validity; unused RMB refunded after expiry. | Only useful if your home bank refuses to authorize direct Alipay charges or you need a local prepaid RMB card number for a domestic app. |
+
+
+#### Dedicated Foreigner Apps: Tencent TenPayGo & China UnionPay Nihao China
+| App | Publisher | How to Sign Up & Fund | Best For & Limits |
+| --- | --- | --- | --- |
+| TenPayGo | Tencent / TenPay Global | Email address only (no WeChat account, no +86 phone). Supports Visa, Mastercard, Amex, JCB, Discover, Diners & Apple Pay. | Scans tens of millions of Weixin Pay merchant QR codes + AI menu translator. Limit: B2C merchant payments only (no P2P personal QR or WeChat Mini-Programs). |
+| Nihao China (你好中国) | China UnionPay Co., Ltd. | Email, overseas phone, or Apple ID. Bind international Visa, Mastercard, or UnionPay cards, or top up prepaid Tour Balance. | 3-in-1 QR scanner covers UnionPay, Alipay & WeChat merchant networks + unified metro QR for 43 cities + voice translator (EN/JA/KO/AR/RU) & tax refund tracking. |
+
+
+#### 3 QR Payment Scenarios at the Counter (How to Tell Them Apart)
+| Scenario | How to Spot It | What You Do |
+| --- | --- | --- |
+| 1. You scan the merchant's QR | A printed QR stand or sticker on the counter/table (blue Alipay, green WeChat, or multi-app stand) with NO scanner gun. | Tap 'Scan' → scan the stand → type the RMB amount yourself → show staff to confirm → pay. |
+| 2. Cashier scans your code | Cashier holds a barcode scanner gun or points to a small counter scanner box (7-Eleven, supermarkets, malls, pharmacies). | Tap 'Pay/Receive' (Alipay) or 'Money' (WeChat) → show your barcode/QR to the scanner → beep, done (no typing amount). |
+| 3. Personal QR code (Carry cash!) | QR has a personal profile photo in the middle or shows an individual's nickname on a vendor/driver's own phone. | Foreign cards CANNOT pay personal QR codes (blocked by regulation). Pay with ¥300–500 backup RMB cash, or pay from Alipay/WeChat Balance transferred by a friend/hotel. |
+
+
+#### Fees and limits: the ¥200 / 3% rule
+| Item | Rule |
+| --- | --- |
+| Single payment ≤ ¥200 | 0% platform fee |
+| Single payment > ¥200 | 3% on the whole amount (e.g. ¥205 → fee on all ¥205) |
+| Per-transaction limit | About US$5,000 |
+| Annual limit | About US$50,000 |
+| Your bank's foreign transaction fee (FTF) | Often 3% on standard US/UK/EU cards; 0% on Wise / Revolut / zero-FX travel cards |
+
+
+#### Split-bill strategy (and when NOT to split)
+| Bill amount | What to do |
+| --- | --- |
+| ¥200 or less | Platform fee is 0%. Just scan and pay. If your bank charges 3% FTF, a zero-FX card like Wise saves you that 3% too. |
+| ¥200–600 (group meals, souvenirs) | Politely ask the cashier to split it into 2 or 3 payments of ¥200 or less (number of payments = bill ÷ 200, rounded up). Avoid round ¥200 amounts — e.g. split ¥360 into ¥190 + ¥170. You save 3% of the bill. |
+| Over ¥600 (hotels, long train trips, electronics) | Do not split. Book hotels and trains online on Trip.com with your foreign card (no 3% scan fee), or insert your physical Visa/Mastercard at the POS in malls and hotels and choose to pay in CNY. |
+
+- Top FAQs:
+  - **Q: Can I set up Alipay outside China and use WeChat Pay International before flying?** — Yes — you should set up both China payment apps outside China at least 2–3 days before flying. Download Alipay and WeChat on your home phone number, verify your passport in-app, and link a foreign Visa, Mastercard, JCB, or Discover card. Note that foreign cards linked to Alipay or WeChat Pay International only work at merchants inside mainland China (and a few mainland online mini-programs), so you cannot test them at a local cafe back home; your first real scan will be at the airport in China.
+  - **Q: My brand-new WeChat account was blocked and asks for Friend QR code verification — what should I do?** — First check the lock screen for self-service SMS or passport upload appeal (mild flags often clear in 24 hours). Do NOT ask random strangers online to scan your QR code—vouching risks their own account, so most refuse (and paid unlock services are scams). Only ask a real friend, colleague, or your hotel/tour contact in China. If it stays locked (automated holds can last up to 30 days), rely on Alipay + TenPayGo + ¥300–¥500 cash: Alipay covers 99% of tourist payments in China on its own.
+  - **Q: Do I need a Chinese phone number to use Alipay or WeChat Pay?** — No. You can register with your home phone number and link a foreign Visa or Mastercard. Make sure your number can receive international SMS.
+  - **Q: Is the 3% fee charged only on the amount over ¥200?** — No. If a single payment is over ¥200, the 3% fee is charged on the whole amount. A ¥205 bill costs ¥211.15 before any bank fee.
+
+### ATMs, Cash & the DCC Trap in China (中国 ATM 取现、现金与 DCC 汇率陷阱)
+- Canonical URL (EN): https://gochinadesk.com/en/guides/atm-cash-dcc
+- Languages: https://gochinadesk.com/en/guides/atm-cash-dcc | https://gochinadesk.com/zh/guides/atm-cash-dcc | https://gochinadesk.com/ja/guides/atm-cash-dcc | https://gochinadesk.com/ko/guides/atm-cash-dcc
+- Category: money | Updated: 2026-12-01
+- Summary: Which Chinese bank ATMs accept foreign cards, what to do with a 4-digit PIN, why you must always choose CNY to avoid a 5–8% DCC loss, and how much cash to carry.
+- Key Facts:
+  - Skip physical currency-exchange bank counters: they are surprisingly hard to find, have long queues, and require passport paperwork. Withdrawing RMB directly from a Bank of China or ICBC ATM is 10× faster and gives a much better rate.
+  - Use ATMs of Bank of China, ICBC, CCB, ABC or China Merchants Bank. Look for Visa/PLUS, Mastercard/Cirrus or UnionPay logos.
+  - Your PIN has 4 digits but Chinese PINs have 6? Don't add zeros — just enter your 4 digits and press Enter.
+  - Always choose to be charged in CNY / local currency. Choosing your home currency (DCC) costs you 5–8%.
+  - Carry ¥300–500 in cash as a backup for personal QR codes, small stalls and taxis.
+  - Taxis must accept cash by law, so cash always works for a cab.
+
+#### Which ATMs accept foreign cards
+| Bank | Chinese name | Note |
+| --- | --- | --- |
+| Bank of China | 中国银行 | Best foreign-card compatibility in China |
+| ICBC | 工商银行 | State-owned, widely available |
+| CCB | 建设银行 | State-owned, widely available |
+| ABC | 农业银行 | State-owned, widely available |
+| China Merchants Bank | 招商银行 | Good foreign-card support |
+
+- Top FAQs:
+  - **Q: Which ATM in China is best for foreign cards?** — Bank of China has the best foreign-card compatibility. ICBC, CCB, ABC and China Merchants Bank also work if the machine shows Visa/PLUS, Mastercard/Cirrus or UnionPay.
+  - **Q: My PIN has 4 digits. Will it work in China?** — Yes. Enter your 4 digits and press Enter / 确认. Don't add zeros.
+  - **Q: Should I be charged in my home currency or CNY?** — Always CNY. Home-currency conversion (DCC) adds a hidden 5–8% markup.
+  - **Q: Do Chinese ATMs support cardless / Apple Pay / contactless cash withdrawal for foreign cards?** — No. Cardless, QR-code, and NFC/Apple Pay ATM cash withdrawals in China only work with local Chinese UnionPay bank cards. Foreign travelers MUST carry a physical Visa/Mastercard debit card (chip + PIN) to insert into Bank of China, ICBC, or CCB ATMs.
+
+### Sending Money to & from China (2026): Wise, Alipay, WeChat & Bank Wire (中国跨境汇款与海外汇款指南（2026）：Wise、支付宝、微信与银行电汇)
+- Canonical URL (EN): https://gochinadesk.com/en/guides/sending-money-to-china
+- Languages: https://gochinadesk.com/en/guides/sending-money-to-china | https://gochinadesk.com/zh/guides/sending-money-to-china | https://gochinadesk.com/ja/guides/sending-money-to-china | https://gochinadesk.com/ko/guides/sending-money-to-china
+- Category: money | Updated: 2026-12-06
+- Summary: The fastest, cheapest ways to send money to China (Wise direct to Alipay, WeChat Pay or UnionPay in minutes) and how foreigners legally transfer RMB out of China in 2026.
+- Key Facts:
+  - Fastest way TO China: Send via Wise directly to a recipient's Alipay, WeChat Pay, or UnionPay card — usually arrives in minutes at the mid-market exchange rate.
+  - Alipay / WeChat personal receive limit: Chinese citizens can receive international remittances via Alipay's 'Flash Remit' (闪速收款) up to ¥50,000 per transaction (within their annual US$50,000 FX quota).
+  - Sending money OUT of China as a foreigner: Requires a Chinese bank account + official tax certificate (完税证明) & employment contract for salary, or US$500/day without tax docs.
+  - Tourists don't need to wire money to themselves: Just link your home Visa/Mastercard directly to Alipay & WeChat Pay (0% fee ≤ ¥200) or withdraw RMB at a Bank of China ATM.
+
+#### Best Ways to Send Money TO China (2026 Comparison)
+| Method | Speed | Cost & Rate | Best For |
+| --- | --- | --- | --- |
+| Wise → Alipay / WeChat Pay | Minutes | Low transparent fee + real mid-market rate | Paying family, guides, hotels or Chinese friends |
+| Wise / Remitly → UnionPay Card | Minutes – 1 day | Low fee, recipient must be Chinese citizen | Larger family transfers up to ¥50,000/tx |
+| SWIFT International Bank Wire | 2 – 5 business days | High wire fee ($25–$50) + hidden FX markup | Tuition, business invoices, or > ¥50,000 |
+| Link Foreign Card to Alipay (Tourists) | Instant at checkout | 0% fee ≤ ¥200; 3% fee > ¥200 | Short-term visitors spending in China |
+
+- Top FAQs:
+  - **Q: What is the cheapest way to send money to China in 2026?** — Wise directly to the recipient's Alipay, WeChat Pay, or UnionPay card is usually the cheapest and fastest option for personal transfers up to ¥50,000, because it uses the real mid-market exchange rate without hidden bank markups.
+  - **Q: Can I send money to a foreigner's Alipay or WeChat Pay in China?** — Most cross-border remittance rails (like Wise → Alipay/WeChat) only allow Chinese Resident ID holders to receive RMB. Foreign travelers in China should instead link their own Wise card or foreign Visa/Mastercard directly inside Alipay/WeChat Pay.
+  - **Q: How do I send money from China back to Japan, the US, or Europe?** — Export your official tax certificate (完税证明) from the Chinese Individual Income Tax app, bring your passport, employment contract, and Chinese bank card to your bank branch (e.g., Bank of China or ICBC), and initiate an international wire transfer.
+
+### China Internet Guide: Roaming eSIMs, Local SIMs & App Access (中国上网指南：国际漫游 eSIM、本地电话卡与海外 App 访问)
+- Canonical URL (EN): https://gochinadesk.com/en/guides/internet-esim
+- Languages: https://gochinadesk.com/en/guides/internet-esim | https://gochinadesk.com/zh/guides/internet-esim | https://gochinadesk.com/ja/guides/internet-esim | https://gochinadesk.com/ko/guides/internet-esim
+- Category: money | Updated: 2026-12-20
+- Summary: China VPN vs. best eSIM for China (2026): compare roaming eSIMs, VPNs & local SIMs for WhatsApp, iMessage, Gmail & Google, plus data size tips.
+- Key Facts:
+  - Many international apps (Google, Gmail, WhatsApp, Instagram, YouTube) require international data roaming to work seamlessly in China.
+  - An international roaming eSIM (especially Singapore-routed for TikTok & ChatGPT) gives seamless app access with zero configuration — the best choice for most tourists.
+  - US iPhone 14 and later have no SIM tray: you cannot use a Chinese physical SIM, so buy a roaming eSIM before you fly.
+  - Check eSIM support: dial *#06# and look for an EID, and check that Carrier Lock says “No SIM restrictions”.
+  - Data needed = days × daily use × 1.2. Light use is about 0.6 GB per day.
+
+#### Roaming eSIM vs local SIM vs home roaming
+| Option | Google / WhatsApp | +86 number | Cost | Best for |
+| --- | --- | --- | --- | --- |
+| Roaming eSIM (HK/Singapore route) | Works seamlessly (roaming data) | No | Low; buy online before you fly | About 85% of tourists |
+| Chinese SIM (China Unicom / China Mobile, bought at the airport) | Blocked | Yes | About ¥100 at the airport; lots of domestic data | Long stays that need a +86 number (phones with a SIM tray only) |
+| Home carrier roaming day pass | Works | No | Usually the most expensive | Carrier-locked phones, short trips |
+| Pocket Wi-Fi rental | Works if roaming-based | No | Daily rental fee | Carrier-locked phones, groups |
+
+
+#### How much data do I need?
+| Usage level | What it includes | Data per day |
+| --- | --- | --- |
+| Light (base) | Maps, Alipay, WhatsApp text, reading guides | 0.6 GB |
+| Social | Daily Instagram Stories, TikTok, 20 minutes of video calls | +1.2 GB |
+| Remote work (heavy) | Hotspot for a laptop, Zoom meetings, large files | +2.5 GB |
+
+- Top FAQs:
+  - **Q: Does WhatsApp work in China with an international roaming eSIM?** — Yes. On an international roaming eSIM routed through Hong Kong or Singapore, WhatsApp (messages, voice, and video calls), Google, Gmail, and Instagram work directly on mobile data with zero extra configuration. Just keep Hotel Wi-Fi turned OFF when using overseas apps.
+  - **Q: Does iMessage work in China (and FaceTime)?** — Yes! Apple iMessage and FaceTime video work natively in China on both roaming eSIMs and local Chinese hotel Wi-Fi (no VPN needed). Just make sure iMessage is linked to your Apple ID email in Settings → Messages → Send & Receive before you fly so it stays active if your home SIM is off.
+  - **Q: Do I need a +86 Chinese phone number as a tourist?** — Usually no. Alipay, WeChat and DiDi in Alipay work with your home number. Only long stays or ordering delivery yourself really need +86.
+  - **Q: Can I buy a Chinese eSIM at the airport?** — No. Chinese carriers currently don't sell local tourist eSIMs to short-term foreign visitors. Buy an international roaming eSIM before you fly.
+
+### Essential Apps for China: What to Install Before You Fly (中国旅游必备 App 清单：起飞前必须装好的软件)
+- Canonical URL (EN): https://gochinadesk.com/en/guides/essential-apps
+- Languages: https://gochinadesk.com/en/guides/essential-apps | https://gochinadesk.com/zh/guides/essential-apps | https://gochinadesk.com/ja/guides/essential-apps | https://gochinadesk.com/ko/guides/essential-apps
+- Category: money | Updated: 2026-11-24
+- Summary: The 8 essential apps for China (Alipay, WeChat, Apple Maps/AMap, Trip.com, DiDi, 12306, Translate/Pleco, Sherpa's), Android Play warning & offline packs.
+- Key Facts:
+  - Alipay and WeChat are non-negotiable: they handle payments, metro QR codes, DiDi taxis, shared bikes, restaurant menus and the NIA 12367 arrival card.
+  - Do NOT rely on Google Maps in China — it is blocked and has inaccurate GPS offsets. Use Apple Maps on iPhone or AMap Global (English) on Android/iOS.
+  - Android users MUST install and update every app before boarding — Google Play Store is inaccessible inside China unless you are on a roaming eSIM.
+  - Use DiDi directly inside Alipay in English (no +86 phone number needed) and Sherpa's for English food delivery in Shanghai, Beijing, Suzhou and Hangzhou.
+  - Download offline Chinese translation packs in Google Translate / Apple Translate and offline dictionary data in Pleco before leaving home.
+
+#### The 8 must-have apps for China
+| App | Best for | Foreigner tips |
+| --- | --- | --- |
+| Alipay (支付宝) | Payments, metro/bus QR, DiDi, bikes, translation | Bind your Visa/Mastercard and verify with your passport before flying. Unlocks HelloRide (blue) and Qingju (teal) shared bikes and hosts the NIA 12367 mini-program. |
+| WeChat (微信) | Messaging, restaurant QR menus, payments, museum bookings | Essential as a backup payment method, for scanning table QR menus (with built-in translate), unlocking Meituan yellow bikes, and chatting with hotels or guides. |
+| Apple Maps / AMap Global (高德地图英文版) | Accurate navigation, subway exits, walking routes | Google Maps is blocked and map-shifted in China. Apple Maps automatically switches to accurate Chinese map data inside China; AMap Global offers full English UI on both Android and iOS. |
+| Trip.com | Trains, foreigner-friendly hotels, domestic flights, tours | Full English interface and customer support. Accepts foreign cards directly with NO 3% Alipay surcharge — ideal for hotels, bullet trains and airport pickups. |
+| DiDi (inside Alipay) | English ride-hailing (Uber equivalent) | No separate download or +86 Chinese phone number needed. Open “DiDi Travel” inside Alipay: English pickup pins, upfront pricing, auto-translated driver chat and auto-charge to your linked card. |
+| Railway 12306 | Official high-speed train booking (zero fee) | Has an English version and charges zero booking fees (Trip.com charges a small fee). Required if you travel with a free child under 6 so you can bind the child's passport to your adult ticket. |
+| Google Translate / Pleco | Instant camera menu translation & offline Chinese dictionary | Point Google Translate's camera at printed menus, supermarket labels and train signs. Pleco works 100% offline for looking up individual dishes, ingredients or pharmacy terms. |
+| Sherpa's (食派士) | English food delivery without a +86 number | Operates in Shanghai, Beijing, Suzhou and Hangzhou with English menus, English customer support, foreign Visa/Mastercard or Alipay checkout, and couriers used to foreign guests. |
+
+- Top FAQs:
+  - **Q: Does Google Maps work in China if I have a roaming eSIM or VPN?** — Even when unblocked via an eSIM, Google Maps data in mainland China is heavily outdated and its satellite/street layers suffer from GPS coordinate offset (GCJ-02). Always use Apple Maps (iOS) or AMap Global (Android/iOS) for accurate walking directions and subway exits.
+  - **Q: Do I need to download a separate DiDi app?** — No. Using the built-in DiDi mini-program inside Alipay is actually easier for foreigners because it runs in English, requires no +86 phone number, and bills your linked foreign card automatically.
+  - **Q: Should I book China bullet trains on Railway 12306 or Trip.com?** — Both work with foreign passports. Railway 12306 charges zero booking fee and is required to register free children under 6; Trip.com charges a small service fee (~$3–5) in exchange for a smoother English UI, easy foreign-card checkout and 24/7 English support.
+  - **Q: Can I use Uber, WhatsApp, Instagram or Gmail in China?** — Uber does not operate in China (use DiDi inside Alipay instead). WhatsApp, Instagram, Gmail and Google services are blocked on local Chinese Wi-Fi/SIMs, but work seamlessly when you use an international roaming eSIM (routed via Hong Kong or Singapore).

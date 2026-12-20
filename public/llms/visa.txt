@@ -1,0 +1,386 @@
+# GoChina Topic Corpus: Visa, 240h Transit, Hainan, Apostille & China Entry Laws
+
+> Source: https://gochinadesk.com/en/visa | Updated: 2026-12-20 | Canonical Index: https://gochinadesk.com/llms.txt
+
+
+
+## Verified Visa Country Matrices (as of 2026-12-20)
+
+
+
+### Tier 1: 30-Day Unilateral Visa-Free (50 Countries)
+
+Per MFA notice on 2026-12-01 (https://cs.mfa.gov.cn/zyxx/202612/t20261201_12070696.html), 49 trial countries (including France, Germany, UK, Canada, Japan, South Korea, Australia, New Zealand, Russia, Sweden, Brazil, Saudi Arabia, etc.) are officially extended through 24:00 on December 31, 2028; Brunei continues under its separate standing 30-day unilateral policy.
+
+
+
+| Region | Countries |
+
+| --- | --- |
+
+| Europe (35) | France, Germany, Italy, Netherlands, Spain, Switzerland, Ireland, Hungary, Austria, Belgium, Luxembourg, Poland, Slovenia, Portugal, Greece, Cyprus, Slovakia, Norway, Finland, Denmark, Iceland, Andorra, Monaco, Liechtenstein, Bulgaria, Romania, Croatia, Montenegro, North Macedonia, Malta, Estonia, Latvia, Russia, Sweden, United Kingdom |
+
+| Asia (7) | Japan, South Korea, Brunei, Saudi Arabia, Oman, Kuwait, Bahrain |
+
+| Americas (6) | Canada, Brazil, Argentina, Chile, Peru, Uruguay |
+
+| Oceania (2) | Australia, New Zealand |
+
+
+
+### Tier 2: Bilateral Mutual Visa Exemption (29 Countries)
+
+| Region | Countries |
+
+| --- | --- |
+
+| Asia (11) | Singapore, Malaysia, Thailand, Kazakhstan, United Arab Emirates, Qatar, Maldives, Armenia, Georgia, Azerbaijan, Uzbekistan |
+
+| Europe (5) | Serbia, Belarus, Bosnia and Herzegovina, Albania, San Marino |
+
+| Americas (7) | Bahamas, Barbados, Grenada, Dominica, Antigua and Barbuda, Suriname, Ecuador |
+
+| Oceania & Africa (6) | Fiji, Tonga, Samoa, Solomon Islands, Mauritius, Seychelles |
+
+
+
+### Tier 3: 240-Hour (10-Day) Visa-Free Transit (57 Countries · 24 Provinces · 65 Ports)
+
+| Region | Countries |
+
+| --- | --- |
+
+| Americas (6) | United States, Canada, Brazil, Mexico, Argentina, Chile |
+
+| Europe (40) | Austria, Belgium, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Slovakia, Slovenia, Spain, Sweden, Switzerland, Monaco, Russia, United Kingdom, Ireland, Cyprus, Bulgaria, Romania, Ukraine, Serbia, Croatia, Bosnia and Herzegovina, Montenegro, North Macedonia, Albania, Belarus, Norway |
+
+| Asia (9) | South Korea, Japan, Singapore, Brunei, United Arab Emirates, Qatar, Indonesia, Vietnam, Kyrgyzstan |
+
+| Oceania (2) | Australia, New Zealand |
+
+
+
+## Passport-Specific Visa Rules
+
+| Passport | Policy Type | 2026–2028 Verdict | Canonical URL |
+
+| --- | --- | --- | --- |
+
+| United States (US Citizens) | 240h-transit | 240-Hour (10-Day) Visa-Free Transit Eligible · 10-Year L Visa for longer trips | https://gochinadesk.com/en/visa/us |
+
+| Australia (Australian Citizens) | 30-day-free | 30-Day Visa-Free Entry Eligible (Extended to Dec 31, 2028) | https://gochinadesk.com/en/visa/australia |
+
+| United Kingdom (UK Citizens) | 30-day-free | 30-Day Visa-Free Entry Eligible (Extended to Dec 31, 2028) | https://gochinadesk.com/en/visa/uk |
+
+| Canada (Canadian Citizens) | 30-day-free | 30-Day Visa-Free Entry Eligible (Extended to Dec 31, 2028) | https://gochinadesk.com/en/visa/canada |
+
+| Japan (Japanese Citizens) | 30-day-free | 30-Day Visa-Free Entry Eligible (Extended to Dec 31, 2028) | https://gochinadesk.com/en/visa/japan |
+
+| South Korea (Korean Citizens) | 30-day-free | 30-Day Visa-Free Entry Eligible (Extended to Dec 31, 2028) | https://gochinadesk.com/en/visa/korea |
+
+| Singapore (Singapore Citizens) | 30-day-free | 30-Day Mutual Visa-Free (Up to 90 Days / 180 Days) | https://gochinadesk.com/en/visa/singapore |
+
+| Germany (German Citizens) | 30-day-free | 30-Day Visa-Free Entry Eligible (Extended to Dec 31, 2028) | https://gochinadesk.com/en/visa/germany |
+
+
+
+## Complete Visa, Entry, Apostille & Legal Guides
+
+### China Visa-Free Countries (2026): Complete 50-Country List & Hidden Rules (中国免签国家（2026）：50 国完整名单、旧护照 10 年签与隐藏避坑规则)
+- Canonical URL (EN): https://gochinadesk.com/en/guides/visa-free-countries
+- Languages: https://gochinadesk.com/en/guides/visa-free-countries | https://gochinadesk.com/zh/guides/visa-free-countries | https://gochinadesk.com/ja/guides/visa-free-countries | https://gochinadesk.com/ko/guides/visa-free-countries
+- Category: visa | Updated: 2026-12-20
+- Summary: Complete China visa free list (2026–2028): 50 countries with 30-day entry (UK, Canada, Japan, Korea), 29 mutual, 57 transit-eligible & visa-run rules.
+- Key Facts:
+  - 50 countries get 30-day unilateral visa-free entry, including Japan, South Korea, Australia, EU/Schengen, plus the UK and Canada (since 17 February 2026); on 1 December 2026 MFA officially extended all 49 trial countries through 31 December 2028 (24:00).
+  - 29 countries have mutual visa exemption — but many cap you at 90 days in any 180 days.
+  - 57 countries can use 240-hour (10-day) visa-free transit; for 8 of them (incl. the USA and Mexico) it is the main visa-free option.
+  - Your stay is counted from 00:00 on the day after you arrive, not from the moment you land.
+  - Valid 10-year China visa inside an expired passport? Still valid if you carry BOTH passports and your personal details match!
+
+#### Tier 1: 30-day unilateral visa-free entry (50 countries)
+| Region | Countries |
+| --- | --- |
+| Europe (35) | France, Germany, Italy, Netherlands, Spain, Switzerland, Ireland, Hungary, Austria, Belgium, Luxembourg, Poland, Slovenia, Portugal, Greece, Cyprus, Slovakia, Norway, Finland, Denmark, Iceland, Andorra, Monaco, Liechtenstein, Bulgaria, Romania, Croatia, Montenegro, North Macedonia, Malta, Estonia, Latvia, Russia, Sweden, United Kingdom (from 17 February 2026) |
+| Asia (7) | Japan, South Korea, Brunei, Saudi Arabia, Oman, Kuwait, Bahrain |
+| Americas (6) | Canada (from 17 February 2026), Brazil, Argentina, Chile, Peru, Uruguay |
+| Oceania (2) | Australia, New Zealand |
+
+
+#### Tier 2: mutual visa exemption (29 countries)
+| Region | Countries |
+| --- | --- |
+| Asia (11) | Singapore, Malaysia, Thailand, Kazakhstan, UAE, Qatar, Maldives, Armenia, Georgia, Azerbaijan, Uzbekistan |
+| Europe (5) | Serbia, Belarus, Bosnia and Herzegovina, Albania, San Marino |
+| Americas (7) | Bahamas, Barbados, Grenada, Dominica, Antigua and Barbuda, Suriname, Ecuador |
+| Oceania & Africa (6) | Fiji, Tonga, Samoa, Solomon Islands, Mauritius, Seychelles |
+
+
+#### Bonus: Hainan Island 30-day visa-free (81 countries / 108 total) & cruise/tour schemes
+| Regional Scheme | Who qualifies & key limits |
+| --- | --- |
+| Hainan 30-Day Visa-Free | 81 dedicated countries from Dec 18, 2026 (108 total with nationwide visa-free — incl. USA, Indonesia, Vietnam, Philippines, Laos, Nepal, Jordan, Jamaica, Bolivia, Tanzania, etc.). Enter via Haikou (HAK)/Sanya (SYX) and stay within Hainan Province (24h transit via Guangzhou Baiyun Airport CAN allowed from Feb 1, 2027). |
+| Cruise Ship 15-Day Visa-Free | Foreign tour groups of 2+ arriving by cruise at 13 coastal ports (Shanghai, Tianjin, Shenzhen, Xiamen, Qingdao, Sanya, etc.) can visit coastal provinces and Beijing. |
+| HK/Macau 144-Hour Tour Group | Groups of 2+ organized by licensed Hong Kong/Macau agencies can enter 9 Guangdong Greater Bay Area cities + Shantou (or Guilin) for up to 144 hours. |
+
+
+#### Tier 3: 240-hour (10-day) visa-free transit (57 countries)
+| Region | Countries |
+| --- | --- |
+| Americas (6) | USA, Canada, Brazil, Mexico, Argentina, Chile |
+| Europe (40) | Austria, Belgium, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Slovakia, Slovenia, Spain, Sweden, Switzerland, Monaco, Russia, United Kingdom, Ireland, Cyprus, Bulgaria, Romania, Ukraine, Serbia, Croatia, Bosnia and Herzegovina, Montenegro, North Macedonia, Albania, Belarus, Norway |
+| Asia (9) | South Korea, Japan, Singapore, Brunei, UAE, Qatar, Indonesia, Vietnam (added August 2026), Kyrgyzstan (added August 2026) |
+| Oceania (2) | Australia, New Zealand |
+
+- Top FAQs:
+  - **Q: Do Australian citizens need a visa for China in 2026?** — No. Australian ordinary passport holders enjoy 30-day unilateral visa-free entry to China for tourism, business, family visits, exchanges and transit. Just carry your valid passport (6+ months recommended), return/onward ticket, and hotel booking.
+  - **Q: Can I get a China visa-free extension — and how long is the policy extended?** — Two meanings: (1) Policy validity: per the MFA notice on 1 December 2026 (cs.mfa.gov.cn/zyxx/202612/t20261201_12070696.html), China officially extended the 30-day unilateral visa-free policy for all 49 listed countries (including France, Germany, UK, Canada, Japan, South Korea, Australia, and New Zealand) until 24:00 on 31 December 2028. (2) Once inside China on 30-day visa-free entry, stays are normally NOT extendable except for genuine emergencies or humanitarian reasons at the local Exit-Entry Administration Bureau; for trips over 30 days, apply for an L visa in advance.
+  - **Q: What documents do I need to enter China visa-free?** — Bring 4 documents: (1) Ordinary passport valid beyond exit date (6+ months & 2+ blank pages recommended), (2) Completed China Online Arrival Card QR code (free at s.nia.gov.cn, or paper card on arrival), (3) Printed English return/onward flight ticket, and (4) Printed English hotel booking confirmation(s) or host invitation.
+  - **Q: My old passport expired, but my 10-year Chinese visa inside is still valid. Can I still use it?** — Yes! Carry both your expired passport (containing the valid visa) and your new valid passport together. As long as your name, date of birth, sex and nationality have not changed, Chinese immigration accepts it with no transfer fee.
+
+### China 240-Hour Visa-Free Transit (2026): Rules, 65 Ports, HK Rail Trap & TIMATIC Card (中国 240 小时过境免签（2026）：65 口岸、香港西九龙大坑与航司 TIMATIC 救命卡)
+- Canonical URL (EN): https://gochinadesk.com/en/guides/240-hour-transit
+- Languages: https://gochinadesk.com/en/guides/240-hour-transit | https://gochinadesk.com/zh/guides/240-hour-transit | https://gochinadesk.com/ja/guides/240-hour-transit | https://gochinadesk.com/ko/guides/240-hour-transit
+- Category: visa | Updated: 2026-12-20
+- Summary: China transit visa & 240-hour visa-free rules (2026): A→China→C routing, all 65 ports, HK West Kowloon rail rules, and our TIMATIC check-in card.
+- Key Facts:
+  - Only the leg immediately before and after Mainland China counts: A → Mainland China → C, and A must not equal C.
+  - Hong Kong, Macau & Taiwan count as separate regions — West Kowloon High-Speed Rail Station IS an eligible 240h entry port (since Nov 5, 2025), while ordinary Shenzhen/Zhuhai land borders (Luohu, Futian, Huanggang, Shenzhen Bay, Gongbei) are EXIT-only and NOT eligible for 240h entry!
+  - The 240 hours start at 00:00 the day after you land, so you get the rest of your arrival day free.
+  - Beware domestic technical stops (e.g. Europe → Urumqi → Chengdu): if the first stop in China is NOT one of the 65 ports, airlines will deny boarding.
+  - Carry our fullscreen Airline Check-In TIMATIC Rescue Card below + printed onward ticket & hotel confirmations in case departure airport staff don't know the 2026 rule.
+
+#### How the 240 hours are counted
+| Step | Example |
+| --- | --- |
+| You land | 06:00 on 1 October at Shanghai Pudong |
+| Free hours on arrival day | 18 hours (06:00–24:00 on 1 October) |
+| Hour 1 starts | 00:00 on 2 October |
+| Exit deadline | 23:59 on 11 October |
+| Total time in China | 258 hours (18 + 240) |
+
+
+#### All 24 provinces and 65 ports, with allowed areas
+| # | Province | Entry/exit ports | Where you may stay and travel |
+| --- | --- | --- | --- |
+| 1 | Beijing | 1. Beijing Capital International Airport (PEK); 2. Beijing Daxing International Airport (PKX) | All of Beijing |
+| 2 | Tianjin | 3. Tianjin Binhai International Airport (TSN); 4. Tianjin International Cruise Home Port (seaport, passenger) | All of Tianjin |
+| 3 | Hebei | 5. Shijiazhuang Zhengding International Airport (SJW); 6. Qinhuangdao Seaport (passenger) | All of Hebei |
+| 4 | Liaoning | 7. Shenyang Taoxian International Airport (SHE); 8. Dalian Zhoushuizi International Airport (DLC); 9. Dalian Seaport (passenger) | All of Liaoning |
+| 5 | Shanghai | 10. Shanghai Pudong International Airport (PVG); 11. Shanghai Hongqiao International Airport (SHA); 12. Shanghai Seaport (Wusongkou International Cruise Terminal / International Passenger Center) | All of Shanghai |
+| 6 | Jiangsu | 13. Nanjing Lukou International Airport (NKG); 14. Sunan Shuofang International Airport (Wuxi/Suzhou, WUX); 15. Yangzhou Taizhou International Airport (YTY); 16. Lianyungang Seaport (passenger) | All of Jiangsu (incl. Suzhou, Nanjing, Wuxi, Yangzhou) |
+| 7 | Zhejiang | 17. Hangzhou Xiaoshan International Airport (HGH); 18. Ningbo Lishe International Airport (NGB); 19. Wenzhou Longwan International Airport (WNZ); 20. Yiwu Airport (YIW); 21. Wenzhou Port (passenger); 22. Zhoushan Port (passenger) | All of Zhejiang (incl. Hangzhou, Wuzhen/Jiaxing, Ningbo, Yiwu) |
+| 8 | Anhui | 23. Hefei Xinqiao International Airport (HFE); 24. Huangshan Tunxi International Airport (TXN) | All of Anhui (Huangshan and Hongcun are allowed) |
+| 9 | Fujian | 25. Xiamen Gaoqi International Airport (XMN); 26. Fuzhou Changle International Airport (FOC); 27. Quanzhou Jinjiang International Airport (JJN); 28. Wuyishan Airport (WUS); 29. Xiamen Seaport (Wutong Passenger Terminal / International Cruise Center) | All of Fujian |
+| 10 | Shandong | 30. Qingdao Jiaodong International Airport (TAO); 31. Jinan Yaoqiang International Airport (TNA); 32. Yantai Penglai International Airport (YNT); 33. Weihai Dashuibo International Airport (WEH); 34. Qingdao Seaport (passenger) | All of Shandong |
+| 11 | Henan | 35. Zhengzhou Xinzheng International Airport (CGO) | All of Henan (incl. Luoyang Longmen Grottoes, Kaifeng, Shaolin Temple in Dengfeng) |
+| 12 | Hubei | 36. Wuhan Tianhe International Airport (WUH) | All of Hubei (incl. Wuhan, Yichang Three Gorges, Enshi, Wudang Mountains) |
+| 13 | Hunan | 37. Changsha Huanghua International Airport (CSX); 38. Zhangjiajie Hehua International Airport (DYG) | All of Hunan (incl. Changsha, Zhangjiajie 'Avatar' peaks, Fenghuang Ancient Town) |
+| 14 | Guangdong | 39. Guangzhou Baiyun International Airport (CAN); 40. Shenzhen Bao'an International Airport (SZX); 41. Jieyang Chaoshan International Airport (SWA); 42. Guangzhou Nansha Port (passenger); 43. Shenzhen Shekou Cruise Home Port (passenger); 44. Guangzhou Pazhou Hong Kong–Macau Passenger Port; 45. Zhuhai Hengqin Port (to Macau); 46. Hong Kong–Zhuhai–Macau Bridge Zhuhai Port (to Hong Kong/Macau); 47. Zhongshan Port (passenger); 48. Guangzhou–Shenzhen–Hong Kong Express Rail Link, Hong Kong West Kowloon Station Port | All of Guangdong. Special rule: after entering the Mainland, you may exit not only through these 10 ports but also through ANY open passenger port in Guangdong (e.g. Shenzhen Luohu, Futian, Shenzhen Bay, Huanggang, Zhuhai Gongbei) and walk across to Hong Kong or Macau. (Entry must still be through the 10 ports listed.) |
+| 15 | Hainan | 49. Haikou Meilan International Airport (HAK); 50. Sanya Phoenix International Airport (SYX) | All of Hainan |
+| 16 | Chongqing | 51. Chongqing Jiangbei International Airport (CKG) | All of Chongqing |
+| 17 | Guizhou | 52. Guiyang Longdongbao International Airport (KWE) | All of Guizhou (incl. Huangguoshu Waterfall, Xijiang Miao Village, Libo Xiaoqikong) |
+| 18 | Shaanxi | 53. Xi'an Xianyang International Airport (XIY) | All of Shaanxi (incl. Xi'an Terracotta Army, Mount Hua, Yan'an) |
+| 19 | Sichuan | 54. Chengdu Tianfu International Airport (TFU); 55. Chengdu Shuangliu International Airport (CTU) | ⚠️ ONLY 11 cities: Chengdu, Leshan (Leshan Giant Buddha / Mount Emei), Ya'an, Meishan, Deyang (Sanxingdui), Zigong, Luzhou, Suining, Neijiang, Yibin, Ziyang. ❌ Forbidden: Jiuzhaigou / Huanglong (Aba Prefecture), Daocheng Yading / Kangding (Garzê Prefecture), Xichang (Liangshan Prefecture), Mianyang. |
+| 20 | Yunnan | 56. Kunming Changshui International Airport (KMG); 57. Lijiang Sanyi International Airport (LJG); 58. Mohan Railway Port (China–Laos Railway trains) | ⚠️ ONLY 9 cities/prefectures: Kunming, Dali, Lijiang, Xishuangbanna, Yuxi, Chuxiong, Honghe, Wenshan, Pu'er. ❌ Forbidden: Shangri-La / Meili Snow Mountain (Dêqên Tibetan Prefecture), Tengchong (Baoshan), Ruili (Dehong Prefecture). |
+| 21 | Guangxi | 59. Nanning Wuxu International Airport (NNG); 60. Guilin Liangjiang International Airport (KWL); 61. Beihai Fucheng Airport (BHY); 62. Beihai Seaport (passenger) | ⚠️ ONLY 12 cities: Guilin (incl. Yangshuo), Nanning, Beihai, Liuzhou, Wuzhou, Fangchenggang, Qinzhou, Guigang, Yulin, Hezhou, Hechi, Laibin. ❌ Forbidden: Chongzuo (the famous Detian cross-border waterfall is in Daxin County, Chongzuo — not reachable on transit), Baise. |
+| 22 | Shanxi | 63. Taiyuan Wusu International Airport (TYN) | ⚠️ ONLY 2 cities: Taiyuan and Datong (Yungang Grottoes, Hanging Temple). ❌ Forbidden: Pingyao Ancient City (Jinzhong — very easy to stray into by mistake), Mount Wutai (Xinzhou), Hukou Waterfall (Linfen). |
+| 23 | Jiangxi | 64. Nanchang Changbei International Airport (KHN) | ⚠️ ONLY 2 cities: Nanchang and Jingdezhen (the porcelain capital). ❌ Forbidden: Wuyuan / Mount Sanqing (Shangrao), Mount Lu (Jiujiang). |
+| 24 | Heilongjiang | 65. Harbin Taiping International Airport (HRB) | ⚠️ ONLY 1 city: within Harbin's administrative area (Ice and Snow World, Central Street and Yabuli Ski Resort are all in Harbin). ❌ Forbidden: China Snow Town / Xuexiang (Hailin, Mudanjiang — if you take a car there from Harbin, your passport is scanned at check-in and an out-of-area alert is triggered immediately), Mohe. |
+
+
+#### High-risk spots you cannot visit on 240-hour transit
+| Spot | Actual administrative area | Verdict |
+| --- | --- | --- |
+| Jiuzhaigou / Huanglong | Aba Prefecture, Sichuan | ❌ Out of area. Sichuan only allows 11 cities such as Chengdu and Leshan, not Aba. Alternative: Zhangjiajie (all of Hunan is open). |
+| Daocheng Yading / Kangding | Garzê Prefecture, Sichuan | ❌ Out of area. Garzê is not one of Sichuan's 11 allowed cities. |
+| Shangri-La / Meili Snow Mountain | Dêqên Prefecture, Yunnan | ❌ Out of area. Yunnan only allows 9 cities/prefectures such as Kunming, Dali, Lijiang and Xishuangbanna, not Dêqên. |
+| Tengchong | Baoshan, Yunnan | ❌ Out of area. Baoshan is not on Yunnan's allowed list. |
+| Pingyao Ancient City | Jinzhong, Shanxi | ❌ Very common mistake. Shanxi only allows Taiyuan and Datong; checking into a hotel in Pingyao with your passport triggers an out-of-area alert immediately. |
+| Mount Wutai | Xinzhou, Shanxi | ❌ Out of area. Shanxi only allows Taiyuan and Datong. |
+| China Snow Town / Xuexiang | Mudanjiang, Heilongjiang | ❌ Very common mistake. Heilongjiang only allows Harbin; Snow Town is in Hailin, Mudanjiang, and is strictly off-limits on transit. |
+| Wuyuan / Mount Sanqing | Shangrao, Jiangxi | ❌ Out of area. Jiangxi only allows Nanchang and Jingdezhen. |
+| Detian Waterfall | Chongzuo, Guangxi | ❌ Out of area. Guangxi allows 12 cities such as Guilin, Nanning and Beihai, not Chongzuo. |
+| Lhasa / all of Tibet | Tibet Autonomous Region | ❌ Absolutely off-limits. Neither 30-day visa-free entry nor 240-hour transit lets you go to Tibet on your own (you need an L visa + Tibet Travel Permit + a tour group). |
+| Urumqi / Kashgar (all of Xinjiang) | Xinjiang Uyghur Autonomous Region | ❌ Not covered by transit. Xinjiang is not one of the 24 provinces for 240-hour transit (but travellers with 30-day visa-free entry can visit its open cities). |
+
+- Top FAQs:
+  - **Q: Can I take the Hong Kong West Kowloon high-speed train into Shenzhen on 240-hour transit?** — Yes! Effective Nov 5, 2025, Hong Kong West Kowloon Station Port was officially added as an eligible 240-hour transit ENTRY port—provided your full route satisfies A ≠ C (for example, Hong Kong → Mainland China → Japan/USA, with a confirmed onward ticket) and you stay within allowed regions. Note that ordinary Shenzhen walk-across land borders (Luohu, Futian, Huanggang, Shenzhen Bay) are still EXIT-only and NOT eligible for 240-hour entry.
+  - **Q: What if my airline check-in agent refuses boarding without a Chinese visa?** — Stay calm, ask for a supervisor, and show our Airline Check-In TIMATIC Rescue Card above. Ask them to run a live TIMATIC query for China 240-Hour Transit Without Visa (TWOV) with your exact passport and A → China → C route, or call China's 24/7 NIA English hotline at +86-12367.
+  - **Q: Does Hong Kong count as a third country for China's 240-hour transit visa?** — Yes. For immigration purposes Hong Kong, Macau and Taiwan are separate regions. Japan → Shanghai → Hong Kong is a valid A ≠ C route.
+  - **Q: Can I visit Jiuzhaigou or Pingyao on 240-hour visa-free transit?** — No. Jiuzhaigou is in Aba Prefecture (Sichuan only allows 11 cities) and Pingyao is in Jinzhong (Shanxi only allows Taiyuan and Datong). Both are off-limits.
+
+### China Tourist Visa (L) Guide 2026: COVA Form, US 10-Year Visa & Documents (2026 中国旅游签证（L 签）申请完全指南：COVA 填表、美国 10 年签与材料清单)
+- Canonical URL (EN): https://gochinadesk.com/en/guides/china-tourist-visa-l
+- Languages: https://gochinadesk.com/en/guides/china-tourist-visa-l | https://gochinadesk.com/zh/guides/china-tourist-visa-l | https://gochinadesk.com/ja/guides/china-tourist-visa-l | https://gochinadesk.com/ko/guides/china-tourist-visa-l
+- Category: visa | Updated: 2026-12-01
+- Summary: Step-by-step 2026 China Tourist (L) Visa guide for US, Indian, Mexican, Filipino and long-stay travelers: COVA online form, document checklist, 10-year multiple-entry visa rules, fees, and L Visa vs 240-hour transit.
+- Key Facts:
+  - Who needs an L Visa: US citizens staying >10 days (or flying round-trip A → China → A), citizens of non-visa-free countries (e.g. India, Philippines, South Africa), or 30-day visa-free citizens staying >30 days.
+  - US citizens remain eligible for 10-year multiple-entry L visas (60 days per stay), and since 2024 US L-visa applicants no longer need to submit flight tickets or hotel bookings at the embassy!
+  - Apply 1–2 months before departure: fill out the COVA form online (cova.cs.mfa.gov.cn), submit at your consular district's Embassy/Consulate (US) or CVASC (visaforchina.cn), and pick up in ~4 working days.
+  - Valid 10-year China visa inside an expired passport? Still valid if you carry BOTH passports together and your personal details match—no need to reapply!
+
+#### Should you get an L Visa or use 240-Hour Transit?
+| Factor | Tourist (L) Visa | 240-Hour Visa-Free Transit |
+| --- | --- | --- |
+| Max stay | 30–60 days per entry (US: 10-year multiple-entry) | Up to 10 days (240h from 00:00 next day) |
+| Round-trip flights (e.g. LAX ↔ PVG) | ✅ Allowed — fly in & out of anywhere | ❌ Prohibited — must fly A → China → C (third country/HK/Macau/Taiwan) |
+| Where you can visit | All open cities in China (incl. Jiuzhaigou, Pingyao, Snow Town, Xinjiang; Tibet still needs Permit) | Restricted to 24 provinces & specific cities (no Jiuzhaigou, Pingyao, Snow Town, Xinjiang) |
+| Cost & effort | ~$140–$185 (US citizens) + 4 working days | Free ($0), no embassy visit |
+
+- Top FAQs:
+  - **Q: Do US citizens need flight and hotel bookings to apply for a China L visa in 2026?** — No. The Chinese Embassy and Consulates in the United States waived the requirement for round-trip flight tickets, hotel reservations, itineraries, and invitation letters for US tourist (L) visa applicants. Always double-check your specific consular district's latest checklist before submitting.
+  - **Q: Can I apply for a China visa by mail in the United States?** — The Chinese Embassy and Consulates in the US do not accept direct mail-in applications from individuals. You must either submit in person at the consulate for your state or use a licensed courier/visa agency authorized to submit on your behalf.
+  - **Q: How long does a US 10-year China L visa allow me to stay per visit?** — Typically 60 days per entry (check the exact 'Duration of Each Stay' printed on your visa sticker). You can exit to Hong Kong/Macau or abroad and re-enter, subject to immigration inspection.
+
+### Special Regional Visa-Free Schemes, Tibet Permits & Xinjiang Rules (特殊区域免签政策、西藏入藏函与新疆出行规则)
+- Canonical URL (EN): https://gochinadesk.com/en/guides/special-visa-free
+- Languages: https://gochinadesk.com/en/guides/special-visa-free | https://gochinadesk.com/zh/guides/special-visa-free | https://gochinadesk.com/ja/guides/special-visa-free | https://gochinadesk.com/ko/guides/special-visa-free
+- Category: visa | Updated: 2026-12-17
+- Summary: How Hainan 30-day, cruise 15-day, and HK/Macau 144-hour visa-free schemes work, plus mandatory Tibet Travel Permit rules and Xinjiang border access.
+- Key Facts:
+  - Hainan 30-day visa-free expanded by 20 new countries from Dec 18, 2026 to 81 dedicated countries (108 total with China's nationwide visa-free policies)—covering the US, Indonesia, Vietnam, Philippines, Laos, Nepal, Jordan, Jamaica, etc., strictly within Hainan Province (with Guangzhou Baiyun 24h transit starting Feb 1, 2027).
+  - Foreign tour groups of 2+ arriving by cruise ship get 15 days visa-free via 13 cruise ports and can travel to coastal provinces and as far as Beijing.
+  - Foreign tour groups from Hong Kong or Macau (2+ via a licensed agency) get 144 hours visa-free into 9 Guangdong Greater Bay Area cities plus Shantou, or into Guilin.
+  - Tibet is off-limits to independent foreign travelers: even 30-day visa-free citizens MUST obtain a Tibet Travel Permit 15–20 days ahead through a licensed Tibetan agency.
+  - Main Xinjiang tourist cities like Urumqi, Kashgar city and Ili/Nalati are open to foreigners, but border zones like Tashkurgan and Baihaba require extra border permits.
+
+#### Regional visa-free schemes at a glance
+| Scheme | Stay limit | Who qualifies | Allowed area |
+| --- | --- | --- | --- |
+| Hainan Visa-Free | 30 days | Ordinary passport holders from 81 countries (108 total with nationwide visa-free) | Hainan Province only (plus 24h transit via Guangzhou Baiyun Airport from Feb 1, 2027) |
+| Cruise Ship Tour Group | 15 days | 2+ foreign tourists organized by a Chinese travel agency | Coastal provinces & municipalities + Beijing |
+| HK/Macau Tour Group to Guangdong / Guilin | 144 hours (6 days) | 2+ citizens of countries with diplomatic ties to China via a licensed HK/Macau agency | 9 Guangdong Greater Bay Area cities + Shantou, or Guilin |
+
+
+#### Hainan 30-day visa-free (81 countries — expanded Dec 18, 2026)
+| Region | All 81 Eligible Countries for Hainan 30-Day Visa-Free |
+| --- | --- |
+| Europe (41) | Albania, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Moldova (new), Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, Russia, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, Ukraine, United Kingdom |
+| Asia (17) | Brunei, Indonesia, Japan, Jordan (new), Kazakhstan, Kyrgyzstan, Laos (new), Malaysia, Nepal (new), Philippines, Qatar, Singapore, South Korea, Thailand, Timor-Leste (new), United Arab Emirates, Vietnam |
+| Americas (11) | Argentina, Bolivia (new), Brazil, Canada, Chile, Guyana (new), Jamaica (new), Mexico, Nicaragua (new), Trinidad and Tobago (new), United States |
+| Oceania (9) | Australia, Cook Islands (new), Kiribati (new), Micronesia (new), Nauru (new), New Zealand, Niue (new), Papua New Guinea (new), Vanuatu (new) |
+| Africa (3) | Tanzania (new), Tunisia (new), Zambia (new) |
+
+- Top FAQs:
+  - **Q: Can I fly from Sanya (Hainan) to Shanghai on the Hainan 30-day visa-free scheme?** — No. The Hainan 81-country visa-free policy restricts you to Hainan Province only (plus 24-hour airport transit via Guangzhou Baiyun Airport starting Feb 1, 2027). To visit Shanghai as well, you must enter under the nationwide 30-day visa-free policy (if eligible), a regular Chinese visa, or a qualifying 240-hour transit itinerary.
+  - **Q: Can I visit Tibet on a 30-day visa-free passport without a tour?** — No. Every foreign passport holder — including 30-day visa-free nationals — must book a guided itinerary through a licensed Tibetan travel agency and obtain the paper Tibet Travel Permit 15–20 days before departure.
+  - **Q: Does the 15-day cruise visa-free scheme allow a day trip to Beijing?** — Yes. Foreign tour groups of 2+ organized by a Chinese travel agency entering via the 13 cruise ports (such as Tianjin International Cruise Home Port) can visit coastal provinces and Beijing during their 15-day stay.
+  - **Q: Do I need a special permit to visit Urumqi or Kashgar in Xinjiang?** — No special permit is required for Urumqi, Kashgar city, or Ili/Nalati if you hold a regular Chinese visa or 30-day visa-free entry. You only need a border pass if you continue into restricted border zones such as Tashkurgan or Baihaba Village.
+
+### China Online Arrival Card (NIA 12367): How Early to Fill Out & Step-by-Step Guide (中国外国人入境卡网上填写提前多久？2026 移民局 12367 填报全攻略)
+- Canonical URL (EN): https://gochinadesk.com/en/guides/online-arrival-card
+- Languages: https://gochinadesk.com/en/guides/online-arrival-card | https://gochinadesk.com/zh/guides/online-arrival-card | https://gochinadesk.com/ja/guides/online-arrival-card | https://gochinadesk.com/ko/guides/online-arrival-card
+- Category: visa | Updated: 2026-12-20
+- Summary: Submit your China arrival card online 24–72 hours before flight via the official free portal or WeChat 12367: step-by-step QR guide & 7 exempt groups.
+- Key Facts:
+  - Launched November 20, 2025 by China's National Immigration Administration (NIA), online submission lets you skip the paper-card queue at the airport.
+  - Submit 24–72 hours before your flight on the NIA web portal (https://s.nia.gov.cn/ArrivalCardFillingPC/) or the “NIA 12367” mini-program in WeChat/Alipay.
+  - Screenshot the generated electronic QR receipt and walk straight to the staffed immigration counter upon landing — saving around 20 minutes.
+  - Forgot to fill it out online? Airport smart self-service kiosks and traditional blue-and-white paper cards are still available on arrival.
+  - Seven groups are completely exempt from filling out an Arrival Card, including 24-hour airside transit passengers and Five-Star Card holders.
+
+#### The 7 groups exempt from filling out an Arrival Card
+| # | Exempt category | Notes |
+| --- | --- | --- |
+| 1 | China Foreign Permanent Resident ID Card holders | Permanent residents of China |
+| 2 | Non-Chinese holders of Mainland Travel Permit for HK/Macau Residents | Permanent residents of Hong Kong or Macau holding the card |
+| 3 | 24-hour direct airside transit passengers | Must remain inside the international transit area |
+| 4 | Same-ship international cruise passengers | Arriving and departing on the same cruise vessel |
+| 5 | Registered E-channel users | Pre-registered for automated border gates |
+| 6 | Group visa holders | Traveling on an official Chinese group visa sheet |
+| 7 | International flight crew members | Operating crew on international flights |
+
+- Top FAQs:
+  - **Q: Do 240-hour visa-free transit passengers still need to fill out the Online Arrival Card?** — Yes, if you are leaving the airport to enter China. Only 24-hour direct transit passengers who stay inside the international transit zone without passing immigration are exempt. At the airport, 240-hour transit travelers also go to the dedicated Temporary Entry Permit counter.
+  - **Q: How early can I submit the China Online Arrival Card?** — You can submit it up to 3 months before landing, though 24 to 72 hours before your flight departure is the recommended sweet spot so your flight number and first-night hotel details are confirmed and won't need re-entry.
+  - **Q: What if I don't have internet at the Chinese airport to show the QR code?** — Take a screenshot of the QR code receipt right after submitting before you board your flight. Your submission is also linked to your passport number in the immigration system.
+  - **Q: Do I need a WeChat or Alipay account to fill out the Online Arrival Card?** — No. You can fill it out directly in any mobile or desktop browser at https://s.nia.gov.cn/ArrivalCardFillingPC/ without needing WeChat or Alipay.
+
+### Landing in China: Immigration, Customs & First-Hour Guide (落地中国第一小时：边检通关、海关与住宿登记指南)
+- Canonical URL (EN): https://gochinadesk.com/en/guides/arrival-immigration
+- Languages: https://gochinadesk.com/en/guides/arrival-immigration | https://gochinadesk.com/zh/guides/arrival-immigration | https://gochinadesk.com/ja/guides/arrival-immigration | https://gochinadesk.com/ko/guides/arrival-immigration
+- Category: visa | Updated: 2026-11-24
+- Summary: Step-by-step China airport arrival guide: documents to prepare, immigration lanes, customs channels, official taxis, 24-hour police registration & 12367.
+- Key Facts:
+  - Keep your passport, Online Arrival Card QR screenshot, first-night hotel booking (with Chinese address) and printed onward ticket ready before reaching the counter.
+  - 240-hour transit travelers go to the dedicated 24/240-hour Temporary Entry Permit counter FIRST before regular immigration.
+  - Ignore anyone approaching you inside the arrivals hall offering a taxi — only use the official airport taxi rank, metro/rail, or DiDi inside Alipay.
+  - Hotels register you with police automatically; if you stay in a private home or with friends, you MUST register within 24 hours of arrival.
+  - If a small-city hotel front desk asks for a paper visa sticker when you entered visa-free, point to your oval entry stamp or dial 12367 (NIA 24/7 multilingual hotline).
+- Top FAQs:
+  - **Q: How long does China airport immigration take?** — Typically 30–60 minutes at major hubs like PVG, PEK or CAN, or up to 90 minutes during evening arrival peaks. Completing the Online Arrival Card beforehand usually saves about 20 minutes.
+  - **Q: How much transfer time do I need if my domestic flight leaves from a different airport in the same city?** — Allow at least 4.5–5 hours for Shanghai PVG ↔ SHA, 5–5.5 hours for Chengdu TFU ↔ CTU, and 6+ hours for Beijing PKX ↔ PEK to cover immigration, baggage, cross-city transit and check-in cutoffs.
+  - **Q: Do I have to carry my physical passport every day after entering China?** — Yes. You need your physical passport for high-speed trains, domestic flights, major attractions like the Forbidden City and Tiananmen Square, and occasional police checks.
+  - **Q: What is the 12367 hotline and does it speak English?** — 12367 is the official 24/7 service hotline of China's National Immigration Administration. It offers Chinese, English and other language support for visa, transit, entry stamp and hotel registration questions.
+
+### China Apostille & Consular Legalisation (2026): Who Needs It, e-Apostille & Country Guide (中国海牙附加证明书（Apostille）与领事认证攻略（2026）：谁需要办、怎么省掉使馆跑腿)
+- Canonical URL (EN): https://gochinadesk.com/en/guides/china-apostille-legalisation
+- Languages: https://gochinadesk.com/en/guides/china-apostille-legalisation | https://gochinadesk.com/zh/guides/china-apostille-legalisation | https://gochinadesk.com/ja/guides/china-apostille-legalisation | https://gochinadesk.com/ko/guides/china-apostille-legalisation
+- Category: visa | Updated: 2026-12-15
+- Summary: Skip the Chinese embassy queue! Plain-English 2026 guide to China's Hague Apostille vs. 2-step Consular Legalisation for degrees, criminal records, marriage/birth certificates & POAs—plus e-Apostille & online verification links.
+- Key Facts:
+  - Short-term tourists (30-day visa-free, 240-hour transit, or standard L tourist visa) do NOT need an Apostille or consular legalisation. You only need this when using official foreign documents in China (work permit, marriage, birth, study, property POA, company setup) or Chinese documents abroad.
+  - Hague Apostille Convention countries (US, UK, Canada, Australia, Japan, South Korea, Singapore, EU, etc.): get ONE Apostille from your home country's competent authority—NO Chinese Embassy/Consulate legalisation needed anymore!
+  - Non-member countries (e.g., Thailand, Malaysia, Vietnam, UAE, Qatar) AND India (special bilateral non-application with China) still require 2-step Consular Legalisation: local Foreign Ministry authentication → Chinese Embassy/Consulate legalisation.
+  - Taking Chinese documents abroad (birth/marriage certificate, China police clearance, degree)? Notarize at a Chinese Notary Public Office (公证处) first, then get an MFA/FAO Apostille—or apply online via China's e-Apostille platform (consular.mfa.gov.cn/APOSTILLE/).
+  - Instant official authenticity check: verify any Chinese Apostille or consular legalisation certificate anytime on China's official verification portal (consular.mfa.gov.cn/VERIFY/#/hcRzYyAdSgcx).
+
+#### First: Do You Actually Need an Apostille for China?
+| Real-Life Scenario | Documents Usually Requiring Apostille / Legalisation |
+| --- | --- |
+| Working in China (Z Visa / Work Permit) | University degree/diploma + national/federal criminal background check (e.g., FBI check, ACRO, RCMP, Japanese Police Certificate) |
+| Family Reunion, Marriage & Kids (Q1/S1 Visa, Hukou) | Marriage certificate, birth certificate, single-status affidavit (Certificate of No Impediment), divorce decree |
+| Property, Inheritance & Banking in China | Power of Attorney (POA / 委托书), kinship proof, death certificate, same-person declaration (old Chinese ID vs. new foreign passport) |
+| Setting Up a Company (WFOE / Business) | Certificate of Incorporation, Board Resolution, Good Standing certificate, corporate POA |
+
+
+#### Foreign Documents → China: 1-Step Apostille vs. 2-Step Legalisation
+| Pathway | Which Countries | Exact Steps & Time Saved |
+| --- | --- | --- |
+| Path A: 1-Step Hague Apostille (附加证明书) | 120+ Convention members: USA, UK, Canada, Australia, New Zealand, Japan, South Korea, Singapore, Germany, France, Italy, Spain, Netherlands, Ireland, Russia, Brazil, Mexico, South Africa, etc. | 1. Notarize (if private document like POA or diploma). 2. Get an Apostille from your country's designated authority. DONE — send straight to China! Saves 2–4 weeks and Chinese embassy fees. |
+| Path B: 2-Step Consular Legalisation (领事双认证) | Non-member countries (e.g., Thailand, Malaysia, Vietnam, UAE, Qatar, Kuwait, Egypt, Nigeria, Cuba) PLUS India (objected bilaterally with China). | 1. Notarize (if needed) + authenticate at that country's Foreign Ministry / competent authority. 2. Submit to the Chinese Embassy/Consulate (or CVASC) in that country for consular legalisation. |
+
+
+#### Where to Get an Apostille in Major Countries (Quick Lookup)
+| Issuing Country | Official Apostille Authority | Key Local Tip |
+| --- | --- | --- |
+| United States | State-level docs → State Secretary of State; Federal docs (FBI check) → U.S. Dept. of State (Washington, D.C.) | Never send a state birth certificate to Washington, D.C., or an FBI check to a State office—they reject each other! |
+| United Kingdom | FCDO Legalisation Office (gov.uk/get-document-legalised) | UK supports both paper Apostilles and e-Apostilles; check whether your Chinese receiving bureau accepts e-Apostille PDFs first. |
+| Canada | Global Affairs Canada OR provincial authorities (ON, BC, AB, QC, SK) | Canada joined the Hague Convention on Jan 11, 2024—you no longer need Chinese Embassy authentication in Ottawa/Toronto/Vancouver! |
+| Australia | DFAT (Department of Foreign Affairs and Trade) or Australia Post outlets | DFAT accepts in-person (by appointment) or mail applications in Sydney, Melbourne, Brisbane, Perth, Adelaide & Canberra. |
+| Japan | Ministry of Foreign Affairs of Japan (外務省 領事局領事サービスセンター) | MOFA Apostille is FREE in Japan! For private documents (degrees, POAs), use a 'one-stop' notary office in Tokyo/Osaka/Kanagawa to combine notarization + Apostille. |
+| South Korea | Ministry of Foreign Affairs / Overseas Koreans Agency e-Apostille (apostille.go.kr) | Many Korean civil documents (family relations, criminal record, diplomas) can be issued with e-Apostille online in minutes—check if your Chinese office requires a paper printout. |
+| Singapore | Singapore Academy of Law (SAL — legalisation.sal.sg) | SAL issues digital e-Apostilles linked to QR verification; private documents must be notarized by a Singapore Notary Public first. |
+
+- Top FAQs:
+  - **Q: Does China accept Hague Apostille now? Since when?** — Yes! The Hague Apostille Convention entered into force for mainland China on November 7, 2023. Documents from 120+ member countries (including the US, UK, Canada, Australia, Japan, South Korea, Singapore, and EU states) only need a home-country Apostille—no Chinese embassy legalisation.
+  - **Q: I'm going to China for a 10-day vacation. Do I need an Apostille?** — No! Tourists do not need any Apostille or consular legalisation. You only need a valid passport, your 30-day visa-free/240h transit eligibility (or L visa), hotel/flight bookings, and the free NIA 12367 Online Arrival Card.
+  - **Q: How can I check if a Chinese Apostille or Consular Legalisation certificate is genuine?** — Use China MFA's official Legalization/Apostille Verification System at https://consular.mfa.gov.cn/VERIFY/#/hcRzYyAdSgcx (or scan the QR code on the certificate). Enter the Apostille/legalisation number and issue date to verify instantly.
+  - **Q: Can Hong Kong or Macau documents use an Apostille in Mainland China?** — No! The Hague Convention applies between sovereign states, not between China's SARs and Mainland China. Hong Kong documents for Mainland China use China-Appointed Attesting Officers (中国委托公证人) + China Legal Service (H.K.) Ltd. stamping; Macau uses Macau notarial/attorney attestation.
+
+### China Entry & Exit Laws for Foreigners (2026): Overstay Fines, 24h Registration & Red Lines (外国人必知的中国出入境法律红线（2026）：逾期罚款、24 小时住宿登记、查护照与非法打工)
+- Canonical URL (EN): https://gochinadesk.com/en/guides/china-entry-exit-laws-foreigners
+- Languages: https://gochinadesk.com/en/guides/china-entry-exit-laws-foreigners | https://gochinadesk.com/zh/guides/china-entry-exit-laws-foreigners | https://gochinadesk.com/ja/guides/china-entry-exit-laws-foreigners | https://gochinadesk.com/ko/guides/china-entry-exit-laws-foreigners
+- Category: visa | Updated: 2026-12-15
+- Summary: Plain-English breakdown of China's Exit & Entry Administration Law and Foreigner Regulations: exact overstay penalties (¥500/day), 24h police registration, carrying your passport, illegal work traps & residence permit deadlines.
+- Key Facts:
+  - Carry your passport (Article 38): Foreigners aged 16+ in China are legally required to carry their passport or stay/residence permit and show it if police conduct an ID check—plus trains and major sights require the physical passport anyway.
+  - 24-hour accommodation registration (Article 39): Licensed hotels register you automatically at check-in. Staying at a friend's/relative's home or unlicensed Airbnb? You MUST register online or at the local police station (派出所) within 24 hours—failure risks a warning or fine up to ¥2,000.
+  - Overstaying costs ¥500/day (Article 78): Overstaying your 30-day visa-free stay, 240-hour transit, or visa incurs a warning or ¥500/day fine (capped at ¥10,000), or 5–15 days detention in serious cases—plus potential future entry bans.
+  - Zero tolerance for illegal work (Articles 41 & 80): Paid work (teaching English, modeling, freelance gigs, paid performances, running a store) on visa-free entry, tourist (L), business (M), or student (X) visas is strictly illegal—fines ¥5,000–¥20,000, 5–15 days detention, and deportation.
+  - Long-term visa & change deadlines: Holders of Z/X1/Q1/S1/J1 visas must apply for a Residence Permit within 30 days of entry; passport number or address changes must be reported within 10 days; visa extensions must be filed at least 7 days before expiry.
+
+#### The 3 Official China Laws Behind Every Border & Paperwork Rule
+| Official Law / Regulation | What It Actually Governs for You |
+| --- | --- |
+| Exit and Entry Administration Law of the PRC (中华人民共和国出境入境管理法) | The supreme rulebook for crossing borders, carrying your passport (Art. 38), 24h police registration (Art. 39), work permits (Art. 41), and exact fines/detention for overstaying or illegal work (Arts. 76–80). Official text: cs.mfa.gov.cn/lh/flxy/202607/t20260716_11984066.html |
+| Regulations on Administration of Entry and Exit of Foreigners (外国人入境出境管理条例) | The operational playbook for every visa letter (L, M, Z, Q1/Q2, S1/S2, X1/X2, F, R), 7-day advance visa extension rules, 30-day residence permit conversion, and passport loss procedures. Official text: cs.mfa.gov.cn/lh/flxy/202607/t20260716_11984071.html |
+| Measures for Consular Legalization (领事认证办法) | Defines how foreign public documents gain legal standing in China (now streamlined by Hague Apostilles for member countries) and how Chinese notarial documents are authenticated for use overseas. Official text: cs.mfa.gov.cn/lh/flxy/202607/t20260713_11980964.html |
+
+- Top FAQs:
+  - **Q: What is the exact fine for overstaying a China visa or 30-day visa-free stay?** — Under Article 78 of the Exit and Entry Administration Law, overstaying carries a warning or a fine of ¥500 per day of illegal stay (capped at ¥10,000 total). Serious or intentional overstays can also result in 5–15 days of administrative detention and future entry restrictions.
+  - **Q: Is a photo of my passport on my phone enough if police ask for ID in China?** — Legally, no—Article 38 requires carrying the physical passport or residence permit (age 16+). In practice, a phone photo is useful as a backup if you lose your passport, and some small attractions accept it, but high-speed trains, Tiananmen Square, major museums, and formal police checks all require the physical document.
+  - **Q: Can I work remotely on my laptop for my home-country company while visiting China visa-free?** — Checking emails, joining remote calls, or handling tasks for your foreign employer during a short trip is routine and not treated as illegal employment. What's strictly illegal is taking paid work from a Chinese company/client, teaching, performing, or using repeated back-to-back 'visa runs' to live and work in China long-term without a Z visa and Work Permit.
+  - **Q: Can I extend my 30-day visa-free stay inside China if I want to travel longer?** — Usually NO for ordinary tourism. Unilateral 30-day visa-free stays can only be converted into a stay permit inside China for genuine emergencies, force majeure, or humanitarian reasons at the local Exit-Entry Bureau (apply at least 7 days before expiry if possible). If you plan to stay over 30 days, apply for an L visa before flying.

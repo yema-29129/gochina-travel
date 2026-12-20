@@ -1,0 +1,2515 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "GoChina — Verified China Travel & Entry Knowledge Feed",
+  "home_page_url": "https://gochinadesk.com/en",
+  "feed_url": "https://gochinadesk.com/feed.json",
+  "description": "Structured read-only knowledge feed of verified 2026–2028 China visa-free policies, 240-hour transit rules, Hainan 81/108-country entry, Alipay/WeChat Pay setup, roaming eSIMs, 12306 bullet trains, 49-city metro maps, and interactive traveler tools.",
+  "language": "en",
+  "authors": [
+    {
+      "name": "GoChina",
+      "url": "https://gochinadesk.com"
+    }
+  ],
+  "_gochina_meta": {
+    "last_updated": "2026-12-20",
+    "total_items": 96,
+    "supported_languages": [
+      "en",
+      "zh",
+      "ja",
+      "ko"
+    ],
+    "canonical_url_style": "clean-no-html-suffix",
+    "endpoints": {
+      "llms_index": "https://gochinadesk.com/llms.txt",
+      "well_known_llms": "https://gochinadesk.com/.well-known/llms.txt",
+      "llms_full": "https://gochinadesk.com/llms-full.txt",
+      "topic_volumes": [
+        "https://gochinadesk.com/llms/visa.txt",
+        "https://gochinadesk.com/llms/money-internet.txt",
+        "https://gochinadesk.com/llms/transport.txt",
+        "https://gochinadesk.com/llms/cities-food-practical.txt",
+        "https://gochinadesk.com/llms/updates.txt"
+      ],
+      "openapi": "https://gochinadesk.com/openapi.json",
+      "ai_plugin": "https://gochinadesk.com/.well-known/ai-plugin.json",
+      "agent_guide": {
+        "en": "https://gochinadesk.com/en/for-agents",
+        "zh": "https://gochinadesk.com/zh/for-agents",
+        "ja": "https://gochinadesk.com/ja/for-agents",
+        "ko": "https://gochinadesk.com/ko/for-agents"
+      },
+      "sitemap": "https://gochinadesk.com/sitemap.xml"
+    }
+  },
+  "items": [
+    {
+      "id": "https://gochinadesk.com/en/updates/hainan-visa-free-expanded-81-countries-2026",
+      "url": "https://gochinadesk.com/en/updates/hainan-visa-free-expanded-81-countries-2026",
+      "title": "Hainan Adds 20 New 30-Day Visa-Free Countries (Now 81 Dedicated / 108 Total) + Guangzhou Airport Transit",
+      "title_zh": "官宣：12 月 18 日起新增 20 国免签入境海南（专项扩至 81 国 / 叠加共 108 国），2027 年 2 月可经广州中转",
+      "summary": "On Dec 17, 2026, China's NIA announced 6 major Hainan Free Trade Port measures: adding 20 new countries to Hainan's 30-day visa-free list from Dec 18 (81 dedicated / 108 total), e-channel exit clearance, 180-day Boao medical stays, and Guangzhou Baiyun Airport (CAN) 24h transit starting Feb 1, 2027.",
+      "content_text": "Effective Dec 18, 2026: 20 more countries get 30-day visa-free entry to Hainan (now 81 dedicated / 108 total), plus from Feb 1, 2027 Hainan visa-free travelers can connect via Guangzhou Baiyun Airport (CAN) within 24 hours. 20 New Countries Added (Effective Dec 18, 2026): Moldova, Laos, Timor-Leste, Nepal, Jordan, Vanuatu, Papua New Guinea, Cook Islands, Micronesia, Niue, Nauru, Kiribati, Trinidad and Tobago, Nicaragua, Bolivia, Guyana, Jamaica, Tunisia, Tanzania, and Zambia. Ordinary passport holders can stay up to 30 days in Hainan Province for tourism, business, visits, family visits, exhibitions, medical care, or sports—bringing Hainan's dedicated list to 81 countries (and 108 countries total when combined with China's nationwide visa-free policies). Faster Border Clearance & Crew Change (Effective Dec 18, 2026): Foreigners holding e-passports who have already registered fingerprints and facial biometrics upon entry can use fast e-channels when exiting Hainan ports; eligible HK/Macau/Taiwan and Mainland residents can use face-scan smart e-channels. Foreign ship crew transferring via another Hainan port within 24 hours receive streamlined temporary entry permits. 180-Day Medical Tourism Stay in Boao Lecheng (Effective Dec 18, 2026): Foreign patients visiting the Boao Lecheng International Medical Tourism Pilot Zone or designated Hainan hospitals with international departments can apply for a stay permit or private-affairs visa for up to 180 days per stay within Hainan—plus up to 2 accompanying caregivers. Guangzhou Baiyun Airport (CAN) Transit Corridor & Digital Service Code (Effective Feb 1, 2027): Starting February 1, 2027, Hainan visa-free travelers will be allowed to land at Guangzhou Baiyun International Airport (CAN), clear immigration, and catch a domestic flight to Hainan within 24 hours (and exit either directly from Hainan or back via CAN within 24 hours). Hainan will also pilot a voluntary digital Entry-Exit Document Service Code for smoother hotel, transport, and banking checks.",
+      "date_published": "2026-12-17T00:00:00+08:00",
+      "date_modified": "2026-12-17T00:00:00+08:00",
+      "tags": [
+        "policy-update",
+        "visa policy"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "policy_update",
+        "category": "updates",
+        "official_source_name": "National Immigration Administration (NIA) — 6 Hainan FTP Measures (Dec 17, 2026)",
+        "official_source_url": "https://en.nia.gov.cn/",
+        "alternates": {
+          "en": "https://gochinadesk.com/en/updates/hainan-visa-free-expanded-81-countries-2026",
+          "zh": "https://gochinadesk.com/zh/updates/hainan-visa-free-expanded-81-countries-2026",
+          "ja": "https://gochinadesk.com/ja/updates/hainan-visa-free-expanded-81-countries-2026",
+          "ko": "https://gochinadesk.com/ko/updates/hainan-visa-free-expanded-81-countries-2026"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/updates/china-domestic-flight-ccc-powerbank-rule",
+      "url": "https://gochinadesk.com/en/updates/china-domestic-flight-ccc-powerbank-rule",
+      "title": "CAAC 2027 Power Bank Rule Upgrade (Dec 2026 Update): International Outbound Flights, Total In-Flight Ban & GB 47372-2026",
+      "title_zh": "民航局充电宝乘机新规重磅升级（2026年12月最新）：拟扩至国际始发航班、机上全程禁用与 2027 新国标详解",
+      "summary": "On Dec 11, 2026, China's CAAC released a major draft upgrade (open for comment until Dec 24, 2026) proposing to expand strict CCC compliance to international/regional flights departing mainland China, ban ALL in-flight power bank use, and require China's new GB 47372-2026 standard in 2027. Includes fact-check on 'Jan 1, 2027' rumors + current active rules.",
+      "content_text": "BREAKING (Dec 2026 CAAC Draft): Strict 3C checks proposed to expand to ALL international flights departing China + total in-flight ban + 2027 GB 47372-2026 standard. Current domestic CCC ban & 100Wh/2-unit limit remain strictly enforced. Dec 11, 2026 CAAC Draft Upgrade (Public Comment through Dec 24, 2026): China's Civil Aviation Administration released a comprehensive draft revision to passenger power bank rules. While social-media rumors circulate a 'Jan 1, 2027' effective date, the draft leaves the exact 2027 enforcement date ('2027-XX-XX') to the final official notice—yet travelers flying in early 2027 should prepare for stricter airport checks immediately. Proposed Expansion to International & Regional Outbound Flights: Previously, mandatory CCC (3C) checks primarily targeted mainland domestic flights. The Dec 2026 draft explicitly proposes extending compliance enforcement to international and regional flights departing from mainland China—meaning overseas CE/FCC/PSE/KC power banks without CCC could face outbound scrutiny too. Total In-Flight Usage Ban (Power Switch Must Stay OFF): The draft upgrades the previous 'no charging devices in flight' rule to a blanket ban on using power banks at all on board ('不得在机上使用充电宝'). Any power bank with a power switch must remain turned OFF throughout the entire flight. 2027 Dual Standard — CCC + New National Standard (GB 47372-2026): China's dedicated mandatory standard for power banks (GB 47372-2026, published Mar 31, 2026) takes effect April 1, 2027 with stricter nail-penetration, thermal-abuse, and traceability tests. CAAC proposes requiring China-bought power banks to meet both CCC and GB 47372-2026 in 2027 (existing valid CCC units remain accepted during the transition before final enforcement). Active Hard Red Lines Enforced Today (Unchanged): Carry-on ONLY (strictly banned in checked luggage); ≤100Wh (~27,000mAh) allowed without approval; 100–160Wh requires airline approval; >160Wh strictly banned; maximum 2 power banks per passenger; clear factory Wh/mAh & CCC mark required (no swollen, damaged, or recalled units).",
+      "date_published": "2026-12-15T00:00:00+08:00",
+      "date_modified": "2026-12-15T00:00:00+08:00",
+      "tags": [
+        "policy-update",
+        "aviation alert"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "policy_update",
+        "category": "updates",
+        "official_source_name": "Civil Aviation Administration of China (CAAC) — Dec 2026 Draft & Active Rules",
+        "official_source_url": "https://www.caac.gov.cn/",
+        "alternates": {
+          "en": "https://gochinadesk.com/en/updates/china-domestic-flight-ccc-powerbank-rule",
+          "zh": "https://gochinadesk.com/zh/updates/china-domestic-flight-ccc-powerbank-rule",
+          "ja": "https://gochinadesk.com/ja/updates/china-domestic-flight-ccc-powerbank-rule",
+          "ko": "https://gochinadesk.com/ko/updates/china-domestic-flight-ccc-powerbank-rule"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/updates/canton-fair-2027-spring-autumn-dates-visa",
+      "url": "https://gochinadesk.com/en/updates/canton-fair-2027-spring-autumn-dates-visa",
+      "title": "2027 Canton Fair Dates, Visa-Free Entry & Guangzhou Metro Access Guide",
+      "title_zh": "2027 广交会春秋两季排期、50 国 30 天免签商务入境与广州地铁指南",
+      "summary": "2027 Spring (141st) and Autumn (142nd) Canton Fair Phase 1–3 schedule in Guangzhou, 30-day visa-free business entry for 50 countries (incl. UK & Canada, extended through Dec 31, 2028), 240-hour transit for US/Mexico/Indonesia buyers, and Line 8 metro access.",
+      "content_text": "Buyers from 50 countries (incl. UK, Canada, EU, Japan, Korea & Australia) can attend visa-free for 30 days through 2028; US and other 240h-eligible buyers can cover a full 5-day phase via 240h transit. The 141st Spring Session runs April 15–19 (Phase 1: Electronics, Machinery & Hardware), April 23–27 (Phase 2: Home, Gifts & Building Materials), and May 1–5, 2027 (Phase 3: Textiles, Apparel, Toys & Health). The 142nd Autumn Session follows the traditional October–November cadence: October 15–19 (Phase 1), October 23–27 (Phase 2), and October 31–November 4, 2027 (Phase 3) at the Pazhou Complex in Guangzhou. Ordinary passport holders from 50 unilateral visa-free countries (including Germany, France, Italy, UK, Canada, Japan, South Korea, and Australia—49 of which were officially extended through December 31, 2028) plus 29 mutual visa-free partners (including Singapore and Malaysia) qualify for 30-day business entry without an M visa or invitation letter. Buyers from the US, Mexico, Indonesia, Vietnam, and other 240-hour transit-eligible countries outside the 30-day list can enter via Guangzhou Baiyun Airport (CAN), Shenzhen Bao'an (SZX), or Hong Kong West Kowloon HSR and stay up to 10 full days when continuing to a third country or region (such as Hong Kong or Macau).",
+      "date_published": "2026-12-05T00:00:00+08:00",
+      "date_modified": "2026-12-05T00:00:00+08:00",
+      "tags": [
+        "policy-update",
+        "trade & events"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "policy_update",
+        "category": "updates",
+        "official_source_name": "Canton Fair Official",
+        "official_source_url": "https://www.cantonfair.org.cn/en-US",
+        "alternates": {
+          "en": "https://gochinadesk.com/en/updates/canton-fair-2027-spring-autumn-dates-visa",
+          "zh": "https://gochinadesk.com/zh/updates/canton-fair-2027-spring-autumn-dates-visa",
+          "ja": "https://gochinadesk.com/ja/updates/canton-fair-2027-spring-autumn-dates-visa",
+          "ko": "https://gochinadesk.com/ko/updates/canton-fair-2027-spring-autumn-dates-visa"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/updates/china-30-day-visa-free-extended-2026-2027",
+      "url": "https://gochinadesk.com/en/updates/china-30-day-visa-free-extended-2026-2027",
+      "title": "China Extends 30-Day Unilateral Visa-Free Policy for 49 Countries Until Dec 31, 2028 (Incl. UK, Canada, EU, Japan & Korea)",
+      "title_zh": "官宣：中国对法国、英国、加拿大、日韩澳等 49 国 30 天单方面免签政策延期至 2028 年 12 月 31 日",
+      "summary": "On December 1, 2026, China's Ministry of Foreign Affairs officially extended the 30-day unilateral visa-free policy for 49 countries (France, Germany, UK, Canada, Japan, South Korea, Australia, New Zealand, Russia, Sweden, Brazil, Saudi Arabia & more) through 24:00 on December 31, 2028.",
+      "content_text": "Official MFA notice (Dec 1, 2026): 49 countries—including the UK, Canada, Japan, South Korea, Australia, New Zealand, EU/Schengen states, Russia, Brazil, and Gulf states—now enjoy 30-day visa-free entry all the way through Dec 31, 2028 (24:00). Official Extension Deadline: On December 1, 2026, China's Ministry of Foreign Affairs announced that the unilateral 30-day visa-free trial policy for 49 countries is extended through 24:00 (Beijing Time) on December 31, 2028—giving travelers and airlines two full extra years of certainty. Complete 49-Country Official List in the Dec 1, 2026 MFA Attachment: Europe (35): France, Germany, Spain, Italy, Netherlands, Switzerland, Ireland, Hungary, Austria, Belgium, Luxembourg, Poland, Portugal, Greece, Cyprus, Slovenia, Slovakia, Norway, Finland, Denmark, Iceland, Monaco, Liechtenstein, Andorra, Bulgaria, Romania, Croatia, Montenegro, North Macedonia, Malta, Estonia, Latvia, Russia, Sweden, United Kingdom; Asia (6): South Korea, Japan, Saudi Arabia, Oman, Kuwait, Bahrain (plus Brunei's standing 30-day unilateral policy = 50 total unilateral countries); Americas (6): Brazil, Argentina, Chile, Peru, Uruguay, Canada; Oceania (2): Australia, New Zealand. Unchanged 30-Day Scope: Ordinary passport holders from these countries can enter China visa-free for up to 30 days per visit for business, tourism, visiting family or friends, exchange visits, or transit. Those not meeting visa-free conditions (or staying over 30 days, working, or studying) must still obtain a visa before arrival. What About Non-Listed Countries (e.g., United States, Mexico, Indonesia, Vietnam)? The United States remains outside the 30-day unilateral list—US and other non-30-day eligible passports should use China's 240-hour (10-day) visa-free transit policy (57 countries, 65 ports) or apply for a 10-year L tourist visa. Meanwhile, 29 mutual visa-free countries (Singapore, Thailand, Malaysia, UAE, etc.) continue under their permanent bilateral agreements.",
+      "date_published": "2026-12-01T00:00:00+08:00",
+      "date_modified": "2026-12-01T00:00:00+08:00",
+      "tags": [
+        "policy-update",
+        "visa policy"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "policy_update",
+        "category": "updates",
+        "official_source_name": "Ministry of Foreign Affairs — Notice on Extending Unilateral Visa-Free Policy (Dec 1, 2026)",
+        "official_source_url": "https://cs.mfa.gov.cn/zyxx/202612/t20261201_12070696.html",
+        "alternates": {
+          "en": "https://gochinadesk.com/en/updates/china-30-day-visa-free-extended-2026-2027",
+          "zh": "https://gochinadesk.com/zh/updates/china-30-day-visa-free-extended-2026-2027",
+          "ja": "https://gochinadesk.com/ja/updates/china-30-day-visa-free-extended-2026-2027",
+          "ko": "https://gochinadesk.com/ko/updates/china-30-day-visa-free-extended-2026-2027"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/updates/240-hour-transit-65-ports-west-kowloon-update",
+      "url": "https://gochinadesk.com/en/updates/240-hour-transit-65-ports-west-kowloon-update",
+      "title": "240-Hour Visa-Free Transit Expanded to 57 Countries, 24 Provinces & 65 Ports (West Kowloon HSR Included)",
+      "title_zh": "240 小时过境免签扩至 57 国、24 省 65 口岸：香港西九龙高铁可入境，深圳陆路仅限出境",
+      "summary": "Everything you need to know about China's 240-hour (10-day) visa-free transit expansion: 57 eligible passports, cross-province travel across 24 provinces, Hong Kong West Kowloon HSR entry, and the Shenzhen land-border exit-only rule.",
+      "content_text": "US, Mexican, Indonesian, Vietnamese, and other 57-country travelers can enter by high-speed train from Hong Kong West Kowloon and travel across 24 provinces for 10 days. Eligible nationalities now stand at 57 countries (including the US, UK, Canada, Mexico, Brazil, Argentina, Indonesia, and all major European nations), with allowed stay extended from 72/144 hours to 240 hours (10 full days starting 00:00 the day after arrival). Cross-province travel is permitted across all 24 participating provinces and municipalities (Beijing, Shanghai, Guangdong, Sichuan, Shaanxi, Zhejiang, Jiangsu, Yunnan, Guangxi, Chongqing, and more)—so you can land in Beijing, take the bullet train to Xi'an and Chengdu, and fly out of Shanghai. Since November 5, 2025, 5 new Guangdong entry ports—most notably the Hong Kong West Kowloon High-Speed Rail Port, plus Guangzhou Pazhou Ferry Terminal, Zhongshan Port, Hong Kong-Zhuhai-Macao Bridge Zhuhai Port, and Hengqin Port—brought the nationwide total to 65 eligible entry ports. Important boundary rule: Shenzhen land checkpoints (Luohu, Futian, Shenzhen Bay, Huanggang) remain EXIT-ONLY for 240-hour transit travelers. You cannot enter via Shenzhen land borders on a 240h transit—use West Kowloon HSR, Shekou Ferry, or Shenzhen Bao'an Airport (SZX) instead.",
+      "date_published": "2026-11-28T00:00:00+08:00",
+      "date_modified": "2026-11-28T00:00:00+08:00",
+      "tags": [
+        "policy-update",
+        "transit policy"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "policy_update",
+        "category": "updates",
+        "official_source_name": "National Immigration Administration (NIA)",
+        "official_source_url": "https://en.nia.gov.cn/",
+        "alternates": {
+          "en": "https://gochinadesk.com/en/updates/240-hour-transit-65-ports-west-kowloon-update",
+          "zh": "https://gochinadesk.com/zh/updates/240-hour-transit-65-ports-west-kowloon-update",
+          "ja": "https://gochinadesk.com/ja/updates/240-hour-transit-65-ports-west-kowloon-update",
+          "ko": "https://gochinadesk.com/ko/updates/240-hour-transit-65-ports-west-kowloon-update"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/updates/china-online-arrival-card-nia-12367-launch",
+      "url": "https://gochinadesk.com/en/updates/china-online-arrival-card-nia-12367-launch",
+      "title": "China's NIA 12367 Online Arrival Card: How Early to Submit, QR Receipt & 7 Exempt Groups",
+      "title_zh": "中国国家移民管理局 12367 网上入境卡全面上线：提前多久填、二维码通关与 7 类豁免人群",
+      "summary": "Skip the paper blue arrival slip at Chinese airports. Learn how to file China's official NIA 12367 Online Arrival Card up to 3 months ahead (24–72h recommended), how QR receipts work at immigration, and who is exempt.",
+      "content_text": "Submit online 24–72h before landing, save your QR code, and walk straight to the immigration desk—no paper card needed. The National Immigration Administration (NIA) rolled out its official Online Arrival Card across major international airports and ports via the NIA website, the 12367 mobile app, and WeChat/Alipay 12367 mini-programs. Travelers can submit up to 3 months before entry, though 24–72 hours prior to departure is recommended so your final flight number, seat, and first hotel address are locked in. Once submitted, you receive a digital confirmation QR code. Save a screenshot offline—at the immigration counter, officers pull up your record via passport scan or your QR code. Self-service kiosks and paper cards remain available as backups for travelers who forget. Seven traveler groups are exempt from filling out an arrival card altogether: Foreign Permanent Resident ID holders, Mainland Travel Permit holders (HK/Macau/Taiwan), 24-hour direct airside transit passengers staying inside the airport, cruise tour group passengers returning on the same ship, e-channel fast-track registered travelers, foreign crew on duty, and group-visa tourists.",
+      "date_published": "2026-11-25T00:00:00+08:00",
+      "date_modified": "2026-11-25T00:00:00+08:00",
+      "tags": [
+        "policy-update",
+        "immigration"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "policy_update",
+        "category": "updates",
+        "official_source_name": "NIA 12367 Online Arrival Card Portal",
+        "official_source_url": "https://s.nia.gov.cn/ArrivalCardFillingPC/",
+        "alternates": {
+          "en": "https://gochinadesk.com/en/updates/china-online-arrival-card-nia-12367-launch",
+          "zh": "https://gochinadesk.com/zh/updates/china-online-arrival-card-nia-12367-launch",
+          "ja": "https://gochinadesk.com/ja/updates/china-online-arrival-card-nia-12367-launch",
+          "ko": "https://gochinadesk.com/ko/updates/china-online-arrival-card-nia-12367-launch"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/updates/china-200-rmb-paperless-tax-refund-2026",
+      "url": "https://gochinadesk.com/en/updates/china-200-rmb-paperless-tax-refund-2026",
+      "title": "China's ¥200 Tax Refund Threshold & July 2026 Paperless Customs Verification Explained",
+      "title_zh": "中国离境退税 200 元起退与 2026 年 7 月万元以下无纸化核验全攻略",
+      "summary": "China cut its departure tax-refund minimum from ¥500 to ¥200, expanded instant in-store 'Refund-upon-Purchase' nationwide, and introduced July 2026 paperless customs verification for purchases under ¥10,000.",
+      "content_text": "Spend just ¥200 at one Tax-Free store to get ~9% net back (11% refund minus ~2% agency fee), with faster airport clearance under ¥10,000. The same-day, same-store minimum spend dropped from ¥500 to ¥200 (~$28 USD), making everyday souvenirs, sneakers, skincare, tea, and electronics accessories eligible for departure tax refunds. Most general goods carry an 11% statutory refund rate (9% for 9%-VAT categories). After the ~2% refund agency service fee, travelers typically receive ~9% net back to Alipay, WeChat Pay, credit card, or cash (cash refund cap doubled to ¥20,000). Instant 'Refund-upon-Purchase' (即买即退) is now widely available at flagship malls in Beijing, Shanghai, Guangzhou, Shenzhen, Chengdu, and Xi'an—you get RMB back on the spot via a credit card pre-authorization, which is automatically released once customs verifies your exit. Starting July 2026, eligible departure tax-refund claims under ¥10,000 can use paperless electronic customs verification at major airports, eliminating long paper-stamp queues when your e-invoice and passport are linked at purchase.",
+      "date_published": "2026-11-20T00:00:00+08:00",
+      "date_modified": "2026-11-20T00:00:00+08:00",
+      "tags": [
+        "policy-update",
+        "tax & shopping"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "policy_update",
+        "category": "updates",
+        "official_source_name": "State Taxation Administration of China",
+        "official_source_url": "https://www.chinatax.gov.cn/",
+        "alternates": {
+          "en": "https://gochinadesk.com/en/updates/china-200-rmb-paperless-tax-refund-2026",
+          "zh": "https://gochinadesk.com/zh/updates/china-200-rmb-paperless-tax-refund-2026",
+          "ja": "https://gochinadesk.com/ja/updates/china-200-rmb-paperless-tax-refund-2026",
+          "ko": "https://gochinadesk.com/ko/updates/china-200-rmb-paperless-tax-refund-2026"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/updates/china-apostille-consular-legalisation-rules",
+      "url": "https://gochinadesk.com/en/updates/china-apostille-consular-legalisation-rules",
+      "title": "China Apostille, Consular Legalisation, Entry Laws & Business Expat Official Handbooks (2026 Guide)",
+      "title_zh": "外交部来华公文认证、海牙附加证明书（Apostille）、涉外法规与商务人士指引全梳理",
+      "summary": "Official MFA framework for foreign public documents used in mainland China (1-step Hague Apostille vs. 2-step Consular Legalisation), e-Apostille & online verification portals, plus plain-English China entry laws and business expat handbooks.",
+      "content_text": "Hague member documents (US, UK, Canada, Australia, Japan, Korea, EU) only need 1 Apostille—no Chinese embassy visit. Tourists don't need this, but Z-visa, marriage & business expats save weeks. Hague Apostille Member Countries (1-Step): Official documents issued by Apostille Convention members (120+ countries including the US, UK, Canada, Australia, Japan, South Korea, Singapore, and EU states) can be used directly in mainland China after receiving a single Apostille from that country's competent authority—no Chinese Embassy legalisation required. Non-Member Countries & Bilateral Exceptions (2-Step): Documents from non-member states (e.g., Thailand, Malaysia, Vietnam, UAE, Qatar) and India (bilateral non-application with China) still require home-country Foreign Ministry authentication followed by Chinese Embassy/Consulate legalisation. e-Apostille & Online Verification: China MFA provides an e-Apostille Online Application Platform (consular.mfa.gov.cn/APOSTILLE/) for eligible Chinese documents going abroad, plus an instant Legalization/Apostille Verification System (consular.mfa.gov.cn/VERIFY/#/hcRzYyAdSgcx). Official Legal & Business Expat Handbooks Published: MFA's Visiting China portal also consolidates China's Exit and Entry Administration Law, Foreigner Regulations, Guide to Payment Services in China, and Guide to Working and Living in China for Business Expatriates—all distilled into our 3 new plain-English guides below.",
+      "date_published": "2026-07-13T00:00:00+08:00",
+      "date_modified": "2026-07-13T00:00:00+08:00",
+      "tags": [
+        "policy-update",
+        "document & law"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "policy_update",
+        "category": "updates",
+        "official_source_name": "Ministry of Foreign Affairs — Consular Legalisation / Apostillisation to China",
+        "official_source_url": "https://cs.mfa.gov.cn/lh/lsrz_149494/lzg/202607/t20260713_11981406.html",
+        "alternates": {
+          "en": "https://gochinadesk.com/en/updates/china-apostille-consular-legalisation-rules",
+          "zh": "https://gochinadesk.com/zh/updates/china-apostille-consular-legalisation-rules",
+          "ja": "https://gochinadesk.com/ja/updates/china-apostille-consular-legalisation-rules",
+          "ko": "https://gochinadesk.com/ko/updates/china-apostille-consular-legalisation-rules"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/tools/visa-checker",
+      "url": "https://gochinadesk.com/en/tools/visa-checker",
+      "title": "Visa-Free & 240-Hour Transit Route Checker",
+      "title_zh": "免签资格与 240 小时过境路线检查器",
+      "summary": "Check China visa free 30-day eligibility and China transit visa (240h) A→China→C routes, 65 ports, restricted cities & your exact exit deadline.",
+      "content_text": "Check China visa free 30-day eligibility and China transit visa (240h) A→China→C routes, 65 ports, restricted cities & your exact exit deadline.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "interactive-tool",
+        "visa"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "tool",
+        "category": "tools",
+        "related_guides": [
+          "https://gochinadesk.com/en/guides/visa-free-countries",
+          "https://gochinadesk.com/en/guides/240-hour-transit",
+          "https://gochinadesk.com/en/guides/online-arrival-card"
+        ],
+        "alternates": {
+          "en": "https://gochinadesk.com/en/tools/visa-checker",
+          "zh": "https://gochinadesk.com/zh/tools/visa-checker",
+          "ja": "https://gochinadesk.com/ja/tools/visa-checker",
+          "ko": "https://gochinadesk.com/ko/tools/visa-checker"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/tools/payment-fee-calculator",
+      "url": "https://gochinadesk.com/en/tools/payment-fee-calculator",
+      "title": "China Payments Setup & ¥200 Fee Calculator",
+      "title_zh": "支付绑卡图解与 200 元手续费计算器",
+      "summary": "Step-by-step setup for Alipay, WeChat Pay, TenPayGo & Nihao China, plus a ¥200 3% foreign-card fee calculator and QR payment troubleshooting guide.",
+      "content_text": "Step-by-step setup for Alipay, WeChat Pay, TenPayGo & Nihao China, plus a ¥200 3% foreign-card fee calculator and QR payment troubleshooting guide.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "interactive-tool",
+        "pay"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "tool",
+        "category": "tools",
+        "related_guides": [
+          "https://gochinadesk.com/en/guides/alipay-wechat-pay",
+          "https://gochinadesk.com/en/guides/atm-cash-dcc"
+        ],
+        "alternates": {
+          "en": "https://gochinadesk.com/en/tools/payment-fee-calculator",
+          "zh": "https://gochinadesk.com/zh/tools/payment-fee-calculator",
+          "ja": "https://gochinadesk.com/ja/tools/payment-fee-calculator",
+          "ko": "https://gochinadesk.com/ko/tools/payment-fee-calculator"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/tools/ticket-alarm",
+      "url": "https://gochinadesk.com/en/tools/ticket-alarm",
+      "title": "Attraction Ticket Release Alarm & Time Zone Converter",
+      "title_zh": "景点放票闹钟与时区换算器",
+      "summary": "Find when tickets go on sale in your local time, check closed days and Golden Week, and add a calendar alarm.",
+      "content_text": "Find when tickets go on sale in your local time, check closed days and Golden Week, and add a calendar alarm.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "interactive-tool",
+        "ticket"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "tool",
+        "category": "tools",
+        "related_guides": [
+          "https://gochinadesk.com/en/guides/attraction-tickets",
+          "https://gochinadesk.com/en/guides/when-to-go"
+        ],
+        "alternates": {
+          "en": "https://gochinadesk.com/en/tools/ticket-alarm",
+          "zh": "https://gochinadesk.com/zh/tools/ticket-alarm",
+          "ja": "https://gochinadesk.com/ja/tools/ticket-alarm",
+          "ko": "https://gochinadesk.com/ko/tools/ticket-alarm"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/tools/esim-calculator",
+      "url": "https://gochinadesk.com/en/tools/esim-calculator",
+      "title": "Internet Plan & eSIM Data Calculator",
+      "title_zh": "上网方案与 eSIM 流量计算器",
+      "summary": "Compare the best eSIM for China vs. China VPN options, estimate your GB pack (3GB–100GB) for WhatsApp & Google, and save an offline activation card.",
+      "content_text": "Compare the best eSIM for China vs. China VPN options, estimate your GB pack (3GB–100GB) for WhatsApp & Google, and save an offline activation card.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "interactive-tool",
+        "wifi"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "tool",
+        "category": "tools",
+        "related_guides": [
+          "https://gochinadesk.com/en/guides/internet-esim",
+          "https://gochinadesk.com/en/guides/essential-apps"
+        ],
+        "alternates": {
+          "en": "https://gochinadesk.com/en/tools/esim-calculator",
+          "zh": "https://gochinadesk.com/zh/tools/esim-calculator",
+          "ja": "https://gochinadesk.com/ja/tools/esim-calculator",
+          "ko": "https://gochinadesk.com/ko/tools/esim-calculator"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/tools/china-metro-maps",
+      "url": "https://gochinadesk.com/en/tools/china-metro-maps",
+      "title": "All China Metro Maps (49 Cities HD)",
+      "title_zh": "中国全部城市地铁线路图大全（中英高清）",
+      "summary": "Browse zoomable English & Chinese subway maps for 49 Chinese cities, foreign Visa/MC tap status, fares and key tourist lines in one place.",
+      "content_text": "Browse zoomable English & Chinese subway maps for 49 Chinese cities, foreign Visa/MC tap status, fares and key tourist lines in one place.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "interactive-tool",
+        "car"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "tool",
+        "category": "tools",
+        "related_guides": [
+          "https://gochinadesk.com/en/guides/metro-didi-maps",
+          "https://gochinadesk.com/en/guides/airports",
+          "https://gochinadesk.com/en/guides/high-speed-trains"
+        ],
+        "alternates": {
+          "en": "https://gochinadesk.com/en/tools/china-metro-maps",
+          "zh": "https://gochinadesk.com/zh/tools/china-metro-maps",
+          "ja": "https://gochinadesk.com/ja/tools/china-metro-maps",
+          "ko": "https://gochinadesk.com/ko/tools/china-metro-maps"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/tools/packing-checklist",
+      "url": "https://gochinadesk.com/en/tools/packing-checklist",
+      "title": "72-Hour Pre-Flight Personalized Checklist",
+      "title_zh": "出发前 72 小时个性化清单",
+      "summary": "A checklist built for your phone, travel month and who you travel with. Progress is saved on your device.",
+      "content_text": "A checklist built for your phone, travel month and who you travel with. Progress is saved on your device.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "interactive-tool",
+        "check"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "tool",
+        "category": "tools",
+        "related_guides": [
+          "https://gochinadesk.com/en/guides/alipay-wechat-pay",
+          "https://gochinadesk.com/en/guides/internet-esim",
+          "https://gochinadesk.com/en/guides/when-to-go"
+        ],
+        "alternates": {
+          "en": "https://gochinadesk.com/en/tools/packing-checklist",
+          "zh": "https://gochinadesk.com/zh/tools/packing-checklist",
+          "ja": "https://gochinadesk.com/ja/tools/packing-checklist",
+          "ko": "https://gochinadesk.com/ko/tools/packing-checklist"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/tools/allergy-card",
+      "url": "https://gochinadesk.com/en/tools/allergy-card",
+      "title": "Chinese Food Allergy & Diet Card + Bubble Tea Card",
+      "title_zh": "中文食物过敏与饮食卡 + 奶茶点单卡",
+      "summary": "Build a clear Chinese-English allergy communication card naming exact ingredients and oils to avoid. Show it full screen.",
+      "content_text": "Build a clear Chinese-English allergy communication card naming exact ingredients and oils to avoid. Show it full screen.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "interactive-tool",
+        "food"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "tool",
+        "category": "tools",
+        "related_guides": [
+          "https://gochinadesk.com/en/guides/food-ordering-allergies",
+          "https://gochinadesk.com/en/guides/bubble-tea-coffee"
+        ],
+        "alternates": {
+          "en": "https://gochinadesk.com/en/tools/allergy-card",
+          "zh": "https://gochinadesk.com/zh/tools/allergy-card",
+          "ja": "https://gochinadesk.com/ja/tools/allergy-card",
+          "ko": "https://gochinadesk.com/ko/tools/allergy-card"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/tools/rescue-cards",
+      "url": "https://gochinadesk.com/en/tools/rescue-cards",
+      "title": "Pharmacy Lookup & Emergency Show-Cards",
+      "title_zh": "药店查询与紧急求助卡",
+      "summary": "Pick a symptom to show the pharmacist the Chinese generic drug name, plus 5 full-screen rescue cards.",
+      "content_text": "Pick a symptom to show the pharmacist the Chinese generic drug name, plus 5 full-screen rescue cards.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "interactive-tool",
+        "sos"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "tool",
+        "category": "tools",
+        "related_guides": [
+          "https://gochinadesk.com/en/guides/safety-health"
+        ],
+        "alternates": {
+          "en": "https://gochinadesk.com/en/tools/rescue-cards",
+          "zh": "https://gochinadesk.com/zh/tools/rescue-cards",
+          "ja": "https://gochinadesk.com/ja/tools/rescue-cards",
+          "ko": "https://gochinadesk.com/ko/tools/rescue-cards"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/tools/powerbank-airport",
+      "url": "https://gochinadesk.com/en/tools/powerbank-airport",
+      "title": "Power Bank CCC Checker & Airport Transfer Time",
+      "title_zh": "充电宝 CCC 自检与机场换乘时间",
+      "summary": "Verify if your power bank meets China's 2026 domestic flight limit (≤100Wh + oval CCC mark) in 3 seconds, plus airport-to-airport transfer times.",
+      "content_text": "Verify if your power bank meets China's 2026 domestic flight limit (≤100Wh + oval CCC mark) in 3 seconds, plus airport-to-airport transfer times.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "interactive-tool",
+        "battery"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "tool",
+        "category": "tools",
+        "related_guides": [
+          "https://gochinadesk.com/en/guides/domestic-flights",
+          "https://gochinadesk.com/en/guides/airports"
+        ],
+        "alternates": {
+          "en": "https://gochinadesk.com/en/tools/powerbank-airport",
+          "zh": "https://gochinadesk.com/zh/tools/powerbank-airport",
+          "ja": "https://gochinadesk.com/ja/tools/powerbank-airport",
+          "ko": "https://gochinadesk.com/ko/tools/powerbank-airport"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/tools/tax-refund-calculator",
+      "url": "https://gochinadesk.com/en/tools/tax-refund-calculator",
+      "title": "Tax Refund Calculator (Instant Refund)",
+      "title_zh": "离境退税计算器（即买即退）",
+      "summary": "Calculate how much China tax refund (9% net back on 11% VAT) you get from ¥200 minimum spend, including instant refund and airport customs rules.",
+      "content_text": "Calculate how much China tax refund (9% net back on 11% VAT) you get from ¥200 minimum spend, including instant refund and airport customs rules.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "interactive-tool",
+        "receipt"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "tool",
+        "category": "tools",
+        "related_guides": [
+          "https://gochinadesk.com/en/guides/shopping-tax-refund"
+        ],
+        "alternates": {
+          "en": "https://gochinadesk.com/en/tools/tax-refund-calculator",
+          "zh": "https://gochinadesk.com/zh/tools/tax-refund-calculator",
+          "ja": "https://gochinadesk.com/ja/tools/tax-refund-calculator",
+          "ko": "https://gochinadesk.com/ko/tools/tax-refund-calculator"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/tools/currency-converter",
+      "url": "https://gochinadesk.com/en/tools/currency-converter",
+      "title": "Currency Converter (CNY)",
+      "title_zh": "汇率换算（人民币）",
+      "summary": "Convert CNY to USD, EUR, GBP, AUD, JPY & KRW in seconds for your China trip, adjust rates to match your bank, and avoid ATM DCC exchange markups.",
+      "content_text": "Convert CNY to USD, EUR, GBP, AUD, JPY & KRW in seconds for your China trip, adjust rates to match your bank, and avoid ATM DCC exchange markups.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "interactive-tool",
+        "coins"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "tool",
+        "category": "tools",
+        "related_guides": [
+          "https://gochinadesk.com/en/guides/alipay-wechat-pay",
+          "https://gochinadesk.com/en/guides/atm-cash-dcc"
+        ],
+        "alternates": {
+          "en": "https://gochinadesk.com/en/tools/currency-converter",
+          "zh": "https://gochinadesk.com/zh/tools/currency-converter",
+          "ja": "https://gochinadesk.com/ja/tools/currency-converter",
+          "ko": "https://gochinadesk.com/ko/tools/currency-converter"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/tools/taxi-card",
+      "url": "https://gochinadesk.com/en/tools/taxi-card",
+      "title": "Taxi Address Card",
+      "title_zh": "打车地址卡",
+      "summary": "Paste your hotel's Chinese name and address and show it full screen to the driver.",
+      "content_text": "Paste your hotel's Chinese name and address and show it full screen to the driver.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "interactive-tool",
+        "car"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "tool",
+        "category": "tools",
+        "related_guides": [
+          "https://gochinadesk.com/en/guides/metro-didi-maps"
+        ],
+        "alternates": {
+          "en": "https://gochinadesk.com/en/tools/taxi-card",
+          "zh": "https://gochinadesk.com/zh/tools/taxi-card",
+          "ja": "https://gochinadesk.com/ja/tools/taxi-card",
+          "ko": "https://gochinadesk.com/ko/tools/taxi-card"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/tools/phrasebook",
+      "url": "https://gochinadesk.com/en/tools/phrasebook",
+      "title": "Phrasebook — Tap to Show",
+      "title_zh": "常用语卡——点击展示",
+      "summary": "Useful phrases for food, transport, shopping and emergencies. Tap a card to show it full screen.",
+      "content_text": "Useful phrases for food, transport, shopping and emergencies. Tap a card to show it full screen.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "interactive-tool",
+        "lang"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "tool",
+        "category": "tools",
+        "related_guides": [
+          "https://gochinadesk.com/en/guides/food-ordering-allergies",
+          "https://gochinadesk.com/en/guides/safety-health"
+        ],
+        "alternates": {
+          "en": "https://gochinadesk.com/en/tools/phrasebook",
+          "zh": "https://gochinadesk.com/zh/tools/phrasebook",
+          "ja": "https://gochinadesk.com/ja/tools/phrasebook",
+          "ko": "https://gochinadesk.com/ko/tools/phrasebook"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/tools/app-checker",
+      "url": "https://gochinadesk.com/en/tools/app-checker",
+      "title": "Does X Work in China? App Checker",
+      "title_zh": "中国 App 可用性速查器（漫游 eSIM vs 酒店 Wi-Fi）",
+      "summary": "Check if WhatsApp, iMessage, Google Maps, Instagram & ChatGPT work in China on roaming eSIM vs. hotel Wi-Fi, plus the best local China alternatives.",
+      "content_text": "Check if WhatsApp, iMessage, Google Maps, Instagram & ChatGPT work in China on roaming eSIM vs. hotel Wi-Fi, plus the best local China alternatives.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "interactive-tool",
+        "wifi"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "tool",
+        "category": "tools",
+        "related_guides": [
+          "https://gochinadesk.com/en/guides/internet-esim",
+          "https://gochinadesk.com/en/guides/essential-apps",
+          "https://gochinadesk.com/en/guides/no-chinese-phone-number"
+        ],
+        "alternates": {
+          "en": "https://gochinadesk.com/en/tools/app-checker",
+          "zh": "https://gochinadesk.com/zh/tools/app-checker",
+          "ja": "https://gochinadesk.com/ja/tools/app-checker",
+          "ko": "https://gochinadesk.com/ko/tools/app-checker"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/tools/chinese-dish-decoder",
+      "url": "https://gochinadesk.com/en/tools/chinese-dish-decoder",
+      "title": "Chinese Dish Decoder & Safe Ordering Card",
+      "title_zh": "中餐防踩雷菜名解码器与全屏点单卡",
+      "summary": "Decode 60+ tricky Chinese menu names (Rolling Donkey, Lion's Head, Ants Climbing a Tree), check hidden meat broth & offal, and show full-screen Chinese to waiters.",
+      "content_text": "Decode 60+ tricky Chinese menu names (Rolling Donkey, Lion's Head, Ants Climbing a Tree), check hidden meat broth & offal, and show full-screen Chinese to waiters.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "interactive-tool",
+        "food"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "tool",
+        "category": "tools",
+        "related_guides": [
+          "https://gochinadesk.com/en/guides/food-ordering-allergies",
+          "https://gochinadesk.com/en/guides/bubble-tea-coffee",
+          "https://gochinadesk.com/en/guides/daily-realities-culture-shock"
+        ],
+        "alternates": {
+          "en": "https://gochinadesk.com/en/tools/chinese-dish-decoder",
+          "zh": "https://gochinadesk.com/zh/tools/chinese-dish-decoder",
+          "ja": "https://gochinadesk.com/ja/tools/chinese-dish-decoder",
+          "ko": "https://gochinadesk.com/ko/tools/chinese-dish-decoder"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/tools/crowd-calendar",
+      "url": "https://gochinadesk.com/en/tools/crowd-calendar",
+      "title": "2026–2027 China Holiday & Crowd Calendar",
+      "title_zh": "2026–2027 中国节假日与客流红绿灯日历",
+      "summary": "See the best time to visit China month by month in 2026–2027 with traffic-light crowd alerts for Golden Week, Chinese New Year & school holidays.",
+      "content_text": "See the best time to visit China month by month in 2026–2027 with traffic-light crowd alerts for Golden Week, Chinese New Year & school holidays.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "interactive-tool",
+        "ticket"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "tool",
+        "category": "tools",
+        "related_guides": [
+          "https://gochinadesk.com/en/guides/when-to-go",
+          "https://gochinadesk.com/en/guides/attraction-tickets",
+          "https://gochinadesk.com/en/guides/solo-travel-china"
+        ],
+        "alternates": {
+          "en": "https://gochinadesk.com/en/tools/crowd-calendar",
+          "zh": "https://gochinadesk.com/zh/tools/crowd-calendar",
+          "ja": "https://gochinadesk.com/ja/tools/crowd-calendar",
+          "ko": "https://gochinadesk.com/ko/tools/crowd-calendar"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/tools/budget-estimator",
+      "url": "https://gochinadesk.com/en/tools/budget-estimator",
+      "title": "China Daily Budget Estimator",
+      "title_zh": "中国旅游每日预算换算器",
+      "summary": "Estimate daily China travel costs for hotels, food, metro/DiDi, high-speed trains & tickets in USD, EUR, GBP, AUD, JPY, KRW or CNY across city tiers.",
+      "content_text": "Estimate daily China travel costs for hotels, food, metro/DiDi, high-speed trains & tickets in USD, EUR, GBP, AUD, JPY, KRW or CNY across city tiers.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "interactive-tool",
+        "coins"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "tool",
+        "category": "tools",
+        "related_guides": [
+          "https://gochinadesk.com/en/guides/hotels-in-china",
+          "https://gochinadesk.com/en/guides/solo-travel-china",
+          "https://gochinadesk.com/en/guides/alipay-wechat-pay"
+        ],
+        "alternates": {
+          "en": "https://gochinadesk.com/en/tools/budget-estimator",
+          "zh": "https://gochinadesk.com/zh/tools/budget-estimator",
+          "ja": "https://gochinadesk.com/ja/tools/budget-estimator",
+          "ko": "https://gochinadesk.com/ko/tools/budget-estimator"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/guides/visa-free-countries",
+      "url": "https://gochinadesk.com/en/guides/visa-free-countries",
+      "title": "China Visa-Free Countries (2026): Complete 50-Country List & Hidden Rules",
+      "title_zh": "中国免签国家（2026）：50 国完整名单、旧护照 10 年签与隐藏避坑规则",
+      "summary": "Complete China visa free list (2026–2028): 50 countries with 30-day entry (UK, Canada, Japan, Korea), 29 mutual, 57 transit-eligible & visa-run rules.",
+      "content_text": "Complete China visa free list (2026–2028): 50 countries with 30-day entry (UK, Canada, Japan, Korea), 29 mutual, 57 transit-eligible & visa-run rules. 50 countries get 30-day unilateral visa-free entry, including Japan, South Korea, Australia, EU/Schengen, plus the UK and Canada (since 17 February 2026); on 1 December 2026 MFA officially extended all 49 trial countries through 31 December 2028 (24:00). 29 countries have mutual visa exemption — but many cap you at 90 days in any 180 days. 57 countries can use 240-hour (10-day) visa-free transit; for 8 of them (incl. the USA and Mexico) it is the main visa-free option. Your stay is counted from 00:00 on the day after you arrive, not from the moment you land. Valid 10-year China visa inside an expired passport? Still valid if you carry BOTH passports and your personal details match!",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "guide",
+        "visa"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "guide",
+        "category": "visa",
+        "read_minutes": 10,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/guides/visa-free-countries",
+          "zh": "https://gochinadesk.com/zh/guides/visa-free-countries",
+          "ja": "https://gochinadesk.com/ja/guides/visa-free-countries",
+          "ko": "https://gochinadesk.com/ko/guides/visa-free-countries"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/guides/240-hour-transit",
+      "url": "https://gochinadesk.com/en/guides/240-hour-transit",
+      "title": "China 240-Hour Visa-Free Transit (2026): Rules, 65 Ports, HK Rail Trap & TIMATIC Card",
+      "title_zh": "中国 240 小时过境免签（2026）：65 口岸、香港西九龙大坑与航司 TIMATIC 救命卡",
+      "summary": "China transit visa & 240-hour visa-free rules (2026): A→China→C routing, all 65 ports, HK West Kowloon rail rules, and our TIMATIC check-in card.",
+      "content_text": "China transit visa & 240-hour visa-free rules (2026): A→China→C routing, all 65 ports, HK West Kowloon rail rules, and our TIMATIC check-in card. Only the leg immediately before and after Mainland China counts: A → Mainland China → C, and A must not equal C. Hong Kong, Macau & Taiwan count as separate regions — West Kowloon High-Speed Rail Station IS an eligible 240h entry port (since Nov 5, 2025), while ordinary Shenzhen/Zhuhai land borders (Luohu, Futian, Huanggang, Shenzhen Bay, Gongbei) are EXIT-only and NOT eligible for 240h entry! The 240 hours start at 00:00 the day after you land, so you get the rest of your arrival day free. Beware domestic technical stops (e.g. Europe → Urumqi → Chengdu): if the first stop in China is NOT one of the 65 ports, airlines will deny boarding. Carry our fullscreen Airline Check-In TIMATIC Rescue Card below + printed onward ticket & hotel confirmations in case departure airport staff don't know the 2026 rule.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "guide",
+        "visa"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "guide",
+        "category": "visa",
+        "read_minutes": 13,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/guides/240-hour-transit",
+          "zh": "https://gochinadesk.com/zh/guides/240-hour-transit",
+          "ja": "https://gochinadesk.com/ja/guides/240-hour-transit",
+          "ko": "https://gochinadesk.com/ko/guides/240-hour-transit"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/guides/china-tourist-visa-l",
+      "url": "https://gochinadesk.com/en/guides/china-tourist-visa-l",
+      "title": "China Tourist Visa (L) Guide 2026: COVA Form, US 10-Year Visa & Documents",
+      "title_zh": "2026 中国旅游签证（L 签）申请完全指南：COVA 填表、美国 10 年签与材料清单",
+      "summary": "Step-by-step 2026 China Tourist (L) Visa guide for US, Indian, Mexican, Filipino and long-stay travelers: COVA online form, document checklist, 10-year multiple-entry visa rules, fees, and L Visa vs 240-hour transit.",
+      "content_text": "Step-by-step 2026 China Tourist (L) Visa guide for US, Indian, Mexican, Filipino and long-stay travelers: COVA online form, document checklist, 10-year multiple-entry visa rules, fees, and L Visa vs 240-hour transit. Who needs an L Visa: US citizens staying >10 days (or flying round-trip A → China → A), citizens of non-visa-free countries (e.g. India, Philippines, South Africa), or 30-day visa-free citizens staying >30 days. US citizens remain eligible for 10-year multiple-entry L visas (60 days per stay), and since 2024 US L-visa applicants no longer need to submit flight tickets or hotel bookings at the embassy! Apply 1–2 months before departure: fill out the COVA form online (cova.cs.mfa.gov.cn), submit at your consular district's Embassy/Consulate (US) or CVASC (visaforchina.cn), and pick up in ~4 working days. Valid 10-year China visa inside an expired passport? Still valid if you carry BOTH passports together and your personal details match—no need to reapply!",
+      "date_modified": "2026-12-01T00:00:00+08:00",
+      "tags": [
+        "guide",
+        "visa"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "guide",
+        "category": "visa",
+        "read_minutes": 10,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/guides/china-tourist-visa-l",
+          "zh": "https://gochinadesk.com/zh/guides/china-tourist-visa-l",
+          "ja": "https://gochinadesk.com/ja/guides/china-tourist-visa-l",
+          "ko": "https://gochinadesk.com/ko/guides/china-tourist-visa-l"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/guides/special-visa-free",
+      "url": "https://gochinadesk.com/en/guides/special-visa-free",
+      "title": "Special Regional Visa-Free Schemes, Tibet Permits & Xinjiang Rules",
+      "title_zh": "特殊区域免签政策、西藏入藏函与新疆出行规则",
+      "summary": "How Hainan 30-day, cruise 15-day, and HK/Macau 144-hour visa-free schemes work, plus mandatory Tibet Travel Permit rules and Xinjiang border access.",
+      "content_text": "How Hainan 30-day, cruise 15-day, and HK/Macau 144-hour visa-free schemes work, plus mandatory Tibet Travel Permit rules and Xinjiang border access. Hainan 30-day visa-free expanded by 20 new countries from Dec 18, 2026 to 81 dedicated countries (108 total with China's nationwide visa-free policies)—covering the US, Indonesia, Vietnam, Philippines, Laos, Nepal, Jordan, Jamaica, etc., strictly within Hainan Province (with Guangzhou Baiyun 24h transit starting Feb 1, 2027). Foreign tour groups of 2+ arriving by cruise ship get 15 days visa-free via 13 cruise ports and can travel to coastal provinces and as far as Beijing. Foreign tour groups from Hong Kong or Macau (2+ via a licensed agency) get 144 hours visa-free into 9 Guangdong Greater Bay Area cities plus Shantou, or into Guilin. Tibet is off-limits to independent foreign travelers: even 30-day visa-free citizens MUST obtain a Tibet Travel Permit 15–20 days ahead through a licensed Tibetan agency. Main Xinjiang tourist cities like Urumqi, Kashgar city and Ili/Nalati are open to foreigners, but border zones like Tashkurgan and Baihaba require extra border permits.",
+      "date_modified": "2026-12-17T00:00:00+08:00",
+      "tags": [
+        "guide",
+        "visa"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "guide",
+        "category": "visa",
+        "read_minutes": 7,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/guides/special-visa-free",
+          "zh": "https://gochinadesk.com/zh/guides/special-visa-free",
+          "ja": "https://gochinadesk.com/ja/guides/special-visa-free",
+          "ko": "https://gochinadesk.com/ko/guides/special-visa-free"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/guides/online-arrival-card",
+      "url": "https://gochinadesk.com/en/guides/online-arrival-card",
+      "title": "China Online Arrival Card (NIA 12367): How Early to Fill Out & Step-by-Step Guide",
+      "title_zh": "中国外国人入境卡网上填写提前多久？2026 移民局 12367 填报全攻略",
+      "summary": "Submit your China arrival card online 24–72 hours before flight via the official free portal or WeChat 12367: step-by-step QR guide & 7 exempt groups.",
+      "content_text": "Submit your China arrival card online 24–72 hours before flight via the official free portal or WeChat 12367: step-by-step QR guide & 7 exempt groups. Launched November 20, 2025 by China's National Immigration Administration (NIA), online submission lets you skip the paper-card queue at the airport. Submit 24–72 hours before your flight on the NIA web portal (https://s.nia.gov.cn/ArrivalCardFillingPC/) or the “NIA 12367” mini-program in WeChat/Alipay. Screenshot the generated electronic QR receipt and walk straight to the staffed immigration counter upon landing — saving around 20 minutes. Forgot to fill it out online? Airport smart self-service kiosks and traditional blue-and-white paper cards are still available on arrival. Seven groups are completely exempt from filling out an Arrival Card, including 24-hour airside transit passengers and Five-Star Card holders.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "guide",
+        "visa"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "guide",
+        "category": "visa",
+        "read_minutes": 6,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/guides/online-arrival-card",
+          "zh": "https://gochinadesk.com/zh/guides/online-arrival-card",
+          "ja": "https://gochinadesk.com/ja/guides/online-arrival-card",
+          "ko": "https://gochinadesk.com/ko/guides/online-arrival-card"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/guides/arrival-immigration",
+      "url": "https://gochinadesk.com/en/guides/arrival-immigration",
+      "title": "Landing in China: Immigration, Customs & First-Hour Guide",
+      "title_zh": "落地中国第一小时：边检通关、海关与住宿登记指南",
+      "summary": "Step-by-step China airport arrival guide: documents to prepare, immigration lanes, customs channels, official taxis, 24-hour police registration & 12367.",
+      "content_text": "Step-by-step China airport arrival guide: documents to prepare, immigration lanes, customs channels, official taxis, 24-hour police registration & 12367. Keep your passport, Online Arrival Card QR screenshot, first-night hotel booking (with Chinese address) and printed onward ticket ready before reaching the counter. 240-hour transit travelers go to the dedicated 24/240-hour Temporary Entry Permit counter FIRST before regular immigration. Ignore anyone approaching you inside the arrivals hall offering a taxi — only use the official airport taxi rank, metro/rail, or DiDi inside Alipay. Hotels register you with police automatically; if you stay in a private home or with friends, you MUST register within 24 hours of arrival. If a small-city hotel front desk asks for a paper visa sticker when you entered visa-free, point to your oval entry stamp or dial 12367 (NIA 24/7 multilingual hotline).",
+      "date_modified": "2026-11-24T00:00:00+08:00",
+      "tags": [
+        "guide",
+        "visa"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "guide",
+        "category": "visa",
+        "read_minutes": 7,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/guides/arrival-immigration",
+          "zh": "https://gochinadesk.com/zh/guides/arrival-immigration",
+          "ja": "https://gochinadesk.com/ja/guides/arrival-immigration",
+          "ko": "https://gochinadesk.com/ko/guides/arrival-immigration"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/guides/china-apostille-legalisation",
+      "url": "https://gochinadesk.com/en/guides/china-apostille-legalisation",
+      "title": "China Apostille & Consular Legalisation (2026): Who Needs It, e-Apostille & Country Guide",
+      "title_zh": "中国海牙附加证明书（Apostille）与领事认证攻略（2026）：谁需要办、怎么省掉使馆跑腿",
+      "summary": "Skip the Chinese embassy queue! Plain-English 2026 guide to China's Hague Apostille vs. 2-step Consular Legalisation for degrees, criminal records, marriage/birth certificates & POAs—plus e-Apostille & online verification links.",
+      "content_text": "Skip the Chinese embassy queue! Plain-English 2026 guide to China's Hague Apostille vs. 2-step Consular Legalisation for degrees, criminal records, marriage/birth certificates & POAs—plus e-Apostille & online verification links. Short-term tourists (30-day visa-free, 240-hour transit, or standard L tourist visa) do NOT need an Apostille or consular legalisation. You only need this when using official foreign documents in China (work permit, marriage, birth, study, property POA, company setup) or Chinese documents abroad. Hague Apostille Convention countries (US, UK, Canada, Australia, Japan, South Korea, Singapore, EU, etc.): get ONE Apostille from your home country's competent authority—NO Chinese Embassy/Consulate legalisation needed anymore! Non-member countries (e.g., Thailand, Malaysia, Vietnam, UAE, Qatar) AND India (special bilateral non-application with China) still require 2-step Consular Legalisation: local Foreign Ministry authentication → Chinese Embassy/Consulate legalisation. Taking Chinese documents abroad (birth/marriage certificate, China police clearance, degree)? Notarize at a Chinese Notary Public Office (公证处) first, then get an MFA/FAO Apostille—or apply online via China's e-Apostille platform (consular.mfa.gov.cn/APOSTILLE/). Instant official authenticity check: verify any Chinese Apostille or consular legalisation certificate anytime on China's official verification portal (consular.mfa.gov.cn/VERIFY/#/hcRzYyAdSgcx).",
+      "date_modified": "2026-12-15T00:00:00+08:00",
+      "tags": [
+        "guide",
+        "visa"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "guide",
+        "category": "visa",
+        "read_minutes": 9,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/guides/china-apostille-legalisation",
+          "zh": "https://gochinadesk.com/zh/guides/china-apostille-legalisation",
+          "ja": "https://gochinadesk.com/ja/guides/china-apostille-legalisation",
+          "ko": "https://gochinadesk.com/ko/guides/china-apostille-legalisation"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/guides/china-entry-exit-laws-foreigners",
+      "url": "https://gochinadesk.com/en/guides/china-entry-exit-laws-foreigners",
+      "title": "China Entry & Exit Laws for Foreigners (2026): Overstay Fines, 24h Registration & Red Lines",
+      "title_zh": "外国人必知的中国出入境法律红线（2026）：逾期罚款、24 小时住宿登记、查护照与非法打工",
+      "summary": "Plain-English breakdown of China's Exit & Entry Administration Law and Foreigner Regulations: exact overstay penalties (¥500/day), 24h police registration, carrying your passport, illegal work traps & residence permit deadlines.",
+      "content_text": "Plain-English breakdown of China's Exit & Entry Administration Law and Foreigner Regulations: exact overstay penalties (¥500/day), 24h police registration, carrying your passport, illegal work traps & residence permit deadlines. Carry your passport (Article 38): Foreigners aged 16+ in China are legally required to carry their passport or stay/residence permit and show it if police conduct an ID check—plus trains and major sights require the physical passport anyway. 24-hour accommodation registration (Article 39): Licensed hotels register you automatically at check-in. Staying at a friend's/relative's home or unlicensed Airbnb? You MUST register online or at the local police station (派出所) within 24 hours—failure risks a warning or fine up to ¥2,000. Overstaying costs ¥500/day (Article 78): Overstaying your 30-day visa-free stay, 240-hour transit, or visa incurs a warning or ¥500/day fine (capped at ¥10,000), or 5–15 days detention in serious cases—plus potential future entry bans. Zero tolerance for illegal work (Articles 41 & 80): Paid work (teaching English, modeling, freelance gigs, paid performances, running a store) on visa-free entry, tourist (L), business (M), or student (X) visas is strictly illegal—fines ¥5,000–¥20,000, 5–15 days detention, and deportation. Long-term visa & change deadlines: Holders of Z/X1/Q1/S1/J1 visas must apply for a Residence Permit within 30 days of entry; passport number or address changes must be reported within 10 days; visa extensions must be filed at least 7 days before expiry.",
+      "date_modified": "2026-12-15T00:00:00+08:00",
+      "tags": [
+        "guide",
+        "visa"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "guide",
+        "category": "visa",
+        "read_minutes": 9,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/guides/china-entry-exit-laws-foreigners",
+          "zh": "https://gochinadesk.com/zh/guides/china-entry-exit-laws-foreigners",
+          "ja": "https://gochinadesk.com/ja/guides/china-entry-exit-laws-foreigners",
+          "ko": "https://gochinadesk.com/ko/guides/china-entry-exit-laws-foreigners"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/guides/alipay-wechat-pay",
+      "url": "https://gochinadesk.com/en/guides/alipay-wechat-pay",
+      "title": "Alipay & WeChat Pay for Foreigners (2026): Setup, ¥200 Fee & Fixes",
+      "title_zh": "外国人使用支付宝和微信支付（2026）：外卡绑定、200 元手续费与拒付解决",
+      "summary": "How to pay in China with foreign cards (2026): set up Alipay, WeChat Pay & Apple Pay tap-to-ride, avoid the ¥200 3% fee, and fix declined payments.",
+      "content_text": "How to pay in China with foreign cards (2026): set up Alipay, WeChat Pay & Apple Pay tap-to-ride, avoid the ¥200 3% fee, and fix declined payments. Alipay & WeChat Pay both support foreign Visa, Mastercard, JCB, Diners Club and Discover cards — register with your home phone number (+1/+44/+81/+82) and verify your passport before flying. Payments of ¥200 or less have 0% platform fee. Above ¥200, a 3% fee applies to the WHOLE amount — not just the part over ¥200. Your own bank may add a ~3% foreign transaction fee on top. A zero-FX card (Wise, Revolut) removes that second fee. Foreign-card accounts can only pay registered merchant QR codes — NOT personal QR codes, peer transfers or red packets. Carry ¥300–500 in backup cash. Payment failed at checkout? Switch between Alipay & WeChat Pay, check if it's a personal QR code, keep your home SIM on for 3D Secure SMS, or pay with backup cash/physical card.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "guide",
+        "money"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "guide",
+        "category": "money",
+        "read_minutes": 12,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/guides/alipay-wechat-pay",
+          "zh": "https://gochinadesk.com/zh/guides/alipay-wechat-pay",
+          "ja": "https://gochinadesk.com/ja/guides/alipay-wechat-pay",
+          "ko": "https://gochinadesk.com/ko/guides/alipay-wechat-pay"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/guides/atm-cash-dcc",
+      "url": "https://gochinadesk.com/en/guides/atm-cash-dcc",
+      "title": "ATMs, Cash & the DCC Trap in China",
+      "title_zh": "中国 ATM 取现、现金与 DCC 汇率陷阱",
+      "summary": "Which Chinese bank ATMs accept foreign cards, what to do with a 4-digit PIN, why you must always choose CNY to avoid a 5–8% DCC loss, and how much cash to carry.",
+      "content_text": "Which Chinese bank ATMs accept foreign cards, what to do with a 4-digit PIN, why you must always choose CNY to avoid a 5–8% DCC loss, and how much cash to carry. Skip physical currency-exchange bank counters: they are surprisingly hard to find, have long queues, and require passport paperwork. Withdrawing RMB directly from a Bank of China or ICBC ATM is 10× faster and gives a much better rate. Use ATMs of Bank of China, ICBC, CCB, ABC or China Merchants Bank. Look for Visa/PLUS, Mastercard/Cirrus or UnionPay logos. Your PIN has 4 digits but Chinese PINs have 6? Don't add zeros — just enter your 4 digits and press Enter. Always choose to be charged in CNY / local currency. Choosing your home currency (DCC) costs you 5–8%. Carry ¥300–500 in cash as a backup for personal QR codes, small stalls and taxis. Taxis must accept cash by law, so cash always works for a cab.",
+      "date_modified": "2026-12-01T00:00:00+08:00",
+      "tags": [
+        "guide",
+        "money"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "guide",
+        "category": "money",
+        "read_minutes": 6,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/guides/atm-cash-dcc",
+          "zh": "https://gochinadesk.com/zh/guides/atm-cash-dcc",
+          "ja": "https://gochinadesk.com/ja/guides/atm-cash-dcc",
+          "ko": "https://gochinadesk.com/ko/guides/atm-cash-dcc"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/guides/sending-money-to-china",
+      "url": "https://gochinadesk.com/en/guides/sending-money-to-china",
+      "title": "Sending Money to & from China (2026): Wise, Alipay, WeChat & Bank Wire",
+      "title_zh": "中国跨境汇款与海外汇款指南（2026）：Wise、支付宝、微信与银行电汇",
+      "summary": "The fastest, cheapest ways to send money to China (Wise direct to Alipay, WeChat Pay or UnionPay in minutes) and how foreigners legally transfer RMB out of China in 2026.",
+      "content_text": "The fastest, cheapest ways to send money to China (Wise direct to Alipay, WeChat Pay or UnionPay in minutes) and how foreigners legally transfer RMB out of China in 2026. Fastest way TO China: Send via Wise directly to a recipient's Alipay, WeChat Pay, or UnionPay card — usually arrives in minutes at the mid-market exchange rate. Alipay / WeChat personal receive limit: Chinese citizens can receive international remittances via Alipay's 'Flash Remit' (闪速收款) up to ¥50,000 per transaction (within their annual US$50,000 FX quota). Sending money OUT of China as a foreigner: Requires a Chinese bank account + official tax certificate (完税证明) & employment contract for salary, or US$500/day without tax docs. Tourists don't need to wire money to themselves: Just link your home Visa/Mastercard directly to Alipay & WeChat Pay (0% fee ≤ ¥200) or withdraw RMB at a Bank of China ATM.",
+      "date_modified": "2026-12-06T00:00:00+08:00",
+      "tags": [
+        "guide",
+        "money"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "guide",
+        "category": "money",
+        "read_minutes": 6,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/guides/sending-money-to-china",
+          "zh": "https://gochinadesk.com/zh/guides/sending-money-to-china",
+          "ja": "https://gochinadesk.com/ja/guides/sending-money-to-china",
+          "ko": "https://gochinadesk.com/ko/guides/sending-money-to-china"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/guides/internet-esim",
+      "url": "https://gochinadesk.com/en/guides/internet-esim",
+      "title": "China Internet Guide: Roaming eSIMs, Local SIMs & App Access",
+      "title_zh": "中国上网指南：国际漫游 eSIM、本地电话卡与海外 App 访问",
+      "summary": "China VPN vs. best eSIM for China (2026): compare roaming eSIMs, VPNs & local SIMs for WhatsApp, iMessage, Gmail & Google, plus data size tips.",
+      "content_text": "China VPN vs. best eSIM for China (2026): compare roaming eSIMs, VPNs & local SIMs for WhatsApp, iMessage, Gmail & Google, plus data size tips. Many international apps (Google, Gmail, WhatsApp, Instagram, YouTube) require international data roaming to work seamlessly in China. An international roaming eSIM (especially Singapore-routed for TikTok & ChatGPT) gives seamless app access with zero configuration — the best choice for most tourists. US iPhone 14 and later have no SIM tray: you cannot use a Chinese physical SIM, so buy a roaming eSIM before you fly. Check eSIM support: dial *#06# and look for an EID, and check that Carrier Lock says “No SIM restrictions”. Data needed = days × daily use × 1.2. Light use is about 0.6 GB per day.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "guide",
+        "money"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "guide",
+        "category": "money",
+        "read_minutes": 11,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/guides/internet-esim",
+          "zh": "https://gochinadesk.com/zh/guides/internet-esim",
+          "ja": "https://gochinadesk.com/ja/guides/internet-esim",
+          "ko": "https://gochinadesk.com/ko/guides/internet-esim"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/guides/essential-apps",
+      "url": "https://gochinadesk.com/en/guides/essential-apps",
+      "title": "Essential Apps for China: What to Install Before You Fly",
+      "title_zh": "中国旅游必备 App 清单：起飞前必须装好的软件",
+      "summary": "The 8 essential apps for China (Alipay, WeChat, Apple Maps/AMap, Trip.com, DiDi, 12306, Translate/Pleco, Sherpa's), Android Play warning & offline packs.",
+      "content_text": "The 8 essential apps for China (Alipay, WeChat, Apple Maps/AMap, Trip.com, DiDi, 12306, Translate/Pleco, Sherpa's), Android Play warning & offline packs. Alipay and WeChat are non-negotiable: they handle payments, metro QR codes, DiDi taxis, shared bikes, restaurant menus and the NIA 12367 arrival card. Do NOT rely on Google Maps in China — it is blocked and has inaccurate GPS offsets. Use Apple Maps on iPhone or AMap Global (English) on Android/iOS. Android users MUST install and update every app before boarding — Google Play Store is inaccessible inside China unless you are on a roaming eSIM. Use DiDi directly inside Alipay in English (no +86 phone number needed) and Sherpa's for English food delivery in Shanghai, Beijing, Suzhou and Hangzhou. Download offline Chinese translation packs in Google Translate / Apple Translate and offline dictionary data in Pleco before leaving home.",
+      "date_modified": "2026-11-24T00:00:00+08:00",
+      "tags": [
+        "guide",
+        "money"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "guide",
+        "category": "money",
+        "read_minutes": 6,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/guides/essential-apps",
+          "zh": "https://gochinadesk.com/zh/guides/essential-apps",
+          "ja": "https://gochinadesk.com/ja/guides/essential-apps",
+          "ko": "https://gochinadesk.com/ko/guides/essential-apps"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/guides/high-speed-trains",
+      "url": "https://gochinadesk.com/en/guides/high-speed-trains",
+      "title": "China High-Speed Trains: Booking, Seat Classes, Refunds & Kids",
+      "title_zh": "中国高铁全攻略：订票、席别、退改签与儿童票",
+      "summary": "Book China high speed train tickets with your passport: 12306 vs Trip.com, Second/First/Business Class, bullet train luggage rules, refunds & kids.",
+      "content_text": "Book China high speed train tickets with your passport: 12306 vs Trip.com, Second/First/Business Class, bullet train luggage rules, refunds & kids. Tickets go on sale 15 days ahead. Book on the 12306 English app or Trip.com, with your name exactly as in your passport. Business Class is the HIGHEST class on Chinese trains (like airline First Class). Second Class is the best value. Never buy a \"No Seat\" ticket for a long trip: it costs the same as Second Class but you stand. Arrive 40–45 minutes early. Gates open about 15 minutes and close 5 minutes before departure. Foreign passports use the manual lane or passport e-gates. Refunds are free 8+ days before departure; one free change per ticket. Children under 6 ride free, but you must add the free child declaration in 12306 after buying the adult ticket.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "guide",
+        "transport"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "guide",
+        "category": "transport",
+        "read_minutes": 12,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/guides/high-speed-trains",
+          "zh": "https://gochinadesk.com/zh/guides/high-speed-trains",
+          "ja": "https://gochinadesk.com/ja/guides/high-speed-trains",
+          "ko": "https://gochinadesk.com/ko/guides/high-speed-trains"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/guides/metro-didi-maps",
+      "url": "https://gochinadesk.com/en/guides/metro-didi-maps",
+      "title": "Getting Around Chinese Cities: Maps, Subways & DiDi Without Speaking Mandarin",
+      "title_zh": "中国城市出行：地图、地铁、滴滴与出租车",
+      "summary": "Why Google Maps fails in China and what works instead: Apple Maps & AMap Global in English, DiDi China inside Alipay, and contactless subway tap.",
+      "content_text": "Why Google Maps fails in China and what works instead: Apple Maps & AMap Global in English, DiDi China inside Alipay, and contactless subway tap. Forget Google Maps: Due to China's coordinate offset (GCJ-02), Google pins shift by 100–500 m (0.1–0.3 miles) and miss new subway lines. Use Apple Maps on iPhone or AMap Global on Android. Skip Uber — Use DiDi inside Alipay: Open DiDi Travel right inside Alipay for 100% English search, upfront pricing (~$2.50–$8.00 / ¥18–58), and auto-translated driver chat — no +86 number required. Subways Cost Under $1 (¥2–10): Tap contactless Visa/Mastercard directly on Beijing & Shanghai airport/metro turnstiles, or activate an Alipay Transport QR pass in 10 seconds anywhere else. Street Taxis Use the Meter & Take Cash: Keep small bills as backup, insist on the meter, and show your destination in Chinese using the live address card below.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "guide",
+        "transport"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "guide",
+        "category": "transport",
+        "read_minutes": 6,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/guides/metro-didi-maps",
+          "zh": "https://gochinadesk.com/zh/guides/metro-didi-maps",
+          "ja": "https://gochinadesk.com/ja/guides/metro-didi-maps",
+          "ko": "https://gochinadesk.com/ko/guides/metro-didi-maps"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/guides/domestic-flights",
+      "url": "https://gochinadesk.com/en/guides/domestic-flights",
+      "title": "Flying Domestic in China (2026): The \"CCC\" Power Bank Ban & Budget Traps",
+      "title_zh": "中国国内航班：充电宝 CCC 规定与廉航陷阱",
+      "summary": "China power bank CCC rule (2026): check if your Anker or overseas battery passes domestic flight security (≤100Wh + oval CCC) & avoid 0 kg budget traps.",
+      "content_text": "China power bank CCC rule (2026): check if your Anker or overseas battery passes domestic flight security (≤100Wh + oval CCC) & avoid 0 kg budget traps. Domestic CCC Ban (Active Now) + Dec 2026 CAAC Draft Upgrade: Power banks without a crisp Chinese oval CCC mark are confiscated on China domestic flights even if ≤100Wh (max 2 units, carry-on only). CAAC's Dec 11, 2026 draft further proposes expanding checks to international flights departing China, banning ALL in-flight use (keep switch OFF), and adopting China's GB 47372-2026 standard in 2027. Easy $14 Fix: Leave expensive overseas Anker/Belkin (CE/FCC/UL only) banks at home, or buy a CCC Xiaomi fast-charging bank in China for ¥79–¥129 (~$11–$18 USD). Budget Airline Trap: Cheapest fares on Spring (9C), 9 Air & West Air include 0 kg (0 lbs) checked bags and a tiny 20×30×40 cm (7.8\"×11.8\"×15.7\") carry-on limit — standard 22\" rollers WILL be charged at the gate! Prefer the Big Four: Air China (CA), China Eastern (MU), China Southern (CZ) & Hainan (HU) include 20 kg (44 lbs) checked bags and a hot meal. Arrive 2 hours early for manual foreign passport check-in.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "guide",
+        "transport"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "guide",
+        "category": "transport",
+        "read_minutes": 6,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/guides/domestic-flights",
+          "zh": "https://gochinadesk.com/zh/guides/domestic-flights",
+          "ja": "https://gochinadesk.com/ja/guides/domestic-flights",
+          "ko": "https://gochinadesk.com/ko/guides/domestic-flights"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/guides/airports",
+      "url": "https://gochinadesk.com/en/guides/airports",
+      "title": "Where to Land in China: Top 12 International Airports & Layover Trap Guide",
+      "title_zh": "去中国飞哪个机场？中国 12 大入境国际机场进城交通与跨场转机陷阱",
+      "summary": "Deciding where to land in China? Compare China's 12 main arrival airports (Shanghai PVG, Beijing PEK/PKX, Guangzhou CAN, Chengdu TFU, Hong Kong HKG): exact CNY/USD downtown transit, 24/7 foreigner desks & dual-airport layover minimums.",
+      "content_text": "Deciding where to land in China? Compare China's 12 main arrival airports (Shanghai PVG, Beijing PEK/PKX, Guangzhou CAN, Chengdu TFU, Hong Kong HKG): exact CNY/USD downtown transit, 24/7 foreigner desks & dual-airport layover minimums. Tap Foreign Visa/Mastercard at Airport Trains: Shanghai Maglev (¥40 / ~$5.50), Beijing Capital Express (¥25 / ~$3.50) & Daxing Express (¥35 / ~$4.90) accept contactless cards directly at the gate. 24/7 Foreigner Service Desks: PVG (T1/T2), PEK (T2/T3) and CAN (T2) have One-Stop Visitor Desks right opposite international arrivals to help set up Alipay, SIMs & transit cards. Dual-Airport Layover Traps: Shanghai PVG↔SHA (60 km / 37 mi) needs ≥4.5–5h, Chengdu TFU↔CTU (70 km / 43 mi) needs ≥5–5.5h, and Beijing PKX↔PEK (85 km / 53 mi) needs ≥6h. Hong Kong (HKG) Money-Saving Shortcut: Fly into HKG → take the 30-min airside ferry to Shenzhen Shekou or the 14-min West Kowloon bullet train to Futian — both support 30-day visa-free & 240h transit!",
+      "date_modified": "2026-12-01T00:00:00+08:00",
+      "tags": [
+        "guide",
+        "transport"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "guide",
+        "category": "transport",
+        "read_minutes": 8,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/guides/airports",
+          "zh": "https://gochinadesk.com/zh/guides/airports",
+          "ja": "https://gochinadesk.com/ja/guides/airports",
+          "ko": "https://gochinadesk.com/ko/guides/airports"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/guides/shared-bikes",
+      "url": "https://gochinadesk.com/en/guides/shared-bikes",
+      "title": "How to Rent Shared Bikes in China (HelloRide, Meituan & Qingju)",
+      "title_zh": "2026 中国共享单车扫码骑车教程：哈啰、美团、滴滴青桔 3 步免押金解锁",
+      "summary": "Unlock blue HelloRide, yellow Meituan and green DiDi Qingju bikes in China for ¥1.5–2 per 30 min using Alipay or WeChat—plus white 'P' parking box rules, fine appeals and best rides.",
+      "content_text": "Unlock blue HelloRide, yellow Meituan and green DiDi Qingju bikes in China for ¥1.5–2 per 30 min using Alipay or WeChat—plus white 'P' parking box rules, fine appeals and best rides. Three colors on every street: Blue = HelloRide (哈啰), Yellow = Meituan (美团), Green = DiDi Qingju (滴滴青桔). No separate Chinese bike app is needed. Scan the handlebar QR code with Alipay (or WeChat for yellow Meituan bikes), authorize your foreign phone number, and ride for ¥1.5–2 per 30 minutes (~US$0.25). Always park inside painted white 'P' bike boxes (and face the same direction in Bluetooth-fenced scenic zones), then tap Lock in the app to avoid ¥15–30 relocation fines. Shared e-bikes require a helmet and are not available in central Beijing or central Shanghai.",
+      "date_modified": "2026-12-15T00:00:00+08:00",
+      "tags": [
+        "guide",
+        "transport"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "guide",
+        "category": "transport",
+        "read_minutes": 6,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/guides/shared-bikes",
+          "zh": "https://gochinadesk.com/zh/guides/shared-bikes",
+          "ja": "https://gochinadesk.com/ja/guides/shared-bikes",
+          "ko": "https://gochinadesk.com/ko/guides/shared-bikes"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/guides/driving-in-china",
+      "url": "https://gochinadesk.com/en/guides/driving-in-china",
+      "title": "Driving in China as a Foreigner: Temporary Permit (No Test, 1 Hour)",
+      "title_zh": "外国人在中国自驾攻略：免考 1 小时办临时驾照（不认国际驾照）",
+      "summary": "China does NOT accept an International Driving Permit (IDP). Learn how foreigners get a legal ¥10 Temporary Driving Permit in 1 hour at airports with no test.",
+      "content_text": "China does NOT accept an International Driving Permit (IDP). Learn how foreigners get a legal ¥10 Temporary Driving Permit in 1 hour at airports with no test. China does NOT recognize the International Driving Permit (IDP). Driving with only a foreign license + IDP is unlicensed driving and can result in up to 15 days of administrative detention. Short-term visitors can legally drive by getting a Temporary Driving Permit (临时机动车驾驶许可)—NO written test, NO road test, ~1 hour, and only ¥10. Apply right after landing at Shanghai Pudong Airport (PVG T1/T2), Beijing Capital (PEK) / Daxing (PKX) airport service points, or Sanya / Haikou vehicle administration offices. Valid for C1/C2 small passenger cars for up to 3 months (matching your stay); rent legally nationwide from eHi Car Rental (一嗨租车) or Zuche (神州租车).",
+      "date_modified": "2026-11-24T00:00:00+08:00",
+      "tags": [
+        "guide",
+        "transport"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "guide",
+        "category": "transport",
+        "read_minutes": 6,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/guides/driving-in-china",
+          "zh": "https://gochinadesk.com/zh/guides/driving-in-china",
+          "ja": "https://gochinadesk.com/ja/guides/driving-in-china",
+          "ko": "https://gochinadesk.com/ko/guides/driving-in-china"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/guides/hong-kong-to-mainland",
+      "url": "https://gochinadesk.com/en/guides/hong-kong-to-mainland",
+      "title": "Hong Kong to Mainland China Border Crossing & 240h Transit Guide (2026)",
+      "title_zh": "香港到中国内地通关与 240 小时过境免签完全指南（2026 最新）",
+      "summary": "How to cross from Hong Kong to Mainland China in 2026: West Kowloon HSR Juxtaposed Control (now a 240h transit entry port!), Luohu/Futian/Shenzhen Bay land ports, HKG SkyPier ferry to Shekou, customs, and eSIM/Alipay handover.",
+      "content_text": "How to cross from Hong Kong to Mainland China in 2026: West Kowloon HSR Juxtaposed Control (now a 240h transit entry port!), Luohu/Futian/Shenzhen Bay land ports, HKG SkyPier ferry to Shekou, customs, and eSIM/Alipay handover. Major update: Hong Kong West Kowloon High-Speed Rail Station became an eligible 240-hour visa-free transit ENTRY port on Nov 5, 2025—just remember your onward ticket out of Mainland China must go to a third country/region (NOT back to Hong Kong). Land crossings (Luohu, Futian, Huanggang, Shenzhen Bay, Gongbei) are EXIT-ONLY for 240h transit—you cannot enter on 240h transit there, though they work smoothly for 30-day visa-free passports and L tourist visas. Landing at HKG Airport and heading straight to Shenzhen/Guangzhou? Take the SkyPier Ferry to Shenzhen Shekou Port airside—you skip Hong Kong immigration completely, bags transfer automatically, and Shekou allows 240h transit entry. Use a Greater China (Mainland + HK + Macau) roaming eSIM so your data switches automatically at the border, and switch from Octopus Card + Google Maps in HK to Alipay + Amap/Apple Maps once in Shenzhen.",
+      "date_modified": "2026-12-01T00:00:00+08:00",
+      "tags": [
+        "guide",
+        "transport"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "guide",
+        "category": "transport",
+        "read_minutes": 8,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/guides/hong-kong-to-mainland",
+          "zh": "https://gochinadesk.com/zh/guides/hong-kong-to-mainland",
+          "ja": "https://gochinadesk.com/ja/guides/hong-kong-to-mainland",
+          "ko": "https://gochinadesk.com/ko/guides/hong-kong-to-mainland"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/guides/food-ordering-allergies",
+      "url": "https://gochinadesk.com/en/guides/food-ordering-allergies",
+      "title": "Ordering Food & Food Allergies in China: Chef-Proof Chinese Cards",
+      "title_zh": "在中国点餐与食物过敏指南：主厨级中文忌口卡",
+      "summary": "Why generic translation apps fail for peanut oil and gluten in soy sauce, plus 13 chef-proof Chinese allergy and diet cards and QR table ordering tips.",
+      "content_text": "Why generic translation apps fail for peanut oil and gluten in soy sauce, plus 13 chef-proof Chinese allergy and diet cards and QR table ordering tips. Machine translation fails in Chinese kitchens: chefs rarely know the medical word 'gluten' (麸质) and still pour wheat-brewed soy sauce into the wok. Hidden allergens are everywhere: peanut oil in stir-fries, oyster sauce in 'vegetable' dishes, pork lard in noodles and greens, and wheat in soy sauce, doubanjiang and dark vinegar. Show a chef-proof Chinese card that names the exact banned sauces and oils, not just Western medical labels. Most restaurants use QR codes stuck to the table—scan with Alipay or WeChat, use the built-in translator, and show your allergy card before the kitchen starts cooking.",
+      "date_modified": "2026-12-01T00:00:00+08:00",
+      "tags": [
+        "guide",
+        "food"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "guide",
+        "category": "food",
+        "read_minutes": 8,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/guides/food-ordering-allergies",
+          "zh": "https://gochinadesk.com/zh/guides/food-ordering-allergies",
+          "ja": "https://gochinadesk.com/ja/guides/food-ordering-allergies",
+          "ko": "https://gochinadesk.com/ko/guides/food-ordering-allergies"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/guides/bubble-tea-coffee",
+      "url": "https://gochinadesk.com/en/guides/bubble-tea-coffee",
+      "title": "Ordering Bubble Tea & Coffee in China: Chains, Ice & Sugar Guide",
+      "title_zh": "中国奶茶与咖啡点单指南：必喝连锁、冰量与甜度词典",
+      "summary": "How to order at Luckin Coffee, CHAGEE, HEYTEA and MIXUE via mini-programs, with the full Chinese ice and sweetness dictionary and a tap-to-show order card.",
+      "content_text": "How to order at Luckin Coffee, CHAGEE, HEYTEA and MIXUE via mini-programs, with the full Chinese ice and sweetness dictionary and a tap-to-show order card. Four must-try chains: Luckin Coffee (Coconut Latte), CHAGEE (Jasmine Green Milk Tea), HEYTEA (Juicy Grape), and MIXUE (¥4 Lemonade). Almost all Chinese tea and coffee chains expect you to order ahead on an Alipay or WeChat mini-program and pick up by number. Go for 少冰 (Less Ice) and 三分糖 (30% Sugar) or 五分糖 (50% Sugar) so you do not end up with a boiling hot, 100% sugar drink. In a hurry? Show our full-screen Chinese order card at the counter and staff will help you place the order.",
+      "date_modified": "2026-11-24T00:00:00+08:00",
+      "tags": [
+        "guide",
+        "food"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "guide",
+        "category": "food",
+        "read_minutes": 5,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/guides/bubble-tea-coffee",
+          "zh": "https://gochinadesk.com/zh/guides/bubble-tea-coffee",
+          "ja": "https://gochinadesk.com/ja/guides/bubble-tea-coffee",
+          "ko": "https://gochinadesk.com/ko/guides/bubble-tea-coffee"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/guides/food-delivery-luggage",
+      "url": "https://gochinadesk.com/en/guides/food-delivery-luggage",
+      "title": "Food Delivery Without a +86 Number & Luggage Shipping in China",
+      "title_zh": "没 +86 手机号点外卖与行李同城/跨城寄送指南",
+      "summary": "3 ways foreigners can order late-night food delivery without a +86 phone number, plus same-city and ¥50–90 inter-city SF Express luggage delivery.",
+      "content_text": "3 ways foreigners can order late-night food delivery without a +86 phone number, plus same-city and ¥50–90 inter-city SF Express luggage delivery. For quick late-night food, 24-hour 7-Eleven, FamilyMart (全家) and Lawson (罗森) sell hot oden, heated bento boxes and snacks on almost every block. No +86 number? Use Sherpa's (English app in Shanghai/Beijing/Suzhou/Hangzhou), ask your hotel front desk to order on Meituan, or use Ele.me inside Alipay with a Chinese no-call note. China's luggage delivery is faster and cheaper than Japan's Takkyubin: same-city hotel-to-hotel takes 2–4 hours via SF Intra-city or Shansong. Ship a 20 kg suitcase between cities via SF Express (顺丰速运) for just ¥50–90 (under US$12) before hiking Huangshan, Zhangjiajie or Huashan.",
+      "date_modified": "2026-12-01T00:00:00+08:00",
+      "tags": [
+        "guide",
+        "food"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "guide",
+        "category": "food",
+        "read_minutes": 6,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/guides/food-delivery-luggage",
+          "zh": "https://gochinadesk.com/zh/guides/food-delivery-luggage",
+          "ja": "https://gochinadesk.com/ja/guides/food-delivery-luggage",
+          "ko": "https://gochinadesk.com/ko/guides/food-delivery-luggage"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/guides/shopping-tax-refund",
+      "url": "https://gochinadesk.com/en/guides/shopping-tax-refund",
+      "title": "China Tax Refund (2026): ¥200 Instant Refund, DJI & What to Buy",
+      "title_zh": "中国购物与 2026 离境退税（即买即退）及砍价指南",
+      "summary": "China 200 RMB minimum tax refund guide (2026): 11% VAT rate minus ~2% agency fee = ~9% net back. Instant mall refund via Alipay, July 2026 paperless rules & airport customs steps.",
+      "content_text": "China 200 RMB minimum tax refund guide (2026): 11% VAT rate minus ~2% agency fee = ~9% net back. Instant mall refund via Alipay, July 2026 paperless rules & airport customs steps. Ultra-low threshold: spend ¥200+ (~US$28) at the same Tax Free store on the same day to qualify (if your continuous stay in China is ≤183 days). Refund rates are 11% (most goods) or 8%, minus ~2% agency fee—so you pocket ~9% (or ~6%) net. A ¥4,000 DJI camera returns about ¥360 (~$50). Instant Tax Refund (即买即退) in major malls lets you receive RMB via Alipay or cash on the spot with a credit card pre-authorization. From July 1, 2026, refunds are paperless with smart spot checks under ¥10,000—but you MUST still depart within 90 days and complete customs verification BEFORE checking your luggage.",
+      "date_modified": "2026-12-15T00:00:00+08:00",
+      "tags": [
+        "guide",
+        "food"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "guide",
+        "category": "food",
+        "read_minutes": 7,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/guides/shopping-tax-refund",
+          "zh": "https://gochinadesk.com/zh/guides/shopping-tax-refund",
+          "ja": "https://gochinadesk.com/ja/guides/shopping-tax-refund",
+          "ko": "https://gochinadesk.com/ko/guides/shopping-tax-refund"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/guides/hotels-in-china",
+      "url": "https://gochinadesk.com/en/guides/hotels-in-china",
+      "title": "Booking Hotels in China for Foreigners (2026): Foreign-Guest Rules, Deposits & Check-In",
+      "title_zh": "外国人中国订酒店与住宿指南（2026）：外宾资质筛选、前台登记与避坑",
+      "summary": "Book China hotels for foreigners without check-in refusal: Trip.com vs Booking/Agoda, real guest photos, smoke/window checks & 24h passport registration.",
+      "content_text": "Book China hotels for foreigners without check-in refusal: Trip.com vs Booking/Agoda, real guest photos, smoke/window checks & 24h passport registration. Always verify foreign-guest eligibility before booking budget hotels or guesthouses — Trip.com filters foreign-friendly properties automatically, whereas Booking/Agoda occasionally list small inns that cannot register foreign passports. When hotel staff scan or photograph your passport and entry stamp, that is the mandatory 24-hour police registration — 100% normal and legal, and it means you do NOT have to visit a police station yourself. Staying at a friend's apartment or private short-term rental? You or your host MUST register within 24 hours via NIA's nationwide online registration service (rolled out Sept 21, 2026) or at the local police station. Major Chinese hotel chains (Atour 亚朵, Ji Hotel 全季, Orange Crystal 桔子水晶, plus international brands) offer 24/7 front desks, free bottled water, free luggage storage, and English-friendly check-in.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "guide",
+        "practical"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "guide",
+        "category": "practical",
+        "read_minutes": 7,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/guides/hotels-in-china",
+          "zh": "https://gochinadesk.com/zh/guides/hotels-in-china",
+          "ja": "https://gochinadesk.com/ja/guides/hotels-in-china",
+          "ko": "https://gochinadesk.com/ko/guides/hotels-in-china"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/guides/medications-customs-lost-phone",
+      "url": "https://gochinadesk.com/en/guides/medications-customs-lost-phone",
+      "title": "Medications, Cannabis/CBD Red Lines, Drones & Lost Phone Playbook in China (2026)",
+      "title_zh": "中国入境处方药/管制药、大麻 CBD 红线、无人机与手机丢失急救指南（2026）",
+      "summary": "Critical China legal & emergency rules most travel guides skip: controlled prescription meds (ADHD/sleeping pills/codeine), zero-tolerance cannabis & CBD laws, CAAC drone registration, and what to do if you lose your phone in China.",
+      "content_text": "Critical China legal & emergency rules most travel guides skip: controlled prescription meds (ADHD/sleeping pills/codeine), zero-tolerance cannabis & CBD laws, CAAC drone registration, and what to do if you lose your phone in China. Zero tolerance on Cannabis / THC / CBD: NEVER bring CBD gummies, hemp oil, THC vapes, or edibles into China—even if legal in Thailand, Canada, or US states. Possession carries severe detention and criminal penalties. Controlled prescription medications (ADHD meds like Adderall/Ritalin, strong sleeping pills, codeine/opioid painkillers): amphetamine-based stimulants are strictly controlled in China. Carry only personal supply in original labeled bottles + signed doctor's prescription letter, and declare at customs. Lost or stolen phone in China = losing your wallet, maps & train tickets at once: keep ¥500 emergency cash, a physical Visa/Mastercard, and a printed paper sheet with your hotel Chinese address & backup contacts. Drones (even DJI Mini <250g) must be real-name registered with CAAC (uom.caac.gov.cn) before flying, and central Beijing (within 6th Ring Road), airports, and heritage sites are strict no-fly zones.",
+      "date_modified": "2026-11-26T00:00:00+08:00",
+      "tags": [
+        "guide",
+        "practical"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "guide",
+        "category": "practical",
+        "read_minutes": 8,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/guides/medications-customs-lost-phone",
+          "zh": "https://gochinadesk.com/zh/guides/medications-customs-lost-phone",
+          "ja": "https://gochinadesk.com/ja/guides/medications-customs-lost-phone",
+          "ko": "https://gochinadesk.com/ko/guides/medications-customs-lost-phone"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/guides/no-chinese-phone-number",
+      "url": "https://gochinadesk.com/en/guides/no-chinese-phone-number",
+      "title": "Surviving China Without a Chinese (+86) Phone Number (2026 Guide)",
+      "title_zh": "没有中国 +86 手机号怎么玩转中国？（2026 实测生存指南）",
+      "summary": "Can you travel China without a +86 phone number? Yes—for 95% of your trip. Learn exact workarounds for vending machines, food delivery, free attractions, rural minibuses, plus the recycled-SIM trap.",
+      "content_text": "Can you travel China without a +86 phone number? Yes—for 95% of your trip. Learn exact workarounds for vending machines, food delivery, free attractions, rural minibuses, plus the recycled-SIM trap. You do NOT need a +86 number for the essentials: Alipay, WeChat Pay, Didi, Amap, Trip.com, and 12306 high-speed trains all register with your overseas phone number and passport. Where +86 still trips travelers up: smart vending machines & power-bank lockers (requiring Sesame Credit/WeChat Pay Score), Meituan/Dianping restaurant queues, some free attraction mini-programs (like Harbin Ice & Snow World), and rural intercity minibuses. For trips under 2–3 weeks, skipping a local SIM and using an international roaming eSIM + Ele.me (inside Alipay) + hotel front desk help is faster, cheaper, and keeps all your international apps working. CRITICAL WARNING if you do buy a short-term tourist +86 SIM: tourist numbers fail many automated SMS codes AND carriers recycle inactive numbers after you leave—ALWAYS unbind Alipay, WeChat, and bank/travel accounts before flying home.",
+      "date_modified": "2026-12-15T00:00:00+08:00",
+      "tags": [
+        "guide",
+        "practical"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "guide",
+        "category": "practical",
+        "read_minutes": 8,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/guides/no-chinese-phone-number",
+          "zh": "https://gochinadesk.com/zh/guides/no-chinese-phone-number",
+          "ja": "https://gochinadesk.com/ja/guides/no-chinese-phone-number",
+          "ko": "https://gochinadesk.com/ko/guides/no-chinese-phone-number"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/guides/daily-realities-culture-shock",
+      "url": "https://gochinadesk.com/en/guides/daily-realities-culture-shock",
+      "title": "Honest Downsides & Culture Shock in China (2026 Reality Check)",
+      "title_zh": "外国游客中国旅行避坑与文化冲击实话实说（2026 真实体验指南）",
+      "summary": "An honest, no-sugarcoating guide to China's everyday travel friction: squat toilets without paper or soap, secondhand smoke, queuing norms, 'Mall Hell', persistent sales staff, staring, and tap water.",
+      "content_text": "An honest, no-sugarcoating guide to China's everyday travel friction: squat toilets without paper or soap, secondhand smoke, queuing norms, 'Mall Hell', persistent sales staff, staring, and tap water. Always carry pocket tissues and hand sanitizer: squat toilets are still common at sights, metros, and older malls, and many public restrooms have no toilet paper and no hand soap. Need a Western seated toilet (especially 50+ travelers or bad knees)? Head to 5-star hotel lobbies, Starbucks, or the accessible/family restroom (无障碍卫生间) in modern malls—they almost always have seated toilets. Secondhand smoke is real: indoor no-smoking signs are frequently ignored in casual local restaurants, public restrooms, and train platforms—book newer non-smoking chains (Atour, Ji Hotel) and dine in modern malls to minimize exposure. Learn one magic polite refusal phrase: '不用，谢谢' (Bù yòng, xiè xie — 'No need, thank you'). It gently shuts down persistent sales staff (like at Watsons), taxi touts, and unwanted photo requests.",
+      "date_modified": "2026-12-01T00:00:00+08:00",
+      "tags": [
+        "guide",
+        "practical"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "guide",
+        "category": "practical",
+        "read_minutes": 9,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/guides/daily-realities-culture-shock",
+          "zh": "https://gochinadesk.com/zh/guides/daily-realities-culture-shock",
+          "ja": "https://gochinadesk.com/ja/guides/daily-realities-culture-shock",
+          "ko": "https://gochinadesk.com/ko/guides/daily-realities-culture-shock"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/guides/solo-travel-china",
+      "url": "https://gochinadesk.com/en/guides/solo-travel-china",
+      "title": "Solo Travel in China (2026 Survival Guide): Bookings, Solo Dining & Off-the-Beaten-Path",
+      "title_zh": "独自一人游中国完全指南（2026）：景点提前预约、一人食、结伴社交与走出北上广",
+      "summary": "Everything solo travelers need to know about China in 2026: why walk-ins fail at top sights, how to eat solo without giant banquet portions, meeting fellow travelers, going beyond Tier-1 cities, and ignoring outdated vlogs.",
+      "content_text": "Everything solo travelers need to know about China in 2026: why walk-ins fail at top sights, how to eat solo without giant banquet portions, meeting fellow travelers, going beyond Tier-1 cities, and ignoring outdated vlogs. China is one of the safest countries in the world for solo travelers (including solo female travelers)—your real challenge isn't street safety, it's advance digital booking and logistics. Spontaneous walk-ins rarely work at China's top sights: the Forbidden City, National Museum, Terracotta Warriors, Sanxingdui, and Panda Base enforce strict real-name passport quotas and sell out 3–7 days ahead. Beat giant banquet portions by eating solo-friendly staples: noodle shops, malatang (pay-by-weight hotpot), dumplings, skewers, mall food courts, 'Qing Shi' (轻食 light meals), and Ele.me solo combos. Be skeptical of English TikTok/YouTube China vlogs—many are filmed with heavy filters or repeat outdated 2019–2023 rules (like claiming foreigners can't use Alipay or need cash everywhere).",
+      "date_modified": "2026-12-01T00:00:00+08:00",
+      "tags": [
+        "guide",
+        "practical"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "guide",
+        "category": "practical",
+        "read_minutes": 8,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/guides/solo-travel-china",
+          "zh": "https://gochinadesk.com/zh/guides/solo-travel-china",
+          "ja": "https://gochinadesk.com/ja/guides/solo-travel-china",
+          "ko": "https://gochinadesk.com/ko/guides/solo-travel-china"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/guides/china-travel-scams",
+      "url": "https://gochinadesk.com/en/guides/china-travel-scams",
+      "title": "China Travel Scams & Tourist Traps (2026): Tea House, Art Student, Fruit Weight & Fake Taxis",
+      "title_zh": "2026 中国旅游防骗避坑指南：茶托酒托、假美院学生、称重果干与机场黑车",
+      "summary": "China is remarkably safe from violent crime, but tourist-area scams still target foreigners. Spot the tea house scam, art students, fruit weight traps, and fake taxis.",
+      "content_text": "China is remarkably safe from violent crime, but tourist-area scams still target foreigners. Spot the tea house scam, art students, fruit weight traps, and fake taxis. China has virtually zero violent street crime, so scams rely on friendliness and social pressure—most famously the Tea House / Bar Scam and 'Art Student' exhibition invites. Never follow a newly met stranger (from the street or a dating app) to a tea house, bar, or gallery they choose—if you want to hang out, YOU pick a known chain like Starbucks. At tourist street stalls (cut fruit, dried tea, candied snacks), confirm the total price per bag BEFORE they scoop or cut—many price per 50g (两) or per gram instead of per jin (斤 = 500g). Ignore everyone who approaches you offering a taxi inside airports or train stations; use the official taxi rank or book DiDi inside Alipay, and always double-check the zeros before paying.",
+      "date_modified": "2026-12-01T00:00:00+08:00",
+      "tags": [
+        "guide",
+        "practical"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "guide",
+        "category": "practical",
+        "read_minutes": 8,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/guides/china-travel-scams",
+          "zh": "https://gochinadesk.com/zh/guides/china-travel-scams",
+          "ja": "https://gochinadesk.com/ja/guides/china-travel-scams",
+          "ko": "https://gochinadesk.com/ko/guides/china-travel-scams"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/guides/what-to-pack-for-china",
+      "url": "https://gochinadesk.com/en/guides/what-to-pack-for-china",
+      "title": "What You Can't Easily Buy in China (2026 Packing, Plus-Size & Family Stroller Guide)",
+      "title_zh": "2026 来中国旅游必带清单：国内难买好物、大码穿搭鞋履与带娃推车指南",
+      "summary": "You can buy almost anything in China—except deodorant, tampons, non-whitening sunscreen, and US XL+/EU 45+ sizes. Plus family stroller tips and open-jaw flight strategy.",
+      "content_text": "You can buy almost anything in China—except deodorant, tampons, non-whitening sunscreen, and US XL+/EU 45+ sizes. Plus family stroller tips and open-jaw flight strategy. Pack enough deodorant/antiperspirant and tampons for your entire trip—both are notoriously hard to find in ordinary Chinese supermarkets and convenience stores. Bring your own Western sunscreen (local drugstore formulas often include whitening/tone-up pigments), and pick up a cheap ¥30–¥60 local UV parasol once you arrive. Chinese clothing runs 1–2 sizes smaller, and shoes above EU 44 / US 10.5 (men) or EU 39 / US 8 (women) are scarce on the street—pack all footwear and essentials from home (Decathlon is your best emergency backup). Traveling with kids? Skip bulky jogging strollers—bring a lightweight, one-hand collapsible travel stroller plus a baby carrier for temple stairs, hutongs, and crowded metros.",
+      "date_modified": "2026-12-01T00:00:00+08:00",
+      "tags": [
+        "guide",
+        "practical"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "guide",
+        "category": "practical",
+        "read_minutes": 8,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/guides/what-to-pack-for-china",
+          "zh": "https://gochinadesk.com/zh/guides/what-to-pack-for-china",
+          "ja": "https://gochinadesk.com/ja/guides/what-to-pack-for-china",
+          "ko": "https://gochinadesk.com/ko/guides/what-to-pack-for-china"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/guides/attraction-tickets",
+      "url": "https://gochinadesk.com/en/guides/attraction-tickets",
+      "title": "China Attraction Tickets: Release Times, Closed Days & Booking Rules",
+      "title_zh": "中国热门景点抢票攻略：放票时间表、闭馆日与避坑指南",
+      "summary": "Exact ticket release times, closed days and foreigner booking rules for China's top sights: Forbidden City, Tiananmen, Terracotta Army, Panda Base & more.",
+      "content_text": "Exact ticket release times, closed days and foreigner booking rules for China's top sights: Forbidden City, Tiananmen, Terracotta Army, Panda Base & more. Major Beijing museums (Forbidden City, National Museum, Chairman Mao Memorial Hall) and Suzhou/Shaanxi History Museums sell out in seconds — set a Beijing-time alarm. Most museums close on Mondays (except public holidays), but Shanghai Museum East and Shaanxi History Museum Qin-Han Branch close on TUESDAYS. Tiananmen Square requires a free reservation at least 1 day in advance — even if you only want to walk on the square or take a photo. Visit Chengdu Giant Panda Base on the 07:30–12:00 morning slot (enter before 08:00): once temperatures pass 26°C after 10:30, pandas retreat indoors to sleep. Carry your physical passport to every reserved site — your passport IS your ticket at the gate.",
+      "date_modified": "2026-12-01T00:00:00+08:00",
+      "tags": [
+        "guide",
+        "practical"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "guide",
+        "category": "practical",
+        "read_minutes": 9,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/guides/attraction-tickets",
+          "zh": "https://gochinadesk.com/zh/guides/attraction-tickets",
+          "ja": "https://gochinadesk.com/ja/guides/attraction-tickets",
+          "ko": "https://gochinadesk.com/ko/guides/attraction-tickets"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/guides/when-to-go",
+      "url": "https://gochinadesk.com/en/guides/when-to-go",
+      "title": "Best Time to Visit China (2026–2027) & Blackout Holidays to Avoid",
+      "title_zh": "中国最佳旅行季节（2026–2027）与四大“避雷节假日”日历",
+      "summary": "Find the best time to visit China in 2026–2027: month-by-month weather (Jan–Dec) and 4 blackout holidays (National Day, Labor Day, CNY & summer).",
+      "content_text": "Find the best time to visit China in 2026–2027: month-by-month weather (Jan–Dec) and 4 blackout holidays (National Day, Labor Day, CNY & summer). Absolute red-light blackout dates: National Day Golden Week (Oct 1–7) and Labor Day (May 1–5) — hotels triple in price and top tickets vanish. Chinese New Year dates: Feb 17, 2026 & Feb 6, 2027 (Chunyun rail rush runs ~15 days before to ~15 days after). Best sweet-spot windows: Apr 1–25, May 10–mid Jun, early–mid Sep, and Oct 12–mid Nov — crisp weather, ginkgo/autumn leaves and ~50% lower hotel rates. South China (Shanghai, Hangzhou, Chengdu, Guilin) has NO indoor central heating in winter — pack thermal base layers and thick socks. Aerosol sunscreen sprays over 150 ml are banned on Chinese high-speed trains and subways — pack sunscreen lotion or cream instead.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "guide",
+        "practical"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "guide",
+        "category": "practical",
+        "read_minutes": 7,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/guides/when-to-go",
+          "zh": "https://gochinadesk.com/zh/guides/when-to-go",
+          "ja": "https://gochinadesk.com/ja/guides/when-to-go",
+          "ko": "https://gochinadesk.com/ko/guides/when-to-go"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/guides/safety-health",
+      "url": "https://gochinadesk.com/en/guides/safety-health",
+      "title": "Safety, Health, Pharmacies & Practical Survival in China",
+      "title_zh": "中国安全防骗、药店买药、应急电话与日常生存指南",
+      "summary": "Practical China survival guide: 220V plugs, tap water, toilets, scams, clinics, 7-row OTC pharmacy drug table, emergency numbers and lost passport steps.",
+      "content_text": "Practical China survival guide: 220V plugs, tap water, toilets, scams, clinics, 7-row OTC pharmacy drug table, emergency numbers and lost passport steps. China uses 220V / 50Hz electricity (Type A & Type I plugs) — NEVER plug US or Japanese 110V single-voltage hair dryers, curling irons or straighteners into a wall outlet. China has very low violent crime, but watch out for four classic tourist scams: tea ceremony invites, art student exhibitions, fake airport taxis and overpriced rickshaws. Walk into any green-cross pharmacy (大药房) and show the Chinese generic drug name from our 7-row OTC table below — note that compound cold meds with pseudoephedrine require passport registration. Save China's key numbers: 110 (Police), 120 (Ambulance), 119 (Fire), 122 (Traffic), 12345 (Mayor's multilingual hotline) and 12367 (NIA Immigration hotline). Public squat toilets are common in older areas — look for the wheelchair-accessible / third restroom (无障碍/第三卫生间) for a Western sit-down toilet, and always carry pocket tissues.",
+      "date_modified": "2026-11-24T00:00:00+08:00",
+      "tags": [
+        "guide",
+        "practical"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "guide",
+        "category": "practical",
+        "read_minutes": 9,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/guides/safety-health",
+          "zh": "https://gochinadesk.com/zh/guides/safety-health",
+          "ja": "https://gochinadesk.com/ja/guides/safety-health",
+          "ko": "https://gochinadesk.com/ko/guides/safety-health"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/guides/working-living-china-business-expats",
+      "url": "https://gochinadesk.com/en/guides/working-living-china-business-expats",
+      "title": "Working & Living in China for Business Expats (2026): First-30-Day Setup Playbook",
+      "title_zh": "外国商务人士在华工作与生活全指南（2026）：首月落地 6 步实操手册",
+      "summary": "China work visa (Z) & expat setup guide (2026): Day-1 payments, +86 SIM, local bank account, Residence Permit, Five-Star Card & remitting salary.",
+      "content_text": "China work visa (Z) & expat setup guide (2026): Day-1 payments, +86 SIM, local bank account, Residence Permit, Five-Star Card & remitting salary. Day-1 Payment Trio (PBOC Official Guide): Link your foreign Visa/Mastercard/JCB to Alipay & WeChat Pay (0% fee ≤ ¥200), tap foreign cards at major hotels/malls & 5 metro networks, and keep ¥300–¥500 cash for small vendors. Short trip vs. relocating? For business trips under 30 days (e.g., Canton Fair / factory visits), a roaming eSIM + foreign card in Alipay is all you need. Relocating for work? Get a local +86 SIM first—then use it to open a Chinese bank account. 30-day Z-visa clock: Foreigners entering on a Z work visa must complete a local health check (if required), get their Foreigner's Work Permit card, and convert their visa into a Work-Type Residence Permit within 30 days of arrival. The 'Five-Star Card' (Foreign Permanent Resident ID): Long-term executives and permanent residents holding the upgraded 18-digit Five-Star Card can now swipe it just like a Chinese ID on 12306 trains, flights, hotels, and bank counters. Golden rule to wire your China salary home: Keep your official Tax Payment Certificate (完税证明, downloadable from the Individual Income Tax App) + labor contract + work permit—without tax proof, banks cap FX conversion at US$500/day.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "guide",
+        "practical"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "guide",
+        "category": "practical",
+        "read_minutes": 11,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/guides/working-living-china-business-expats",
+          "zh": "https://gochinadesk.com/zh/guides/working-living-china-business-expats",
+          "ja": "https://gochinadesk.com/ja/guides/working-living-china-business-expats",
+          "ko": "https://gochinadesk.com/ko/guides/working-living-china-business-expats"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/cities/beijing",
+      "url": "https://gochinadesk.com/en/cities/beijing",
+      "title": "Beijing (北京) Travel Guide",
+      "title_zh": "北京旅游攻略",
+      "summary": "China's capital: the Forbidden City, the Great Wall, hutong alleys and Peking duck. Tickets open 7 days ahead and you need your passport everywhere.",
+      "content_text": "China's capital: the Forbidden City, the Great Wall, hutong alleys and Peking duck. Tickets open 7 days ahead and you need your passport everywhere. Best time: Apr–May, Sep–Oct. Days: 3–4 days.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "city-guide",
+        "capital · beijing municipality"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "city",
+        "category": "cities",
+        "alternates": {
+          "en": "https://gochinadesk.com/en/cities/beijing",
+          "zh": "https://gochinadesk.com/zh/cities/beijing",
+          "ja": "https://gochinadesk.com/ja/cities/beijing",
+          "ko": "https://gochinadesk.com/ko/cities/beijing"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/cities/shanghai",
+      "url": "https://gochinadesk.com/en/cities/shanghai",
+      "title": "Shanghai (上海) Travel Guide",
+      "title_zh": "上海旅游攻略",
+      "summary": "China's most international city: the Bund skyline, French Concession streets and great food. Two airports, tap-card metro and easy day trips to Suzhou and Hangzhou.",
+      "content_text": "China's most international city: the Bund skyline, French Concession streets and great food. Two airports, tap-card metro and easy day trips to Suzhou and Hangzhou. Best time: Mar–May, Oct–Nov. Days: 3 days.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "city-guide",
+        "shanghai municipality"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "city",
+        "category": "cities",
+        "alternates": {
+          "en": "https://gochinadesk.com/en/cities/shanghai",
+          "zh": "https://gochinadesk.com/zh/cities/shanghai",
+          "ja": "https://gochinadesk.com/ja/cities/shanghai",
+          "ko": "https://gochinadesk.com/ko/cities/shanghai"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/cities/xian",
+      "url": "https://gochinadesk.com/en/cities/xian",
+      "title": "Xi'an (西安) Travel Guide",
+      "title_zh": "西安旅游攻略",
+      "summary": "Ancient capital and start of the Silk Road: the Terracotta Army, a complete city wall you can cycle, and amazing noodles. Book the history museum 5 days ahead.",
+      "content_text": "Ancient capital and start of the Silk Road: the Terracotta Army, a complete city wall you can cycle, and amazing noodles. Book the history museum 5 days ahead. Best time: Mar–May, Sep–Nov. Days: 2–3 days.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "city-guide",
+        "shaanxi"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "city",
+        "category": "cities",
+        "alternates": {
+          "en": "https://gochinadesk.com/en/cities/xian",
+          "zh": "https://gochinadesk.com/zh/cities/xian",
+          "ja": "https://gochinadesk.com/ja/cities/xian",
+          "ko": "https://gochinadesk.com/ko/cities/xian"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/cities/chengdu",
+      "url": "https://gochinadesk.com/en/cities/chengdu",
+      "title": "Chengdu (成都) Travel Guide",
+      "title_zh": "成都旅游攻略",
+      "summary": "Giant pandas, teahouses and spicy Sichuan food. Watch the two-airport trap (TFU vs CTU) and the 240-hour rule: only 11 Sichuan cities — no Jiuzhaigou.",
+      "content_text": "Giant pandas, teahouses and spicy Sichuan food. Watch the two-airport trap (TFU vs CTU) and the 240-hour rule: only 11 Sichuan cities — no Jiuzhaigou. Best time: Mar–Jun, Sep–Nov. Days: 3 days.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "city-guide",
+        "sichuan"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "city",
+        "category": "cities",
+        "alternates": {
+          "en": "https://gochinadesk.com/en/cities/chengdu",
+          "zh": "https://gochinadesk.com/zh/cities/chengdu",
+          "ja": "https://gochinadesk.com/ja/cities/chengdu",
+          "ko": "https://gochinadesk.com/ko/cities/chengdu"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/cities/chongqing",
+      "url": "https://gochinadesk.com/en/cities/chongqing",
+      "title": "Chongqing (重庆) Travel Guide",
+      "title_zh": "重庆旅游攻略",
+      "summary": "The “8D” mountain city: a monorail through a building, neon cliffside Hongyadong, river cableway and fiery hotpot. Cheap airport taxi; the whole city is allowed on 240h transit.",
+      "content_text": "The “8D” mountain city: a monorail through a building, neon cliffside Hongyadong, river cableway and fiery hotpot. Cheap airport taxi; the whole city is allowed on 240h transit. Best time: Mar–May, Oct–Nov. Days: 2–3 days.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "city-guide",
+        "chongqing municipality"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "city",
+        "category": "cities",
+        "alternates": {
+          "en": "https://gochinadesk.com/en/cities/chongqing",
+          "zh": "https://gochinadesk.com/zh/cities/chongqing",
+          "ja": "https://gochinadesk.com/ja/cities/chongqing",
+          "ko": "https://gochinadesk.com/ko/cities/chongqing"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/cities/guilin",
+      "url": "https://gochinadesk.com/en/cities/guilin",
+      "title": "Guilin & Yangshuo (桂林 · 阳朔) Travel Guide",
+      "title_zh": "桂林 · 阳朔旅游攻略",
+      "summary": "China's most famous landscapes: karst peaks, the Li River cruise, bamboo rafts and rice terraces. Carry cash — raft operators often only take personal QR codes.",
+      "content_text": "China's most famous landscapes: karst peaks, the Li River cruise, bamboo rafts and rice terraces. Carry cash — raft operators often only take personal QR codes. Best time: Apr–Oct. Days: 3–4 days.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "city-guide",
+        "guangxi"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "city",
+        "category": "cities",
+        "alternates": {
+          "en": "https://gochinadesk.com/en/cities/guilin",
+          "zh": "https://gochinadesk.com/zh/cities/guilin",
+          "ja": "https://gochinadesk.com/ja/cities/guilin",
+          "ko": "https://gochinadesk.com/ko/cities/guilin"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/cities/zhangjiajie",
+      "url": "https://gochinadesk.com/en/cities/zhangjiajie",
+      "title": "Zhangjiajie (张家界) Travel Guide",
+      "title_zh": "张家界旅游攻略",
+      "summary": "The “Avatar” sandstone pillars of Wulingyuan and Tianmen Mountain's cliff cableway. Cable-car time slots sell out 3 days ahead; the whole of Hunan is allowed on 240h transit.",
+      "content_text": "The “Avatar” sandstone pillars of Wulingyuan and Tianmen Mountain's cliff cableway. Cable-car time slots sell out 3 days ahead; the whole of Hunan is allowed on 240h transit. Best time: Apr–Jun, Sep–Nov. Days: 3 days.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "city-guide",
+        "hunan"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "city",
+        "category": "cities",
+        "alternates": {
+          "en": "https://gochinadesk.com/en/cities/zhangjiajie",
+          "zh": "https://gochinadesk.com/zh/cities/zhangjiajie",
+          "ja": "https://gochinadesk.com/ja/cities/zhangjiajie",
+          "ko": "https://gochinadesk.com/ko/cities/zhangjiajie"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/cities/yunnan",
+      "url": "https://gochinadesk.com/en/cities/yunnan",
+      "title": "Lijiang & Dali (丽江 · 大理) Travel Guide",
+      "title_zh": "丽江 · 大理旅游攻略",
+      "summary": "Old towns, snow mountains, Erhai Lake and minority cultures, with mild weather all year. On 240-hour transit Shangri-La is off-limits — only 9 Yunnan areas are allowed.",
+      "content_text": "Old towns, snow mountains, Erhai Lake and minority cultures, with mild weather all year. On 240-hour transit Shangri-La is off-limits — only 9 Yunnan areas are allowed. Best time: Mar–May, Sep–Nov. Days: 4–5 days.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "city-guide",
+        "yunnan"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "city",
+        "category": "cities",
+        "alternates": {
+          "en": "https://gochinadesk.com/en/cities/yunnan",
+          "zh": "https://gochinadesk.com/zh/cities/yunnan",
+          "ja": "https://gochinadesk.com/ja/cities/yunnan",
+          "ko": "https://gochinadesk.com/ko/cities/yunnan"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/cities/guangzhou",
+      "url": "https://gochinadesk.com/en/cities/guangzhou",
+      "title": "Guangzhou (广州) Travel Guide",
+      "title_zh": "广州旅游攻略",
+      "summary": "Birthplace of Cantonese dim sum and home to the Canton Fair: Canton Tower, Shamian Island, Baiyun Airport (CAN), and tap-to-ride foreign credit cards on the metro.",
+      "content_text": "Birthplace of Cantonese dim sum and home to the Canton Fair: Canton Tower, Shamian Island, Baiyun Airport (CAN), and tap-to-ride foreign credit cards on the metro. Best time: Oct–Mar. Days: 2–3 days.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "city-guide",
+        "guangdong"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "city",
+        "category": "cities",
+        "alternates": {
+          "en": "https://gochinadesk.com/en/cities/guangzhou",
+          "zh": "https://gochinadesk.com/zh/cities/guangzhou",
+          "ja": "https://gochinadesk.com/ja/cities/guangzhou",
+          "ko": "https://gochinadesk.com/ko/cities/guangzhou"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/cities/shenzhen",
+      "url": "https://gochinadesk.com/en/cities/shenzhen",
+      "title": "Shenzhen (深圳) Travel Guide",
+      "title_zh": "深圳旅游攻略",
+      "summary": "China's Silicon Valley right across the Hong Kong border: Huaqiangbei electronics market, Futian/Luohu/Shekou border crossings, SZX airport, drone delivery and tap-card metro.",
+      "content_text": "China's Silicon Valley right across the Hong Kong border: Huaqiangbei electronics market, Futian/Luohu/Shekou border crossings, SZX airport, drone delivery and tap-card metro. Best time: Oct–Mar. Days: 2–3 days.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "city-guide",
+        "guangdong"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "city",
+        "category": "cities",
+        "alternates": {
+          "en": "https://gochinadesk.com/en/cities/shenzhen",
+          "zh": "https://gochinadesk.com/zh/cities/shenzhen",
+          "ja": "https://gochinadesk.com/ja/cities/shenzhen",
+          "ko": "https://gochinadesk.com/ko/cities/shenzhen"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/cities/hangzhou",
+      "url": "https://gochinadesk.com/en/cities/hangzhou",
+      "title": "Hangzhou (杭州) Travel Guide",
+      "title_zh": "杭州旅游攻略",
+      "summary": "Misty West Lake, emerald Longjing tea hills and ancient Lingyin Temple—just a 45-minute bullet train from Shanghai. Served by Xiaoshan Airport (HGH); use Alipay QR on the metro.",
+      "content_text": "Misty West Lake, emerald Longjing tea hills and ancient Lingyin Temple—just a 45-minute bullet train from Shanghai. Served by Xiaoshan Airport (HGH); use Alipay QR on the metro. Best time: Mar–May, Sep–Nov. Days: 2–3 days.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "city-guide",
+        "zhejiang"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "city",
+        "category": "cities",
+        "alternates": {
+          "en": "https://gochinadesk.com/en/cities/hangzhou",
+          "zh": "https://gochinadesk.com/zh/cities/hangzhou",
+          "ja": "https://gochinadesk.com/ja/cities/hangzhou",
+          "ko": "https://gochinadesk.com/ko/cities/hangzhou"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/cities/harbin",
+      "url": "https://gochinadesk.com/en/cities/harbin",
+      "title": "Harbin (哈尔滨) Travel Guide",
+      "title_zh": "哈尔滨旅游攻略",
+      "summary": "China's Ice City: giant glowing castles at Harbin Ice & Snow World, Russian-era Central Street and Saint Sophia Cathedral. Read our -25°C survival tips for phone batteries & layering.",
+      "content_text": "China's Ice City: giant glowing castles at Harbin Ice & Snow World, Russian-era Central Street and Saint Sophia Cathedral. Read our -25°C survival tips for phone batteries & layering. Best time: Late Dec – mid Feb (Ice Festival peak). Days: 2–3 days.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "city-guide",
+        "heilongjiang"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "city",
+        "category": "cities",
+        "alternates": {
+          "en": "https://gochinadesk.com/en/cities/harbin",
+          "zh": "https://gochinadesk.com/zh/cities/harbin",
+          "ja": "https://gochinadesk.com/ja/cities/harbin",
+          "ko": "https://gochinadesk.com/ko/cities/harbin"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/visa/us",
+      "url": "https://gochinadesk.com/en/visa/us",
+      "title": "China Visa for US Citizens (2026): 240-Hour Visa-Free Transit & 10-Year L Visa",
+      "title_zh": "美国护照来华签证与 240 小时过境免签攻略（2026）",
+      "summary": "US passport holders are not on China's 30-day visa-free list, but CAN stay up to 240 hours (10 days) visa-free on an A → China → C transit route across 24 provinces & 65 ports, or apply for a 10-year L visa.",
+      "content_text": "240-Hour (10-Day) Visa-Free Transit Eligible · 10-Year L Visa for longer trips — US passport holders are not on China's 30-day visa-free list, but CAN stay up to 240 hours (10 days) visa-free on an A → China → C transit route across 24 provinces & 65 ports, or apply for a 10-year L visa.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "visa-by-passport",
+        "240h-transit"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "passport_visa",
+        "category": "visa",
+        "policy_type": "240h-transit",
+        "alternates": {
+          "en": "https://gochinadesk.com/en/visa/us",
+          "zh": "https://gochinadesk.com/zh/visa/us",
+          "ja": "https://gochinadesk.com/ja/visa/us",
+          "ko": "https://gochinadesk.com/ko/visa/us"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/visa/australia",
+      "url": "https://gochinadesk.com/en/visa/australia",
+      "title": "China Visa for Australians (2026): 30-Day Visa-Free Entry Rules & Extension",
+      "title_zh": "澳大利亚护照来华 30 天免签全指南（2026）",
+      "summary": "Australian passport holders enjoy 30-day unilateral visa-free entry to China (officially extended through Dec 31, 2028) for tourism, business, family visits, and transit — no embassy visit needed.",
+      "content_text": "30-Day Visa-Free Entry Eligible (Extended to Dec 31, 2028) — Australian passport holders enjoy 30-day unilateral visa-free entry to China (officially extended through Dec 31, 2028) for tourism, business, family visits, and transit — no embassy visit needed.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "visa-by-passport",
+        "30-day-free"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "passport_visa",
+        "category": "visa",
+        "policy_type": "30-day-free",
+        "alternates": {
+          "en": "https://gochinadesk.com/en/visa/australia",
+          "zh": "https://gochinadesk.com/zh/visa/australia",
+          "ja": "https://gochinadesk.com/ja/visa/australia",
+          "ko": "https://gochinadesk.com/ko/visa/australia"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/visa/uk",
+      "url": "https://gochinadesk.com/en/visa/uk",
+      "title": "China 30-Day Visa-Free Guide for UK Citizens (Extended Through Dec 31, 2028)",
+      "title_zh": "英国护照来华 30 天单方面免签攻略（已延期至 2028 年 12 月 31 日）",
+      "summary": "UK ordinary passport holders enjoy 30-day unilateral visa-free entry to China (included since Feb 17, 2026 and officially extended through Dec 31, 2028 by MFA notice) for tourism, business, family visits, and transit — direct London round-trips included.",
+      "content_text": "30-Day Visa-Free Entry Eligible (Extended to Dec 31, 2028) — UK ordinary passport holders enjoy 30-day unilateral visa-free entry to China (included since Feb 17, 2026 and officially extended through Dec 31, 2028 by MFA notice) for tourism, business, family visits, and transit — direct London round-trips included.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "visa-by-passport",
+        "30-day-free"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "passport_visa",
+        "category": "visa",
+        "policy_type": "30-day-free",
+        "alternates": {
+          "en": "https://gochinadesk.com/en/visa/uk",
+          "zh": "https://gochinadesk.com/zh/visa/uk",
+          "ja": "https://gochinadesk.com/ja/visa/uk",
+          "ko": "https://gochinadesk.com/ko/visa/uk"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/visa/canada",
+      "url": "https://gochinadesk.com/en/visa/canada",
+      "title": "China 30-Day Visa-Free Guide for Canadian Citizens (Extended Through Dec 31, 2028)",
+      "title_zh": "加拿大护照来华 30 天单方面免签攻略（已延期至 2028 年 12 月 31 日）",
+      "summary": "Canadian ordinary passport holders enjoy 30-day unilateral visa-free entry to China (included since Feb 17, 2026 and officially extended through Dec 31, 2028 by MFA notice) for tourism, business, family visits, and transit — direct Canada round-trips included.",
+      "content_text": "30-Day Visa-Free Entry Eligible (Extended to Dec 31, 2028) — Canadian ordinary passport holders enjoy 30-day unilateral visa-free entry to China (included since Feb 17, 2026 and officially extended through Dec 31, 2028 by MFA notice) for tourism, business, family visits, and transit — direct Canada round-trips included.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "visa-by-passport",
+        "30-day-free"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "passport_visa",
+        "category": "visa",
+        "policy_type": "30-day-free",
+        "alternates": {
+          "en": "https://gochinadesk.com/en/visa/canada",
+          "zh": "https://gochinadesk.com/zh/visa/canada",
+          "ja": "https://gochinadesk.com/ja/visa/canada",
+          "ko": "https://gochinadesk.com/ko/visa/canada"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/visa/japan",
+      "url": "https://gochinadesk.com/en/visa/japan",
+      "title": "China 30-Day Visa-Free Guide for Japanese Travelers (2026)",
+      "title_zh": "日本护照来华 30 天免签与入境全攻略（2026）",
+      "summary": "Japanese ordinary passport holders can visit China visa-free for up to 30 days (officially extended through Dec 31, 2028) for tourism, business, family visits, and transit — direct round-trips included.",
+      "content_text": "30-Day Visa-Free Entry Eligible (Extended to Dec 31, 2028) — Japanese ordinary passport holders can visit China visa-free for up to 30 days (officially extended through Dec 31, 2028) for tourism, business, family visits, and transit — direct round-trips included.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "visa-by-passport",
+        "30-day-free"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "passport_visa",
+        "category": "visa",
+        "policy_type": "30-day-free",
+        "alternates": {
+          "en": "https://gochinadesk.com/en/visa/japan",
+          "zh": "https://gochinadesk.com/zh/visa/japan",
+          "ja": "https://gochinadesk.com/ja/visa/japan",
+          "ko": "https://gochinadesk.com/ko/visa/japan"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/visa/korea",
+      "url": "https://gochinadesk.com/en/visa/korea",
+      "title": "China 30-Day Visa-Free Guide for Korean Travelers (2026)",
+      "title_zh": "韩国护照来华 30 天免签与自由行全攻略（2026）",
+      "summary": "South Korean ordinary passport holders enjoy 30-day visa-free entry to China (officially extended through Dec 31, 2028) for tourism, business, family visits, and transit — ideal for Shanghai, Beijing, Qingdao, and Zhangjiajie.",
+      "content_text": "30-Day Visa-Free Entry Eligible (Extended to Dec 31, 2028) — South Korean ordinary passport holders enjoy 30-day visa-free entry to China (officially extended through Dec 31, 2028) for tourism, business, family visits, and transit — ideal for Shanghai, Beijing, Qingdao, and Zhangjiajie.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "visa-by-passport",
+        "30-day-free"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "passport_visa",
+        "category": "visa",
+        "policy_type": "30-day-free",
+        "alternates": {
+          "en": "https://gochinadesk.com/en/visa/korea",
+          "zh": "https://gochinadesk.com/zh/visa/korea",
+          "ja": "https://gochinadesk.com/ja/visa/korea",
+          "ko": "https://gochinadesk.com/ko/visa/korea"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/visa/singapore",
+      "url": "https://gochinadesk.com/en/visa/singapore",
+      "title": "China 30-Day Mutual Visa-Free Guide for Singaporeans (2026)",
+      "title_zh": "新加坡护照来华 30 天互免签证全攻略（2026）",
+      "summary": "Singapore citizens enjoy permanent 30-day mutual visa-free entry to China (cumulative up to 90 days in any 180-day period) for tourism, business, and family visits.",
+      "content_text": "30-Day Mutual Visa-Free (Up to 90 Days / 180 Days) — Singapore citizens enjoy permanent 30-day mutual visa-free entry to China (cumulative up to 90 days in any 180-day period) for tourism, business, and family visits.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "visa-by-passport",
+        "30-day-free"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "passport_visa",
+        "category": "visa",
+        "policy_type": "30-day-free",
+        "alternates": {
+          "en": "https://gochinadesk.com/en/visa/singapore",
+          "zh": "https://gochinadesk.com/zh/visa/singapore",
+          "ja": "https://gochinadesk.com/ja/visa/singapore",
+          "ko": "https://gochinadesk.com/ko/visa/singapore"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/visa/germany",
+      "url": "https://gochinadesk.com/en/visa/germany",
+      "title": "China 30-Day Visa-Free Guide for German Citizens (2026)",
+      "title_zh": "德国护照来华 30 天免签全指南（2026）",
+      "summary": "German ordinary passport holders enjoy 30-day visa-free entry to China (officially extended through Dec 31, 2028) for tourism, business, trade fairs (Canton Fair), and family visits.",
+      "content_text": "30-Day Visa-Free Entry Eligible (Extended to Dec 31, 2028) — German ordinary passport holders enjoy 30-day visa-free entry to China (officially extended through Dec 31, 2028) for tourism, business, trade fairs (Canton Fair), and family visits.",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "visa-by-passport",
+        "30-day-free"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "passport_visa",
+        "category": "visa",
+        "policy_type": "30-day-free",
+        "alternates": {
+          "en": "https://gochinadesk.com/en/visa/germany",
+          "zh": "https://gochinadesk.com/zh/visa/germany",
+          "ja": "https://gochinadesk.com/ja/visa/germany",
+          "ko": "https://gochinadesk.com/ko/visa/germany"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/trains/beijing-shanghai",
+      "url": "https://gochinadesk.com/en/trains/beijing-shanghai",
+      "title": "Beijing ↔ Shanghai High-Speed Train",
+      "title_zh": "北京 ↔ 上海高铁",
+      "summary": "China's flagship 350 km/h Fuxing bullet train connects Beijing South to Shanghai Hongqiao in 4h 18m – 4h 35m. Compare 2nd/1st/Business Class fares and book with a foreign passport.",
+      "content_text": "4h 18m – 5h 45m (Fuxing 350 km/h) (1318 km), 2nd class ¥553 – ¥662 (~$77–$92), Beijing South (北京南站) ↔ Shanghai Hongqiao (上海虹桥站)",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "high-speed-train",
+        "transport"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "train_route",
+        "category": "transport",
+        "distance_km": 1318,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/trains/beijing-shanghai",
+          "zh": "https://gochinadesk.com/zh/trains/beijing-shanghai",
+          "ja": "https://gochinadesk.com/ja/trains/beijing-shanghai",
+          "ko": "https://gochinadesk.com/ko/trains/beijing-shanghai"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/trains/hong-kong-guangzhou",
+      "url": "https://gochinadesk.com/en/trains/hong-kong-guangzhou",
+      "title": "Hong Kong ↔ Guangzhou High-Speed Train",
+      "title_zh": "香港西九龙 ↔ 广州高铁",
+      "summary": "Travel from Hong Kong West Kowloon to Guangzhou South in 47 minutes or Guangzhou East in 1h 35m. Complete both HK exit and Mainland immigration inside West Kowloon Station before boarding.",
+      "content_text": "47 min (Guangzhou South) / 1h 35m (Guangzhou East) (142 km), 2nd class ¥215 (~$30 / HK$235), Hong Kong West Kowloon ↔ Guangzhou South / Guangzhou East",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "high-speed-train",
+        "transport"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "train_route",
+        "category": "transport",
+        "distance_km": 142,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/trains/hong-kong-guangzhou",
+          "zh": "https://gochinadesk.com/zh/trains/hong-kong-guangzhou",
+          "ja": "https://gochinadesk.com/ja/trains/hong-kong-guangzhou",
+          "ko": "https://gochinadesk.com/ko/trains/hong-kong-guangzhou"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/trains/hong-kong-shenzhen",
+      "url": "https://gochinadesk.com/en/trains/hong-kong-shenzhen",
+      "title": "Hong Kong ↔ Shenzhen Bullet Train",
+      "title_zh": "香港西九龙 ↔ 深圳福田/深圳北高铁",
+      "summary": "Zip from Hong Kong West Kowloon to Shenzhen Futian in just 14 minutes (or Shenzhen North in 18 minutes) with co-located border control inside West Kowloon Station.",
+      "content_text": "14 min (Futian) / 18 min (Shenzhen North) (26 km), 2nd class ¥68–¥75 (~$9.50–$10.50), Hong Kong West Kowloon ↔ Futian (福田) / Shenzhen North (深圳北)",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "high-speed-train",
+        "transport"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "train_route",
+        "category": "transport",
+        "distance_km": 26,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/trains/hong-kong-shenzhen",
+          "zh": "https://gochinadesk.com/zh/trains/hong-kong-shenzhen",
+          "ja": "https://gochinadesk.com/ja/trains/hong-kong-shenzhen",
+          "ko": "https://gochinadesk.com/ko/trains/hong-kong-shenzhen"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/trains/shanghai-hangzhou",
+      "url": "https://gochinadesk.com/en/trains/shanghai-hangzhou",
+      "title": "Shanghai ↔ Hangzhou Bullet Train",
+      "title_zh": "上海 ↔ 杭州高铁",
+      "summary": "Shanghai Hongqiao to Hangzhou East takes just 45 minutes with trains every 10–15 minutes — China's easiest bullet-train day trip to West Lake & Longjing Tea Village.",
+      "content_text": "45 min – 1h 05m (175 km), 2nd class ¥73 – ¥82 (~$10–$11.50), Shanghai Hongqiao (上海虹桥) ↔ Hangzhou East (杭州东) / Hangzhou (杭州站)",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "high-speed-train",
+        "transport"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "train_route",
+        "category": "transport",
+        "distance_km": 175,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/trains/shanghai-hangzhou",
+          "zh": "https://gochinadesk.com/zh/trains/shanghai-hangzhou",
+          "ja": "https://gochinadesk.com/ja/trains/shanghai-hangzhou",
+          "ko": "https://gochinadesk.com/ko/trains/shanghai-hangzhou"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/trains/chengdu-chongqing",
+      "url": "https://gochinadesk.com/en/trains/chengdu-chongqing",
+      "title": "Chengdu ↔ Chongqing High-Speed Train",
+      "title_zh": "成都 ↔ 重庆高铁",
+      "summary": "Link Chengdu's Giant Pandas with Chongqing's cyberpunk skyline in just 62 minutes via 350 km/h Fuxing bullet trains departing every 10–15 minutes.",
+      "content_text": "62 min – 1h 30m (308 km), 2nd class ¥146 – ¥157 (~$20–$22), Chengdu East (成都东) ↔ Chongqing North (重庆北) / Shapingba (沙坪坝)",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "high-speed-train",
+        "transport"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "train_route",
+        "category": "transport",
+        "distance_km": 308,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/trains/chengdu-chongqing",
+          "zh": "https://gochinadesk.com/zh/trains/chengdu-chongqing",
+          "ja": "https://gochinadesk.com/ja/trains/chengdu-chongqing",
+          "ko": "https://gochinadesk.com/ko/trains/chengdu-chongqing"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/trains/beijing-xian",
+      "url": "https://gochinadesk.com/en/trains/beijing-xian",
+      "title": "Beijing ↔ Xi'an High-Speed Train",
+      "title_zh": "北京 ↔ 西安高铁",
+      "summary": "Reach Xi'an's Terracotta Warriors from Beijing West in just 4h 11m by high-speed bullet train (plus overnight D-sleeper options). Fares, stations & foreign passport tips.",
+      "content_text": "4h 11m – 5h 30m (1216 km), 2nd class ¥515 – ¥585 (~$72–$81), Beijing West (北京西) ↔ Xi'an North (西安北)",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "high-speed-train",
+        "transport"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "train_route",
+        "category": "transport",
+        "distance_km": 1216,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/trains/beijing-xian",
+          "zh": "https://gochinadesk.com/zh/trains/beijing-xian",
+          "ja": "https://gochinadesk.com/ja/trains/beijing-xian",
+          "ko": "https://gochinadesk.com/ko/trains/beijing-xian"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/trains/shanghai-suzhou",
+      "url": "https://gochinadesk.com/en/trains/shanghai-suzhou",
+      "title": "Shanghai ↔ Suzhou Bullet Train",
+      "title_zh": "上海 ↔ 苏州高铁",
+      "summary": "Shanghai to Suzhou takes just 25 minutes and costs under $6 — one of the best half-day or full-day bullet train trips from Shanghai.",
+      "content_text": "23 – 35 min (84 km), 2nd class ¥35 – ¥40 (~$5–$5.50), Shanghai / Shanghai Hongqiao ↔ Suzhou Station (苏州站)",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "high-speed-train",
+        "transport"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "train_route",
+        "category": "transport",
+        "distance_km": 84,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/trains/shanghai-suzhou",
+          "zh": "https://gochinadesk.com/zh/trains/shanghai-suzhou",
+          "ja": "https://gochinadesk.com/ja/trains/shanghai-suzhou",
+          "ko": "https://gochinadesk.com/ko/trains/shanghai-suzhou"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/trains/guangzhou-guilin",
+      "url": "https://gochinadesk.com/en/trains/guangzhou-guilin",
+      "title": "Guangzhou ↔ Guilin / Yangshuo Bullet Train",
+      "title_zh": "广州南 ↔ 桂林/阳朔高铁",
+      "summary": "Ride from Guangzhou South to Yangshuo in 2h 10m or Guilin in 2h 35m — the fastest gateway from Hong Kong & Guangzhou to the Li River karst mountains.",
+      "content_text": "2h 10m (Yangshuo) / 2h 35m (Guilin) (440 km), 2nd class ¥139 – ¥165 (~$19–$23), Guangzhou South (广州南) ↔ Yangshuo (阳朔) / Guilin West (桂林西)",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "high-speed-train",
+        "transport"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "train_route",
+        "category": "transport",
+        "distance_km": 440,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/trains/guangzhou-guilin",
+          "zh": "https://gochinadesk.com/zh/trains/guangzhou-guilin",
+          "ja": "https://gochinadesk.com/ja/trains/guangzhou-guilin",
+          "ko": "https://gochinadesk.com/ko/trains/guangzhou-guilin"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/metro/shanghai",
+      "url": "https://gochinadesk.com/en/metro/shanghai",
+      "title": "Shanghai Metro Map & Subway Guide",
+      "title_zh": "上海地铁线路图与乘车指南",
+      "summary": "Shanghai Metro map, card & 20-line guide (2026): tap foreign Visa/Mastercard at gates, ride the 8-min Maglev or PVG↔SHA Airport Link & Alipay QR.",
+      "content_text": "20 lines; foreign card tap: yes; fares ¥3 – ¥10 (~$0.40–$1.40)",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "metro-map",
+        "transport"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "city_metro",
+        "category": "transport",
+        "lines_count": 20,
+        "tap_foreign_card": true,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/metro/shanghai",
+          "zh": "https://gochinadesk.com/zh/metro/shanghai",
+          "ja": "https://gochinadesk.com/ja/metro/shanghai",
+          "ko": "https://gochinadesk.com/ko/metro/shanghai"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/metro/beijing",
+      "url": "https://gochinadesk.com/en/metro/beijing",
+      "title": "Beijing Metro Map & Subway Guide",
+      "title_zh": "北京地铁线路图与乘车指南",
+      "summary": "Ride Beijing Subway & Metro in 2026 with zero setup: tap foreign Visa/Mastercard on all 27 lines & Airport Express to Forbidden City & Summer Palace.",
+      "content_text": "27 lines; foreign card tap: yes; fares ¥3 – ¥9 (~$0.40–$1.25)",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "metro-map",
+        "transport"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "city_metro",
+        "category": "transport",
+        "lines_count": 27,
+        "tap_foreign_card": true,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/metro/beijing",
+          "zh": "https://gochinadesk.com/zh/metro/beijing",
+          "ja": "https://gochinadesk.com/ja/metro/beijing",
+          "ko": "https://gochinadesk.com/ko/metro/beijing"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/metro/shenzhen",
+      "url": "https://gochinadesk.com/en/metro/shenzhen",
+      "title": "Shenzhen Metro Map & Subway Guide",
+      "title_zh": "深圳地铁线路图与乘车指南",
+      "summary": "Shenzhen Metro 17-line guide (2026): tap foreign Visa/Mastercard at gates, cross Luohu/Futian HK borders, and reach Huaqiangbei & SZX Airport fast.",
+      "content_text": "17 lines; foreign card tap: yes; fares ¥2 – ¥11 (~$0.30–$1.50)",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "metro-map",
+        "transport"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "city_metro",
+        "category": "transport",
+        "lines_count": 17,
+        "tap_foreign_card": true,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/metro/shenzhen",
+          "zh": "https://gochinadesk.com/zh/metro/shenzhen",
+          "ja": "https://gochinadesk.com/ja/metro/shenzhen",
+          "ko": "https://gochinadesk.com/ko/metro/shenzhen"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/metro/guangzhou",
+      "url": "https://gochinadesk.com/en/metro/guangzhou",
+      "title": "Guangzhou Metro Map & Subway Guide",
+      "title_zh": "广州地铁线路图与乘车指南",
+      "summary": "Guangzhou Metro 16-line guide (2026): tap foreign Visa/Mastercard at gates, reach Canton Fair (Line 8 Pazhou), Baiyun Airport (Line 3) & Canton Tower.",
+      "content_text": "16 lines; foreign card tap: yes; fares ¥2 – ¥14 (~$0.30–$2.00)",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "metro-map",
+        "transport"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "city_metro",
+        "category": "transport",
+        "lines_count": 16,
+        "tap_foreign_card": true,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/metro/guangzhou",
+          "zh": "https://gochinadesk.com/zh/metro/guangzhou",
+          "ja": "https://gochinadesk.com/ja/metro/guangzhou",
+          "ko": "https://gochinadesk.com/ko/metro/guangzhou"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/metro/chengdu",
+      "url": "https://gochinadesk.com/en/metro/chengdu",
+      "title": "Chengdu Metro Map & Subway Guide",
+      "title_zh": "成都地铁线路图与乘车指南",
+      "summary": "Navigate Chengdu's 16-line metro in 2026: ride Line 3 to the Giant Panda Base, Line 18 express from Tianfu Airport (TFU), and activate Alipay Chengdu Metro QR in 10 seconds.",
+      "content_text": "16 lines; foreign card tap: Alipay QR; fares ¥2 – ¥12 (~$0.30–$1.65)",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "metro-map",
+        "transport"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "city_metro",
+        "category": "transport",
+        "lines_count": 16,
+        "tap_foreign_card": false,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/metro/chengdu",
+          "zh": "https://gochinadesk.com/zh/metro/chengdu",
+          "ja": "https://gochinadesk.com/ja/metro/chengdu",
+          "ko": "https://gochinadesk.com/ko/metro/chengdu"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/metro/chongqing",
+      "url": "https://gochinadesk.com/en/metro/chongqing",
+      "title": "Chongqing Metro Map & Subway Guide",
+      "title_zh": "重庆地铁线路图与乘车指南",
+      "summary": "Ride Chongqing's famous sky-high monorails & subways in 2026: Line 2 through the Liziba apartment building, Line 1/6 to Jiefangbei & Hongyadong, and Line 10 from CKG Airport.",
+      "content_text": "13 lines; foreign card tap: Alipay QR; fares ¥2 – ¥10 (~$0.30–$1.40)",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "metro-map",
+        "transport"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "city_metro",
+        "category": "transport",
+        "lines_count": 13,
+        "tap_foreign_card": false,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/metro/chongqing",
+          "zh": "https://gochinadesk.com/zh/metro/chongqing",
+          "ja": "https://gochinadesk.com/ja/metro/chongqing",
+          "ko": "https://gochinadesk.com/ko/metro/chongqing"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/metro/xian",
+      "url": "https://gochinadesk.com/en/metro/xian",
+      "title": "Xi'an Metro Map & Subway Guide",
+      "title_zh": "西安地铁线路图与乘车指南",
+      "summary": "Explore ancient Xi'an by metro in 2026: Line 2 to Bell Tower & Xi'an North HSR, Line 4 to Giant Wild Goose Pagoda, and Line 9 to Huaqing Pool & the Terracotta Warriors bus.",
+      "content_text": "11 lines; foreign card tap: Alipay QR; fares ¥2 – ¥10 (~$0.30–$1.40)",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "metro-map",
+        "transport"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "city_metro",
+        "category": "transport",
+        "lines_count": 11,
+        "tap_foreign_card": false,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/metro/xian",
+          "zh": "https://gochinadesk.com/zh/metro/xian",
+          "ja": "https://gochinadesk.com/ja/metro/xian",
+          "ko": "https://gochinadesk.com/ko/metro/xian"
+        }
+      }
+    },
+    {
+      "id": "https://gochinadesk.com/en/metro/hangzhou",
+      "url": "https://gochinadesk.com/en/metro/hangzhou",
+      "title": "Hangzhou Metro Map & Subway Guide",
+      "title_zh": "杭州地铁线路图与乘车指南",
+      "summary": "Navigate Hangzhou's 12-line metro in 2026: Line 1 straight to West Lake (Longxiangqiao), Line 19 Airport Express from Xiaoshan Airport (HGH) & Hangzhou East HSR.",
+      "content_text": "12 lines; foreign card tap: Alipay QR; fares ¥2 – ¥11 (~$0.30–$1.50)",
+      "date_modified": "2026-12-20T00:00:00+08:00",
+      "tags": [
+        "metro-map",
+        "transport"
+      ],
+      "language": "en",
+      "_gochina": {
+        "type": "city_metro",
+        "category": "transport",
+        "lines_count": 12,
+        "tap_foreign_card": false,
+        "alternates": {
+          "en": "https://gochinadesk.com/en/metro/hangzhou",
+          "zh": "https://gochinadesk.com/zh/metro/hangzhou",
+          "ja": "https://gochinadesk.com/ja/metro/hangzhou",
+          "ko": "https://gochinadesk.com/ko/metro/hangzhou"
+        }
+      }
+    }
+  ]
+}

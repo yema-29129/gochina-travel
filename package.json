@@ -4,7 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build && node scripts/sync-llms.mjs",
+    "geo": "node scripts/generate-geo.mjs",
+    "build": "node scripts/generate-geo.mjs && next build && node scripts/sync-llms.mjs",
     "start": "next start",
     "lint": "next lint"
   },

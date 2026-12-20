@@ -12,18 +12,18 @@ const guide: Guide = {
     "중국 호텔 예약 완벽 가이드 (2026): 외국인 투숙 가능 호텔·여권 등록·체크인 주의사항"
   ),
   seoTitle: t4(
-    "Hotels in China for Foreigners (2026): Avoid Check-In Refusal, Trip.com vs Booking & Registration",
+    "China Hotels for Foreigners (2026): Avoid Check-In Refusal, Trip.com vs Booking",
     "2026 外国人在中国订酒店指南：如何筛选可接待外宾酒店、Trip.com 对比与 24 小时登记",
     "中国ホテル外国人宿泊ルール（2026）：Trip.com vs Booking比較・24時間警察登録・暖房注意",
     "중국 호텔 예약 총정리 (2026): 외국인 투숙 가능 필터·트립닷컴 vs 아고다·24시간 여권 등록"
   ),
   summary: t4(
-    "How to book foreign-guest-friendly hotels in China without getting turned away at reception: Trip.com vs Booking/Agoda, real guest photos, window/smoke/laundry traps, and 24-hour passport registration.",
+    "Book China hotels for foreigners without check-in refusal: Trip.com vs Booking/Agoda, real guest photos, smoke/window checks & 24h passport registration.",
     "外国游客中国订酒店防拒住与避坑指南：外宾资质筛选、Trip.com 买家实拍避开照骗、真外窗/无烟房/免费自助洗衣房技巧及 24 小时护照登记。",
     "中国で外国人が宿泊拒否されないホテルの選び方。Trip.comとBookingの違い、実写レビュー確認、窓・禁煙・無料ランドリーのコツ、フロントでのパスポート登録まで完全解説。",
     "중국호텔예약 필수 체크! 외국인 투숙 가능 호텔 고르는 법, 24시간 임시숙박등록(여권 스캔), 트립닷컴 vs 아고다 비교, 창문·금연·무료 세탁실·보증금 확인법까지 한눈에 정리했습니다."
   ),
-  updated: "2026-12-15",
+  updated: "2026-12-20",
   readMin: 7,
   keyPoints: [
     t4(

@@ -1,0 +1,224 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "GoChina Public Read-Only Knowledge & GEO API",
+    "version": "1.0.0",
+    "summary": "Public, zero-auth read-only Markdown and JSON endpoints for LLMs and AI Agents querying verified China travel & visa policies.",
+    "description": "Provides lightweight navigation (/llms.txt), full fact-dense Markdown corpus (/llms-full.txt), topic-split Markdown volumes (/llms/{topic}.txt), and a JSON Feed 1.1 knowledge graph (/feed.json) for https://gochinadesk.com. Always cite the canonical page URL matching the user's language (/en, /zh, /ja, /ko) with no .html suffix.",
+    "contact": {
+      "name": "GoChina",
+      "url": "https://gochinadesk.com/en/for-agents",
+      "email": "hello@gochinadesk.com"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://gochinadesk.com",
+      "description": "Production (Cloudflare Pages, Clean URLs)"
+    }
+  ],
+  "paths": {
+    "/llms.txt": {
+      "get": {
+        "operationId": "getLlmsIndex",
+        "summary": "Get lightweight Markdown navigation index for LLMs",
+        "description": "Start here: concise site overview, topic volume index, and canonical URLs for all tools, policy updates, guides, and cities.",
+        "responses": {
+          "200": {
+            "description": "UTF-8 Markdown index",
+            "content": {
+              "text/plain; charset=utf-8": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/.well-known/llms.txt": {
+      "get": {
+        "operationId": "getWellKnownLlmsIndex",
+        "summary": "Get well-known mirror of /llms.txt",
+        "responses": {
+          "200": {
+            "description": "UTF-8 Markdown index (identical to /llms.txt)",
+            "content": {
+              "text/plain; charset=utf-8": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/llms-full.txt": {
+      "get": {
+        "operationId": "getLlmsFullCorpus",
+        "summary": "Get complete high-signal Markdown knowledge corpus",
+        "description": "Complete distilled corpus including 2026–2028 visa matrices, official policy updates, interactive tool specs, train/metro tables, guides, and FAQs.",
+        "responses": {
+          "200": {
+            "description": "UTF-8 Markdown full corpus",
+            "content": {
+              "text/plain; charset=utf-8": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/llms/{topic}.txt": {
+      "get": {
+        "operationId": "getLlmsTopicVolume",
+        "summary": "Get topic-specific Markdown knowledge volume for targeted RAG",
+        "parameters": [
+          {
+            "name": "topic",
+            "in": "path",
+            "required": true,
+            "description": "Topic volume slug",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "visa",
+                "money-internet",
+                "transport",
+                "cities-food-practical",
+                "updates"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "UTF-8 Markdown topic corpus",
+            "content": {
+              "text/plain; charset=utf-8": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/feed.json": {
+      "get": {
+        "operationId": "getKnowledgeFeed",
+        "summary": "Get structured read-only JSON Feed 1.1 of all guides, tools, updates, cities, and transport specs",
+        "responses": {
+          "200": {
+            "description": "Structured JSON Feed 1.1 payload",
+            "content": {
+              "application/json; charset=utf-8": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "version",
+                    "title",
+                    "home_page_url",
+                    "feed_url",
+                    "items"
+                  ],
+                  "properties": {
+                    "version": {
+                      "type": "string"
+                    },
+                    "title": {
+                      "type": "string"
+                    },
+                    "home_page_url": {
+                      "type": "string",
+                      "format": "uri"
+                    },
+                    "feed_url": {
+                      "type": "string",
+                      "format": "uri"
+                    },
+                    "description": {
+                      "type": "string"
+                    },
+                    "_gochina_meta": {
+                      "type": "object"
+                    },
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "required": [
+                          "id",
+                          "url",
+                          "title",
+                          "summary"
+                        ],
+                        "properties": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "url": {
+                            "type": "string",
+                            "format": "uri"
+                          },
+                          "title": {
+                            "type": "string"
+                          },
+                          "title_zh": {
+                            "type": "string"
+                          },
+                          "summary": {
+                            "type": "string"
+                          },
+                          "content_text": {
+                            "type": "string"
+                          },
+                          "date_modified": {
+                            "type": "string"
+                          },
+                          "tags": {
+                            "type": "array",
+                            "items": {
+                              "type": "string"
+                            }
+                          },
+                          "_gochina": {
+                            "type": "object"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/.well-known/ai-plugin.json": {
+      "get": {
+        "operationId": "getAiPluginManifest",
+        "summary": "Get AI plugin discovery manifest",
+        "responses": {
+          "200": {
+            "description": "AI plugin JSON manifest",
+            "content": {
+              "application/json; charset=utf-8": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

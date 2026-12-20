@@ -11,7 +11,7 @@ if (!fs.existsSync(sitemapPath)) {
 const xml = fs.readFileSync(sitemapPath, "utf8");
 const urlCount = (xml.match(/<loc>/g) || []).length;
 
-for (const rel of ["public/llms.txt", "out/llms.txt"]) {
+for (const rel of ["public/llms.txt", "out/llms.txt", "public/.well-known/llms.txt", "out/.well-known/llms.txt"]) {
   const filePath = path.join(root, rel);
   if (!fs.existsSync(filePath)) continue;
   const content = fs.readFileSync(filePath, "utf8");

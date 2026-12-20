@@ -12,18 +12,18 @@ const guide: Guide = {
     "중국 국내선 탑승 주의사항 (2026): 보조배터리 CCC 인증 규정 & 저가항공 수하물 함정"
   ),
   seoTitle: t4(
-    "China Domestic Flight Power Bank 3C (CCC) Rule & Budget Airline Baggage Traps (2026)",
+    "China Power Bank CCC Rule (2026): Anker, Domestic Flights & Baggage Traps",
     "中国国内航班充电宝 3C（CCC）认证规定与廉航行李陷阱（2026 外国人版）",
     "中国国内線モバイルバッテリー3C（CCC）マーク規制とLCC手荷物ルール（2026年版）",
     "중국 국내선 보조배터리 3C(CCC) 마크 규정 & 저가항공 수하물 함정 완벽 정리 (2026)"
   ),
   summary: t4(
-    "Your Anker power bank from Amazon US can fly INTO China, but domestic security WILL confiscate it without a Chinese CCC oval mark. Check your battery & avoid 0 kg budget fares.",
+    "China power bank CCC rule (2026): check if your Anker or overseas battery passes domestic flight security (≤100Wh + oval CCC) & avoid 0 kg budget traps.",
     "在美国/海外买的 Anker 充电宝能飞进中国，但国内航段没有椭圆 CCC 标会被直接没收！3 秒自检充电宝并避开 0 kg 免费托运的廉航陷阱。",
     "海外で買ったAnker等のモバイルバッテリーは国際線で中国へ持ち込めても、楕円形の中国CCCマークがないと国内線保安検査で確実に没収されます。事前チェック法とLCCの無料受託0kgの罠を解説。",
     "해외에서 산 앤커(Anker) 보조배터리는 국제선으로 중국에 들고 들어올 수 있지만, 중국 타원형 CCC 마크가 없으면 국내선 보안검색에서 압수됩니다. 사전 점검법과 저가항공 0kg 수하물 함정을 확인하세요."
   ),
-  updated: "2026-12-15",
+  updated: "2026-12-20",
   readMin: 6,
   keyPoints: [
     t4(

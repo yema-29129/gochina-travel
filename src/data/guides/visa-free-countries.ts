@@ -12,18 +12,18 @@ const guide: Guide = {
     "중국 무비자 입국 가능 국가 (2026): 한국인 30일 무비자 조건·주의사항·체크인 카드"
   ),
   seoTitle: t4(
-    "China Visa-Free Countries List 2026: 30-Day (50 Countries), Mutual & 240-Hour Transit",
+    "China Visa Free (2026–2028): 50 Countries (30 Days), 29 Mutual & China Transit Visa",
     "中国对哪些国家免签 30 天？（2026 最新 50 国完整名单 + 29 国互免 + 240 小时过境免签）",
     "中国ビザ免除 30日間（2026年最新）：日本・韓国含む50カ国一覧とビザラン・警察登録の注意点",
     "중국 무비자 30일 국가 목록 (2026): 한국 포함 50개국 조건·비자런 주의·체크인 카드"
   ),
   summary: t4(
-    "Every country that can enter China without a visa in 2026: 50 with 30-day visa-free entry (incl. Japan, Korea, UK, Canada), 29 mutual, 57 with 240-hour transit—plus old 10-year visa rules, visa-run risks & 24h police registration.",
+    "Complete China visa free list (2026–2028): 50 countries with 30-day entry (UK, Canada, Japan, Korea), 29 mutual, 57 transit-eligible & visa-run rules.",
     "2026 最新入境中国免签国家完整名单：50 国 30 天单方面免签（含英/加/日/韩/澳/欧）、29 国互免、57 国 240 小时过境免签，附停留天数算法、旧护照 10 年签与 24 小时住宿登记避坑。",
     "2026年にビザなしで中国入国できる全対象国（日本・韓国・英・加など50カ国30日免除、相互免除29カ国、240時間トランジット57カ国）と、ビザラン注意点・24時間宿泊登録・空港提示カードを解説。",
     "2026년 중국 무비자 입국 전체 정리: 한국·일본·영국·캐나다 등 50개국 30일 무비자, 29개국 상호면제, 57개국 240시간 경유 + 구여권 10년 비자·비자런·24시간 거주 등록 주의사항."
   ),
-  updated: "2026-12-15",
+  updated: "2026-12-20",
   readMin: 10,
   keyPoints: [
     t4(

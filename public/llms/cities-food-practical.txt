@@ -1,0 +1,488 @@
+# GoChina Topic Corpus: 12 City Guides, Food, Shopping & Business Expat Playbooks
+
+> Source: https://gochinadesk.com/en/cities | Updated: 2026-12-20 | Canonical Index: https://gochinadesk.com/llms.txt
+
+
+
+## 12 Core China City Guides
+
+| City | Province | Recommended Days | Daily Budget | Tap Foreign Card on Metro | Canonical URL |
+
+| --- | --- | --- | --- | --- | --- |
+
+| Beijing (北京) | Capital · Beijing Municipality | 3–4 days | ¥500–900 / day | Alipay QR | https://gochinadesk.com/en/cities/beijing |
+
+| Shanghai (上海) | Shanghai Municipality | 3 days | ¥600–1,000 / day | Alipay QR | https://gochinadesk.com/en/cities/shanghai |
+
+| Xi'an (西安) | Shaanxi | 2–3 days | ¥400–700 / day | Alipay QR | https://gochinadesk.com/en/cities/xian |
+
+| Chengdu (成都) | Sichuan | 3 days | ¥400–700 / day | Alipay QR | https://gochinadesk.com/en/cities/chengdu |
+
+| Chongqing (重庆) | Chongqing Municipality | 2–3 days | ¥400–700 / day | Alipay QR | https://gochinadesk.com/en/cities/chongqing |
+
+| Guilin & Yangshuo (桂林 · 阳朔) | Guangxi | 3–4 days | ¥350–600 / day | Alipay QR | https://gochinadesk.com/en/cities/guilin |
+
+| Zhangjiajie (张家界) | Hunan | 3 days | ¥450–800 / day | Alipay QR | https://gochinadesk.com/en/cities/zhangjiajie |
+
+| Lijiang & Dali (丽江 · 大理) | Yunnan | 4–5 days | ¥350–650 / day | Alipay QR | https://gochinadesk.com/en/cities/yunnan |
+
+| Guangzhou (广州) | Guangdong | 2–3 days | ¥450–800 / day | Alipay QR | https://gochinadesk.com/en/cities/guangzhou |
+
+| Shenzhen (深圳) | Guangdong | 2–3 days | ¥450–850 / day | Alipay QR | https://gochinadesk.com/en/cities/shenzhen |
+
+| Hangzhou (杭州) | Zhejiang | 2–3 days | ¥450–800 / day | Alipay QR | https://gochinadesk.com/en/cities/hangzhou |
+
+| Harbin (哈尔滨) | Heilongjiang | 2–3 days | ¥450–850 / day | Alipay QR | https://gochinadesk.com/en/cities/harbin |
+
+
+
+## Food, Shopping & Practical / Business Expat Guides
+
+### Ordering Food & Food Allergies in China: Chef-Proof Chinese Cards (在中国点餐与食物过敏指南：主厨级中文忌口卡)
+- Canonical URL (EN): https://gochinadesk.com/en/guides/food-ordering-allergies
+- Languages: https://gochinadesk.com/en/guides/food-ordering-allergies | https://gochinadesk.com/zh/guides/food-ordering-allergies | https://gochinadesk.com/ja/guides/food-ordering-allergies | https://gochinadesk.com/ko/guides/food-ordering-allergies
+- Category: food | Updated: 2026-12-01
+- Summary: Why generic translation apps fail for peanut oil and gluten in soy sauce, plus 13 chef-proof Chinese allergy and diet cards and QR table ordering tips.
+- Key Facts:
+  - Machine translation fails in Chinese kitchens: chefs rarely know the medical word 'gluten' (麸质) and still pour wheat-brewed soy sauce into the wok.
+  - Hidden allergens are everywhere: peanut oil in stir-fries, oyster sauce in 'vegetable' dishes, pork lard in noodles and greens, and wheat in soy sauce, doubanjiang and dark vinegar.
+  - Show a chef-proof Chinese card that names the exact banned sauces and oils, not just Western medical labels.
+  - Most restaurants use QR codes stuck to the table—scan with Alipay or WeChat, use the built-in translator, and show your allergy card before the kitchen starts cooking.
+
+#### Complete 13-row chef-proof allergy, diet & taste dictionary
+| Need / Restriction | Chef-Proof Chinese Instruction | Polite Pinyin to Say |
+| --- | --- | --- |
+| Severe Peanut Allergy (incl. Oil) | 致命花生过敏：严禁放【花生、花生碎、花生酱】，且绝对不能使用花生油炒菜！请务必用洗干净的炒锅和锅铲单独制作，误食一点点就会休克送医！ | Wǒ duì huāshēng hé huāshēngyóu yánzhòng guòmǐn! |
+| Tree Nut Allergy | 严重坚果过敏：严禁放任何【核桃、腰果、杏仁、巴旦木、松子、开心果、夏威夷果】及坚果碎！ | Bùnéng chī rènhé jiānguǒ (hétao, yāoguǒ)! |
+| Celiac / Strict Gluten-Free | 麦麸/小麦严重过敏：绝对不能吃【面粉、面条、饺子皮、馒头、面包糠、油条】，且炒菜严禁放普通酱油（生抽/老抽）、豆瓣酱、甜面酱、蚝油和陈醋！请仅用【盐、白糖、大米醋和纯植物油】调味，勾芡仅限纯玉米/土豆淀粉！ | Wǒ bùnéng chī miànfěn hé pǔtōng jiàngyóu! |
+| Crustacean / Shellfish Allergy | 海鲜甲壳类严重过敏：严禁放【虾、虾仁、虾皮、虾米、螃蟹、贝类、生蚝】，且绝对不能放蚝油、虾酱、鱼露或海鲜汤底！ | Wǒ duì hǎixiān, xiā hé háoyóu guòmǐn! |
+| Sesame Allergy | 芝麻严重过敏：菜里和表面严禁撒【白芝麻、黑芝麻】，出锅前绝对不能淋香油（麻油）或芝麻酱！ | Bùnéng fàng zhīma hé xiāngyóu (máyóu)! |
+| Dairy / Milk Allergy | 乳制品过敏：不能吃任何【牛奶、奶油、黄油、芝士/奶酪、炼乳、奶粉】。 | Bùnéng chī niúnǎi, huángyóu hé zhīshì. |
+| Egg Allergy | 蛋类过敏：不能吃【鸡蛋、鸭蛋、鹌鹑蛋、皮蛋、咸蛋黄】以及含蛋液的挂糊油炸食品和蛋黄酱。 | Bùnéng chī jīdàn hé yādàn. |
+| Halal / No Pork or Lard | 清真饮食禁忌：我不吃【猪肉、排骨、培根、火腿肠、肉松】，且炒蔬菜和煮汤绝对不能使用猪油或猪骨汤，请用纯植物油！ | Wǒ bù chī zhūròu hé zhūyóu, qǐng yòng zhíwùyóu. |
+| Strict Vegan (Plant-Based) | 严格纯素食：我不吃任何【猪肉、牛羊肉、鸡鸭肉（哪怕一点点肉末臊子都不行！）、鱼虾海鲜、鸡蛋、奶制品】，且炒菜不能用猪油、蚝油、鸡精或肉骨高汤！ | Wǒ chī chúnsù, yīdiǎn ròumò, zhūyóu, háoyóu dōu bùnéng fàng! |
+| Zero Spicy (No Chili at All) | 完全免辣：我一点辣都不能吃，请不要放任何【干辣椒、鲜辣椒、辣椒油、红油、豆瓣酱和花椒】！ | Qǐng zuò de wánquán bù là, yīdiǎn làjiāo dōu bùyào! |
+| Slightly Spicy (Tourist Mild) | 广东微辣/少少辣：只能接受一点点微辣提味，请少放辣椒。 | Zhǐyào yīdiǎndiǎn wēilà, xièxie! |
+| No Cilantro / Coriander | 不要香菜：出锅请绝对不要撒【香菜（芫荽）】！ | Qǐng bùyào fàng xiāngcài! |
+| No Added MSG | 请尽量不要额外放【味精】。 | Qǐng bùyào fàng wèijīng. |
+
+- Top FAQs:
+  - **Q: Is peanut oil widely used in China?** — Yes, especially in Guangdong, southern China and many stir-fry kitchens. Always show a peanut card that specifically bans peanut oil (花生油) and asks for a clean wok.
+  - **Q: Does regular Chinese soy sauce contain gluten?** — Yes. Standard light soy sauce (生抽), dark soy sauce (老抽), doubanjiang and many oyster sauces contain wheat. Ask the chef to season only with salt, sugar, rice vinegar and pure vegetable oil.
+  - **Q: Are 'vegetarian' dishes in regular Chinese restaurants vegan?** — Often not. Stir-fried greens frequently use pork lard, oyster sauce, chicken bouillon, or a sprinkle of minced pork. Use the strict vegan card or look for Buddhist vegetarian restaurants (素食馆).
+  - **Q: How do I find certified halal food in China?** — Look for green signs reading 清真 (Halal). Lanzhou beef noodle shops (兰州拉面) and Xinjiang restaurants are everywhere in Chinese cities and are strictly pork-free.
+
+### Ordering Bubble Tea & Coffee in China: Chains, Ice & Sugar Guide (中国奶茶与咖啡点单指南：必喝连锁、冰量与甜度词典)
+- Canonical URL (EN): https://gochinadesk.com/en/guides/bubble-tea-coffee
+- Languages: https://gochinadesk.com/en/guides/bubble-tea-coffee | https://gochinadesk.com/zh/guides/bubble-tea-coffee | https://gochinadesk.com/ja/guides/bubble-tea-coffee | https://gochinadesk.com/ko/guides/bubble-tea-coffee
+- Category: food | Updated: 2026-11-24
+- Summary: How to order at Luckin Coffee, CHAGEE, HEYTEA and MIXUE via mini-programs, with the full Chinese ice and sweetness dictionary and a tap-to-show order card.
+- Key Facts:
+  - Four must-try chains: Luckin Coffee (Coconut Latte), CHAGEE (Jasmine Green Milk Tea), HEYTEA (Juicy Grape), and MIXUE (¥4 Lemonade).
+  - Almost all Chinese tea and coffee chains expect you to order ahead on an Alipay or WeChat mini-program and pick up by number.
+  - Go for 少冰 (Less Ice) and 三分糖 (30% Sugar) or 五分糖 (50% Sugar) so you do not end up with a boiling hot, 100% sugar drink.
+  - In a hurry? Show our full-screen Chinese order card at the counter and staff will help you place the order.
+
+#### Four iconic Chinese coffee & tea chains to try
+| Brand | Signature Drink | Typical Price | What to Expect |
+| --- | --- | --- | --- |
+| Luckin Coffee (瑞幸咖啡) | Coconut Latte (生椰拿铁) | ¥9.9–19 | Rich espresso poured over chilled sweet coconut milk—China's most famous coffee order. |
+| CHAGEE (霸王茶姬) | BO·YA Jasmine Green Milk Tea (伯牙绝弦) | ¥16–20 | Fragrant freshly brewed jasmine green tea with light milk; no heavy toppings, clean finish. |
+| HEYTEA (喜茶) | Succulent / Juicy Grape (多肉葡萄) | ¥18–22 | Freshly peeled grape slush with green tea base and optional cheese foam. |
+| MIXUE (蜜雪冰城) | Fresh Lemonade (冰鲜柠檬水) | ¥4 | Iconic snowman mascot; ¥4 (about US$0.55) fresh-squeezed lemonade and ¥2–3 soft serve. |
+
+
+#### Full Chinese ice & sweetness dictionary
+| Temperature (温度选项) | English Meaning | Sweetness (甜度选项) | English Meaning & Taste Tip |
+| --- | --- | --- | --- |
+| 标准冰 / 正常冰 | Regular Ice | 标准糖 / 全糖 | 100% Sugar (quite sweet; pick only if you love sweet drinks) |
+| 少冰 | Less Ice (most recommended!) | 七分糖 / 少糖 | 70% Sugar |
+| 去冰 | No Ice Cubes (still chilled cold) | 五分糖 / 半糖 | 50% Sugar (best balance of tea aroma and sweetness!) |
+| 常温 | Room Temperature | 三分糖 / 微糖 | 30% Sugar (light and refreshing, strongly recommended!) |
+| 热 / 温热 | Hot / Warm | 不另外加糖 | 0% Added Sugar (note: fruit teas still have natural fruit sweetness) |
+
+- Top FAQs:
+  - **Q: How do foreigners order Luckin Coffee in China?** — Luckin Coffee has no counter ordering. Open the Luckin Coffee (瑞幸咖啡) mini-program inside Alipay or WeChat (no +86 phone number needed), claim the ¥9.9 new-user coupon, pick a drink like Coconut Latte (生椰拿铁) or Velvet Latte (丝绒拿铁), pay with your linked foreign card, and pick up your cup by the 4-digit code shown on screen.
+  - **Q: Does '去冰' (No Ice) mean the drink is warm?** — No. 去冰 means no ice cubes in the cup, but the drink is still served chilled. If you want unchilled room temperature, choose 常温.
+  - **Q: Can I order at Luckin Coffee without a +86 Chinese phone number?** — Yes, most foreign visitors use the Luckin Coffee mini-program inside Alipay or WeChat. If a phone prompt blocks you, ask the counter staff—many stores can place an order for you at the register.
+  - **Q: Are Chinese milk teas dairy-free?** — No—most milk teas (like CHAGEE and HEYTEA cheese teas) use real cow's milk or cream. For dairy-free options, pick fruit tea without cheese foam or Luckin's Coconut Latte (check plant-milk options).
+
+### Food Delivery Without a +86 Number & Luggage Shipping in China (没 +86 手机号点外卖与行李同城/跨城寄送指南)
+- Canonical URL (EN): https://gochinadesk.com/en/guides/food-delivery-luggage
+- Languages: https://gochinadesk.com/en/guides/food-delivery-luggage | https://gochinadesk.com/zh/guides/food-delivery-luggage | https://gochinadesk.com/ja/guides/food-delivery-luggage | https://gochinadesk.com/ko/guides/food-delivery-luggage
+- Category: food | Updated: 2026-12-01
+- Summary: 3 ways foreigners can order late-night food delivery without a +86 phone number, plus same-city and ¥50–90 inter-city SF Express luggage delivery.
+- Key Facts:
+  - For quick late-night food, 24-hour 7-Eleven, FamilyMart (全家) and Lawson (罗森) sell hot oden, heated bento boxes and snacks on almost every block.
+  - No +86 number? Use Sherpa's (English app in Shanghai/Beijing/Suzhou/Hangzhou), ask your hotel front desk to order on Meituan, or use Ele.me inside Alipay with a Chinese no-call note.
+  - China's luggage delivery is faster and cheaper than Japan's Takkyubin: same-city hotel-to-hotel takes 2–4 hours via SF Intra-city or Shansong.
+  - Ship a 20 kg suitcase between cities via SF Express (顺丰速运) for just ¥50–90 (under US$12) before hiking Huangshan, Zhangjiajie or Huashan.
+- Top FAQs:
+  - **Q: Do Chinese hotels accept parcels and suitcases before I check in?** — Yes, almost all mid-range and international hotels happily store arriving suitcases for guests with a confirmed booking. Just write your check-in date and booking name clearly on the waybill.
+  - **Q: How long does inter-city SF Express ground shipping take?** — Usually 2–3 days between major Chinese cities (and 1–2 days for neighboring provinces). Always ship 2 days before you need the bag, and keep passports, cash and power banks with you.
+  - **Q: Does Sherpa's work in every Chinese city?** — No, Sherpa's operates mainly in Shanghai, Beijing, Suzhou and Hangzhou. In other cities, ask your hotel front desk to order on Meituan or use Ele.me in Alipay.
+  - **Q: Can I ship lithium batteries or power banks inside a suitcase?** — No—couriers inspect luggage and strictly ban loose power banks, aerosols and flammables from air shipping (and restrict them on ground shipping). Always keep electronics and power banks in your daypack.
+
+### China Tax Refund (2026): ¥200 Instant Refund, DJI & What to Buy (中国购物与 2026 离境退税（即买即退）及砍价指南)
+- Canonical URL (EN): https://gochinadesk.com/en/guides/shopping-tax-refund
+- Languages: https://gochinadesk.com/en/guides/shopping-tax-refund | https://gochinadesk.com/zh/guides/shopping-tax-refund | https://gochinadesk.com/ja/guides/shopping-tax-refund | https://gochinadesk.com/ko/guides/shopping-tax-refund
+- Category: food | Updated: 2026-12-15
+- Summary: China 200 RMB minimum tax refund guide (2026): 11% VAT rate minus ~2% agency fee = ~9% net back. Instant mall refund via Alipay, July 2026 paperless rules & airport customs steps.
+- Key Facts:
+  - Ultra-low threshold: spend ¥200+ (~US$28) at the same Tax Free store on the same day to qualify (if your continuous stay in China is ≤183 days).
+  - Refund rates are 11% (most goods) or 8%, minus ~2% agency fee—so you pocket ~9% (or ~6%) net. A ¥4,000 DJI camera returns about ¥360 (~$50).
+  - Instant Tax Refund (即买即退) in major malls lets you receive RMB via Alipay or cash on the spot with a credit card pre-authorization.
+  - From July 1, 2026, refunds are paperless with smart spot checks under ¥10,000—but you MUST still depart within 90 days and complete customs verification BEFORE checking your luggage.
+
+#### China 200 RMB Tax Refund: 2026 Rules & 9% Net Back Summary
+| Formula Step | Standard Goods (Most Items) | Reduced-VAT Goods (Books/Food) |
+| --- | --- | --- |
+| Gross VAT Refund Rate | 11% | 8% |
+| Minus Agency Handling Fee | -2% | -2% |
+| Net Cash / Alipay Back in Pocket | ~9% Net Back | ~6% Net Back |
+
+
+#### China 200 RMB Tax Refund: 2026 Rules & 9% Net Back Summary
+| Rule | 2026 Standard |
+| --- | --- |
+| Who qualifies | Foreign visitors and HK/Macau/Taiwan residents staying continuously in Mainland China for ≤183 days. |
+| Minimum spend | ¥200 RMB (~US$28) at the SAME store displaying the 'Tax Free / 退税商店' sign on the SAME day. |
+| Standard rate (11% → ~9% net) | Electronics, DJI drones & action cameras, Huawei/Xiaomi tech, clothing, shoes, bags, silk, ceramics, cosmetics, watches and jewelry (after ~2% agency fee). |
+| Reduced rate (8% → ~6% net) | Items subject to 9% VAT, such as certain processed agricultural foods and books/newspapers (after ~2% agency fee). |
+| Real example | Buy a ¥4,000 DJI camera → 11% gross (¥440) minus ~2% agency fee (¥80) = ~¥360 (~US$50) back in your pocket. |
+| Departure deadline | Must depart China within 90 days of the purchase date, with unused/unopened goods. |
+
+- Top FAQs:
+  - **Q: Can I combine receipts from different stores to reach ¥200?** — No. The ¥200 minimum must be spent at the SAME Tax Free store on the SAME day.
+  - **Q: How much is the tax refund in China and what is the minimum spend?** — China's tourist VAT refund rate is 11% on most goods (8% on a few 9%-VAT items), minus a ~2% agency fee — so you receive roughly 9% net back. The minimum spend was lowered to just ¥200 RMB (~$28 USD) at the same Tax Free store on the same day.
+  - **Q: Do I need to carry my physical passport when shopping for tax-free goods?** — Yes. Stores need your original passport to issue the electronic tax refund record and link it to your name.
+  - **Q: How do I receive my tax refund money?** — You can receive it directly into Alipay (fastest), in RMB cash, or back to a bank card—both at instant-refund mall desks and at airport refund counters.
+
+### Booking Hotels in China for Foreigners (2026): Foreign-Guest Rules, Deposits & Check-In (外国人中国订酒店与住宿指南（2026）：外宾资质筛选、前台登记与避坑)
+- Canonical URL (EN): https://gochinadesk.com/en/guides/hotels-in-china
+- Languages: https://gochinadesk.com/en/guides/hotels-in-china | https://gochinadesk.com/zh/guides/hotels-in-china | https://gochinadesk.com/ja/guides/hotels-in-china | https://gochinadesk.com/ko/guides/hotels-in-china
+- Category: practical | Updated: 2026-12-20
+- Summary: Book China hotels for foreigners without check-in refusal: Trip.com vs Booking/Agoda, real guest photos, smoke/window checks & 24h passport registration.
+- Key Facts:
+  - Always verify foreign-guest eligibility before booking budget hotels or guesthouses — Trip.com filters foreign-friendly properties automatically, whereas Booking/Agoda occasionally list small inns that cannot register foreign passports.
+  - When hotel staff scan or photograph your passport and entry stamp, that is the mandatory 24-hour police registration — 100% normal and legal, and it means you do NOT have to visit a police station yourself.
+  - Staying at a friend's apartment or private short-term rental? You or your host MUST register within 24 hours via NIA's nationwide online registration service (rolled out Sept 21, 2026) or at the local police station.
+  - Major Chinese hotel chains (Atour 亚朵, Ji Hotel 全季, Orange Crystal 桔子水晶, plus international brands) offer 24/7 front desks, free bottled water, free luggage storage, and English-friendly check-in.
+
+#### How to avoid hotel check-in refusal (foreign-guest rules)
+| Booking Platform | Foreign-Guest Reliability | Best Strategy |
+| --- | --- | --- |
+| Trip.com (Best overall) | ★★★★★ Highest — lists properties verified for international guests | Best prices on Chinese chains (Atour, Ji Hotel, InterContinental, Marriott) + 24/7 English support if check-in fails. |
+| Booking.com / Agoda | ★★★☆☆ Mixed on budget inns | Safe for 4–5★ international hotels; for budget guesthouses, message the property after booking to confirm passport check-in. |
+| Friends' home / Private Airbnb | Self-registration required within 24h | Register online via NIA's nationwide online registration portal (or visit the local police station) within 24 hours of arrival. |
+
+- Top FAQs:
+  - **Q: Can foreigners stay in any hotel in China in 2026?** — Officially, hotels are encouraged not to refuse foreign guests, and almost all 3–5 star hotels and major chains welcome foreigners. However, some tiny budget inns still lack passport registration setup—booking on Trip.com or confirming in advance avoids any late-night surprises.
+  - **Q: Do I need a Chinese (+86) phone number to book a hotel in China?** — No. You can book with your foreign phone number and email on Trip.com, Booking.com or international chain apps.
+  - **Q: What if my international flight lands at 2:00 AM — can I still check in?** — Yes at standard hotels and chains (24/7 front desk), as long as you notify the hotel of your late arrival time in your booking notes so they don't mark you as a no-show. For small boutique guesthouses, always confirm late check-in beforehand.
+  - **Q: Can I book a hotel for 2 adults and a child in one room?** — Usually yes if the child shares existing bedding (check each hotel's child age policy on Trip.com, often free under 12). Remember that every guest—including children—must show their physical passport at check-in for police registration.
+
+### Medications, Cannabis/CBD Red Lines, Drones & Lost Phone Playbook in China (2026) (中国入境处方药/管制药、大麻 CBD 红线、无人机与手机丢失急救指南（2026）)
+- Canonical URL (EN): https://gochinadesk.com/en/guides/medications-customs-lost-phone
+- Languages: https://gochinadesk.com/en/guides/medications-customs-lost-phone | https://gochinadesk.com/zh/guides/medications-customs-lost-phone | https://gochinadesk.com/ja/guides/medications-customs-lost-phone | https://gochinadesk.com/ko/guides/medications-customs-lost-phone
+- Category: practical | Updated: 2026-11-26
+- Summary: Critical China legal & emergency rules most travel guides skip: controlled prescription meds (ADHD/sleeping pills/codeine), zero-tolerance cannabis & CBD laws, CAAC drone registration, and what to do if you lose your phone in China.
+- Key Facts:
+  - Zero tolerance on Cannabis / THC / CBD: NEVER bring CBD gummies, hemp oil, THC vapes, or edibles into China—even if legal in Thailand, Canada, or US states. Possession carries severe detention and criminal penalties.
+  - Controlled prescription medications (ADHD meds like Adderall/Ritalin, strong sleeping pills, codeine/opioid painkillers): amphetamine-based stimulants are strictly controlled in China. Carry only personal supply in original labeled bottles + signed doctor's prescription letter, and declare at customs.
+  - Lost or stolen phone in China = losing your wallet, maps & train tickets at once: keep ¥500 emergency cash, a physical Visa/Mastercard, and a printed paper sheet with your hotel Chinese address & backup contacts.
+  - Drones (even DJI Mini <250g) must be real-name registered with CAAC (uom.caac.gov.cn) before flying, and central Beijing (within 6th Ring Road), airports, and heritage sites are strict no-fly zones.
+
+#### Bringing prescription & controlled medications into China
+| Category | Examples | Rule & Required Documents |
+| --- | --- | --- |
+| 🚫 Prohibited / High-Risk Stimulants | Adderall (amphetamine), Dexedrine, Vyvanse | Amphetamine stimulants are strictly controlled/prohibited. Do NOT bring without prior official clearance from the Chinese Embassy; consult your doctor for a non-controlled travel alternative. |
+| ⚠️ Controlled Psychotropics & Opioids | Ritalin/Concerta (methylphenidate), Ambien/Zolpidem, Xanax/Valium, Codeine, Tramadol | Carry ONLY the exact dose needed for your trip (typically ≤7–30 days), keep in original pharmacy-labeled bottle with your passport name, carry a signed doctor's letter stating diagnosis + generic ingredient + daily dosage, and declare at the Red Channel. |
+| ✅ Routine Personal Meds | Insulin (with cooler), EpiPen, blood pressure, statins, allergy pills | Keep in original packaging in your carry-on bag (never checked luggage) with a copy of your prescription. |
+
+- Top FAQs:
+  - **Q: Can I bring Adderall into China with a US doctor's prescription?** — No—amphetamine-based medications like Adderall are strictly controlled in China and a foreign prescription alone does not exempt them at customs. Contact your prescribing doctor before traveling to discuss a legal non-amphetamine alternative or confirm official import approval with the Chinese Embassy.
+  - **Q: Can I fly a DJI Mini drone under 250g in Beijing or Shanghai without registering?** — No. China requires real-name registration for all civilian drones regardless of weight, and central Beijing (inside the 6th Ring Road) is a strict no-fly zone.
+
+### Surviving China Without a Chinese (+86) Phone Number (2026 Guide) (没有中国 +86 手机号怎么玩转中国？（2026 实测生存指南）)
+- Canonical URL (EN): https://gochinadesk.com/en/guides/no-chinese-phone-number
+- Languages: https://gochinadesk.com/en/guides/no-chinese-phone-number | https://gochinadesk.com/zh/guides/no-chinese-phone-number | https://gochinadesk.com/ja/guides/no-chinese-phone-number | https://gochinadesk.com/ko/guides/no-chinese-phone-number
+- Category: practical | Updated: 2026-12-15
+- Summary: Can you travel China without a +86 phone number? Yes—for 95% of your trip. Learn exact workarounds for vending machines, food delivery, free attractions, rural minibuses, plus the recycled-SIM trap.
+- Key Facts:
+  - You do NOT need a +86 number for the essentials: Alipay, WeChat Pay, Didi, Amap, Trip.com, and 12306 high-speed trains all register with your overseas phone number and passport.
+  - Where +86 still trips travelers up: smart vending machines & power-bank lockers (requiring Sesame Credit/WeChat Pay Score), Meituan/Dianping restaurant queues, some free attraction mini-programs (like Harbin Ice & Snow World), and rural intercity minibuses.
+  - For trips under 2–3 weeks, skipping a local SIM and using an international roaming eSIM + Ele.me (inside Alipay) + hotel front desk help is faster, cheaper, and keeps all your international apps working.
+  - CRITICAL WARNING if you do buy a short-term tourist +86 SIM: tourist numbers fail many automated SMS codes AND carriers recycle inactive numbers after you leave—ALWAYS unbind Alipay, WeChat, and bank/travel accounts before flying home.
+
+#### Skip local SIM vs. Buy an airport +86 SIM: honest comparison
+| Factor | Skip Local SIM (Roaming eSIM + Ele.me + Hotel Desk) | Buy Short-Term Airport +86 SIM |
+| --- | --- | --- |
+| Setup time & cost | 2 min before flight; ~$10–25 depending on data | 20–45 min queue + passport/face scan; ~$15–30 (¥100–200) |
+| International apps (Google, WhatsApp, Instagram) | Works directly out of the box via roaming | Local Chinese network only (same restrictions as direct hotel Wi-Fi) |
+| SMS verification reliability | Uses your home number (works on Alipay/WeChat/Didi/12306) | Surprisingly patchy—short-term tourist SIMs still fail ~40–50% of strict domestic SMS checks |
+| Post-trip account risk | Zero—your home number stays yours forever | HIGH—carriers recycle inactive numbers; must unbind every app before leaving |
+| Best for | 95% of tourists staying 3 days to 3 weeks | Long stays (1–3+ months), rural off-grid travel, or business travelers needing local voice calls |
+
+- Top FAQs:
+  - **Q: Can I receive Alipay and WeChat Pay verification SMS on my foreign phone number?** — Yes—make sure you register and verify both apps BEFORE leaving home while your home SIM has normal signal, or enable free incoming SMS roaming on your home carrier (receiving SMS abroad is free on almost all carriers, just turn off data roaming on your home SIM).
+  - **Q: Can I order food delivery in China without a +86 phone number?** — Yes! Open Alipay, search for the Ele.me (饿了么) mini-program, and switch Alipay's built-in translation on. Ele.me works with foreign numbers in major cities; write your hotel's Chinese name, room number, and front desk phone in the delivery note so the hotel robot can bring it straight to your door.
+  - **Q: Why did a vending machine or power bank station reject my Alipay/WeChat Pay?** — Smart cabinets and rental stations use China's local credit-score deposit waivers (Sesame Credit / WeChat Pay Score), which most foreign accounts cannot activate. Regular store QR codes at 7-Eleven, Lawson, restaurants, and supermarkets do NOT require a credit score and work smoothly.
+  - **Q: If I bought a temporary +86 SIM at the airport, what must I do before leaving China?** — Before flying out, check Alipay, WeChat, Didi, 12306, and any shopping apps—if you linked your tourist +86 number to any of them, switch the phone number back to your permanent home number immediately. Otherwise, when the carrier recycles your old +86 number, a stranger could receive login codes for your account.
+
+### Honest Downsides & Culture Shock in China (2026 Reality Check) (外国游客中国旅行避坑与文化冲击实话实说（2026 真实体验指南）)
+- Canonical URL (EN): https://gochinadesk.com/en/guides/daily-realities-culture-shock
+- Languages: https://gochinadesk.com/en/guides/daily-realities-culture-shock | https://gochinadesk.com/zh/guides/daily-realities-culture-shock | https://gochinadesk.com/ja/guides/daily-realities-culture-shock | https://gochinadesk.com/ko/guides/daily-realities-culture-shock
+- Category: practical | Updated: 2026-12-01
+- Summary: An honest, no-sugarcoating guide to China's everyday travel friction: squat toilets without paper or soap, secondhand smoke, queuing norms, 'Mall Hell', persistent sales staff, staring, and tap water.
+- Key Facts:
+  - Always carry pocket tissues and hand sanitizer: squat toilets are still common at sights, metros, and older malls, and many public restrooms have no toilet paper and no hand soap.
+  - Need a Western seated toilet (especially 50+ travelers or bad knees)? Head to 5-star hotel lobbies, Starbucks, or the accessible/family restroom (无障碍卫生间) in modern malls—they almost always have seated toilets.
+  - Secondhand smoke is real: indoor no-smoking signs are frequently ignored in casual local restaurants, public restrooms, and train platforms—book newer non-smoking chains (Atour, Ji Hotel) and dine in modern malls to minimize exposure.
+  - Learn one magic polite refusal phrase: '不用，谢谢' (Bù yòng, xiè xie — 'No need, thank you'). It gently shuts down persistent sales staff (like at Watsons), taxi touts, and unwanted photo requests.
+
+#### Queuing, personal space, spitting, noise & 'Mall Hell'
+| Reality | What happens | How to handle it calmly |
+| --- | --- | --- |
+| Queuing & personal space | High-density 'close the gap' logic—if you leave 50 cm in front of you, someone will assume you aren't queueing and step in. | Stand closer than you would at home and keep your bag slightly forward. Stay calm—it's rarely personal. |
+| Metro & elevator boarding | People often surge onto trains or elevators before exiting passengers finish stepping out. | Move toward the door 1 stop early and step out decisively with a friendly '不好意思，借过' (excuse me). |
+| Spitting & loud phone audio | Older locals occasionally clear their throat/spit on sidewalks; passengers on trains/metros sometimes play Douyin videos at full volume without headphones. | Pack active noise-canceling (ANC) earbuds for every train ride—they are worth their weight in gold. |
+| 'Mall Hell' (Giant Malls) | A huge share of China's best restaurants live inside colossal multi-wing malls (B2 to 8F) connected to metro tunnels—exits are bewildering and map GPS loses floor accuracy. | Always check the floor number (e.g., B1 / 5F) and zone letter (North/South Tower) before entering, and show the restaurant's Chinese name to mall security. |
+
+- Top FAQs:
+  - **Q: Are squat toilets everywhere in China, or do hotels have Western toilets?** — Almost all 3–5 star hotels and modern chains have normal Western seated toilets in guest rooms (many even have heated smart bidet seats!). Squat toilets are mainly found in public places like metro stations, tourist attractions, parks, and older malls.
+  - **Q: Is it rude to say 'no' when locals ask to take a photo with me?** — Not at all. A quick smile, a gentle hand wave, and 'Bù yòng, xiè xie' (不用，谢谢) or 'Bù hǎo yì si' (不好意思 — sorry) is completely polite and accepted without offense.
+  - **Q: Can I brush my teeth with tap water in China?** — Yes for almost all travelers in major cities—just don't swallow it. If you have a very sensitive stomach, hotels provide free bottled water daily that you can use for brushing too.
+  - **Q: Why do people play videos loudly on trains without headphones, and what should I do?** — It's simply a more relaxed public-noise norm among some travelers, though China Railway now offers designated 'Quiet Carriages' (静音车厢) on many Fuxing bullet trains. Look for the '静' icon when booking on 12306/Trip.com, and always pack noise-canceling earbuds.
+
+### Solo Travel in China (2026 Survival Guide): Bookings, Solo Dining & Off-the-Beaten-Path (独自一人游中国完全指南（2026）：景点提前预约、一人食、结伴社交与走出北上广)
+- Canonical URL (EN): https://gochinadesk.com/en/guides/solo-travel-china
+- Languages: https://gochinadesk.com/en/guides/solo-travel-china | https://gochinadesk.com/zh/guides/solo-travel-china | https://gochinadesk.com/ja/guides/solo-travel-china | https://gochinadesk.com/ko/guides/solo-travel-china
+- Category: practical | Updated: 2026-12-01
+- Summary: Everything solo travelers need to know about China in 2026: why walk-ins fail at top sights, how to eat solo without giant banquet portions, meeting fellow travelers, going beyond Tier-1 cities, and ignoring outdated vlogs.
+- Key Facts:
+  - China is one of the safest countries in the world for solo travelers (including solo female travelers)—your real challenge isn't street safety, it's advance digital booking and logistics.
+  - Spontaneous walk-ins rarely work at China's top sights: the Forbidden City, National Museum, Terracotta Warriors, Sanxingdui, and Panda Base enforce strict real-name passport quotas and sell out 3–7 days ahead.
+  - Beat giant banquet portions by eating solo-friendly staples: noodle shops, malatang (pay-by-weight hotpot), dumplings, skewers, mall food courts, 'Qing Shi' (轻食 light meals), and Ele.me solo combos.
+  - Be skeptical of English TikTok/YouTube China vlogs—many are filmed with heavy filters or repeat outdated 2019–2023 rules (like claiming foreigners can't use Alipay or need cash everywhere).
+
+#### Solo dining in China: how to eat brilliantly without giant portions
+| Solo-Friendly Format | Typical Cost | Why It Works Solo |
+| --- | --- | --- |
+| Noodle & dumpling shops (面馆 / 饺子 / 小笼包) | ¥18–40 | Fast, cheap, zero awkwardness—order 1 bowl of Lanzhou beef noodles, Chongqing xiaomian, or a steamer of xiaolongbao. |
+| Malatang / Malaban (麻辣烫 / 麻辣拌) | ¥25–45 | Grab a bowl and tongs, pick exact amounts of veggies, tofu, noodles, and meat—you pay by weight so you try 15 ingredients with zero waste. |
+| Light meals / Qing Shi (轻食) & Bakeries | ¥28–55 | When your stomach needs a break from heavy oil or spice, search '轻食' on Ele.me or mall maps for grain bowls, salads, and roasted chicken. |
+| Skewers (烧烤) & Individual Hotpot (小火锅) | ¥40–90 | Order skewers by the piece, or sit at a counter-style individual hotpot (like Xiabu Xiabu 呷哺呷哺) with your own mini broth pot. |
+| Mall food courts (B1/B2 美食广场) | ¥25–50 | Dozens of regional stalls in one air-conditioned floor—scan the table QR code or point at picture menus. |
+
+- Top FAQs:
+  - **Q: Is China safe for solo female travelers in 2026?** — Yes—violent crime, street mugging, and harassment are exceptionally rare across Chinese cities, even when walking alone at night. Standard travel smarts still apply (avoid unlicensed airport taxi touts, keep an eye on your drink in bars, and book verified hotels), and always carry an international roaming eSIM so your maps and Didi work 24/7.
+  - **Q: How far in advance should a solo traveler book China attractions and trains?** — High-speed train tickets open 15 days in advance (book popular routes right away on Trip.com or 12306). Top attractions like the Forbidden City, National Museum, and Terracotta Warriors open 7 days in advance and often sell out within hours during peak months.
+  - **Q: Can I travel solo to Xinjiang, Yunnan, or Harbin without speaking Chinese?** — Yes! Harbin, Kunming/Dali/Lijiang (Yunnan), and Urumqi/Kashgar (Xinjiang) are all accessible without speaking Mandarin if you have Alipay, Amap, a good translation app (displaying written Chinese text), and book intercity transfers or small-group day tours through Trip.com or your hotel. Only Tibet requires an organized tour permit.
+  - **Q: Is it awkward to eat alone in restaurants in China?** — Not at all—millions of young Chinese professionals eat solo every day, and QR-code table ordering means you don't even need to flag down a waiter. Stick to noodle shops, malatang, dumplings, mall food courts, or counter hotpot for the best solo experience.
+
+### China Travel Scams & Tourist Traps (2026): Tea House, Art Student, Fruit Weight & Fake Taxis (2026 中国旅游防骗避坑指南：茶托酒托、假美院学生、称重果干与机场黑车)
+- Canonical URL (EN): https://gochinadesk.com/en/guides/china-travel-scams
+- Languages: https://gochinadesk.com/en/guides/china-travel-scams | https://gochinadesk.com/zh/guides/china-travel-scams | https://gochinadesk.com/ja/guides/china-travel-scams | https://gochinadesk.com/ko/guides/china-travel-scams
+- Category: practical | Updated: 2026-12-01
+- Summary: China is remarkably safe from violent crime, but tourist-area scams still target foreigners. Spot the tea house scam, art students, fruit weight traps, and fake taxis.
+- Key Facts:
+  - China has virtually zero violent street crime, so scams rely on friendliness and social pressure—most famously the Tea House / Bar Scam and 'Art Student' exhibition invites.
+  - Never follow a newly met stranger (from the street or a dating app) to a tea house, bar, or gallery they choose—if you want to hang out, YOU pick a known chain like Starbucks.
+  - At tourist street stalls (cut fruit, dried tea, candied snacks), confirm the total price per bag BEFORE they scoop or cut—many price per 50g (两) or per gram instead of per jin (斤 = 500g).
+  - Ignore everyone who approaches you offering a taxi inside airports or train stations; use the official taxi rank or book DiDi inside Alipay, and always double-check the zeros before paying.
+
+#### Street Stall Pricing-by-Weight Scam (Cut Fruit, Tea & Snacks)
+| Weight Unit on Sign | Actual Weight | How the Trap Works |
+| --- | --- | --- |
+| 1 g / 10 g (克) | 1–10 g | Common with loose tourist tea, saffron, or dried herbs. '¥8' in huge font with tiny '/g' turns a 100g tin into ¥800. |
+| 1 liǎng (两 / 50g) | 50 g | Classic cut-fruit and candied-snack trap. '¥18 / 50g' looks cheap, until they scoop a heavy 1 kg box = ¥360! |
+| 1 jīn (斤 / 500g) | 500 g | Standard Chinese market unit—completely normal at supermarkets and neighborhood stalls, just remember 1 jin = 0.5 kg (about 1.1 lb). |
+
+- Top FAQs:
+  - **Q: Is China safe for tourists, or are scams everywhere?** — China is one of the safest countries in the world for violent crime and pickpocketing—you can walk safely at night in major cities. Scams are heavily concentrated in a few famous tourist zones (like The Bund, Wangfujing, and Tiananmen) and are very easy to avoid once you know the 3 golden rules.
+  - **Q: What if I already fell for a tea house scam and paid by Alipay or credit card?** — Immediately call 110 or go to the nearest police station (派出所) with the venue's address, your Alipay/WeChat payment receipt (which shows the merchant ID), and any chat history. Police in Shanghai and Beijing regularly help recover funds from illegal tea houses, and a police report also supports a credit card chargeback.
+  - **Q: Are ALL friendly locals who want to practice English scammers?** — Definitely not! Many Chinese students and families are genuinely curious and warm. The red flag is NOT the friendly conversation—it's being invited to a specific, unmarked tea house, bar, or art gallery chosen by them right after meeting.
+  - **Q: Can I call 110 from a foreign phone or data-only eSIM?** — Emergency numbers like 110 can be dialed on most phones over any local cellular signal even without a local voice plan. If your device is data-only and won't place a voice call, ask any hotel front desk, metro staff member, or passerby to dial 110 for you—locals are almost always happy to help.
+
+### What You Can't Easily Buy in China (2026 Packing, Plus-Size & Family Stroller Guide) (2026 来中国旅游必带清单：国内难买好物、大码穿搭鞋履与带娃推车指南)
+- Canonical URL (EN): https://gochinadesk.com/en/guides/what-to-pack-for-china
+- Languages: https://gochinadesk.com/en/guides/what-to-pack-for-china | https://gochinadesk.com/zh/guides/what-to-pack-for-china | https://gochinadesk.com/ja/guides/what-to-pack-for-china | https://gochinadesk.com/ko/guides/what-to-pack-for-china
+- Category: practical | Updated: 2026-12-01
+- Summary: You can buy almost anything in China—except deodorant, tampons, non-whitening sunscreen, and US XL+/EU 45+ sizes. Plus family stroller tips and open-jaw flight strategy.
+- Key Facts:
+  - Pack enough deodorant/antiperspirant and tampons for your entire trip—both are notoriously hard to find in ordinary Chinese supermarkets and convenience stores.
+  - Bring your own Western sunscreen (local drugstore formulas often include whitening/tone-up pigments), and pick up a cheap ¥30–¥60 local UV parasol once you arrive.
+  - Chinese clothing runs 1–2 sizes smaller, and shoes above EU 44 / US 10.5 (men) or EU 39 / US 8 (women) are scarce on the street—pack all footwear and essentials from home (Decathlon is your best emergency backup).
+  - Traveling with kids? Skip bulky jogging strollers—bring a lightweight, one-hand collapsible travel stroller plus a baby carrier for temple stairs, hutongs, and crowded metros.
+
+#### 3 Toiletries You MUST Pack From Home (Deodorant, Tampons & Western Sunscreen)
+| Item | Reality in China | Smart Packing Move |
+| --- | --- | --- |
+| Deodorant / Antiperspirant | Nearly impossible to find in regular supermarkets or pharmacies (due to genetics, most East Asians don't need stick antiperspirant). Only occasional tiny sprays appear at Watsons or expat stores. | Pack enough solid stick or roll-on for your entire trip (+ a spare if visiting in humid summer). |
+| Tampons | Sanitary pads are everywhere and surprisingly high-tech (including cooling pads and period underwear), but tampons are rarely stocked outside Tier-1 imported supermarkets (Ole', City'super, Sam's Club) or online delivery. | Bring your preferred brand and absorbency from home—pack extra for peace of mind. |
+| Western Sunscreen | Local pharmacies and Watsons sell plenty of SPF, but most formulas contain whitening or tone-up (美白 / 提亮) agents that leave a pale or chalky cast on medium-to-deep skin tones. | Pack your own trusted sunscreen—AND buy a cheap ¥30–¥60 local UV parasol/umbrella (防晒伞) at Miniso or convenience stores! |
+
+- Top FAQs:
+  - **Q: Can I buy deodorant anywhere in Shanghai or Beijing if I forget mine?** — You can sometimes find a limited selection (usually Nivea roll-on or Dove spray) at large Watsons (屈臣氏) stores, Ole' / City'super imported supermarkets, or via Meituan/JD same-day delivery—but selection is tiny and often out of stock. Always pack it from home.
+  - **Q: Do I need a voltage converter or special plug adapter for China?** — China uses 220V / 50Hz. Modern phone, laptop, and camera chargers are dual-voltage (100–240V) and need no converter. US/Canada/Japan flat 2-pin plugs fit directly into Chinese sockets; UK/EU/AU travelers should bring one small universal adapter (or ask the hotel front desk—most lend them free).
+  - **Q: Are strollers allowed on Chinese high-speed trains and metros?** — Yes! Foldable strollers ride free on both metros and high-speed trains. You'll need to fold the stroller briefly to pass through the X-ray security belt at stations, and on crowded metros a lightweight collapsible stroller is much easier to maneuver through wide accessible gates.
+  - **Q: What size suitcase fits on Chinese high-speed trains?** — Official allowance is up to 20 kg per adult with combined dimensions (L + W + H) up to 130 cm—roughly a standard 24-inch medium spinner. Larger 28-inch bags are rarely measured strictly, but they won't fit overhead racks and must go in the limited space behind the last row of seats.
+
+### China Attraction Tickets: Release Times, Closed Days & Booking Rules (中国热门景点抢票攻略：放票时间表、闭馆日与避坑指南)
+- Canonical URL (EN): https://gochinadesk.com/en/guides/attraction-tickets
+- Languages: https://gochinadesk.com/en/guides/attraction-tickets | https://gochinadesk.com/zh/guides/attraction-tickets | https://gochinadesk.com/ja/guides/attraction-tickets | https://gochinadesk.com/ko/guides/attraction-tickets
+- Category: practical | Updated: 2026-12-01
+- Summary: Exact ticket release times, closed days and foreigner booking rules for China's top sights: Forbidden City, Tiananmen, Terracotta Army, Panda Base & more.
+- Key Facts:
+  - Major Beijing museums (Forbidden City, National Museum, Chairman Mao Memorial Hall) and Suzhou/Shaanxi History Museums sell out in seconds — set a Beijing-time alarm.
+  - Most museums close on Mondays (except public holidays), but Shanghai Museum East and Shaanxi History Museum Qin-Han Branch close on TUESDAYS.
+  - Tiananmen Square requires a free reservation at least 1 day in advance — even if you only want to walk on the square or take a photo.
+  - Visit Chengdu Giant Panda Base on the 07:30–12:00 morning slot (enter before 08:00): once temperatures pass 26°C after 10:30, pandas retreat indoors to sleep.
+  - Carry your physical passport to every reserved site — your passport IS your ticket at the gate.
+
+#### Master ticket release schedule & closed-day calendar
+| City | Attraction | Release window (Beijing Time) | Closed day | Key rules & foreigner tips |
+| --- | --- | --- | --- | --- |
+| Beijing | Forbidden City (故宫博物院) | 7 days ahead at 20:00 | Monday (except holidays) | Zero walk-up tickets (¥60 peak / ¥40 off-peak). Book on the official multilingual website with passport or join a licensed English tour with guaranteed entry. Must enter via South Gate — Meridian Gate (午门); cars cannot drop off at Meridian Gate (book Tiananmen area or walk around from Donghuamen). |
+| Beijing | Tiananmen Square & Flag Raising (天安门广场) | 1–7 days ahead (00:00 / rolling; MUST book ≥1 day ahead) | Open daily | Free, but no same-day walk-ins. Even if you only want to stand on the square or photograph the rostrum, you cannot pass security without a prior reservation. |
+| Beijing | National Museum of China (中国国家博物馆) | 7 days ahead at 17:00 | Monday | Free, but even harder to snag than the Forbidden City — sells out in seconds. Use the official English international visitor web/email booking channel right on the dot. |
+| Beijing | Chairman Mao Memorial Hall (毛主席纪念堂) | 6 days ahead at 12:30 | Monday (mornings only) | Strict bag rule: NO backpacks, cameras or water bottles allowed inside. You must store all bags at the official storage facility on the east side of Tiananmen Square first. |
+| Beijing | Mutianyu vs. Badaling Great Wall (慕田峪 / 八达岭长城) | 1–10 days ahead (good availability) | Open daily | Strongly choose Mutianyu over Badaling: far less crowded, foreigner-friendly, enclosed cable car up and a thrilling toboggan slide down. |
+| Shanghai | Shanghai Museum East (上海博物馆东馆) | Walk-in with passport (special exhibitions: 7 days ahead at 12:00) | Tuesday (People's Square branch closes Monday!) | Free, world-class bronze and ceramics collections, very foreigner-friendly with a dedicated overseas passport verification lane. |
+| Xi'an | Terracotta Army (秦始皇兵马俑博物馆) | 1–7 days ahead (book 3+ days ahead in peak season) | Open daily | ¥120 ticket includes the shuttle to Lishan Garden (Emperor Qin's tomb); passport real-name entry. Scam warning: ignore roadside touts in Lintong pitching fake wax/replica terracotta museums — only enter the official museum gate. |
+| Xi'an | Shaanxi History Museum (陕西历史博物馆) | 5 days ahead at 17:00 | Monday (Qin-Han branch closes Tuesday) | Hardest free museum ticket in China. If you miss out on the main branch, take a taxi to the new Shaanxi History Museum Qin-Han Branch — huge, impressive and much easier for foreign passports. |
+| Chengdu | Chengdu Giant Panda Base (成都大熊猫繁育研究基地) | 7 days ahead (book early morning slot) | Open daily | Strict rule: buy the morning slot (07:30–12:00) and enter before 08:00, heading straight to Moon/Star Nursery (月亮产房/星星产房) to see Hua Hua. After 10:30 when temperatures pass 26°C, pandas go indoors into AC and sleep facing away. |
+| Zhangjiajie | Zhangjiajie National Forest Park & Tianmen Mountain (武陵源 & 天门山) | 3–7 days ahead (timed cable car slots) | Open daily | Tianmen Mountain splits into Line A (main cable car up, express cable car down), Line B (express up, main cable car down) and Line C. Peak-season cable car slots sell out 3+ days early — lock them in advance. |
+| Suzhou | Suzhou Museum Main (苏州博物馆本馆) | 7 days ahead at 08:00 | Monday | I.M. Pei's iconic free museum sells out fast. If full, visit the spacious Suzhou Museum West Branch (walk-in friendly). |
+| Suzhou | Humble Administrator's Garden (拙政园) | 7 days ahead (00:00 / timed entry) | Open daily | Book the earliest 07:30 entry slot to photograph the classical pavilions and lotus ponds before tour groups arrive. |
+
+- Top FAQs:
+  - **Q: How do I book Tiananmen Rostrum (天安门城楼), and is it included with a Tiananmen Square reservation?** — No — Tiananmen Rostrum (天安门城楼) requires a separate ¥15 ticket from the free Tiananmen Square reservation. Tickets release 7 days in advance at 17:00 Beijing Time via “天安门城楼参观预约” (WeChat official account/mini-program; closed Mondays). You cannot bring backpacks or bags up the Rostrum — store them at the mandatory bag-check facility across the street first, and bring your original passport.
+  - **Q: Can I buy Forbidden City tickets at the gate as a foreigner?** — No. The Forbidden City has zero walk-up ticket sales. You must book 7 days ahead at 20:00 Beijing Time via the official multilingual website with your passport, or book a tour that includes guaranteed entry.
+  - **Q: If I have a Forbidden City ticket, do I still need a Tiananmen Square reservation?** — If you want to walk onto Tiananmen Square itself (for the monument or flag raising), yes — book it at least 1 day ahead. If you only want to reach the Forbidden City's Meridian Gate without visiting the square, you can walk around from Donghuamen (东华门).
+  - **Q: Which days are Chinese museums closed?** — Most major museums (Forbidden City, National Museum, Chairman Mao Memorial Hall, Shaanxi History Museum Main, Suzhou Museum Main, Shanghai Museum People's Square) close on Mondays (except public holidays). Notable Tuesday closures: Shanghai Museum East and Shaanxi History Museum Qin-Han Branch.
+
+### Best Time to Visit China (2026–2027) & Blackout Holidays to Avoid (中国最佳旅行季节（2026–2027）与四大“避雷节假日”日历)
+- Canonical URL (EN): https://gochinadesk.com/en/guides/when-to-go
+- Languages: https://gochinadesk.com/en/guides/when-to-go | https://gochinadesk.com/zh/guides/when-to-go | https://gochinadesk.com/ja/guides/when-to-go | https://gochinadesk.com/ko/guides/when-to-go
+- Category: practical | Updated: 2026-12-20
+- Summary: Find the best time to visit China in 2026–2027: month-by-month weather (Jan–Dec) and 4 blackout holidays (National Day, Labor Day, CNY & summer).
+- Key Facts:
+  - Absolute red-light blackout dates: National Day Golden Week (Oct 1–7) and Labor Day (May 1–5) — hotels triple in price and top tickets vanish.
+  - Chinese New Year dates: Feb 17, 2026 & Feb 6, 2027 (Chunyun rail rush runs ~15 days before to ~15 days after).
+  - Best sweet-spot windows: Apr 1–25, May 10–mid Jun, early–mid Sep, and Oct 12–mid Nov — crisp weather, ginkgo/autumn leaves and ~50% lower hotel rates.
+  - South China (Shanghai, Hangzhou, Chengdu, Guilin) has NO indoor central heating in winter — pack thermal base layers and thick socks.
+  - Aerosol sunscreen sprays over 150 ml are banned on Chinese high-speed trains and subways — pack sunscreen lotion or cream instead.
+
+#### The 4 blackout periods to avoid
+| Blackout period | Dates | Crowd level | What actually happens |
+| --- | --- | --- | --- |
+| National Day Golden Week | Oct 1–7 (spillover Sep 29–Oct 8) | ★★★★★ | Absolute red-light blackout. Hundreds of millions travel nationwide; every major attraction hits capacity limits and hotels cost 3× normal. |
+| Labor Day Holiday | May 1–5 | ★★★★★ | Absolute red-light blackout. Peak spring weather triggers an extreme surge in domestic short trips across all cities and scenic parks. |
+| Chinese New Year / Chunyun | Late Jan – mid/late Feb (floating lunar dates, ~7 days before Eve to Day 7) | ★★★★☆ | World's largest human migration: train tickets are nearly impossible to buy and many small family-run noodle shops close from Eve to Day 2. Silver lining: Tier-1 cities (Shanghai, Shenzhen, Beijing) feel surprisingly quiet Days 1–3 with festive temple fairs — workable for cold-tolerant travelers who book everything early. |
+| Summer School Vacation | Jul 10 – Aug 25 | ★★★★☆ | Double hit of crowds and heat: nationwide family and school study groups pack the Forbidden City, National Museum, Tsinghua/Peking University, Shaanxi History Museum and Disney, while Wuhan, Chongqing, Nanjing, Shanghai and Xi'an routinely hit 37–41°C. |
+
+
+#### Sweet-spot months: when China is at its best
+| Window | Season | Why it's ideal |
+| --- | --- | --- |
+| Apr 1 – Apr 25 | Spring | Warming weather, cherry and peach blossoms across Jiangnan and Beijing, before the May 1 surge. |
+| May 10 – mid Jun | Late spring | Post-Labor Day lull, lush green mountains in Guilin and Zhangjiajie before summer heat and school break. |
+| Early – mid Sep | Early autumn | Schools are back in session, summer humidity fades, and prices drop sharply ahead of Oct 1. |
+| Oct 12 – mid Nov | Peak autumn | Arguably the single best month in China: crisp air, golden ginkgo trees and red maple foliage in Beijing, Xi'an and Suzhou. |
+
+
+#### Month-by-month China weather & best cities (Jan–Dec)
+| Months | Weather snapshot | Top cities to visit | Crowd & price |
+| --- | --- | --- | --- |
+| Jan – Feb | Cold & dry north (-5 to 5°C); damp chilly south (4–12°C) | Harbin (Ice Festival), Yunnan, Sanya, Beijing (quiet except CNY) | Low (except CNY rush) |
+| Mar – Apr | Mild 12–22°C, spring blossoms nationwide | Shanghai, Hangzhou, Suzhou, Beijing, Guilin, Chengdu | Sweet spot (book early for Qingming) |
+| May – Jun | Warm 20–30°C; rainy plum season in lower Yangtze mid-Jun | Zhangjiajie, Guilin, Xi'an, Yunnan (skip May 1–5) | Sweet spot May 10–Jun 20 |
+| Jul – Aug | Hot & humid 35–41°C in major cities; cool highlands | Yunnan (Lijiang/Shangri-La), Qinghai, Inner Mongolia, Harbin | Peak crowds & high prices |
+| Sep – Nov | Crisp 14–25°C, clear blue skies & autumn foliage | Beijing, Xi'an, Shanghai, Chengdu, Chongqing, Zhangjiajie (skip Oct 1–7) | Best overall window (Oct 12–Nov 15) |
+| Dec | Crisp winter north; mild 10–18°C in Guangzhou & Yunnan | Guangzhou, Shenzhen, Hong Kong, Yunnan, Harbin (late Dec) | Lowest flight & hotel prices of the year |
+
+- Top FAQs:
+  - **Q: What is the single best month to visit China for a first-timer?** — Mid-October to mid-November (Oct 12–Nov 15) and April (Apr 1–25) are the top choices: comfortable walking temperatures across Beijing, Xi'an, Shanghai and Chengdu, low rainfall, and none of the Golden Week crowds.
+  - **Q: Is it a bad idea to visit China during Chinese New Year?** — Inter-city train tickets are very hard to buy and small neighborhood restaurants close for 2–3 days around New Year's Eve. However, if you book transport months ahead and stay in major cities like Beijing or Shanghai, Days 1–3 offer quiet streets, lantern displays and lively temple fairs.
+  - **Q: Why can't I bring my aerosol sunscreen spray on Chinese trains?** — Chinese rail and subway security restrict pressurized flammable/aerosol canisters (including spray sunscreen, hairspray and deodorant sprays) to 150 ml maximum per container. Non-aerosol lotions and creams are completely fine.
+  - **Q: What should I pack if I visit Shanghai or Chengdu in January?** — Bring thermal base layers, a warm windproof coat, and thick indoor socks. Because South China lacks central heating, lobbies, restaurants and metro stations can feel damp and chilly.
+
+### Safety, Health, Pharmacies & Practical Survival in China (中国安全防骗、药店买药、应急电话与日常生存指南)
+- Canonical URL (EN): https://gochinadesk.com/en/guides/safety-health
+- Languages: https://gochinadesk.com/en/guides/safety-health | https://gochinadesk.com/zh/guides/safety-health | https://gochinadesk.com/ja/guides/safety-health | https://gochinadesk.com/ko/guides/safety-health
+- Category: practical | Updated: 2026-11-24
+- Summary: Practical China survival guide: 220V plugs, tap water, toilets, scams, clinics, 7-row OTC pharmacy drug table, emergency numbers and lost passport steps.
+- Key Facts:
+  - China uses 220V / 50Hz electricity (Type A & Type I plugs) — NEVER plug US or Japanese 110V single-voltage hair dryers, curling irons or straighteners into a wall outlet.
+  - China has very low violent crime, but watch out for four classic tourist scams: tea ceremony invites, art student exhibitions, fake airport taxis and overpriced rickshaws.
+  - Walk into any green-cross pharmacy (大药房) and show the Chinese generic drug name from our 7-row OTC table below — note that compound cold meds with pseudoephedrine require passport registration.
+  - Save China's key numbers: 110 (Police), 120 (Ambulance), 119 (Fire), 122 (Traffic), 12345 (Mayor's multilingual hotline) and 12367 (NIA Immigration hotline).
+  - Public squat toilets are common in older areas — look for the wheelchair-accessible / third restroom (无障碍/第三卫生间) for a Western sit-down toilet, and always carry pocket tissues.
+
+#### Daily practical basics: power, water, toilets & tipping
+| Topic | What to know in China |
+| --- | --- |
+| Electricity & plugs | 220V, 50Hz. Wall sockets accept Type A (two flat parallel pins) and Type I (three angled flat pins). Phone/laptop chargers are dual-voltage (100–240V) and work fine, but US/Japan 110V single-voltage hair tools (curling irons, straighteners, hair dryers) will smoke and burn out instantly! |
+| Tap water | Do not drink tap water straight from the faucet. Drink bottled water (¥2–3 everywhere) or use the free 100°C boiling-water dispensers at hotels, airports and high-speed trains. |
+| Tipping | No tipping culture. Restaurants, taxis, bars and hotel staff do not expect tips — leaving cash on the table may cause staff to chase you down to return it. |
+| Time zone | All of China runs on one single time zone: Beijing Standard Time (UTC+8), with no Daylight Saving Time. |
+| Toilets & tissues | Squat toilets are common in older neighborhoods, parks and train stations. Look for the wheelchair-accessible / “Third Restroom” (无障碍/第三卫生间) for a guaranteed Western sit-down toilet and grab bars. Many public restrooms lack toilet paper — always carry pocket tissues. |
+| Smoking | Indoor smoking is officially banned in Tier-1 cities (Beijing, Shanghai, Shenzhen), though enforcement can be looser in small local restaurants, bars and smaller towns. |
+| Toiletries to pack | Applicator tampons and Western-style solid stick deodorant are very hard to find in Chinese convenience stores and supermarkets — pack enough for your entire trip. |
+
+
+#### International clinics & 7-row OTC pharmacy lookup table
+| Symptom / Western reference | Chinese OTC drug to show pharmacist | Active ingredient & safety notes |
+| --- | --- | --- |
+| Fever / Headache / Pain (Advil / Motrin) | 布洛芬缓释胶囊（如芬必得） / 布洛芬片 | Ibuprofen (0.2 g or 0.3 g). Ask the pharmacist to confirm exact dosage per tablet. |
+| Fever / Cold Pain, stomach-gentle (Tylenol / Panadol) | 纯对乙酰氨基酚片（如泰诺林） | Acetaminophen / Paracetamol (single-ingredient only). Note: compound cold meds containing pseudoephedrine require passport registration; plain acetaminophen does not! |
+| Traveler's Diarrhea / Upset Stomach (Smecta / Imodium) | 蒙脱石散（思密达） + 口服补液盐 III | Montmorillonite Powder (mix 1 sachet in 50 ml warm water) + Oral Rehydration Salts III (electrolytes to prevent dehydration). |
+| Heartburn / Acid Reflux / Spicy Stomach (Tums / Prilosec) | 铝碳酸镁咀嚼片（达喜） / 奥美拉唑肠溶胶囊 | Hydrotalcite chewable tablets (fast antacid relief) or Omeprazole. |
+| Skin Rash / Hay Fever / Hives (Claritin / Zyrtec) | 氯雷他定片（开瑞坦） / 盐酸西替利嗪片 | Loratadine (10 mg, non-drowsy) or Cetirizine. |
+| Motion Sickness — Bus / Boat (Dramamine) | 茶苯海明片（乘晕宁） / 晕车贴 | Dimenhydrinate — take 30 minutes before winding mountain bus rides in Zhangjiajie or Sichuan. |
+| Blisters / Cuts / Sprained Ankle | 防水创可贴 + 碘伏消毒棉签 + 扭伤消肿贴膏 | Waterproof Band-Aids + Povidone-iodine swabs (twist/snap the colored ring tip to let iodine flow down to the opposite cotton head!). |
+
+
+#### Emergency numbers & what to do if you lose your passport
+| Number | Service | Notes |
+| --- | --- | --- |
+| 110 | Police | 24/7; major cities offer English transfer |
+| 120 | Ambulance / Medical Emergency | Ask a local or hotel staff to give the exact Chinese address |
+| 119 | Fire | 24/7 fire and rescue |
+| 122 | Traffic Accident | Road accidents and highway emergencies |
+| 12345 | Mayor's Citizen & Tourist Hotline | 24/7 multilingual help for tourist complaints & local info |
+| 12367 | National Immigration Administration (NIA) | 24/7 multilingual support for visa, transit & hotel registration |
+
+- Top FAQs:
+  - **Q: Is China safe for solo female travelers?** — Yes — China is widely regarded as one of the safest destinations in the world for solo travelers, including at night in major cities. Normal common sense still applies for tourist overcharging scams and keeping valuables zipped in crowded subways.
+  - **Q: Can I bring my US Dyson Airwrap or hair straightener to China?** — No. US and Japanese hair styling tools are single-voltage 110–120V. Plugging them into China's 220V outlets — even with a plug adapter — will instantly damage or burn them out. Use the hotel hair dryer or buy a dual-voltage travel tool.
+  - **Q: Why did a Chinese pharmacy ask for my passport when I bought cold medicine?** — Under Chinese drug regulations, compound cold medications containing pseudoephedrine (伪麻黄碱) require ID/passport registration at purchase. If you only need fever or pain relief, ask for plain single-ingredient acetaminophen (纯对乙酰氨基酚片) or ibuprofen (布洛芬), which do not require registration.
+  - **Q: Do I need travel medical insurance for China?** — Strongly recommended. While public Chinese hospitals are affordable, international clinics and Tier-3A hospital International Medical Departments charge Western-level fees and usually require upfront payment or direct-billing travel insurance.
+
+### Working & Living in China for Business Expats (2026): First-30-Day Setup Playbook (外国商务人士在华工作与生活全指南（2026）：首月落地 6 步实操手册)
+- Canonical URL (EN): https://gochinadesk.com/en/guides/working-living-china-business-expats
+- Languages: https://gochinadesk.com/en/guides/working-living-china-business-expats | https://gochinadesk.com/zh/guides/working-living-china-business-expats | https://gochinadesk.com/ja/guides/working-living-china-business-expats | https://gochinadesk.com/ko/guides/working-living-china-business-expats
+- Category: practical | Updated: 2026-12-20
+- Summary: China work visa (Z) & expat setup guide (2026): Day-1 payments, +86 SIM, local bank account, Residence Permit, Five-Star Card & remitting salary.
+- Key Facts:
+  - Day-1 Payment Trio (PBOC Official Guide): Link your foreign Visa/Mastercard/JCB to Alipay & WeChat Pay (0% fee ≤ ¥200), tap foreign cards at major hotels/malls & 5 metro networks, and keep ¥300–¥500 cash for small vendors.
+  - Short trip vs. relocating? For business trips under 30 days (e.g., Canton Fair / factory visits), a roaming eSIM + foreign card in Alipay is all you need. Relocating for work? Get a local +86 SIM first—then use it to open a Chinese bank account.
+  - 30-day Z-visa clock: Foreigners entering on a Z work visa must complete a local health check (if required), get their Foreigner's Work Permit card, and convert their visa into a Work-Type Residence Permit within 30 days of arrival.
+  - The 'Five-Star Card' (Foreign Permanent Resident ID): Long-term executives and permanent residents holding the upgraded 18-digit Five-Star Card can now swipe it just like a Chinese ID on 12306 trains, flights, hotels, and bank counters.
+  - Golden rule to wire your China salary home: Keep your official Tax Payment Certificate (完税证明, downloadable from the Individual Income Tax App) + labor contract + work permit—without tax proof, banks cap FX conversion at US$500/day.
+
+#### Your First 30 Days in China: Exact Order of Operations
+| Timeline | Must-Do Tasks | Why This Order Matters |
+| --- | --- | --- |
+| Day 1 (Arrival) | Activate Alipay & WeChat Pay with your foreign card; withdraw ¥300–¥500 ATM cash; confirm hotel auto-registration (or do 24h police registration if in an apartment). | Lets you ride DiDi, metros, pay meals & check in immediately while local paperwork is still processing. |
+| Days 2–5 | Get a real-name +86 Chinese SIM card (China Mobile / Unicom / Telecom flagship branch with your passport) + complete local health check if needed for Z visa. | Chinese banks require a real-name +86 SMS number before they can open your debit card and online banking. |
+| Days 5–20 | Open a Chinese UnionPay debit bank account (Bank of China / ICBC / China Merchants Bank) with passport + +86 SIM + employment letter/tax ID; bind it to Alipay & WeChat Pay. | Unlocks 0% fee on ALL Alipay/WeChat payments (even over ¥200), personal QR transfers, and direct RMB salary payroll. |
+| Within 30 Days | Receive your Foreigner's Work Permit card, submit your passport to the local Exit-Entry Bureau to convert your Z visa into a Work Residence Permit, and register on the Individual Income Tax (个人所得税) App. | Missing the 30-day Residence Permit deadline counts as illegal stay under Chinese law. |
+
+- Top FAQs:
+  - **Q: Can a foreigner open a Chinese bank account on a short-term visa or 30-day visa-free entry?** — It's possible at select branches (e.g., Bank of China or ICBC) as a simplified Class II account with a passport, entry record, and a real-name +86 SIM card, though many branches require a Residence Permit or employment letter for full Class I accounts. For trips under 30 days, linking your foreign Visa/Mastercard to Alipay & WeChat Pay is far faster and requires zero bank visits.
+  - **Q: Can I buy a local +86 Chinese SIM card right at the airport?** — Yes! Major international airports (Beijing PEK/PKX, Shanghai PVG, Guangzhou CAN, Shenzhen SZX, Chengdu TFU) have China Mobile / China Unicom / China Telecom counters accepting passports for short-term 7/15/30-day tourist +86 SIMs. Remember: local +86 SIMs cannot access Google, WhatsApp, or Gmail without an approved corporate VPN—so keep a roaming eSIM on your second SIM slot if you need global apps.
+  - **Q: What is China's 'Five-Star Card' (Foreign Permanent Resident ID)?** — The 'Five-Star Card' is China's upgraded 18-digit Foreign Permanent Resident ID Card (green card). It lets permanent residents stay in China without visas, work without separate work permits, and swipe directly at 12306 high-speed rail e-gates, domestic airport counters, hotels, and banks just like a local ID.
+  - **Q: Can I drive in China with my International Driving Permit (IDP)?** — No—China is not a party to the Geneva/Vienna IDP conventions. Short-term business visitors can get a 90-day Temporary Driving Permit (no exam needed) at Shanghai PVG, Beijing PEK, or city DMV offices; long-term expats can exchange their foreign license for a 6-year Chinese license by passing a single computer theory test (available in English, Japanese, Korean, French, German, etc.).

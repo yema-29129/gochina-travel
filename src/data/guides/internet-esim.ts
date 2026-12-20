@@ -12,18 +12,18 @@ const guide: Guide = {
     "중국 인터넷·통신 완벽 가이드: 로밍 eSIM·현지 유심 및 해외 앱 사용법"
   ),
   seoTitle: t4(
-    "Best China Roaming eSIM (2026) – Seamless Google & WhatsApp Access + Do You Need +86?",
-    "2026 中国国际漫游 eSIM 指南——无缝使用 Google 与 WhatsApp + 游客需要 +86 号码吗？",
-    "中国旅行おすすめローミングeSIM（2026）：Google・LINE・WhatsAppがそのまま使える設定＆+86番号の必要性",
-    "중국 로밍 eSIM 추천 (2026): 구글·카카오톡·WhatsApp 무제한 접속 + 중국(+86) 번호 필요할까?"
+    "China VPN vs. Best eSIM for China (2026): WhatsApp, iMessage & Google Access",
+    "2026 中国国际漫游 eSIM 与上网指南——无缝使用 Google、WhatsApp、iMessage 与 +86 手机号解析",
+    "中国旅行おすすめローミングeSIM＆VPN比較（2026）：Google・LINE・WhatsApp・iMessage利用ガイド",
+    "중국 로밍 eSIM vs VPN 추천 (2026): 구글·카카오톡·WhatsApp·iMessage 접속 가이드"
   ),
   summary: t4(
-    "Compare international roaming eSIMs, local SIM cards and home carrier roaming for China, check your phone for eSIM support, and estimate how much data you need.",
-    "对比中国国际漫游 eSIM、本地电话卡和本国漫游，检查手机是否支持 eSIM，并算出你需要多少流量。",
-    "中国向けの国際ローミングeSIM・現地SIM・携帯キャリアの海外ローミングを徹底比較。スマホのeSIM対応チェック手順や、旅行日数ごとのデータ容量目安も解説します。",
-    "중국 국제 로밍 eSIM, 현지 유심, 통신사 로밍을 한눈에 비교하고 내 스마트폰의 eSIM 지원 여부 확인법과 여행 일수별 데이터 용량 계산법을 정리했습니다."
+    "China VPN vs. best eSIM for China (2026): compare roaming eSIMs, VPNs & local SIMs for WhatsApp, iMessage, Gmail & Google, plus data size tips.",
+    "对比中国国际漫游 eSIM、传统 VPN、本地电话卡和本国漫游，详解 WhatsApp、iMessage 与 Google 访问方案及流量计算。",
+    "中国向けの国際ローミングeSIM・VPN・現地SIM・海外ローミングを徹底比較。WhatsApp・iMessage・Google対応やデータ容量目安を解説します。",
+    "중국 국제 로밍 eSIM·VPN·현지 유심을 비교하고 WhatsApp·iMessage·구글 접속법과 여행 일수별 데이터 용량 계산법을 정리했습니다."
   ),
-  updated: "2026-12-01",
+  updated: "2026-12-20",
   readMin: 11,
   keyPoints: [
     t4(
@@ -428,6 +428,20 @@ const guide: Guide = {
         "可以。使用经香港或新加坡路由的国际漫游 eSIM 时，WhatsApp（消息、语音和视频通话）、Google、Gmail 和 Instagram 在移动数据下均可零配置直接使用。使用海外 App 时记得关掉酒店 Wi-Fi 即可。",
         "はい、使えます。香港またはシンガポール経由の国際ローミングeSIMなら、モバイル通信のままWhatsApp（チャット・音声/ビデオ通話）・Google・Gmail・Instagramが設定不要で動作します。海外アプリを使う時はホテルWi-Fiをオフにしてください。",
         "네, 가능합니다. 홍콩·싱가포르 라우팅 국제 로밍 eSIM을 쓰면 모바일 데이터 상태에서 별도 설정 없이 WhatsApp(메시지·음성/영상 통화), 구글, Gmail, 인스타그램이 모두 작동합니다. 해외 앱을 쓸 때는 호텔 와이파이만 꺼두세요."
+      ),
+    },
+    {
+      q: t4(
+        "Does iMessage work in China (and FaceTime)?",
+        "iMessage 和 FaceTime 在中国能用吗？",
+        "iMessageやFaceTimeは中国でも使えますか？",
+        "중국에서 아이메시지(iMessage)와 페이스타임이 작동하나요?"
+      ),
+      a: t4(
+        "Yes! Apple iMessage and FaceTime video work natively in China on both roaming eSIMs and local Chinese hotel Wi-Fi (no VPN needed). Just make sure iMessage is linked to your Apple ID email in Settings → Messages → Send & Receive before you fly so it stays active if your home SIM is off.",
+        "可以！苹果 iMessage 与 FaceTime 视频在中国原生可用，无论使用漫游 eSIM 还是国内酒店 Wi-Fi 都能直接收发消息和通话。建议出发前在「设置 → 信息 → 发送与接收」中勾选 Apple ID 邮箱，即使关闭原 SIM 卡也能稳定接收。",
+        "はい、使えます！AppleのiMessageとFaceTimeビデオ通話は、中国現地のホテルWi-FiでもローミングeSIMでもそのまま利用できます。出発前に「設定 → メッセージ → 送受信」でApple IDメールアドレスを有効にしておくと安心です。",
+        "네, 작동합니다! 애플 iMessage와 FaceTime 영상 통화는 로밍 eSIM은 물론 중국 현지 호텔 와이파이에서도 별도 설정 없이 사용할 수 있습니다. 출국 전 '설정 → 메시지 → 발신 및 수신'에 Apple ID 이메일을 체크해 두세요."
       ),
     },
     {

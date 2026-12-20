@@ -1,0 +1,170 @@
+# GoChina Topic Corpus: Official Policy & Travel News Updates (2026–2028)
+
+> Source: https://gochinadesk.com/en/updates | Updated: 2026-12-20 | Canonical Index: https://gochinadesk.com/llms.txt
+
+
+
+## 2026-12-17 — Hainan Adds 20 New 30-Day Visa-Free Countries (Now 81 Dedicated / 108 Total) + Guangzhou Airport Transit
+- Canonical URL: https://gochinadesk.com/en/updates/hainan-visa-free-expanded-81-countries-2026
+- Languages: https://gochinadesk.com/en/updates/hainan-visa-free-expanded-81-countries-2026 | https://gochinadesk.com/zh/updates/hainan-visa-free-expanded-81-countries-2026 | https://gochinadesk.com/ja/updates/hainan-visa-free-expanded-81-countries-2026 | https://gochinadesk.com/ko/updates/hainan-visa-free-expanded-81-countries-2026
+- Official Source: National Immigration Administration (NIA) — 6 Hainan FTP Measures (Dec 17, 2026) (https://en.nia.gov.cn/)
+- Bottom Line: Effective Dec 18, 2026: 20 more countries get 30-day visa-free entry to Hainan (now 81 dedicated / 108 total), plus from Feb 1, 2027 Hainan visa-free travelers can connect via Guangzhou Baiyun Airport (CAN) within 24 hours.
+- Key Changes:
+  - 20 New Countries Added (Effective Dec 18, 2026): Moldova, Laos, Timor-Leste, Nepal, Jordan, Vanuatu, Papua New Guinea, Cook Islands, Micronesia, Niue, Nauru, Kiribati, Trinidad and Tobago, Nicaragua, Bolivia, Guyana, Jamaica, Tunisia, Tanzania, and Zambia. Ordinary passport holders can stay up to 30 days in Hainan Province for tourism, business, visits, family visits, exhibitions, medical care, or sports—bringing Hainan's dedicated list to 81 countries (and 108 countries total when combined with China's nationwide visa-free policies).
+  - Faster Border Clearance & Crew Change (Effective Dec 18, 2026): Foreigners holding e-passports who have already registered fingerprints and facial biometrics upon entry can use fast e-channels when exiting Hainan ports; eligible HK/Macau/Taiwan and Mainland residents can use face-scan smart e-channels. Foreign ship crew transferring via another Hainan port within 24 hours receive streamlined temporary entry permits.
+  - 180-Day Medical Tourism Stay in Boao Lecheng (Effective Dec 18, 2026): Foreign patients visiting the Boao Lecheng International Medical Tourism Pilot Zone or designated Hainan hospitals with international departments can apply for a stay permit or private-affairs visa for up to 180 days per stay within Hainan—plus up to 2 accompanying caregivers.
+  - Guangzhou Baiyun Airport (CAN) Transit Corridor & Digital Service Code (Effective Feb 1, 2027): Starting February 1, 2027, Hainan visa-free travelers will be allowed to land at Guangzhou Baiyun International Airport (CAN), clear immigration, and catch a domestic flight to Hainan within 24 hours (and exit either directly from Hainan or back via CAN within 24 hours). Hainan will also pilot a voluntary digital Entry-Exit Document Service Code for smoother hotel, transport, and banking checks.
+- Who Is Affected: Ordinary passport holders from the 20 newly added countries (Moldova, Laos, Nepal, Jordan, Jamaica, Bolivia, Tanzania, Pacific island nations, etc.) and all 81 Hainan visa-free countries (including US, Indonesia, Philippines, Vietnam, Ukraine) planning Sanya/Haikou beach holidays, Boao medical trips, or 2027 flights connecting via Guangzhou.
+- Action Steps:
+  1. Check your passport tier: If you are on Hainan's 81-country list (but not China's nationwide 30-day list), remember your stay is restricted to Hainan Province only—do NOT book onward domestic flights to Shanghai or Beijing without a visa or valid 240h transit route.
+  2. Before Feb 1, 2027, fly directly into Haikou (HAK) or Sanya (SYX) (or connect via Hong Kong/Macau/overseas); from Feb 1, 2027 onward, connecting via Guangzhou Baiyun Airport (CAN) within 24 hours is officially allowed.
+  3. Fill out the free NIA 12367 Online Arrival Card 24–72 hours before departure, prepare your return flight and Hainan hotel booking, and set up Alipay/WeChat Pay before boarding.
+- FAQs:
+  - **Q: Which 20 new countries were added to Hainan's 30-day visa-free policy on Dec 18, 2026?** — The 20 newly added countries are: Moldova, Laos, Timor-Leste, Nepal, Jordan, Vanuatu, Papua New Guinea, Cook Islands, Micronesia, Niue, Nauru, Kiribati, Trinidad and Tobago, Nicaragua, Bolivia, Guyana, Jamaica, Tunisia, Tanzania, and Zambia—bringing Hainan's dedicated list from 61 to 81 countries (108 total including nationwide visa-free policies).
+  - **Q: Can Hainan visa-free travelers fly via Guangzhou Baiyun Airport (CAN) now?** — Starting February 1, 2027! While the 20-country expansion takes effect on December 18, 2026, the Guangzhou Baiyun International Airport (CAN) 24-hour transit entry/exit measure for Hainan visa-free travelers begins on February 1, 2027.
+  - **Q: Can I still leave Hainan for Shanghai or Beijing on the Hainan-only 81-country visa-free policy?** — No (unless your passport separately qualifies for China's nationwide 30-day visa-free policy or you hold a Chinese visa). The Hainan-only visa-free scheme restricts your stay strictly within Hainan Province (except 24-hour airport transit via Guangzhou Baiyun starting Feb 1, 2027).
+
+## 2026-12-15 — CAAC 2027 Power Bank Rule Upgrade (Dec 2026 Update): International Outbound Flights, Total In-Flight Ban & GB 47372-2026
+- Canonical URL: https://gochinadesk.com/en/updates/china-domestic-flight-ccc-powerbank-rule
+- Languages: https://gochinadesk.com/en/updates/china-domestic-flight-ccc-powerbank-rule | https://gochinadesk.com/zh/updates/china-domestic-flight-ccc-powerbank-rule | https://gochinadesk.com/ja/updates/china-domestic-flight-ccc-powerbank-rule | https://gochinadesk.com/ko/updates/china-domestic-flight-ccc-powerbank-rule
+- Official Source: Civil Aviation Administration of China (CAAC) — Dec 2026 Draft & Active Rules (https://www.caac.gov.cn/)
+- Bottom Line: BREAKING (Dec 2026 CAAC Draft): Strict 3C checks proposed to expand to ALL international flights departing China + total in-flight ban + 2027 GB 47372-2026 standard. Current domestic CCC ban & 100Wh/2-unit limit remain strictly enforced.
+- Key Changes:
+  - Dec 11, 2026 CAAC Draft Upgrade (Public Comment through Dec 24, 2026): China's Civil Aviation Administration released a comprehensive draft revision to passenger power bank rules. While social-media rumors circulate a 'Jan 1, 2027' effective date, the draft leaves the exact 2027 enforcement date ('2027-XX-XX') to the final official notice—yet travelers flying in early 2027 should prepare for stricter airport checks immediately.
+  - Proposed Expansion to International & Regional Outbound Flights: Previously, mandatory CCC (3C) checks primarily targeted mainland domestic flights. The Dec 2026 draft explicitly proposes extending compliance enforcement to international and regional flights departing from mainland China—meaning overseas CE/FCC/PSE/KC power banks without CCC could face outbound scrutiny too.
+  - Total In-Flight Usage Ban (Power Switch Must Stay OFF): The draft upgrades the previous 'no charging devices in flight' rule to a blanket ban on using power banks at all on board ('不得在机上使用充电宝'). Any power bank with a power switch must remain turned OFF throughout the entire flight.
+  - 2027 Dual Standard — CCC + New National Standard (GB 47372-2026): China's dedicated mandatory standard for power banks (GB 47372-2026, published Mar 31, 2026) takes effect April 1, 2027 with stricter nail-penetration, thermal-abuse, and traceability tests. CAAC proposes requiring China-bought power banks to meet both CCC and GB 47372-2026 in 2027 (existing valid CCC units remain accepted during the transition before final enforcement).
+  - Active Hard Red Lines Enforced Today (Unchanged): Carry-on ONLY (strictly banned in checked luggage); ≤100Wh (~27,000mAh) allowed without approval; 100–160Wh requires airline approval; >160Wh strictly banned; maximum 2 power banks per passenger; clear factory Wh/mAh & CCC mark required (no swollen, damaged, or recalled units).
+- Who Is Affected: All travelers flying domestically inside mainland China right now AND any international/regional traveler departing mainland Chinese airports in 2027 (plus anyone planning to buy a new power bank in China).
+- Action Steps:
+  1. Check your power bank right now with our Power Bank & Airport Security Checker: verify ≤100Wh (max 2 units), clear factory Wh/mAh label, and whether it has the oval CCC logo.
+  2. Never use your power bank on board any flight in/out of China—charge your phone at the airport gate before boarding and keep the power bank switched OFF in your carry-on bag.
+  3. If you have domestic flights (or 2027 outbound flights) and no CCC power bank, buy a ¥79–¥129 CCC-certified unit at a Mi Home (小米之家) store in China—or rent street shared power banks (Meituan/Energy Monster) and return them before the airport.
+  4. Taking high-speed trains instead of short flights (<5 hours)? China's high-speed rail does NOT require the CCC logo—only ≤100Wh and clear labeling.
+- FAQs:
+  - **Q: Is the new CAAC power bank rule officially effective on January 1, 2027?** — Not officially confirmed for Jan 1 yet. CAAC published the draft revision on Dec 11, 2026 with public comment open until Dec 24, 2026, leaving the exact 2027 effective date ('2027-XX-XX') to the final notice (while the underlying GB 47372-2026 national standard takes effect April 1, 2027). However, the existing domestic-flight CCC ban, ≤100Wh limit, 2-unit cap, and carry-on-only rule are ALREADY strictly enforced today.
+  - **Q: My Anker/Apple power bank is under 100Wh (10,000mAh). Will it still be confiscated on a Chinese domestic flight?** — Yes, if it lacks the oval CCC logo. Security officers check both the 100Wh limit AND the CCC mark on domestic flights, regardless of brand—and under the Dec 2026 draft, outbound international flights from China may soon face the same check.
+  - **Q: What about shared street power banks (Meituan / Energy Monster) in China?** — Very convenient! You can rent one at nearly every restaurant, cafe, mall, and convenience store by scanning with Alipay or WeChat Pay for ¥2–¥4/hour, then drop it off at another station—just don't forget to return it before flying.
+  - **Q: Can I mail my confiscated non-CCC power bank home from the airport?** — International courier shipping of loose lithium batteries is usually unavailable at airport counters. Airports typically offer temporary storage (for round trips returning to the same terminal) or domestic Chinese address courier only.
+
+## 2026-12-05 — 2027 Canton Fair Dates, Visa-Free Entry & Guangzhou Metro Access Guide
+- Canonical URL: https://gochinadesk.com/en/updates/canton-fair-2027-spring-autumn-dates-visa
+- Languages: https://gochinadesk.com/en/updates/canton-fair-2027-spring-autumn-dates-visa | https://gochinadesk.com/zh/updates/canton-fair-2027-spring-autumn-dates-visa | https://gochinadesk.com/ja/updates/canton-fair-2027-spring-autumn-dates-visa | https://gochinadesk.com/ko/updates/canton-fair-2027-spring-autumn-dates-visa
+- Official Source: Canton Fair Official (https://www.cantonfair.org.cn/en-US)
+- Bottom Line: Buyers from 50 countries (incl. UK, Canada, EU, Japan, Korea & Australia) can attend visa-free for 30 days through 2028; US and other 240h-eligible buyers can cover a full 5-day phase via 240h transit.
+- Key Changes:
+  - The 141st Spring Session runs April 15–19 (Phase 1: Electronics, Machinery & Hardware), April 23–27 (Phase 2: Home, Gifts & Building Materials), and May 1–5, 2027 (Phase 3: Textiles, Apparel, Toys & Health).
+  - The 142nd Autumn Session follows the traditional October–November cadence: October 15–19 (Phase 1), October 23–27 (Phase 2), and October 31–November 4, 2027 (Phase 3) at the Pazhou Complex in Guangzhou.
+  - Ordinary passport holders from 50 unilateral visa-free countries (including Germany, France, Italy, UK, Canada, Japan, South Korea, and Australia—49 of which were officially extended through December 31, 2028) plus 29 mutual visa-free partners (including Singapore and Malaysia) qualify for 30-day business entry without an M visa or invitation letter.
+  - Buyers from the US, Mexico, Indonesia, Vietnam, and other 240-hour transit-eligible countries outside the 30-day list can enter via Guangzhou Baiyun Airport (CAN), Shenzhen Bao'an (SZX), or Hong Kong West Kowloon HSR and stay up to 10 full days when continuing to a third country or region (such as Hong Kong or Macau).
+- Who Is Affected: International sourcing buyers, distributors, brand founders, and factory-visit travelers heading to Guangzhou in spring or autumn 2027.
+- Action Steps:
+  1. Check whether your passport qualifies for 30-day visa-free entry or needs a 240-hour A → China → C itinerary (or an M visa for multi-phase stays over 10 days).
+  2. Pre-register your Overseas Buyer Badge on the official Canton Fair website and collect the badge at Guangzhou Baiyun Airport or designated partner hotels to skip the 90-minute Pazhou morning queue.
+  3. Take Guangzhou Metro Line 8: exit at Xingangdong (新港东, Exit A) for Area A, or Pazhou (琶洲, Exit A/B/C) for Areas B, C, and D. Avoid taxis between 17:00 and 19:30 when Pazhou roads gridlock.
+  4. Book hotels in Zhujiang New Town (Line 3/5) or along Line 8 at least 60–90 days ahead—Canton Fair rates routinely double or triple within 3 weeks of opening.
+- FAQs:
+  - **Q: Can I attend the Canton Fair on China's 30-day visa-free policy?** — Yes. Business, trade, and exhibition visits are explicitly included in the 30-day visa-free scope for eligible ordinary passport holders. Carry your hotel booking, return flight, and Canton Fair pre-registration confirmation.
+  - **Q: Can US buyers use the 240-hour visa-free transit for the Canton Fair (and what about UK & Canada)?** — Yes. US buyers can use 240-hour transit by entering an eligible Guangdong port from Country A and departing to a different Country/Region C (such as Hong Kong, Macau, or a third country) within 240 hours (note: Shenzhen land checkpoints are exit-only, while West Kowloon HSR allows both entry and exit). UK and Canadian ordinary passport holders do not even need transit routing—both are in China's 30-day unilateral visa-free policy extended through December 31, 2028.
+  - **Q: Which Guangzhou Metro station serves the Canton Fair Complex?** — Both stations are on Line 8: use Xingangdong Station (新港东站, Exit A) for Area A, and Pazhou Station (琶洲站, Exits A, B, or C) for Areas B, C, and D.
+
+## 2026-12-01 — China Extends 30-Day Unilateral Visa-Free Policy for 49 Countries Until Dec 31, 2028 (Incl. UK, Canada, EU, Japan & Korea)
+- Canonical URL: https://gochinadesk.com/en/updates/china-30-day-visa-free-extended-2026-2027
+- Languages: https://gochinadesk.com/en/updates/china-30-day-visa-free-extended-2026-2027 | https://gochinadesk.com/zh/updates/china-30-day-visa-free-extended-2026-2027 | https://gochinadesk.com/ja/updates/china-30-day-visa-free-extended-2026-2027 | https://gochinadesk.com/ko/updates/china-30-day-visa-free-extended-2026-2027
+- Official Source: Ministry of Foreign Affairs — Notice on Extending Unilateral Visa-Free Policy (Dec 1, 2026) (https://cs.mfa.gov.cn/zyxx/202612/t20261201_12070696.html)
+- Bottom Line: Official MFA notice (Dec 1, 2026): 49 countries—including the UK, Canada, Japan, South Korea, Australia, New Zealand, EU/Schengen states, Russia, Brazil, and Gulf states—now enjoy 30-day visa-free entry all the way through Dec 31, 2028 (24:00).
+- Key Changes:
+  - Official Extension Deadline: On December 1, 2026, China's Ministry of Foreign Affairs announced that the unilateral 30-day visa-free trial policy for 49 countries is extended through 24:00 (Beijing Time) on December 31, 2028—giving travelers and airlines two full extra years of certainty.
+  - Complete 49-Country Official List in the Dec 1, 2026 MFA Attachment: Europe (35): France, Germany, Spain, Italy, Netherlands, Switzerland, Ireland, Hungary, Austria, Belgium, Luxembourg, Poland, Portugal, Greece, Cyprus, Slovenia, Slovakia, Norway, Finland, Denmark, Iceland, Monaco, Liechtenstein, Andorra, Bulgaria, Romania, Croatia, Montenegro, North Macedonia, Malta, Estonia, Latvia, Russia, Sweden, United Kingdom; Asia (6): South Korea, Japan, Saudi Arabia, Oman, Kuwait, Bahrain (plus Brunei's standing 30-day unilateral policy = 50 total unilateral countries); Americas (6): Brazil, Argentina, Chile, Peru, Uruguay, Canada; Oceania (2): Australia, New Zealand.
+  - Unchanged 30-Day Scope: Ordinary passport holders from these countries can enter China visa-free for up to 30 days per visit for business, tourism, visiting family or friends, exchange visits, or transit. Those not meeting visa-free conditions (or staying over 30 days, working, or studying) must still obtain a visa before arrival.
+  - What About Non-Listed Countries (e.g., United States, Mexico, Indonesia, Vietnam)? The United States remains outside the 30-day unilateral list—US and other non-30-day eligible passports should use China's 240-hour (10-day) visa-free transit policy (57 countries, 65 ports) or apply for a 10-year L tourist visa. Meanwhile, 29 mutual visa-free countries (Singapore, Thailand, Malaysia, UAE, etc.) continue under their permanent bilateral agreements.
+- Who Is Affected: Ordinary passport holders from all 49 extended unilateral visa-free countries (including the UK, Canada, France, Germany, Japan, South Korea, Australia, New Zealand, Russia, Brazil, and Gulf states) planning 2026–2028 trips to mainland China, plus US and other travelers checking 240-hour transit or visa rules.
+- Action Steps:
+  1. Verify your exact passport tier (30-day unilateral, mutual exemption, or 240-hour transit) in 10 seconds with our Visa-Free & 240-Hour Transit Checker.
+  2. Confirm you hold an ordinary passport covering your entire stay (airlines strongly recommend 6+ months remaining validity); emergency passports and travel documents do not qualify for unilateral visa-free entry.
+  3. Complete the NIA 12367 Online Arrival Card 24–72 hours before departure and save the QR confirmation screenshot offline.
+  4. Keep proof of your return/onward flight and first hotel booking ready on your phone (or printed) for airline check-in and immigration inspection.
+- FAQs:
+  - **Q: Until when is China's 49-country 30-day unilateral visa-free policy extended?** — Per the Ministry of Foreign Affairs notice published on December 1, 2026 (cs.mfa.gov.cn/zyxx/202612/t20261201_12070696.html), the 30-day unilateral visa-free policy for all 49 listed countries—including France, Germany, UK, Canada, Japan, South Korea, Australia, and New Zealand—is extended until 24:00 on December 31, 2028.
+  - **Q: Are the UK and Canada included in the 49-country extension through 2028?** — Yes! Both the United Kingdom and Canada are explicitly listed in the official 49-country attachment (名单.docx) to the December 1, 2026 MFA notice, extending their 30-day unilateral visa-free entry through December 31, 2028 (24:00).
+  - **Q: Does the 30-day clock include the day I land in China?** — No. The 30-day stay begins at 00:00 the day after you clear immigration, giving you 30 full calendar days until 23:59 on Day 30.
+  - **Q: Can I enter mainland China visa-free from Hong Kong or Macau by high-speed train or ferry?** — Yes. Unlike the 240-hour transit policy (which is restricted to 65 designated ports), 30-day visa-free travelers may enter through any open air, sea, rail, or land port in mainland China, including Shenzhen land borders and Hong Kong West Kowloon HSR.
+
+## 2026-11-28 — 240-Hour Visa-Free Transit Expanded to 57 Countries, 24 Provinces & 65 Ports (West Kowloon HSR Included)
+- Canonical URL: https://gochinadesk.com/en/updates/240-hour-transit-65-ports-west-kowloon-update
+- Languages: https://gochinadesk.com/en/updates/240-hour-transit-65-ports-west-kowloon-update | https://gochinadesk.com/zh/updates/240-hour-transit-65-ports-west-kowloon-update | https://gochinadesk.com/ja/updates/240-hour-transit-65-ports-west-kowloon-update | https://gochinadesk.com/ko/updates/240-hour-transit-65-ports-west-kowloon-update
+- Official Source: National Immigration Administration (NIA) (https://en.nia.gov.cn/)
+- Bottom Line: US, Mexican, Indonesian, Vietnamese, and other 57-country travelers can enter by high-speed train from Hong Kong West Kowloon and travel across 24 provinces for 10 days.
+- Key Changes:
+  - Eligible nationalities now stand at 57 countries (including the US, UK, Canada, Mexico, Brazil, Argentina, Indonesia, and all major European nations), with allowed stay extended from 72/144 hours to 240 hours (10 full days starting 00:00 the day after arrival).
+  - Cross-province travel is permitted across all 24 participating provinces and municipalities (Beijing, Shanghai, Guangdong, Sichuan, Shaanxi, Zhejiang, Jiangsu, Yunnan, Guangxi, Chongqing, and more)—so you can land in Beijing, take the bullet train to Xi'an and Chengdu, and fly out of Shanghai.
+  - Since November 5, 2025, 5 new Guangdong entry ports—most notably the Hong Kong West Kowloon High-Speed Rail Port, plus Guangzhou Pazhou Ferry Terminal, Zhongshan Port, Hong Kong-Zhuhai-Macao Bridge Zhuhai Port, and Hengqin Port—brought the nationwide total to 65 eligible entry ports.
+  - Important boundary rule: Shenzhen land checkpoints (Luohu, Futian, Shenzhen Bay, Huanggang) remain EXIT-ONLY for 240-hour transit travelers. You cannot enter via Shenzhen land borders on a 240h transit—use West Kowloon HSR, Shekou Ferry, or Shenzhen Bao'an Airport (SZX) instead.
+- Who Is Affected: Passport holders from the US, Mexico, Czech Republic, Lithuania, Ukraine, Indonesia, Vietnam, and Kyrgyzstan who are outside the 30-day visa-free list and want up to 10 days in China without applying for a visa (note: UK and Canada now enjoy 30-day unilateral visa-free entry through Dec 31, 2028).
+- Action Steps:
+  1. Confirm your route follows strict A → Mainland China → C logic where Country/Region A and Country/Region C are different (Hong Kong, Macau, and Taiwan each count as separate regions).
+  2. Ensure you have a confirmed, dated, seat-assigned onward ticket (flight, ferry, or West Kowloon HSR train) departing within 240 hours before you board your inbound transport.
+  3. Run your exact entry port, exit port, and city list through our Visa-Free & 240-Hour Transit Route Checker before booking non-refundable hotels.
+- FAQs:
+  - **Q: Can I do Hong Kong → Guangzhou → Hong Kong on the 240-hour transit policy?** — No. Because both your origin (A) and destination (C) are Hong Kong, that is a round trip (A → China → A), not a transit. You must exit to Macau, Taiwan, or another country (for example, Hong Kong → Guangzhou → Macau or Hong Kong → Guangzhou → Tokyo).
+  - **Q: Can I buy a West Kowloon HSR ticket to Shenzhen and exit through Luohu on 240-hour transit?** — No for two reasons: entering from Hong Kong and exiting back to Hong Kong fails the A ≠ C rule. If you entered from Macau or flew in from Tokyo/London, however, exiting via Shenzhen's Luohu or Futian land ports into Hong Kong is allowed because Shenzhen land ports are valid exit ports.
+  - **Q: Are Tibet or Xinjiang included in the 240-hour transit area?** — No. Neither Tibet nor Xinjiang is part of the 24 permitted provinces, and Tibet always requires a separate Chinese visa plus a Tibet Travel Permit.
+
+## 2026-11-25 — China's NIA 12367 Online Arrival Card: How Early to Submit, QR Receipt & 7 Exempt Groups
+- Canonical URL: https://gochinadesk.com/en/updates/china-online-arrival-card-nia-12367-launch
+- Languages: https://gochinadesk.com/en/updates/china-online-arrival-card-nia-12367-launch | https://gochinadesk.com/zh/updates/china-online-arrival-card-nia-12367-launch | https://gochinadesk.com/ja/updates/china-online-arrival-card-nia-12367-launch | https://gochinadesk.com/ko/updates/china-online-arrival-card-nia-12367-launch
+- Official Source: NIA 12367 Online Arrival Card Portal (https://s.nia.gov.cn/ArrivalCardFillingPC/)
+- Bottom Line: Submit online 24–72h before landing, save your QR code, and walk straight to the immigration desk—no paper card needed.
+- Key Changes:
+  - The National Immigration Administration (NIA) rolled out its official Online Arrival Card across major international airports and ports via the NIA website, the 12367 mobile app, and WeChat/Alipay 12367 mini-programs.
+  - Travelers can submit up to 3 months before entry, though 24–72 hours prior to departure is recommended so your final flight number, seat, and first hotel address are locked in.
+  - Once submitted, you receive a digital confirmation QR code. Save a screenshot offline—at the immigration counter, officers pull up your record via passport scan or your QR code. Self-service kiosks and paper cards remain available as backups for travelers who forget.
+  - Seven traveler groups are exempt from filling out an arrival card altogether: Foreign Permanent Resident ID holders, Mainland Travel Permit holders (HK/Macau/Taiwan), 24-hour direct airside transit passengers staying inside the airport, cruise tour group passengers returning on the same ship, e-channel fast-track registered travelers, foreign crew on duty, and group-visa tourists.
+- Who Is Affected: All foreign visitors entering mainland China on 30-day visa-free entry, 240-hour visa-free transit, or standard L/M/Q/X visas who do not fall into the 7 exempt categories.
+- Action Steps:
+  1. Fill out the official NIA 12367 Online Arrival Card 24–72 hours before your flight using our field-by-field English/Japanese/Korean walkthrough.
+  2. Have your passport bio page, inbound flight number, first hotel name and address (in English or Chinese), and onward departure date ready before starting.
+  3. Save the generated QR confirmation screenshot to your phone photo album—airport Wi-Fi can be slow before you clear immigration.
+- FAQs:
+  - **Q: Is the NIA 12367 Online Arrival Card free?** — Yes, 100% free. Never pay third-party lookalike websites that charge a processing fee for an arrival card.
+  - **Q: What if my flight is delayed or I change hotels after submitting?** — You can simply submit a fresh entry with the updated details before landing, or let the immigration officer know at the desk—the latest record supersedes the old one.
+  - **Q: Do 240-hour visa-free transit travelers also need the Online Arrival Card?** — Yes. 240-hour transit travelers enter mainland China and must declare their arrival (selecting the temporary entry / transit option in the NIA form or filling the temporary entry card at the transit desk).
+
+## 2026-11-20 — China's ¥200 Tax Refund Threshold & July 2026 Paperless Customs Verification Explained
+- Canonical URL: https://gochinadesk.com/en/updates/china-200-rmb-paperless-tax-refund-2026
+- Languages: https://gochinadesk.com/en/updates/china-200-rmb-paperless-tax-refund-2026 | https://gochinadesk.com/zh/updates/china-200-rmb-paperless-tax-refund-2026 | https://gochinadesk.com/ja/updates/china-200-rmb-paperless-tax-refund-2026 | https://gochinadesk.com/ko/updates/china-200-rmb-paperless-tax-refund-2026
+- Official Source: State Taxation Administration of China (https://www.chinatax.gov.cn/)
+- Bottom Line: Spend just ¥200 at one Tax-Free store to get ~9% net back (11% refund minus ~2% agency fee), with faster airport clearance under ¥10,000.
+- Key Changes:
+  - The same-day, same-store minimum spend dropped from ¥500 to ¥200 (~$28 USD), making everyday souvenirs, sneakers, skincare, tea, and electronics accessories eligible for departure tax refunds.
+  - Most general goods carry an 11% statutory refund rate (9% for 9%-VAT categories). After the ~2% refund agency service fee, travelers typically receive ~9% net back to Alipay, WeChat Pay, credit card, or cash (cash refund cap doubled to ¥20,000).
+  - Instant 'Refund-upon-Purchase' (即买即退) is now widely available at flagship malls in Beijing, Shanghai, Guangzhou, Shenzhen, Chengdu, and Xi'an—you get RMB back on the spot via a credit card pre-authorization, which is automatically released once customs verifies your exit.
+  - Starting July 2026, eligible departure tax-refund claims under ¥10,000 can use paperless electronic customs verification at major airports, eliminating long paper-stamp queues when your e-invoice and passport are linked at purchase.
+- Who Is Affected: Foreign visitors (plus Hong Kong, Macau, and Taiwan residents) staying in mainland China for no more than 183 consecutive days who shop at stores displaying the blue/gold 'Tax Free' (退税商店) sign.
+- Action Steps:
+  1. Carry your physical passport when shopping—stores must scan your passport to issue the electronic Tax Refund Application Form alongside your receipt.
+  2. Keep tax-refund items unused, unopened, and in your carry-on or inspectable luggage before checking in at the airport—customs may still request a visual spot check.
+  3. Calculate your exact net payout in RMB, USD, JPY, or KRW before buying with our China Tax Refund Calculator.
+- FAQs:
+  - **Q: How much money do I actually get back on a ¥1,000 purchase?** — On a standard 11% tax-refund item, the gross refund is ¥110 and the ~2% agency fee is ¥20, leaving you with ¥90 net back (9% of the receipt total).
+  - **Q: Can I receive my China tax refund directly into Alipay or WeChat Pay?** — Yes. At major airports and instant-refund counters, Alipay and WeChat Pay payouts arrive within minutes—often faster and with better FX than waiting 7–15 business days for a foreign credit card refund.
+  - **Q: Can I combine receipts from different stores to reach ¥200?** — No. The ¥200 minimum must be met at the same Tax-Free store on the same calendar day (multiple receipts from the same store on the same day can usually be combined).
+
+## 2026-07-13 — China Apostille, Consular Legalisation, Entry Laws & Business Expat Official Handbooks (2026 Guide)
+- Canonical URL: https://gochinadesk.com/en/updates/china-apostille-consular-legalisation-rules
+- Languages: https://gochinadesk.com/en/updates/china-apostille-consular-legalisation-rules | https://gochinadesk.com/zh/updates/china-apostille-consular-legalisation-rules | https://gochinadesk.com/ja/updates/china-apostille-consular-legalisation-rules | https://gochinadesk.com/ko/updates/china-apostille-consular-legalisation-rules
+- Official Source: Ministry of Foreign Affairs — Consular Legalisation / Apostillisation to China (https://cs.mfa.gov.cn/lh/lsrz_149494/lzg/202607/t20260713_11981406.html)
+- Bottom Line: Hague member documents (US, UK, Canada, Australia, Japan, Korea, EU) only need 1 Apostille—no Chinese embassy visit. Tourists don't need this, but Z-visa, marriage & business expats save weeks.
+- Key Changes:
+  - Hague Apostille Member Countries (1-Step): Official documents issued by Apostille Convention members (120+ countries including the US, UK, Canada, Australia, Japan, South Korea, Singapore, and EU states) can be used directly in mainland China after receiving a single Apostille from that country's competent authority—no Chinese Embassy legalisation required.
+  - Non-Member Countries & Bilateral Exceptions (2-Step): Documents from non-member states (e.g., Thailand, Malaysia, Vietnam, UAE, Qatar) and India (bilateral non-application with China) still require home-country Foreign Ministry authentication followed by Chinese Embassy/Consulate legalisation.
+  - e-Apostille & Online Verification: China MFA provides an e-Apostille Online Application Platform (consular.mfa.gov.cn/APOSTILLE/) for eligible Chinese documents going abroad, plus an instant Legalization/Apostille Verification System (consular.mfa.gov.cn/VERIFY/#/hcRzYyAdSgcx).
+  - Official Legal & Business Expat Handbooks Published: MFA's Visiting China portal also consolidates China's Exit and Entry Administration Law, Foreigner Regulations, Guide to Payment Services in China, and Guide to Working and Living in China for Business Expatriates—all distilled into our 3 new plain-English guides below.
+- Who Is Affected: Foreigners moving to China for work (Z visa), marriage/family reunion (Q1/S1), study, property/inheritance POAs, or setting up a company—plus business travelers and expats wanting clear rules on China's laws, +86 SIMs, banking, and taxes. Short-term tourists do NOT need an Apostille.
+- Action Steps:
+  1. Check whether your issuing country is a Hague Apostille member (and remember India is an exception with China) in our complete China Apostille & Legalisation Guide before paying any agency.
+  2. Confirm with your Chinese employer, school, or bureau whether they need a paper Apostille original and a locally stamped Chinese translation.
+  3. Review China's Entry & Exit Laws Guide (24h police registration, ¥500/day overstay rule, carrying your passport) and Business Expat First-30-Day Playbook before arrival.
+- FAQs:
+  - **Q: Do tourists entering China visa-free need an Apostille?** — No. Apostilles and consular legalisation are only for submitting official civil, academic, criminal-record, or legal documents (e.g., work permits, marriage registration, property POAs) to authorities in China.
+  - **Q: Where is China's official online verification system for Apostilles?** — Use the official MFA Legalization/Apostille Verification System at https://consular.mfa.gov.cn/VERIFY/#/hcRzYyAdSgcx (and apply for Chinese e-Apostilles at https://consular.mfa.gov.cn/APOSTILLE/).

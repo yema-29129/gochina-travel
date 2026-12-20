@@ -12,18 +12,18 @@ const guide: Guide = {
     "중국 고속철도 완벽 가이드: 12306 예매·좌석 등급·수하물·환불·어린이 요금 (2026)"
   ),
   seoTitle: t4(
-    "China High Speed Train Classes Explained & 12306 vs Trip.com Booking Guide (2026)",
+    "China High Speed Train & Tickets (2026): 12306 vs Trip.com, Classes & Luggage",
     "中国高铁席别详解与 12306 vs Trip.com 订票指南（2026）",
     "中国新幹線12306 vs Trip.com予約比較＆座席クラス完全解説（2026）",
     "중국 고속철도 좌석 등급 비교 & 12306 vs 트립닷컴 예매 가이드 (2026)"
   ),
   summary: t4(
-    "Book China bullet trains with your passport: 12306 vs Trip.com, Second vs First vs Business Class, luggage limits, refund fees, child tickets and station tips.",
+    "Book China high speed train tickets with your passport: 12306 vs Trip.com, Second/First/Business Class, bullet train luggage rules, refunds & kids.",
     "用护照订中国高铁：12306 与 Trip.com 对比、二等座/一等座/商务座区别、行李限制、退票手续费、儿童票与车站实用提示。",
     "パスポートだけで乗れる中国新幹線（高鉄）の乗り方。公式12306とTrip.comの比較、二等席・一等席・商務席の違い、大型スーツケースと順豊エクスプレス配送、払戻手数料や子供チケットまで徹底解説。",
     "여권만으로 타는 중국 고속철도 총정리: 공식 12306 vs 트립닷컴 비교, 2등석·1등석·비즈니스석 차이, 28인치 캐리어·순풍택배 배송, 환불 수수료, 어린이 표 및 역 이용 팁."
   ),
-  updated: "2026-12-01",
+  updated: "2026-12-20",
   readMin: 12,
   keyPoints: [
     t4(
