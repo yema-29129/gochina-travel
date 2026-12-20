@@ -15,6 +15,11 @@
 /guides/* /en/guides/:splat 301
 /tools/* /en/tools/:splat 301
 /cities/* /en/cities/:splat 301
+/visa/* /en/visa/:splat 301
+/trains/* /en/trains/:splat 301
+/metro/* /en/metro/:splat 301
+/updates /en/updates 301
+/updates/* /en/updates/:splat 301
 /en/tools/refund-calculator /en/tools/tax-refund-calculator 301
 /zh/tools/refund-calculator /zh/tools/tax-refund-calculator 301
 /ja/tools/refund-calculator /ja/tools/tax-refund-calculator 301
