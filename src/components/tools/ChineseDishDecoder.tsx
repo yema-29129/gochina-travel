@@ -979,7 +979,7 @@ const U = {
   searchPh: t4(
     "Search by Chinese, Pinyin, or English (e.g. donkey, lion, tofu, dumpling, beef)…",
     "搜索中文菜名、拼音或英文（如：驴打滚、狮子头、豆腐、小笼包）…",
-    "中国語・ピンイン・日本語で検索（例：ロバ、ライオン、豆腐、小籠包）…",
+    "料理名・ピンインで検索（例：小籠包）",
     "중국어·병음·한국어 검색 (예: 당나귀, 사자, 두부, 샤오롱바오)…"
   ),
   fVeg: t4("Strict Veg (No Hidden Broth)", "纯素友好（无隐形肉汤）", "厳格菜食（隠し出汁なし）", "순수 채식 (숨은 육수 없음)"),
@@ -1138,12 +1138,12 @@ export default function ChineseDishDecoder({ lang }: { lang: Lang }) {
             >
               <div>
                 {/* Top Row: Chinese + Pinyin + 1-click Show Card */}
-                <div className="flex items-start justify-between gap-2">
-                  <div>
+                <div className="flex flex-wrap items-start justify-between gap-2">
+                  <div className="min-w-0">
                     <div className="text-xl font-extrabold text-slate-900">{dish.zh}</div>
                     <div className="text-xs italic text-slate-500">{dish.pinyin}</div>
                   </div>
-                  <div className="flex shrink-0 items-center gap-1.5">
+                  <div className="flex flex-wrap items-center gap-1.5">
                     <SaveCardButton
                       lang={lang}
                       variant="pill"

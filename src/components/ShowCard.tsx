@@ -172,18 +172,18 @@ export function ShowCard({
 
   return (
     <div
-      className={`fixed inset-0 z-[100] flex flex-col ${isDark ? "bg-slate-950" : "bg-white"}`}
+      className={`fixed inset-0 z-[100] flex h-dvh min-h-[100dvh] w-full flex-col ${isDark ? "bg-slate-950" : "bg-white"}`}
       onClick={close}
       role="dialog"
       aria-modal="true"
     >
       <div
-        className={`flex items-center justify-between gap-2 border-b px-4 py-3 ${
+        className={`flex shrink-0 items-center justify-between gap-2 border-b px-4 py-3 ${
           isDark ? "border-slate-800 bg-slate-900" : "border-slate-200 bg-white"
         }`}
       >
-        <span className={`text-sm font-medium ${isDark ? "text-amber-300" : "text-slate-500"}`}>{headerHint}</span>
-        <div className="flex items-center gap-2">
+        <span className={`min-w-0 truncate text-sm font-medium ${isDark ? "text-amber-300" : "text-slate-500"}`}>{headerHint}</span>
+        <div className="flex shrink-0 items-center gap-2">
           <SaveCardButton
             lang={lang}
             variant="pill"
@@ -193,7 +193,7 @@ export function ShowCard({
           <button
             type="button"
             onClick={close}
-            className={`flex h-10 w-10 items-center justify-center rounded-full ${
+            className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full ${
               isDark ? "bg-slate-800 text-white hover:bg-slate-700" : "bg-slate-100 text-slate-900 hover:bg-slate-200"
             }`}
             aria-label="Close"
@@ -202,33 +202,35 @@ export function ShowCard({
           </button>
         </div>
       </div>
-      <div className="flex flex-1 flex-col items-center justify-center overflow-y-auto px-6 py-6 text-center">
-        <div
-          className={`max-w-4xl whitespace-pre-line font-bold leading-snug [text-wrap:pretty] ${
-            isDark ? "text-amber-300" : "text-slate-900"
-          } ${long ? "text-2xl sm:text-4xl" : "text-4xl sm:text-7xl"}`}
-        >
-          {content.zh}
-        </div>
-        {content.pinyin && (
+      <div className="flex-1 overflow-y-auto px-5 py-6 text-center">
+        <div className="mx-auto flex min-h-full max-w-4xl flex-col items-center justify-center">
           <div
-            className={`mt-6 max-w-3xl rounded-xl border px-4 py-2.5 text-sm sm:text-base ${
-              isDark
-                ? "border-slate-800 bg-slate-900/90 text-slate-200"
-                : "border-slate-200 bg-slate-50 text-slate-600"
-            }`}
+            className={`w-full whitespace-pre-line font-bold leading-snug [text-wrap:pretty] ${
+              isDark ? "text-amber-300" : "text-slate-900"
+            } ${long ? "text-xl sm:text-4xl" : "text-4xl sm:text-7xl"}`}
           >
-            <span className="mr-1.5 font-semibold not-italic">
-              {tx(t4("Say it:", "发音：", "読み方：", "발음:"), lang)}
-            </span>
-            <span className="italic">{content.pinyin}</span>
+            {content.zh}
           </div>
-        )}
-        {content.meaning && (
-          <div className={`mt-3 max-w-2xl text-sm sm:text-base ${isDark ? "text-slate-400" : "text-slate-500"}`}>
-            {content.meaning}
-          </div>
-        )}
+          {content.pinyin && (
+            <div
+              className={`mt-6 max-w-3xl rounded-xl border px-4 py-2.5 text-sm sm:text-base ${
+                isDark
+                  ? "border-slate-800 bg-slate-900/90 text-slate-200"
+                  : "border-slate-200 bg-slate-50 text-slate-600"
+              }`}
+            >
+              <span className="mr-1.5 font-semibold not-italic">
+                {tx(t4("Say it:", "发音：", "読み方：", "발음:"), lang)}
+              </span>
+              <span className="italic">{content.pinyin}</span>
+            </div>
+          )}
+          {content.meaning && (
+            <div className={`mt-3 max-w-2xl text-sm sm:text-base ${isDark ? "text-slate-400" : "text-slate-500"}`}>
+              {content.meaning}
+            </div>
+          )}
+        </div>
       </div>
     </div>
   );

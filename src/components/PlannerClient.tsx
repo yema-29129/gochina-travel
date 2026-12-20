@@ -348,7 +348,7 @@ export function PlannerClient({ lang }: { lang: Lang }) {
           <div key={d.day} className="rounded-xl border border-slate-200 bg-white p-5">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="flex items-center gap-3">
-                <span className="inline-flex h-9 items-center justify-center rounded-lg bg-red-600 px-3 text-sm font-bold text-white">
+                <span className="inline-flex h-9 shrink-0 items-center justify-center whitespace-nowrap rounded-lg bg-red-600 px-3 text-sm font-bold text-white">
                   {formatDay(d.day)}
                 </span>
                 <div>

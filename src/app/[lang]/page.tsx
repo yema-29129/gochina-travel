@@ -41,7 +41,7 @@ const U = {
   heroBadge: t4(
     "Updated for 2026 · 50 Visa-Free Countries & 240-Hour Transit",
     "2026 最新更新 · 50 国免签与 240 小时过境免签",
-    "2026年最新 · 日本含む50カ国30日ビザ免除＆240時間トランジット対応",
+    "2026年最新 · 50カ国30日免除＆240時間対応",
     "2026 최신 · 한국 포함 50개국 30일 무비자 & 240시간 경유 대응"
   ),
   heroH1: t4(
@@ -383,16 +383,16 @@ export default async function HomePage({ params }: P) {
         <section>
           <div className="mb-4 flex flex-wrap items-end justify-between gap-3">
             <h2 className="text-2xl font-bold text-slate-900 sm:text-3xl">{tx(U.citiesTitle, lang)}</h2>
-            <div className="flex items-center gap-4">
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
               <Link
                 href={href(lang, "/planner")}
-                className="text-sm font-semibold text-slate-700 hover:text-red-600"
+                className="whitespace-nowrap text-sm font-semibold text-slate-700 hover:text-red-600"
               >
                 {tx(U.plannerCta, lang)} →
               </Link>
               <Link
                 href={href(lang, "/cities")}
-                className="inline-flex items-center gap-1 text-sm font-semibold text-red-600 hover:underline"
+                className="inline-flex items-center gap-1 whitespace-nowrap text-sm font-semibold text-red-600 hover:underline"
               >
                 {t.viewAll} <ArrowRight className="h-4 w-4" />
               </Link>
@@ -417,7 +417,7 @@ export default async function HomePage({ params }: P) {
             <h2 className="text-2xl font-bold text-slate-900 sm:text-3xl">{tx(U.hubsTitle, lang)}</h2>
             <Link
               href={href(lang, "/guides")}
-              className="inline-flex items-center gap-1 text-sm font-semibold text-red-600 hover:underline"
+              className="inline-flex items-center gap-1 whitespace-nowrap text-sm font-semibold text-red-600 hover:underline"
             >
               {t.allGuides} <ArrowRight className="h-4 w-4" />
             </Link>
@@ -462,7 +462,7 @@ export default async function HomePage({ params }: P) {
             </h2>
             <Link
               href={href(lang, "/updates")}
-              className="inline-flex items-center gap-1 text-sm font-semibold text-red-600 hover:underline"
+              className="inline-flex items-center gap-1 whitespace-nowrap text-sm font-semibold text-red-600 hover:underline"
             >
               {t.viewAll} <ArrowRight className="h-4 w-4" />
             </Link>

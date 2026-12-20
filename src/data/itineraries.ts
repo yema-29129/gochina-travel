@@ -27,9 +27,9 @@ export interface ItineraryPlan {
 export const DURATIONS: { value: Duration; label: L }[] = [
   { value: 3, label: t4("3 Days (Weekend Blitz)", "3 天（周末快闪）", "3日間（2泊3日）", "2박 3일 (3일)") },
   { value: 4, label: t4("4 Days (Long Weekend)", "4 天（小长假精华）", "4日間（3泊4日）", "3박 4일 (4일)") },
-  { value: 5, label: t4("5 Days (Short Trip)", "5 天（短途精华）", "5日間（短期定番）", "5일 (단기 핵심)") },
+  { value: 5, label: t4("5 Days (Short Trip)", "5 天（短途精华）", "5日間（定番）", "5일 (단기 핵심)") },
   { value: 8, label: t4("8 Days (240h Transit Sweet Spot)", "8 天（240 小时过境黄金期）", "8日間（王道周遊）", "8일 (핵심 일주)") },
-  { value: 12, label: t4("12 Days (Deep First Trip)", "12 天（首次深度游）", "12日間（じっくり旅）", "12일 (심층 여행)") },
+  { value: 12, label: t4("12 Days (Deep First Trip)", "12 天（首次深度游）", "12日間（周遊）", "12일 (심층 여행)") },
   { value: 14, label: t4("14 Days (Grand Tour)", "14 天（全景大环线）", "14日間（大周遊）", "14일 (전국 대순환)") },
 ];
 

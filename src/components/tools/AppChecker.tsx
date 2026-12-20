@@ -705,7 +705,7 @@ const U = {
   searchPh: t4(
     "Search an app (e.g. WhatsApp, TikTok, ChatGPT, Google Maps, Banking)…",
     "搜索应用名称（如 WhatsApp、TikTok、ChatGPT、Google Maps、银行）…",
-    "検索（例：LINE、PayPay、Google）",
+    "例：LINE・PayPay・Google",
     "앱 검색 (예: WhatsApp, TikTok, ChatGPT, 구글 지도, 은행)…"
   ),
   hkBannerTitle: t4(
@@ -720,7 +720,7 @@ const U = {
     "国際ローミングeSIMなら、LINE・Instagram・Gmail・YouTubeが中国でもそのまま使えます。ただしTikTok・ChatGPT・Claudeは香港IPをブロックするため、シンガポール（または日本・米国）経由のeSIMを選びましょう。",
     "해외 로밍 eSIM을 쓰면 중국에서도 WhatsApp·인스타그램·Gmail·유튜브를 바로 쓸 수 있습니다. 단, TikTok·ChatGPT·Claude는 홍콩 IP를 차단하므로 반드시 싱가포르(또는 일본·미국) 라우팅 eSIM을 선택하세요."
   ),
-  colRoaming: t4("Roaming eSIM (SG Route)", "国际漫游 eSIM（新加坡）", "ローミングeSIM（SG経由）", "로밍 eSIM (싱가포르)"),
+  colRoaming: t4("Roaming eSIM (SG Route)", "国际漫游 eSIM（新加坡）", "ローミング eSIM（SG）", "로밍 eSIM (싱가포르)"),
   colWifi: t4("Hotel / Local Wi-Fi", "酒店 / 本地直连 Wi-Fi", "ホテル・現地Wi-Fi", "호텔·현지 직결 Wi-Fi"),
   statusWorks: t4("Works", "可用", "利用可", "정상 작동"),
   statusPartial: t4("Partial / Caveat", "受限/需注意", "条件付き", "제한/주의"),

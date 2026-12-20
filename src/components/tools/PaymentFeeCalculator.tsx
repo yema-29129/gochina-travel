@@ -264,7 +264,7 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
               <select
                 value={currencyCode}
                 onChange={(e) => handleCurrencyChange(e.target.value)}
-                className="w-28 rounded-lg border border-slate-300 bg-white px-2.5 py-2.5 text-sm font-semibold text-slate-900 focus:border-red-500 focus:outline-none"
+                className="w-32 shrink-0 rounded-lg border border-slate-300 bg-white px-2.5 py-2.5 text-sm font-semibold text-slate-900 focus:border-red-500 focus:outline-none"
               >
                 {CURRENCIES.map((c) => (
                   <option key={c.code} value={c.code}>
