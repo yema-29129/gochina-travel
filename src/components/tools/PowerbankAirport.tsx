@@ -476,10 +476,12 @@ export default function PowerbankAirport({ lang }: { lang: Lang }) {
           {/* Simple SVG/CSS Comparison of CE/FCC vs Oval CCC */}
           <div className="mb-3 grid gap-3 rounded-xl border border-slate-200 bg-slate-50 p-4 sm:grid-cols-2">
             <div className="flex flex-col items-center justify-center rounded-lg border border-slate-200 bg-white p-3 text-center">
-              <div className="flex items-center gap-4 text-slate-700">
-                <span className="font-sans text-2xl font-extrabold tracking-widest">CE</span>
-                <span className="rounded border-2 border-slate-700 px-1.5 py-0.5 text-lg font-black">FC</span>
-                <span className="flex h-8 w-8 items-center justify-center rounded-full border-2 border-slate-700 text-sm font-black">UL</span>
+              <div className="flex flex-wrap items-center justify-center gap-2.5 text-slate-700">
+                <span className="font-sans text-xl font-extrabold tracking-widest">CE</span>
+                <span className="rounded border-2 border-slate-700 px-1.5 py-0.5 text-base font-black">FC</span>
+                <span className="flex h-8 w-8 items-center justify-center rounded-full border-2 border-slate-700 text-xs font-black">UL</span>
+                <span className="rounded border-2 border-slate-700 px-1.5 py-0.5 text-sm font-black">KC</span>
+                <span className="rounded-full border-2 border-slate-700 px-2 py-0.5 text-xs font-black">PSE</span>
               </div>
               <span className="mt-2 text-xs text-slate-500">{T(U.compareLeft)}</span>
             </div>

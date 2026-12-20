@@ -16,11 +16,123 @@ import { AFFILIATES } from "@/lib/affiliates";
 type PhoneStatus = "unlocked_esim" | "us_iphone_esim_only" | "physical_only" | "carrier_locked";
 
 const QUICK_DAYS: { d: number; label: L }[] = [
+  { d: 4, label: t4("4 days (Weekend)", "4 天短途", "4日間（3泊4日）", "4일 (3박 4일 주말)") },
   { d: 5, label: t4("5 days (Short)", "5 天短途", "5日間（短期）", "5일 (단기)") },
-  { d: 10, label: t4("10 days (240h transit)", "10 天 (240h 过境)", "10日間（240時間トランジット）", "10일 (240시간 경유)") },
+  { d: 10, label: t4("10 days (240h transit)", "10 天 (240h 过境)", "10日間（240時間）", "10일 (240시간 경유)") },
   { d: 14, label: t4("14 days (Classic)", "14 天经典", "14日間（定番）", "14일 (표준 일정)") },
   { d: 30, label: t4("30 days (Visa-free)", "30 天免签", "30日間（ビザ免除）", "30일 (무비자 체류)") },
 ];
+
+type CarrierChoice = "none" | "att" | "verizon" | "tmobile" | "ahamo" | "rakuten" | "jp_big3" | "skt" | "kt" | "lgu" | "mvno";
+
+const CARRIER_PRESETS: Record<Lang, { id: CarrierChoice; label: string; advice: string; needExtraEsim: boolean }[]> = {
+  en: [
+    {
+      id: "att",
+      label: "AT&T ($12/day Pass)",
+      needExtraEsim: true,
+      advice:
+        "AT&T International Day Pass costs $12/day ($120 for 10 days!). Save ~$100: turn OFF Data Roaming on AT&T (keep line ON to receive FREE bank 2FA SMS from Chase/Amex!) and buy a $9–$15 China roaming eSIM.",
+    },
+    {
+      id: "verizon",
+      label: "Verizon ($12/day TravelPass)",
+      needExtraEsim: true,
+      advice:
+        "Verizon TravelPass is $12/day (unless your Unlimited Ultimate plan includes 10GB/mo free!). Keep Verizon line ON with Data Roaming OFF for free 2FA bank SMS, and use a prepaid China roaming eSIM for WhatsApp/Google.",
+    },
+    {
+      id: "tmobile",
+      label: "T-Mobile (Go5G / Magenta)",
+      needExtraEsim: false,
+      advice:
+        "T-Mobile Go5G Plus/Next includes 5GB of high-speed China roaming data (works with Google/WhatsApp/Instagram, no VPN needed!) plus free SMS. Add a backup eSIM only if you need >5GB or faster 5G.",
+    },
+    {
+      id: "mvno",
+      label: "Mint / Visible / Other MVNO",
+      needExtraEsim: true,
+      advice:
+        "Enable Wi-Fi Calling before leaving the US so you can receive bank 2FA texts over hotel Wi-Fi/eSIM data, and pre-install a Singapore-routed China roaming eSIM below.",
+    },
+  ],
+  zh: [
+    {
+      id: "att",
+      label: "AT&T / Verizon（$12/天）",
+      needExtraEsim: true,
+      advice:
+        "美国三大运营商漫游日包约 $12/天（10 天要 $120）。省钱最优解：保留原卡开机但关闭「数据漫游」（免费收 Chase/Amex 银行短信验证码），另装一张 $9–$15 的中国漫游 eSIM 上网！",
+    },
+    {
+      id: "tmobile",
+      label: "T-Mobile（Go5G / Magenta）",
+      needExtraEsim: false,
+      advice:
+        "T-Mobile Go5G Plus/Next 自带 5GB 高速中国漫游流量（直连 Google/WhatsApp），超过 5GB 降速。短途够用，重度使用建议叠加下方漫游 eSIM。",
+    },
+  ],
+  ja: [
+    {
+      id: "ahamo",
+      label: "ahamo（30GB無料！）",
+      needExtraEsim: false,
+      advice:
+        "追加eSIMは不要！ahamoは追加料金0円で30GB（15日間）そのまま中国ローミングOK。LINE・Google・InstagramもVPNなしで直結します。スマホの「データローミング」をONにするだけ！",
+    },
+    {
+      id: "rakuten",
+      label: "楽天モバイル（月2GB無料）",
+      needExtraEsim: false,
+      advice:
+        "毎月2GBまで追加料金0円で中国ローミング＆LINE/Google直結！2〜3泊の短期ならそのままOK。4日以上や地図・SNS多用なら下の低価格eSIMを追加すると安心です。",
+    },
+    {
+      id: "jp_big3",
+      label: "docomo / au / SoftBank",
+      needExtraEsim: true,
+      advice:
+        "世界そのままギガ／海外あんしん定額（約980円/日〜）は設定不要で楽ですが、4日以上なら下の中国ローミングeSIMの方が半額以下。日本の主回線は「データローミングOFF」のままONにしておけば銀行・クレカ3DセキュアSMSを無料受信できます。",
+    },
+    {
+      id: "mvno",
+      label: "LINEMO / povo / IIJmio等",
+      needExtraEsim: true,
+      advice:
+        "下のシンガポール経由ローミングeSIMを日本で事前インストールするのが最安＆確実。主回線はデータローミングOFFで維持し、SMS認証だけ受信しましょう。",
+    },
+  ],
+  ko: [
+    {
+      id: "skt",
+      label: "SKT baro 요금제",
+      needExtraEsim: false,
+      advice:
+        "SKT baro 로밍(3GB 29,000원~)은 별도 VPN 없이 카카오톡·구글·인스타 바로 연결 + 한국 전화/문자(은행 인증) 무료 수신! 가성비 중시(3박 4일 1만 원 미만)라면 아래 로밍 eSIM + SKT 데이터 로밍 OFF 조합이 더 저렴합니다.",
+    },
+    {
+      id: "kt",
+      label: "KT 로밍 함께ON",
+      needExtraEsim: false,
+      advice:
+        "KT 로밍도 자동 우회로 카톡·네이버·인스타 바로 사용 가능. 2인 이상 함께 가면 함께ON이 편리하며, 혼자 3박 4일이면 아래 로밍 eSIM(약 7천~1.2만 원) + KT 데이터 로밍 OFF(문자 수신 유지)가 가장 저렴합니다.",
+    },
+    {
+      id: "lgu",
+      label: "LG U+ 로밍패스",
+      needExtraEsim: false,
+      advice:
+        "LG U+ 로밍패스 역시 VPN 없이 카톡·인스타 직결. 비용을 아끼려면 국내 유심은 켠 채 '데이터 로밍만 OFF'(은행/카드 인증 문자 무료 수신)하고 아래 로밍 eSIM을 보조 회선으로 쓰세요.",
+    },
+    {
+      id: "mvno",
+      label: "알뜰폰 (MVNO)",
+      needExtraEsim: true,
+      advice:
+        "알뜰폰은 중국 로밍 요금이 비싸거나 지원이 제한적입니다. 출국 전 아래 홍콩/싱가포르 라우팅 eSIM을 설치하고, 알뜰폰 유심은 데이터 로밍 OFF로 두어 인증 문자만 받으세요.",
+    },
+  ],
+};
 
 const PHONE_MODELS: { id: string; status: PhoneStatus; openLockTip?: boolean; label: L }[] = [
   {
@@ -77,7 +189,8 @@ const PHONE_MODELS: { id: string; status: PhoneStatus; openLockTip?: boolean; la
 ];
 
 export default function EsimCalculator({ lang }: { lang: Lang }) {
-  const [days, setDays] = useState<number>(10);
+  const [days, setDays] = useState<number>(lang === "ko" || lang === "ja" ? 4 : 10);
+  const [carrier, setCarrier] = useState<CarrierChoice>("none");
   const [includeHkMacau, setIncludeHkMacau] = useState<boolean>(false);
   const [phoneStatus, setPhoneStatus] = useState<PhoneStatus>("unlocked_esim");
   const [selectedModel, setSelectedModel] = useState<string>("");
@@ -375,6 +488,57 @@ export default function EsimCalculator({ lang }: { lang: Lang }) {
 
   return (
     <div className="space-y-6">
+      {/* Quick Home Carrier & Bank 2FA SMS Decision Bar */}
+      <div className="rounded-xl border border-sky-200 bg-sky-50/70 p-4 sm:p-5">
+        <div className="text-sm font-bold text-sky-950">
+          {tx(
+            t4(
+              "3-Second Home Carrier & Bank 2FA SMS Check",
+              "3 秒判断：你的本国运营商要不要另外买 eSIM？（附收银行短信验证码设置）",
+              "3秒判定：お使いの日本の携帯キャリアで追加eSIMは必要？（ahamo・楽天・3大キャリア）",
+              "3초 판단: 내 한국 통신사 로밍 vs 중국 eSIM, 뭐가 더 이득일까? (은행 문자 수신 포함)",
+            ),
+            lang,
+          )}
+        </div>
+        <div className="mt-2.5 flex flex-wrap gap-2">
+          {CARRIER_PRESETS[lang].map((c) => (
+            <button
+              key={c.id}
+              type="button"
+              onClick={() => setCarrier(carrier === c.id ? "none" : c.id)}
+              className={`rounded-lg border px-3 py-1.5 text-xs font-semibold transition ${
+                carrier === c.id
+                  ? "border-sky-700 bg-sky-700 text-white"
+                  : "border-sky-200 bg-white text-sky-900 hover:border-sky-400"
+              }`}
+            >
+              {c.label}
+            </button>
+          ))}
+        </div>
+        {carrier !== "none" && (() => {
+          const picked = CARRIER_PRESETS[lang].find((c) => c.id === carrier);
+          if (!picked) return null;
+          return (
+            <div
+              className={`mt-3 rounded-lg border p-3 text-xs leading-relaxed ${
+                picked.needExtraEsim
+                  ? "border-amber-200 bg-amber-50 text-amber-950"
+                  : "border-emerald-200 bg-emerald-50 text-emerald-950"
+              }`}
+            >
+              <span className="font-bold">
+                {picked.needExtraEsim
+                  ? tx(t4("Verdict: Buy eSIM below + keep home SIM ON (Data Roaming OFF) — ", "建议：下方买 eSIM + 原卡关漫游收短信 — ", "結論：下のeSIM追加がお得 — ", "결론: 아래 eSIM 추천 — "), lang)
+                  : tx(t4("Verdict: Built-in roaming works! — ", "结论：自带漫游可用 — ", "結論：追加eSIM不要でそのまま使える！ — ", "결론: 통신사 로밍 바로 이용 가능 — "), lang)}
+              </span>
+              {picked.advice}
+            </div>
+          );
+        })()}
+      </div>
+
       {/* Inputs */}
       <div className="rounded-xl border border-slate-200 bg-white p-5 sm:p-6">
         <h2 className="text-lg font-bold text-slate-900">

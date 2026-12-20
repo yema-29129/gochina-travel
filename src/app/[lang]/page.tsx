@@ -392,8 +392,23 @@ export default async function HomePage({ params }: P) {
                   <h3 className="text-sm font-bold leading-snug text-slate-900 group-hover:text-red-600">
                     {tx(tool.title, lang)}
                   </h3>
-                  <p className="mt-1 line-clamp-2 text-xs text-slate-600">{tx(tool.desc, lang)}</p>
+                  <p className="mt-1 line-clamp-3 text-xs leading-relaxed text-slate-600">{tx(tool.desc, lang)}</p>
                 </div>
+              </Link>
+            ))}
+          </div>
+          {/* Compact bar surfacing the remaining 9 tools right on the homepage */}
+          <div className="mt-4 flex flex-wrap items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-3">
+            <span className="mr-1 text-xs font-bold uppercase tracking-wide text-slate-500">
+              {tx(t4("More Free Tools:", "更多实用工具：", "その他の無料ツール：", "더 많은 무료 도구:"), lang)}
+            </span>
+            {TOOLS.filter((tool) => !FEATURED_TOOL_IDS.includes(tool.id)).map((tool) => (
+              <Link
+                key={tool.id}
+                href={href(lang, `/tools/${tool.id}`)}
+                className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-semibold text-slate-700 transition hover:border-red-300 hover:bg-red-50 hover:text-red-700"
+              >
+                <span>{tx(tool.title, lang)}</span>
               </Link>
             ))}
           </div>
@@ -484,9 +499,15 @@ export default async function HomePage({ params }: P) {
             </div>
           </div>
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {CITIES.slice(0, 4).map((c) => (
-              <CityCard key={c.id} c={c} lang={lang} />
-            ))}
+            {(lang === "ko"
+              ? ["shanghai", "zhangjiajie", "beijing", "chengdu"]
+              : ["beijing", "shanghai", "xian", "chengdu"]
+            )
+              .map((id) => CITIES.find((c) => c.id === id))
+              .filter((c): c is NonNullable<typeof c> => !!c)
+              .map((c) => (
+                <CityCard key={c.id} c={c} lang={lang} />
+              ))}
           </div>
         </section>
 

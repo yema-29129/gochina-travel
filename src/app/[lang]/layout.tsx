@@ -5,6 +5,7 @@ import { HTML_LANG, LANGS, isLang } from "@/lib/i18n";
 import { SITE } from "@/lib/site";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { LangDetectBanner } from "@/components/LangDetectBanner";
 import { GoogleAnalytics } from "@/components/GoogleAnalytics";
 import { ServiceWorkerRegister } from "@/components/ServiceWorkerRegister";
 
@@ -110,6 +111,7 @@ gtag('js', new Date());`,
             <a href="/ko" className="font-semibold text-white underline decoration-red-400 underline-offset-2 hover:text-red-300">한국어</a>
           </div>
         )}
+        <LangDetectBanner currentLang={lang} />
         <Header lang={lang} />
         <main className="min-h-[60vh]">{children}</main>
         <Footer lang={lang} />

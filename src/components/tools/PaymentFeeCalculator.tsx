@@ -53,11 +53,14 @@ function computeSplit(p: number): number[] {
 }
 
 export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
+  const defaultCode = lang === "ko" ? "KRW" : lang === "ja" ? "JPY" : "USD";
+  const defaultCurr = CURRENCIES.find((c) => c.code === defaultCode) ?? CURRENCIES[0];
+
   const [cny, setCny] = useState<number>(260);
-  const [currencyCode, setCurrencyCode] = useState<string>("USD");
-  const [rate, setRate] = useState<number>(7.2);
+  const [currencyCode, setCurrencyCode] = useState<string>(defaultCurr.code);
+  const [rate, setRate] = useState<number>(defaultCurr.defaultRate);
   const [ftfMode, setFtfMode] = useState<FtfMode>("standard");
-  const [customFtf, setCustomFtf] = useState<number>(2.5);
+  const [customFtf, setCustomFtf] = useState<number>(lang === "ja" ? 2.2 : 2.5);
   const showCard = useShowCard();
 
   const currency = CURRENCIES.find((c) => c.code === currencyCode) ?? CURRENCIES[0];
@@ -114,6 +117,37 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
 
       {/* Part 1 & 2: Visual Download/Binding Tutorial (Alipay, WeChat Pay, TenPayGo, UnionPay Nihao China) + 3 QR Scenarios */}
       <PaymentSetupTutorial lang={lang} />
+
+      {/* Locale-Specific Real-World Card & Fraud-Block Rescue Panel */}
+      <div className="rounded-xl border border-amber-200 bg-amber-50/70 p-4 sm:p-5 text-sm text-amber-950">
+        <div className="flex items-start gap-2.5">
+          <ShieldAlert className="mt-0.5 h-5 w-5 shrink-0 text-amber-700" />
+          <div className="space-y-1.5">
+            <div className="font-bold">
+              {tx(
+                t4(
+                  "US / Foreign Card Declined at Checkout? (Chase / Amex / Personal QR Rescue)",
+                  "刷外卡现场拒付 / 风控锁卡怎么救？（外卡银行 + 个人码现金兜底）",
+                  "日本のクレジットカード（JCB・楽天・三井住友NL）決済エラー＆手数料の実態",
+                  "한국인 맞춤 결제 매트릭스: 네이버페이·카카오페이 QR & 트래블월렛·트래블로그 팁",
+                ),
+                lang,
+              )}
+            </div>
+            <p className="text-xs leading-relaxed text-amber-900">
+              {tx(
+                t4(
+                  "1) Link TWO cards from different banks (e.g., Chase Sapphire Visa + Apple Card/Capital One Mastercard) in BOTH Alipay and WeChat Pay—if one bank's fraud filter triggers, switch instantly. 2) Keep your US SIM turned ON (Data Roaming OFF) so bank 3D Secure SMS alerts arrive. 3) Street stalls using personal QR codes CANNOT accept foreign cards—always carry ¥300–¥500 (~$45–$70) cash as backup.",
+                  "1）在支付宝和微信同时绑定两张不同银行的外卡（如 Visa + Mastercard），一张触发风控立刻切换；2）保持本国卡开机（关闭数据漫游）接收银行 3D Secure 短信验证码；3）街边小摊若只挂个人收款码无法扫外卡，务必随身备 ¥300–¥500 现金兜底。",
+                  "1）JCBカードもAlipay・WeChatPayに登録可能ですが、楽天カードや三井住友NL等は不正検知で一時ロックされることがあります。必ずVisa/Mastercardと2枚持ち（またはWiseデビット併用）を推奨。2）日本のカード会社は別途2.2%〜3.85%の海外事務手数料がかかるため、下の計算機で「カスタム」に入れて実質コストを確認できます。3）個人QR屋台用に現金300〜500元も携行を。",
+                  "1）네이버페이·카카오페이 앱에서 Alipay+ 로고가 있는 중국 가맹점 QR을 바로 결제할 수 있습니다(유니온페이/알리페이플러스 제휴). 단, 소규모 식당·택시까지 100% 커버하려면 알리페이·위챗페이에 트래블월렛·트래블로그·쏠트래블(해외수수료 0%!) 카드를 등록해 두는 것이 가장 확실합니다. 2）건당 200위안 초과 시 3% 수수료가 붙으므로 아래 계산기에서 분할결제 금액을 확인하세요. 3）노점상 개인 QR 대비 현금 300~500위안 지참 필수!",
+                ),
+                lang,
+              )}
+            </p>
+          </div>
+        </div>
+      </div>
 
       {/* Part 3: Inputs */}
       <div id="fee-calculator" className="scroll-mt-28 border-t border-slate-200 pt-8">

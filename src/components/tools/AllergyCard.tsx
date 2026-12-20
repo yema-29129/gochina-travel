@@ -211,6 +211,45 @@ const OPTIONS: Option[] = [
     ),
   },
   {
+    id: "taste_nocumin",
+    group: "taste",
+    label: t4("No Cumin / Sichuan Pepper / Star Anise", "不要孜然/花椒/八角", "クミン・花椒・八角抜き", "향신료(쯔란·화자오·팔각) 빼주세요"),
+    zh: "🫚 不要重香料：我不习惯吃【孜然、花椒、八角（大料）和桂皮】，请尽量不要放！",
+    pinyin: "Qǐng bùyào fàng zīrán, huājiāo hé bājiǎo!",
+    meaning: t4(
+      "No strong spices: I'm not used to cumin, Sichuan peppercorn, star anise or cinnamon — please leave them out!",
+      "",
+      "香辛料抜き：クミン（孜然）・花椒・八角が苦手なので入れないでください！",
+      "강한 향신료 빼기: 쯔란(큐민), 화자오(마라 향신료), 팔각을 못 먹으니 넣지 말아 주세요!"
+    ),
+  },
+  {
+    id: "taste_icedwater",
+    group: "taste",
+    label: t4("Cold / Iced Water (Not Hot Water)", "要冰水/常温水（不要热水）", "氷水・冷たい水ください（お湯NG）", "얼음물 / 찬물 주세요 (뜨거운 물 X)"),
+    zh: "🧊 请给我【冰水或常温矿泉水】，谢谢！（不要滚烫的热开水）",
+    pinyin: "Qǐng gěi wǒ bīngshuǐ huò chángwēn shuǐ, xièxie!",
+    meaning: t4(
+      "Please bring me cold/iced water or room-temperature bottled water (not boiling hot water), thank you!",
+      "",
+      "お湯ではなく、氷水または常温のミネラルウォーターをお願いします！",
+      "뜨거운 물 말고 얼음물이나 시원한 생수로 부탁드립니다!"
+    ),
+  },
+  {
+    id: "taste_lessoil",
+    group: "taste",
+    label: t4("Less Oil & Less Salt", "少油少盐", "油・塩控えめ", "덜 기름지고 덜 짜게"),
+    zh: "🥗 请帮忙做得清淡一点，【少油、少盐】，谢谢！",
+    pinyin: "Qǐng shǎo yóu shǎo yán, xièxie!",
+    meaning: t4(
+      "Please make it lighter with less oil and less salt, thank you!",
+      "",
+      "油と塩を控えめにあっさりめに作ってください！",
+      "기름과 소금을 적게 넣어 담백하게 만들어 주세요!"
+    ),
+  },
+  {
     id: "taste_nomsg",
     group: "taste",
     label: t4("No Added MSG", "不额外加味精", "化学調味料（味の素）控えめ", "조미료(MSG) 추가 안 함"),

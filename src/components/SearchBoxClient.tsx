@@ -30,7 +30,7 @@ export function SearchBoxClient({ lang, index }: { lang: Lang; index: Item[] }) 
     { label: tx(t4("Visa-free", "免签", "ビザ免除", "무비자"), lang), path: "/tools/visa-checker" },
     { label: tx(t4("Alipay", "支付宝", "アリペイ", "알리페이"), lang), path: "/guides/alipay-wechat-pay" },
     { label: "eSIM", path: "/guides/internet-esim" },
-    { label: tx(t4("Trains", "高铁", "高速鉄道", "고속철"), lang), path: "/guides/high-speed-trains" },
+    { label: tx(t4("Trains", "高铁", "新幹線", "고속철"), lang), path: "/guides/high-speed-trains" },
     { label: tx(t4("Forbidden City tickets", "故宫门票", "故宮チケット", "자금성 티켓"), lang), path: "/tools/ticket-alarm" },
   ];
 

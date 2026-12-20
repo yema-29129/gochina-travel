@@ -3,7 +3,7 @@ import type { ToolId } from "@/data/types";
 
 export interface ToolMeta {
   id: ToolId;
-  icon: "visa" | "pay" | "ticket" | "wifi" | "check" | "food" | "sos" | "battery" | "receipt" | "coins" | "car" | "lang";
+  icon: "visa" | "pay" | "ticket" | "wifi" | "train" | "apps" | "check" | "food" | "sos" | "battery" | "receipt" | "coins" | "car" | "lang";
   title: L;
   seoTitle: L;
   desc: L;
@@ -107,7 +107,7 @@ export const TOOLS: ToolMeta[] = [
   },
   {
     id: "china-metro-maps",
-    icon: "car",
+    icon: "train",
     title: {
       en: "All China Metro Maps (49 Cities HD)",
       zh: "中国全部城市地铁线路图大全（中英高清）",
@@ -314,7 +314,7 @@ export const TOOLS: ToolMeta[] = [
   },
   {
     id: "app-checker",
-    icon: "wifi",
+    icon: "apps",
     title: {
       en: "Does X Work in China? App Checker",
       zh: "中国 App 可用性速查器（漫游 eSIM vs 酒店 Wi-Fi）",

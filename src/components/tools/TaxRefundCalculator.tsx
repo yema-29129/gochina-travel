@@ -14,6 +14,8 @@ interface Currency {
 
 const CURRENCIES: Currency[] = [
   { code: "USD", symbol: "$", defaultRate: 7.2 },
+  { code: "KRW", symbol: "₩", defaultRate: 0.0052 },
+  { code: "JPY", symbol: "¥", defaultRate: 0.048 },
   { code: "EUR", symbol: "€", defaultRate: 7.8 },
   { code: "GBP", symbol: "£", defaultRate: 9.15 },
   { code: "AUD", symbol: "A$", defaultRate: 4.75 },
@@ -29,10 +31,13 @@ const PRESETS = [
 ];
 
 export default function TaxRefundCalculator({ lang }: { lang: Lang }) {
+  const defaultCode = lang === "ko" ? "KRW" : lang === "ja" ? "JPY" : "USD";
+  const defaultCurrencyObj = CURRENCIES.find((c) => c.code === defaultCode) ?? CURRENCIES[0];
+
   const [amount, setAmount] = useState<number>(3999);
   const [tier, setTier] = useState<TaxTier>("standard_11");
-  const [currencyCode, setCurrencyCode] = useState<string>("USD");
-  const [rate, setRate] = useState<number>(7.2);
+  const [currencyCode, setCurrencyCode] = useState<string>(defaultCurrencyObj.code);
+  const [rate, setRate] = useState<number>(defaultCurrencyObj.defaultRate);
 
   const currency = CURRENCIES.find((c) => c.code === currencyCode) ?? CURRENCIES[0];
 
@@ -141,10 +146,10 @@ export default function TaxRefundCalculator({ lang }: { lang: Lang }) {
               </select>
               <input
                 type="number"
-                min={0.01}
-                step="0.01"
+                min={0.0001}
+                step="any"
                 value={rate}
-                onChange={(e) => setRate(Math.max(0.01, Number(e.target.value)))}
+                onChange={(e) => setRate(Math.max(0.0001, Number(e.target.value)))}
                 aria-label="Exchange rate"
                 className="w-full rounded-lg border border-slate-300 px-3 py-2.5 text-sm font-semibold text-slate-900 focus:border-red-500 focus:outline-none"
               />

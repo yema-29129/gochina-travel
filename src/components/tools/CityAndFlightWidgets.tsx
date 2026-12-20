@@ -833,18 +833,26 @@ export function CccVisualSpotter({ lang }: { lang: Lang }) {
           )}
         </div>
         <div className="my-4 flex items-center justify-center gap-4 rounded-lg bg-red-50/50 py-5">
-          <svg width="210" height="84" viewBox="0 0 210 84" aria-label="Overseas CE FC UL marks">
-            <rect x="6" y="16" width="58" height="52" rx="10" fill="#fff" stroke="#dc2626" strokeWidth="2.5" />
-            <text x="35" y="51" textAnchor="middle" fontFamily="Inter, Arial, sans-serif" fontWeight="800" fontSize="24" fill="#991b1b">
+          <svg width="286" height="78" viewBox="0 0 286 78" aria-label="Overseas CE FC UL KC PSE marks">
+            <rect x="4" y="15" width="50" height="48" rx="9" fill="#fff" stroke="#dc2626" strokeWidth="2.5" />
+            <text x="29" y="47" textAnchor="middle" fontFamily="Inter, Arial, sans-serif" fontWeight="800" fontSize="20" fill="#991b1b">
               CE
             </text>
-            <rect x="76" y="16" width="58" height="52" rx="10" fill="#fff" stroke="#dc2626" strokeWidth="2.5" />
-            <text x="105" y="51" textAnchor="middle" fontFamily="Inter, Arial, sans-serif" fontWeight="800" fontSize="24" fill="#991b1b">
+            <rect x="61" y="15" width="50" height="48" rx="9" fill="#fff" stroke="#dc2626" strokeWidth="2.5" />
+            <text x="86" y="47" textAnchor="middle" fontFamily="Inter, Arial, sans-serif" fontWeight="800" fontSize="20" fill="#991b1b">
               FC
             </text>
-            <rect x="146" y="16" width="58" height="52" rx="10" fill="#fff" stroke="#dc2626" strokeWidth="2.5" />
-            <text x="175" y="51" textAnchor="middle" fontFamily="Inter, Arial, sans-serif" fontWeight="800" fontSize="24" fill="#991b1b">
+            <rect x="118" y="15" width="50" height="48" rx="9" fill="#fff" stroke="#dc2626" strokeWidth="2.5" />
+            <text x="143" y="47" textAnchor="middle" fontFamily="Inter, Arial, sans-serif" fontWeight="800" fontSize="20" fill="#991b1b">
               UL
+            </text>
+            <rect x="175" y="15" width="50" height="48" rx="9" fill="#fff" stroke="#dc2626" strokeWidth="2.5" />
+            <text x="200" y="47" textAnchor="middle" fontFamily="Inter, Arial, sans-serif" fontWeight="800" fontSize="20" fill="#991b1b">
+              KC
+            </text>
+            <rect x="232" y="15" width="50" height="48" rx="9" fill="#fff" stroke="#dc2626" strokeWidth="2.5" />
+            <text x="257" y="46" textAnchor="middle" fontFamily="Inter, Arial, sans-serif" fontWeight="800" fontSize="17" fill="#991b1b">
+              PSE
             </text>
           </svg>
         </div>

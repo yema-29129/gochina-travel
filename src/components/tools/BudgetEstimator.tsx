@@ -208,11 +208,15 @@ const U = {
 
 export default function BudgetEstimator({ lang }: { lang: Lang }) {
   const T = (l: L) => tx(l, lang);
+  const defaultCurrency: CurrencyCode =
+    lang === "ko" ? "KRW" : lang === "ja" ? "JPY" : lang === "zh" ? "CNY" : "USD";
+  const defaultDays = lang === "ko" || lang === "ja" ? 4 : lang === "zh" ? 7 : 10;
+
   const [style, setStyle] = useState<TravelStyle>("midrange");
   const [tier, setTier] = useState<CityTier>("tier1");
-  const [days, setDays] = useState<number>(10);
+  const [days, setDays] = useState<number>(defaultDays);
   const [travelers, setTravelers] = useState<number>(2);
-  const [currencyCode, setCurrencyCode] = useState<CurrencyCode>("USD");
+  const [currencyCode, setCurrencyCode] = useState<CurrencyCode>(defaultCurrency);
   const [includeHsr, setIncludeHsr] = useState<boolean>(true);
 
   const currency = CURRENCIES.find((c) => c.code === currencyCode) ?? CURRENCIES[0];

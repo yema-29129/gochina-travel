@@ -97,6 +97,71 @@ function futureDateStr(daysAhead: number): string {
   return `${dt.getFullYear()}-${pad(dt.getMonth() + 1)}-${pad(dt.getDate())}`;
 }
 
+const PORT_LOCALIZED: Record<string, { ja: string; ko: string }> = {
+  PEK: { ja: "北京首都国際空港（PEK）", ko: "베이징 서우두 국제공항 (PEK)" },
+  PKX: { ja: "北京大興国際空港（PKX）", ko: "베이징 다싱 국제공항 (PKX)" },
+  TSN: { ja: "天津浜海国際空港（TSN）", ko: "톈진 빈하이 국제공항 (TSN)" },
+  SHE: { ja: "瀋陽桃仙国際空港（SHE）", ko: "선양 타오셴 국제공항 (SHE)" },
+  DLC: { ja: "大連周水子国際空港（DLC）", ko: "다롄 저우수이쯔 국제공항 (DLC)" },
+  PVG: { ja: "上海浦東国際空港（PVG）", ko: "상하이 푸동 국제공항 (PVG)" },
+  SHA: { ja: "上海虹橋国際空港（SHA）", ko: "상하이 홍차오 국제공항 (SHA)" },
+  NKG: { ja: "南京禄口国際空港（NKG）", ko: "난징 루커우 국제공항 (NKG)" },
+  WUX: { ja: "無錫・蘇州 蘇南碩放国際空港（WUX）", ko: "우시·쑤저우 쑤난숴팡 국제공항 (WUX)" },
+  HGH: { ja: "杭州蕭山国際空港（HGH）", ko: "항저우 샤오산 국제공항 (HGH)" },
+  NGB: { ja: "寧波櫟社国際空港（NGB）", ko: "닝보 리서 국제공항 (NGB)" },
+  XMN: { ja: "廈門高崎国際空港（XMN）", ko: "샤먼 가오치 국제공항 (XMN)" },
+  FOC: { ja: "福州長楽国際空港（FOC）", ko: "푸저우 창러 국제공항 (FOC)" },
+  TAO: { ja: "青島膠東国際空港（TAO）", ko: "칭다오 자오둥 국제공항 (TAO)" },
+  TNA: { ja: "済南遥牆国際空港（TNA）", ko: "지난 야오창 국제공항 (TNA)" },
+  YNT: { ja: "煙台蓬莱国際空港（YNT）", ko: "옌타이 펑라이 국제공항 (YNT)" },
+  WEH: { ja: "威海大水泊国際空港（WEH）", ko: "웨이하이 다수이보 국제공항 (WEH)" },
+  CGO: { ja: "鄭州新鄭国際空港（CGO）", ko: "정저우 신정 국제공항 (CGO)" },
+  WUH: { ja: "武漢天河国際空港（WUH）", ko: "우한 톈허 국제공항 (WUH)" },
+  CSX: { ja: "長沙黄花国際空港（CSX）", ko: "창사 황화 국제공항 (CSX)" },
+  DYG: { ja: "張家界荷花国際空港（DYG）", ko: "장가계 허화 국제공항 (DYG)" },
+  CAN: { ja: "広州白雲国際空港（CAN）", ko: "광저우 바이윈 국제공항 (CAN)" },
+  SZX: { ja: "深圳宝安国際空港（SZX）", ko: "선전 바오안 국제공항 (SZX)" },
+  HAK: { ja: "海口美蘭国際空港（HAK）", ko: "하이커우 메이란 국제공항 (HAK)" },
+  SYX: { ja: "三亜鳳凰国際空港（SYX）", ko: "싼야 펑황 국제공항 (SYX)" },
+  CKG: { ja: "重慶江北国際空港（CKG）", ko: "충칭 장베이 국제공항 (CKG)" },
+  KWE: { ja: "貴陽龍洞堡国際空港（KWE）", ko: "구이양 룽둥바오 국제공항 (KWE)" },
+  XIY: { ja: "西安咸陽国際空港（XIY）", ko: "시안 셴양 국제공항 (XIY)" },
+  TFU: { ja: "成都天府国際空港（TFU）", ko: "청두 톈푸 국제공항 (TFU)" },
+  CTU: { ja: "成都双流国際空港（CTU）", ko: "청두 솽류 국제공항 (CTU)" },
+  KMG: { ja: "昆明長水国際空港（KMG）", ko: "쿤밍 창수이 국제공항 (KMG)" },
+  LJG: { ja: "麗江三義国際空港（LJG）", ko: "리장 싼이 국제공항 (LJG)" },
+  NNG: { ja: "南寧呉圩国際空港（NNG）", ko: "난닝 우쉬 국제공항 (NNG)" },
+  KWL: { ja: "桂林両江国際空港（KWL）", ko: "구이린 량장 국제공항 (KWL)" },
+  HRB: { ja: "ハルビン太平国際空港（HRB）", ko: "하얼빈 타이핑 국제공항 (HRB)" },
+  "west-kowloon": { ja: "香港西九龍 高速鉄道駅口岸", ko: "홍콩 서구룡 고속철역 출입국항" },
+  "gd-luohu": { ja: "深圳羅湖口岸（香港へ徒歩出国）", ko: "선전 뤄후 출입국항 (홍콩 도보 출국)" },
+  "gd-futian": { ja: "深圳福田口岸（香港へ徒歩出国）", ko: "선전 푸톈 출입국항 (홍콩 도보 출국)" },
+  "gd-szbay": { ja: "深圳湾口岸（香港行き）", ko: "선전만 출입국항 (홍콩행)" },
+  "gd-huanggang": { ja: "深圳皇崗口岸（香港行き）", ko: "선전 황강 출입국항 (홍콩행)" },
+  "gd-gongbei": { ja: "珠海拱北口岸（マカオへ徒歩出国）", ko: "주하이 궁베이 출입국항 (마카오 도보 출국)" },
+  "gd-other": { ja: "広東省内その他開放旅客口岸（香港・マカオ行き）", ko: "광둥성 기타 개방 여객 출입국항 (홍콩·마카오행)" },
+};
+
+function localizedPortName(p: { id: string; en: string; zh: string }, lang: Lang, otherLabel: string): string {
+  if (p.id === OTHER_PORT.id) return otherLabel;
+  if (lang === "zh") return p.zh;
+  if (lang === "en") return p.en;
+  const hit = PORT_LOCALIZED[p.id];
+  if (hit) return hit[lang];
+  if (lang === "ja") {
+    return p.en
+      .replace("International Airport", "国際空港")
+      .replace("Airport", "空港")
+      .replace("Seaport (passenger)", "海港口岸（旅客）")
+      .replace("Port (passenger)", "港口岸（旅客）");
+  }
+  return p.en
+    .replace("International Airport", "국제공항")
+    .replace("Airport", "공항")
+    .replace("Seaport (passenger)", "항구 (여객)")
+    .replace("Port (passenger)", "항구 (여객)");
+}
+
 export default function VisaChecker({ lang }: { lang: Lang }) {
   const tr = (en: string, zh: string, ja: string, ko: string) => tx(t4(en, zh, ja, ko), lang);
   const regionDisplayNames = useMemo(() => getRegionDisplayNames(lang), [lang]);
@@ -107,34 +172,39 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
     "その他の国際口岸（対象65口岸リスト外）",
     "기타 국제 출입국항 (지정 65개 출입국항 외)",
   );
-  const portLabel = (p: { id: string; en: string; zh: string }) => (p.id === OTHER_PORT.id ? otherPortLabel : tx(p, lang));
+  const portLabel = (p: { id: string; en: string; zh: string }) => localizedPortName(p, lang, otherPortLabel);
 
-  const [passport, setPassport] = useState("US");
+  const defaultPassport = lang === "ko" ? "KR" : lang === "ja" ? "JP" : "US";
+  const defaultRegionC = lang === "ko" ? "KR" : lang === "ja" ? "JP" : "HK";
+  const defaultExitPort = lang === "ko" || lang === "ja" ? "PVG" : "PEK";
+  const defaultSpots = lang === "ko" ? ["shanghai", "zhangjiajie"] : ["shanghai", "beijing"];
+
+  const [passport, setPassport] = useState(defaultPassport);
   const [passportQuery, setPassportQuery] = useState("");
   const [validity, setValidity] = useState<Validity>("gt6");
-  const [regionA, setRegionA] = useState("US");
+  const [regionA, setRegionA] = useState(defaultPassport);
   const [entryPort, setEntryPort] = useState("PVG");
   const [arrDate, setArrDate] = useState("");
   const [arrTime, setArrTime] = useState("14:30");
-  const [selectedSpots, setSelectedSpots] = useState<string[]>(["shanghai", "beijing"]);
+  const [selectedSpots, setSelectedSpots] = useState<string[]>(defaultSpots);
   const [spotQuery, setSpotQuery] = useState("");
-  const [exitPort, setExitPort] = useState("PEK");
-  const [regionC, setRegionC] = useState("HK");
+  const [exitPort, setExitPort] = useState(defaultExitPort);
+  const [regionC, setRegionC] = useState(defaultRegionC);
   const [depDate, setDepDate] = useState("");
   const [depTime, setDepTime] = useState("22:15");
   const [isExample, setIsExample] = useState(false);
 
   const loadExample = () => {
-    setPassport("US");
+    setPassport(defaultPassport);
     setValidity("gt6");
-    setRegionA("US");
+    setRegionA(defaultPassport);
     setEntryPort("PVG");
     setArrDate(futureDateStr(14));
     setArrTime("14:30");
-    setSelectedSpots(["shanghai", "beijing"]);
-    setExitPort("PEK");
-    setRegionC("HK");
-    setDepDate(futureDateStr(24));
+    setSelectedSpots(defaultSpots);
+    setExitPort(defaultExitPort);
+    setRegionC(defaultRegionC);
+    setDepDate(futureDateStr(lang === "ko" || lang === "ja" ? 18 : 24));
     setDepTime("22:15");
     setIsExample(true);
   };
@@ -335,8 +405,8 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
             {tr(
               "Try an example (US → PVG/PEK → HK)",
               "载入示例行程（美→沪/京→港）",
-              "サンプル旅程で試す（米国→上海/北京→香港）",
-              "예시 일정 불러오기 (미국→상하이/베이징→홍콩)",
+              "サンプル旅程で試す（日本→上海/北京→日本）",
+              "예시 일정 불러오기 (한국→상하이/장가계→한국)",
             )}
           </button>
         </div>
@@ -359,13 +429,13 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
                   "国名で検索（例：日本、アメリカ、イギリス）...",
                   "국가 검색 (예: 대한민국, 미국, 일본)...",
                 )}
-                className="w-full rounded-t-lg border border-b-0 border-slate-300 bg-slate-50 py-2 pl-9 pr-3 text-sm text-slate-900 focus:border-red-500 focus:bg-white focus:outline-none"
+                className="w-full rounded-lg border border-slate-300 bg-slate-50 py-2 pl-9 pr-3 text-sm text-slate-900 focus:border-red-500 focus:bg-white focus:outline-none"
               />
             </div>
             <select
               value={passport}
               onChange={(e) => setPassport(e.target.value)}
-              className="w-full rounded-b-lg border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900 focus:border-red-500 focus:outline-none"
+              className="mt-2 w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900 focus:border-red-500 focus:outline-none"
             >
               {filteredCountries.map((c) => (
                 <option key={c.code} value={c.code}>
@@ -438,10 +508,10 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
             </select>
           </div>
 
-          {/* Input 8: Region C */}
+          {/* Input 4: Region C */}
           <div>
             <label className="block text-sm font-semibold text-slate-800">
-              8.{" "}
+              4.{" "}
               {tr(
                 "Immediate Destination AFTER Mainland China (Region C)",
                 "离开中国大陆后紧邻的落脚地（区域 C）",
@@ -470,10 +540,10 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
             </select>
           </div>
 
-          {/* Input 4: Entry Port */}
+          {/* Input 5: Entry Port */}
           <div>
             <label className="block text-sm font-semibold text-slate-800">
-              4. {tr("Mainland China Entry Port", "中国大陆入境口岸", "中国本土の入国口岸（空港・港）", "중국 본토 입국 출입국항")}
+              5. {tr("Mainland China Entry Port", "中国大陆入境口岸", "中国本土の入国口岸（空港・港）", "중국 본토 입국 출입국항")}
             </label>
             <select
               value={entryPort}
@@ -490,7 +560,7 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
               >
                 {PORTS.map((p) => (
                   <option key={p.id} value={p.id}>
-                    {tx(p, lang)}
+                    {portLabel(p)}
                   </option>
                 ))}
               </optgroup>
@@ -500,10 +570,10 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
             </select>
           </div>
 
-          {/* Input 7: Exit Port */}
+          {/* Input 6: Exit Port */}
           <div>
             <label className="block text-sm font-semibold text-slate-800">
-              7. {tr("Mainland China Exit Port", "中国大陆出境口岸", "中国本土の出国口岸（空港・港）", "중국 본토 출국 출입국항")}
+              6. {tr("Mainland China Exit Port", "中国大陆出境口岸", "中国本土の出国口岸（空港・港）", "중국 본토 출국 출입국항")}
             </label>
             <select
               value={exitPort}
@@ -520,7 +590,7 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
               >
                 {PORTS.map((p) => (
                   <option key={p.id} value={p.id}>
-                    {tx(p, lang)}
+                    {portLabel(p)}
                   </option>
                 ))}
               </optgroup>
@@ -534,7 +604,7 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
               >
                 {GD_SPECIAL_EXITS.map((p) => (
                   <option key={p.id} value={p.id}>
-                    {tx(p, lang)}
+                    {portLabel(p)}
                   </option>
                 ))}
               </optgroup>
@@ -544,15 +614,15 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
             </select>
           </div>
 
-          {/* Input 5: Arrival Date & Time */}
+          {/* Input 7: Arrival Date & Time */}
           <div>
             <label className="block text-sm font-semibold text-slate-800">
-              5.{" "}
+              7.{" "}
               {tr(
                 "Arrival Date & Time (Local China Time)",
                 "航班落地日期与时间（北京时间）",
                 "到着日時（中国現地時間）",
-                "도착 날짜 및 시간 (중국 현지시간)",
+                "도착 날짜 및 시간 (중국 현지시간 · 선택)",
               )}
             </label>
             <div className="mt-1.5 grid grid-cols-2 gap-2">
@@ -571,15 +641,15 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
             </div>
           </div>
 
-          {/* Input 9: Planned Departure Date & Time */}
+          {/* Input 8: Planned Departure Date & Time */}
           <div>
             <label className="block text-sm font-semibold text-slate-800">
-              9.{" "}
+              8.{" "}
               {tr(
                 "Planned Departure Date & Time (Local China Time)",
                 "计划离境日期与时间（北京时间）",
                 "出国予定日時（中国現地時間）",
-                "출국 예정 날짜 및 시간 (중국 현지시간)",
+                "출국 예정 날짜 및 시간 (중국 현지시간 · 선택)",
               )}
             </label>
             <div className="mt-1.5 grid grid-cols-2 gap-2">
@@ -599,11 +669,11 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
           </div>
         </div>
 
-        {/* Input 6: Multi-select Cities / Spots */}
+        {/* Input 9: Multi-select Cities / Spots */}
         <div className="mt-5 border-t border-slate-100 pt-5">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <label className="text-sm font-semibold text-slate-800">
-              6.{" "}
+              9.{" "}
               {tr(
                 "Cities / Spots You Plan to Visit (Multi-select)",
                 "计划游览的城市或景点（可多选）",
@@ -727,34 +797,63 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
         </div>
       </div>
 
-      {/* Pending Dates Prompt or Past-Date Warning */}
+      {/* Instant Passport Status for 30-Day Visa-Free Passports OR Pending Dates Prompt */}
       {!hasDates ? (
-        <div className="rounded-xl border border-slate-200 bg-slate-50 p-6 text-center">
-          <Clock className="mx-auto h-7 w-7 text-slate-400" />
-          <h3 className="mt-2 text-base font-bold text-slate-900">
-            {tr(
-              "Enter your arrival & departure dates to see your verdict",
-              "请先填写您的入境与离境日期以获取准确判定",
-              "到着日と出国日を入力すると判定結果が表示されます",
-              "입국일과 출국일을 입력하면 정확한 판정 결과가 표시됩니다",
-            )}
-          </h3>
-          <p className="mx-auto mt-1 max-w-lg text-sm text-slate-600">
-            {tr(
-              "We will not display a green Eligible status until your actual dates, ports and regions are entered — or load a sample future route to preview how it works.",
-              "在您填写实际出行日期、口岸与航段前，系统不会默认亮绿灯；您也可以点击下方按钮载入一条未来示例行程预览校验效果。",
-              "実際の日程・口岸・出発地／到着地が入力されるまで「通過」表示は行いません。下のボタンからサンプル旅程を読み込んで動作を試すこともできます。",
-              "실제 일정·출입국항·노선을 입력하기 전에는 통과 표시가 뜨지 않습니다. 아래 버튼으로 예시 일정을 불러와 먼저 체험해 보세요.",
-            )}
-          </p>
-          <button
-            type="button"
-            onClick={loadExample}
-            className="mt-4 inline-flex items-center gap-1.5 rounded-lg bg-slate-900 px-4 py-2 text-sm font-semibold text-white transition hover:bg-red-600"
-          >
-            {tr("Try an example route", "载入示例行程体验", "サンプル旅程を試す", "예시 일정으로 체험하기")}
-          </button>
-        </div>
+        result.has30Day && validity !== "lt3" && result.alwaysForbiddenHits.length === 0 ? (
+          <div className="rounded-xl border border-emerald-300 bg-emerald-50 p-5 text-emerald-950">
+            <div className="flex items-start gap-3">
+              <CheckCircle2 className="mt-0.5 h-6 w-6 shrink-0 text-emerald-600" />
+              <div className="flex-1">
+                <div className="text-lg font-bold">
+                  {tr(
+                    `30-Day Visa-Free Eligible (${passportObj ? cName(passportObj) : passport})`,
+                    `适用 30 天免签入境（${passportObj ? cName(passportObj) : passport}）`,
+                    `30日間ビザ免除で入国可能（${passportObj ? cName(passportObj) : passport}）`,
+                    `30일 무비자 입국 가능 (${passportObj ? cName(passportObj) : passport})`,
+                  )}
+                </div>
+                <p className="mt-1 text-sm leading-relaxed opacity-90">
+                  {tr(
+                    "Round-trip flights and any open Mainland China port are allowed for stays up to 30 days (excluding Tibet). Enter arrival & departure dates above only if you want to verify exact stay days or 240h rules.",
+                    "30 天以内旅游/商务/探亲可任意开放口岸往返（西藏需另办入藏函）。如需核对具体停留天数，可在上方选填出入境日期。",
+                    "観光・ビジネス・親族訪問で30日以内なら往復便・全開放口岸からそのまま入国可能です（チベットのみ入域許可証が必要）。正確な滞在日数を確認したい場合のみ上の日付をご入力ください。",
+                    "관광·비즈니스·가족 방문 목적 30일 이내 체류라면 왕복 항공편 및 중국 모든 개방 공항·항구로 바로 입국 가능합니다(티베트 제외). 정확한 체류 일수 검증이 필요할 때만 위 날짜를 입력하세요.",
+                  )}
+                </p>
+                {result.unilateralNote && (
+                  <p className="mt-1.5 text-xs font-medium text-emerald-800">{tx(result.unilateralNote, lang)}</p>
+                )}
+              </div>
+            </div>
+          </div>
+        ) : (
+          <div className="rounded-xl border border-slate-200 bg-slate-50 p-6 text-center">
+            <Clock className="mx-auto h-7 w-7 text-slate-400" />
+            <h3 className="mt-2 text-base font-bold text-slate-900">
+              {tr(
+                "Enter your arrival & departure dates to see your 240-hour transit verdict",
+                "请先填写您的入境与离境日期以获取准确判定",
+                "到着日と出国日を入力すると判定結果が表示されます",
+                "입국일과 출국일을 입력하면 정확한 판정 결과가 표시됩니다",
+              )}
+            </h3>
+            <p className="mx-auto mt-1 max-w-lg text-sm text-slate-600">
+              {tr(
+                "We will not display a green Eligible status until your actual dates, ports and regions are entered — or load a sample future route to preview how it works.",
+                "在您填写实际出行日期、口岸与航段前，系统不会默认亮绿灯；您也可以点击下方按钮载入一条未来示例行程预览校验效果。",
+                "実際の日程・口岸・出発地／到着地が入力されるまで「通過」表示は行いません。下のボタンからサンプル旅程を読み込んで動作を試すこともできます。",
+                "실제 일정·출입국항·노선을 입력하기 전에는 통과 표시가 뜨지 않습니다. 아래 버튼으로 예시 일정을 불러와 먼저 체험해 보세요.",
+              )}
+            </p>
+            <button
+              type="button"
+              onClick={loadExample}
+              className="mt-4 inline-flex items-center gap-1.5 rounded-lg bg-slate-900 px-4 py-2 text-sm font-semibold text-white transition hover:bg-red-600"
+            >
+              {tr("Try an example route", "载入示例行程体验", "サンプル旅程を試す", "예시 일정으로 체험하기")}
+            </button>
+          </div>
+        )
       ) : (
         <>
           {isExample && (
@@ -762,18 +861,18 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
               {tr(
                 "Example mode: showing a sample US → Shanghai/Beijing → Hong Kong future trip. Replace with your real passport, ports and dates above.",
                 "当前为示例行程（美国护照 → 上海进/北京出 → 香港）。请在上方替换为您本人的真实护照、口岸与出行日期。",
-                "サンプル表示中（米国パスポート → 上海入国／北京出国 → 香港）。上のフォームをご自身の国籍・口岸・日程に書き換えてください。",
-                "예시 모드입니다(미국 여권 → 상하이 입국/베이징 출국 → 홍콩). 위 입력란을 본인의 실제 여권·출입국항·일정으로 변경하세요.",
+                "サンプル表示中（日本パスポート → 上海・北京 往復）。上のフォームをご自身の国籍・口岸・日程に書き換えてください。",
+                "예시 모드입니다(대한민국 여권 → 상하이·장가계 왕복). 위 입력란을 본인의 실제 여권·출입국항·일정으로 변경하세요.",
               )}
             </div>
           )}
           {isPastArrival && (
             <div className="rounded-lg border border-amber-300 bg-amber-50 px-4 py-2.5 text-xs font-semibold text-amber-950">
               {tr(
-                "⚠️ Your selected arrival date is in the past. Please update it to your actual future travel date before relying on this result.",
-                "⚠️ 您选择的入境日期已过去，请更改为未来的实际出行日期后再参考校验结果。",
-                "⚠️ 選択された到着日が過去の日付になっています。実際の今後の渡航日に変更してから結果を確認してください。",
-                "⚠️ 선택한 입국 날짜가 과거입니다. 실제 예정된 출국/입국 날짜로 수정한 뒤 결과를 확인하세요.",
+                "Your selected arrival date is in the past. Please update it to your actual future travel date before relying on this result.",
+                "您选择的入境日期已过去，请更改为未来的实际出行日期后再参考校验结果。",
+                "選択された到着日が過去の日付になっています。実際の今後の渡航日に変更してから結果を確認してください。",
+                "선택한 입국 날짜가 과거입니다. 실제 예정된 출국/입국 날짜로 수정한 뒤 결과를 확인하세요.",
               )}
             </div>
           )}
@@ -796,26 +895,29 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
                   {result.overallPass
                     ? result.channel === "visa_free_30"
                       ? tr(
-                          "✅ Eligible: 30-Day Visa-Free Entry",
-                          "✅ 校验通过：适用 30 天免签入境",
-                          "✅ 通過：30日間ビザ免除で入国可能",
-                          "✅ 통과: 30일 무비자 입국 가능",
+                          "Eligible: 30-Day Visa-Free Entry",
+                          "校验通过：适用 30 天免签入境",
+                          "通過：30日間ビザ免除で入国可能",
+                          "통과: 30일 무비자 입국 가능",
                         )
                       : tr(
-                          "✅ Eligible: 240-Hour (10-Day) Visa-Free Transit",
-                          "✅ 校验通过：适用 240 小时（10 天）过境免签",
-                          "✅ 通過：240時間（10日間）トランジットビザ免除が適用",
-                          "✅ 통과: 240시간(10일) 경유 무비자 적용 가능",
+                          "Eligible: 240-Hour (10-Day) Visa-Free Transit",
+                          "校验通过：适用 240 小时（10 天）过境免签",
+                          "通過：240時間（10日間）トランジットビザ免除が適用",
+                          "통과: 240시간(10일) 경유 무비자 적용 가능",
                         )
                     : tr(
-                        "❌ Route Blocked — Action Required Before Boarding",
-                        "❌ 行程未通过校验 — 登机前必须调整或办签",
-                        "❌ 要修正 — 搭乗前に旅程変更またはビザ取得が必要です",
-                        "❌ 조건 미충족 — 탑승 전 일정 수정 또는 비자 발급 필요",
+                        "Route Blocked — Action Required Before Boarding",
+                        "行程未通过校验 — 登机前必须调整或办签",
+                        "要修正 — 搭乗前に旅程変更またはビザ取得が必要です",
+                        "조건 미충족 — 탑승 전 일정 수정 또는 비자 발급 필요",
                       )}
                 </div>
                 <p className="mt-1 text-sm opacity-90">
-                  {passportObj ? `${passportObj.flag} ${cName(passportObj)}` : passport} ·{" "}
+                  <span className="font-semibold">{tr("Passport:", "护照：", "パスポート：", "여권:")}</span>{" "}
+                  {passportObj ? `${passportObj.flag} ${cName(passportObj)}` : passport}
+                  <span className="mx-2 opacity-50">·</span>
+                  <span className="font-semibold">{tr("Route:", "行程：", "ルート：", "노선:")}</span>{" "}
                   {regionALabel} → {tr("Mainland China", "中国大陆", "中国本土", "중국 본토")} → {regionCLabel}
                 </p>
                 {result.unilateralNote && (

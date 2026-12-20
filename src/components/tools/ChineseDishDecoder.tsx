@@ -1163,7 +1163,12 @@ export default function ChineseDishDecoder({ lang }: { lang: Lang }) {
                   <div className="mt-2 inline-flex items-center gap-1 rounded-md bg-amber-50 px-2 py-1 text-[11px] font-semibold text-amber-900 border border-amber-200">
                     <Sparkles className="h-3 w-3 shrink-0 text-amber-600" />
                     <span>{T(U.literalTag)}</span>
-                    <span>{T(dish.literal)}</span>
+                    <span>
+                      {T(dish.literal).replace(
+                        /^(Literal:\s*|字面直译[：:]\s*|直译[：:]\s*|直訳[：:]\s*|직역[：:]\s*)/i,
+                        ""
+                      )}
+                    </span>
                   </div>
                 )}
 

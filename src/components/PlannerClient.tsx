@@ -1,11 +1,50 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
-import { ArrowRight, Check, Copy, Printer, ShieldCheck, TrainFront, Wallet } from "lucide-react";
+import { ArrowRight, Bell, Building2, Check, Copy, Printer, Share2, ShieldCheck, TrainFront, Wallet } from "lucide-react";
 import { href, Lang, L, t4, tx } from "@/lib/i18n";
 import { DURATIONS, Duration, getItinerary, STYLES, TravelStyle } from "@/data/itineraries";
 import { UI } from "@/data/ui";
+
+type PlanCurrency = "USD" | "KRW" | "JPY" | "EUR" | "CNY";
+
+const CURRENCY_META: Record<PlanCurrency, { symbol: string; perCny: number }> = {
+  USD: { symbol: "$", perCny: 0.138 },
+  EUR: { symbol: "€", perCny: 0.128 },
+  JPY: { symbol: "¥", perCny: 21.0 },
+  KRW: { symbol: "₩", perCny: 192.0 },
+  CNY: { symbol: "¥", perCny: 1.0 },
+};
+
+function defaultPlanCurrency(lang: Lang): PlanCurrency {
+  if (lang === "ko") return "KRW";
+  if (lang === "ja") return "JPY";
+  if (lang === "zh") return "CNY";
+  return "USD";
+}
+
+function formatBudgetRange(rawBudget: string, currency: PlanCurrency, lang: Lang): string {
+  const m = rawBudget.match(/([\d,]+)\s*[–—~-]\s*([\d,]+)/);
+  if (!m) return rawBudget;
+  const lowCny = Number(m[1].replace(/,/g, ""));
+  const highCny = Number(m[2].replace(/,/g, ""));
+  if (!lowCny || !highCny) return rawBudget;
+  const note = tx(
+    t4("excl. int'l flights", "不含国际机票", "国際線航空券別", "국제선 항공권 제외"),
+    lang
+  );
+  if (currency === "CNY") {
+    const usdLow = Math.round((lowCny * 0.138) / 10) * 10;
+    const usdHigh = Math.round((highCny * 0.138) / 10) * 10;
+    return `¥${lowCny.toLocaleString("en-US")}–¥${highCny.toLocaleString("en-US")} (~$${usdLow.toLocaleString("en-US")}–$${usdHigh.toLocaleString("en-US")} USD · ${note})`;
+  }
+  const { symbol, perCny } = CURRENCY_META[currency];
+  const roundStep = currency === "KRW" ? 10000 : currency === "JPY" ? 1000 : 10;
+  const lowVal = Math.round((lowCny * perCny) / roundStep) * roundStep;
+  const highVal = Math.round((highCny * perCny) / roundStep) * roundStep;
+  return `${symbol}${lowVal.toLocaleString("en-US")}–${symbol}${highVal.toLocaleString("en-US")} ${currency} (¥${lowCny.toLocaleString("en-US")}–¥${highCny.toLocaleString("en-US")} CNY · ${note})`;
+}
 
 const U = {
   step1: t4("1. Trip length", "1. 行程天数", "1. 旅行日数", "1. 여행 기간"),
@@ -22,17 +61,31 @@ const U = {
 export function PlannerClient({ lang }: { lang: Lang }) {
   const T = (l: L) => tx(l, lang);
   const t = UI[lang];
-  const [duration, setDuration] = useState<Duration>(8);
+  const [duration, setDuration] = useState<Duration>(lang === "ko" || lang === "ja" ? 5 : 8);
   const [style, setStyle] = useState<TravelStyle>("classics");
+  const [currency, setCurrency] = useState<PlanCurrency>(defaultPlanCurrency(lang));
   const [copied, setCopied] = useState(false);
+  const [shared, setShared] = useState(false);
+
+  useEffect(() => {
+    try {
+      const sp = new URLSearchParams(window.location.search);
+      const d = Number(sp.get("d"));
+      const s = sp.get("s") as TravelStyle | null;
+      if ([5, 8, 12, 14].includes(d)) setDuration(d as Duration);
+      if (s && ["classics", "food", "nature", "modern"].includes(s)) setStyle(s);
+    } catch {}
+  }, []);
 
   const plan = getItinerary(duration, style);
+  const displayBudget = formatBudgetRange(plan.budget.en, currency, lang);
+  const cityIds = Array.from(new Set(plan.days.map((d) => d.cityId).filter((x): x is string => Boolean(x))));
 
   const formatDay = (day: number) =>
     tx(t4(`Day ${day}`, `第 ${day} 天`, `${day}日目`, `${day}일차`), lang);
 
   const buildPlainText = () => {
-    const header = `${T(plan.title)}\n${T(plan.route)}\n${T(U.budgetLabel)}: ${T(plan.budget)}\n${T(U.visaLabel)}: ${T(plan.transitNote)}\n`;
+    const header = `${T(plan.title)}\n${T(plan.route)}\n${T(U.budgetLabel)}: ${displayBudget}\n${T(U.visaLabel)}: ${T(plan.transitNote)}\n`;
     const body = plan.days
       .map(
         (d) =>
@@ -50,6 +103,17 @@ export function PlannerClient({ lang }: { lang: Lang }) {
       await navigator.clipboard.writeText(buildPlainText());
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
+    } catch {}
+  };
+
+  const handleShare = async () => {
+    try {
+      const url = new URL(window.location.href);
+      url.searchParams.set("d", String(duration));
+      url.searchParams.set("s", style);
+      await navigator.clipboard.writeText(url.toString());
+      setShared(true);
+      setTimeout(() => setShared(false), 2000);
     } catch {}
   };
 
@@ -110,6 +174,16 @@ export function PlannerClient({ lang }: { lang: Lang }) {
           <div className="no-print flex flex-wrap gap-2">
             <button
               type="button"
+              onClick={handleShare}
+              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-sm font-semibold text-slate-800 hover:bg-slate-50"
+            >
+              {shared ? <Check className="h-4 w-4 text-emerald-600" /> : <Share2 className="h-4 w-4" />}
+              {shared
+                ? tx(t4("Link copied!", "链接已复制", "リンクをコピーしました", "링크 복사됨"), lang)
+                : tx(t4("Share link", "分享链接", "リンク共有", "일정 공유"), lang)}
+            </button>
+            <button
+              type="button"
               onClick={handleCopy}
               className="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-sm font-semibold text-slate-800 hover:bg-slate-50"
             >
@@ -121,7 +195,8 @@ export function PlannerClient({ lang }: { lang: Lang }) {
               onClick={() => window.print()}
               className="inline-flex items-center gap-1.5 rounded-lg bg-slate-900 px-3.5 py-2 text-sm font-semibold text-white hover:bg-slate-700"
             >
-              <Printer className="h-4 w-4" /> {t.print}
+              <Printer className="h-4 w-4" />{" "}
+              {tx(t4("Save PDF / Print", "导出 PDF / 打印", "PDF保存・印刷", "PDF 저장 / 인쇄"), lang)}
             </button>
           </div>
         </div>
@@ -129,16 +204,118 @@ export function PlannerClient({ lang }: { lang: Lang }) {
         <div className="mt-5 grid gap-3 sm:grid-cols-2">
           <div className="flex items-start gap-2.5 rounded-lg bg-slate-50 p-3.5 text-sm">
             <Wallet className="mt-0.5 h-4 w-4 shrink-0 text-red-600" />
-            <div>
-              <div className="text-xs font-semibold text-slate-500">{T(U.budgetLabel)}</div>
-              <div className="font-bold text-slate-900">{T(plan.budget)}</div>
+            <div className="min-w-0 flex-1">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <span className="text-xs font-semibold text-slate-500">{T(U.budgetLabel)}</span>
+                <div className="no-print inline-flex rounded-md border border-slate-200 bg-white p-0.5 text-[11px] font-bold">
+                  {(["USD", "KRW", "JPY", "EUR", "CNY"] as PlanCurrency[]).map((c) => (
+                    <button
+                      key={c}
+                      type="button"
+                      onClick={() => setCurrency(c)}
+                      className={`rounded px-1.5 py-0.5 transition ${
+                        currency === c ? "bg-slate-900 text-white" : "text-slate-600 hover:text-slate-900"
+                      }`}
+                    >
+                      {c}
+                    </button>
+                  ))}
+                </div>
+              </div>
+              <div className="mt-1 font-bold text-slate-900">{displayBudget}</div>
             </div>
           </div>
           <div className="flex items-start gap-2.5 rounded-lg bg-emerald-50 p-3.5 text-sm">
             <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-emerald-700" />
             <div>
               <div className="text-xs font-semibold text-emerald-800">{T(U.visaLabel)}</div>
-              <div className="font-medium text-emerald-950">{T(plan.transitNote)}</div>
+              <div className="mt-1 font-medium text-emerald-950">{T(plan.transitNote)}</div>
+            </div>
+          </div>
+        </div>
+
+        {/* Route-specific Ticket Countdown & Foreign-Guest Hotel Reminder */}
+        <div className="mt-4 grid gap-3 border-t border-slate-100 pt-4 sm:grid-cols-2 text-xs">
+          <div className="flex items-start gap-2 rounded-lg border border-amber-200 bg-amber-50/70 p-3 text-amber-950">
+            <Bell className="mt-0.5 h-4 w-4 shrink-0 text-amber-700" />
+            <div>
+              <div className="font-bold">
+                {tx(t4("Booking Countdown for This Route", "本路线抢票倒计时清单", "このルートの事前予約タイムライン", "이 일정 사전 예약 타임라인"), lang)}
+              </div>
+              <ul className="mt-1 list-disc space-y-0.5 pl-4 leading-relaxed">
+                <li>
+                  {tx(
+                    t4(
+                      "15 days ahead: High-speed train tickets open on 12306 & Trip.com (passport required).",
+                      "提前 15 天：高铁票在 12306 与 Trip.com 开售（护照实名）。",
+                      "15日前：中国新幹線チケット発売（12306・Trip.com）。",
+                      "15일 전: 중국 고속철도 승차권 오픈 (12306 · 트립닷컴)."
+                    ),
+                    lang
+                  )}
+                </li>
+                {cityIds.includes("beijing") && (
+                  <li>
+                    {tx(
+                      t4(
+                        "7 days ahead (20:00 Beijing Time): Forbidden City & National Museum tickets (closed Mon).",
+                        "提前 7 天（北京时间 20:00）：抢故宫与国博门票（周一闭馆）。",
+                        "7日前（北京時間20:00 / 日本時間21:00）：故宮博物院・国家博物館予約（月曜休館）。",
+                        "7일 전 (베이징 20:00 / 한국 21:00): 자금성·국가박물관 티켓 오픈 (월요일 휴관)."
+                      ),
+                      lang
+                    )}
+                  </li>
+                )}
+                {cityIds.includes("xian") && (
+                  <li>
+                    {tx(
+                      t4(
+                        "5–7 days ahead: Terracotta Army & Shaanxi History Museum (Trip.com supports foreign passports).",
+                        "提前 5–7 天：预约兵马俑与陕西历史博物馆。",
+                        "5〜7日前：兵馬俑・陝西歴史博物館の予約（Trip.com対応）。",
+                        "5~7일 전: 병마용·산시역사박물관 예약 (트립닷컴 외국 여권 지원)."
+                      ),
+                      lang
+                    )}
+                  </li>
+                )}
+                {cityIds.includes("zhangjiajie") && (
+                  <li>
+                    {tx(
+                      t4(
+                        "3–7 days ahead: Zhangjiajie National Forest Park & Tianmen Mountain timed-entry tickets.",
+                        "提前 3–7 天：预约张家界森林公园与天门山分时门票。",
+                        "3〜7日前：張家界国家森林公園・天門山の時間帯予約。",
+                        "3~7일 전: 장가계 삼림공원·천문산 시간대별 입장권 예약."
+                      ),
+                      lang
+                    )}
+                  </li>
+                )}
+              </ul>
+            </div>
+          </div>
+          <div className="flex items-start gap-2 rounded-lg border border-sky-200 bg-sky-50/70 p-3 text-sky-950">
+            <Building2 className="mt-0.5 h-4 w-4 shrink-0 text-sky-700" />
+            <div>
+              <div className="font-bold">
+                {tx(t4("Foreign-Guest Hotel Check", "涉外酒店预订避坑", "外国人宿泊可ホテルの注意点", "외국인 투숙 가능 호텔 체크"), lang)}
+              </div>
+              <p className="mt-1 leading-relaxed">
+                {tx(
+                  t4(
+                    "Book on Trip.com (auto-filters foreign-guest-eligible hotels) so reception won't turn away your passport, and verify hotels handle your mandatory 24-hour police registration automatically.",
+                    "优先用 Trip.com 订酒店（自动筛选可接待外宾酒店），前台扫描护照即自动完成 24 小时住宿登记，避免到店被拒。",
+                    "Trip.comは外国人宿泊可能なホテルのみ自動表示されるため安心です。チェックイン時のパスポートスキャンで24時間警察登録も自動完了します。",
+                    "트립닷컴(Trip.com)은 외국인 투숙 가능 숙소만 자동 필터링해 안전합니다. 체크인 시 여권 스캔으로 24시간 임시숙박등록도 자동 처리됩니다."
+                  ),
+                  lang
+                )}{" "}
+                <Link href={href(lang, "/guides/hotels-in-china")} className="font-semibold text-sky-800 underline">
+                  {tx(t4("Hotel guide →", "酒店避坑指南 →", "ホテルガイド →", "호텔 가이드 →"), lang)}
+                </Link>
+              </p>
             </div>
           </div>
         </div>

@@ -101,8 +101,23 @@ export function Footer({ lang }: { lang: Lang }) {
           <div>
             <div className="text-xl font-extrabold text-white">
               Go<span className="text-red-500">China</span>
+              <span className="ml-1.5 text-xs font-medium text-slate-400">gochinadesk.com</span>
             </div>
             <p className="mt-3 text-sm leading-relaxed text-slate-400">{t.footerAbout}</p>
+            <div className="mt-3 rounded-lg border border-slate-800 bg-slate-800/50 p-3 text-xs leading-relaxed text-slate-300">
+              {tx(
+                t4(
+                  "100% independent & free (no login wall). Verified against China MFA, NIA, CAAC & 12306 notices.",
+                  "100% 独立免费（无需注册），内容逐条核对外交部、移民局（NIA）、民航局与 12306 官方公告。",
+                  "完全無料・登録不要の独立系ガイド。中国外交部・NIA・CAAC・12306公式発表と照合して更新。",
+                  "회원가입 없는 100% 독립 무료 가이드. 중국 외교부·NIA·CAAC·12306 공식 공지와 대조 검증합니다."
+                ),
+                lang
+              )}{" "}
+              <Link href={href(lang, "/about")} className="font-semibold text-red-400 hover:underline">
+                {tx(t4("About & Editorial Policy →", "了解我们与核验机制 →", "運営方針・検証プロセス →", "운영진 및 검증 원칙 →"), lang)}
+              </Link>
+            </div>
             <div className="mt-4 space-y-1.5 text-xs text-slate-400">
               <div>
                 WeChat: <span className="font-semibold text-white">{SITE.wechat}</span>{" "}

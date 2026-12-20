@@ -32,13 +32,13 @@ const STEPS: { id: JourneyStep; num: number; label: ReturnType<typeof t4>; path:
   {
     id: "transport",
     num: 5,
-    label: t4("Trains / Metro / 3C", "高铁 / 地铁 / 3C", "新幹線・地下鉄・3C", "고속철·지하철·3C"),
+    label: t4("Trains & Metro", "高铁 / 地铁 / 3C", "新幹線・地下鉄", "고속철·지하철"),
     path: "/tools/china-metro-maps",
   },
   {
     id: "survival",
     num: 6,
-    label: t4("Tax Refund & Cards", "退税 / 急救卡", "免税・指さしカード", "택스리펀·생존카드"),
+    label: t4("Tax Refund", "退税 / 急救卡", "免税・カード", "택스리펀·카드"),
     path: "/tools/tax-refund-calculator",
   },
 ];
