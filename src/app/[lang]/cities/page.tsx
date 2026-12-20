@@ -334,8 +334,8 @@ export default async function CitiesPage({ params }: P) {
               <p className="mt-1 text-sm text-slate-600">
                 {tx(
                   t4(
-                    "Proven high-speed rail itineraries with realistic budgets in USD.",
-                    "经实测最顺路的高铁串联行程，附真实美元预算参考。",
+                    "Proven high-speed rail itineraries with live multi-currency budgets.",
+                    "经实测最顺路的高铁串联行程，支持顶部一键切换多种货币预算。",
                     "高速鉄道で無理なく回れる実戦ルートとリアルな予算目安をまとめました。",
                     "고속철로 동선이 가장 깔끔한 검증된 일정과 현실적인 예산 기준을 확인하세요."
                   ),

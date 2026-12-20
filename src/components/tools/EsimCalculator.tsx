@@ -1601,7 +1601,7 @@ export default function EsimCalculator({ lang }: { lang: Lang }) {
           <button
             type="button"
             onClick={downloadOfflineCard}
-            className="inline-flex items-center gap-1.5 rounded-lg bg-slate-900 px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-red-600"
+            className="inline-flex min-h-[40px] items-center gap-1.5 rounded-lg bg-slate-900 px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-red-600"
           >
             <Download className="h-3.5 w-3.5" />
             {downloaded
