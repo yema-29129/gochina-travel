@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { ArrowLeftRight, RotateCcw } from "lucide-react";
 import { Lang, L, t4, tx } from "@/lib/i18n";
+import { formatCNY, formatCurrencyAmount } from "@/lib/format";
 
 interface Currency {
   code: string;
@@ -30,7 +31,7 @@ const QUICK_CNY = [20, 50, 100, 200];
 const STORE_KEY = "gochina-currency-rates";
 
 const U = {
-  fromCny: t4("Chinese Yuan (CNY ¥)", "人民币（CNY ¥）", "中国人民元（CNY ¥）", "중국 위안화 (CNY ¥)"),
+  fromCny: t4("Chinese Yuan (CNY ¥)", "人民币（CNY ¥）", "中国人民元（元 / CNY）", "중국 위안화 (CNY ¥)"),
   currency: t4("Foreign Currency", "外币", "外貨", "외화"),
   amount: t4("Amount", "金额", "金額", "금액"),
   swap: t4("Swap direction", "切换方向", "換算方向を入れ替え", "환산 방향 바꾸기"),
@@ -99,7 +100,12 @@ export default function CurrencyConverter({ lang }: { lang: Lang }) {
       ? Math.round(val).toLocaleString("en-US")
       : val.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
-  const displayRateInput = cur.quotePerCny ? Math.round(1 / rate) : Number(rate.toFixed(3));
+  const displayRateInput =
+    cur.code === "JPY" && lang === "ja"
+      ? Number((1 / rate).toFixed(1))
+      : cur.quotePerCny
+        ? Math.round(1 / rate)
+        : Number(rate.toFixed(3));
 
   const updateRate = (v: string) => {
     const parsed = Number(v);
@@ -147,7 +153,9 @@ export default function CurrencyConverter({ lang }: { lang: Lang }) {
               {cnyToForeign ? T(U.fromCny) : `${T(cur.name)} (${cur.code})`}
             </label>
             <div className="mt-2 flex items-center gap-2">
-              <span className="text-xl font-bold text-slate-400">{cnyToForeign ? "¥" : cur.symbol}</span>
+              <span className="text-xl font-bold text-slate-400">
+                {cnyToForeign ? (lang === "ja" ? "元" : "¥") : cur.code === "JPY" && lang === "ja" ? "円" : cur.symbol}
+              </span>
               <input
                 type="number"
                 min={0}
@@ -174,7 +182,9 @@ export default function CurrencyConverter({ lang }: { lang: Lang }) {
               {cnyToForeign ? `${T(cur.name)} (${cur.code})` : T(U.fromCny)}
             </div>
             <div className="mt-2 text-2xl font-extrabold text-slate-900">
-              {cnyToForeign ? `${cur.symbol}${formatForeign(result)}` : `¥${result.toFixed(2)}`}
+              {cnyToForeign
+                ? formatCurrencyAmount(result, cur.code, cur.symbol, lang)
+                : formatCNY(result, lang, 2)}
             </div>
           </div>
         </div>
@@ -192,7 +202,7 @@ export default function CurrencyConverter({ lang }: { lang: Lang }) {
               }}
               className="rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-sm font-semibold text-slate-700 hover:border-red-300 hover:bg-red-50 hover:text-red-700"
             >
-              ¥{q}
+              {formatCNY(q, lang, 0)}
             </button>
           ))}
         </div>
@@ -203,16 +213,18 @@ export default function CurrencyConverter({ lang }: { lang: Lang }) {
             <span className="text-slate-600">{T(U.rateLabel)}:</span>
             {cur.quotePerCny ? (
               <>
-                <span className="font-semibold text-slate-900">1 CNY =</span>
+                <span className="font-semibold text-slate-900">{lang === "ja" ? "1元 ≒" : "1 CNY ="}</span>
                 <input
                   type="number"
                   min={1}
-                  step="1"
+                  step={cur.code === "JPY" && lang === "ja" ? "0.1" : "1"}
                   value={displayRateInput}
                   onChange={(e) => updateRate(e.target.value)}
                   className="w-24 rounded-md border border-slate-300 px-2 py-1 text-sm font-bold text-slate-900 focus:border-red-500 focus:outline-none"
                 />
-                <span className="font-semibold text-slate-900">{cur.code}</span>
+                <span className="font-semibold text-slate-900">
+                  {cur.code === "JPY" && lang === "ja" ? "円" : cur.code}
+                </span>
               </>
             ) : (
               <>
@@ -247,10 +259,10 @@ export default function CurrencyConverter({ lang }: { lang: Lang }) {
         <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
           {[10, 20, 50, 100, 200, 500, 1000, 2000].map((v) => (
             <div key={v} className="rounded-lg bg-slate-50 px-3 py-2 text-sm">
-              <div className="font-bold text-slate-900">¥{v}</div>
+              <div className="font-bold text-slate-900">{formatCNY(v, lang, 0)}</div>
               <div className="text-xs text-slate-600">
-                ≈ {cur.symbol}
-                {formatForeign(rate > 0 ? v / rate : 0)}
+                {lang === "ja" ? "約" : "≈ "}
+                {formatCurrencyAmount(rate > 0 ? v / rate : 0, cur.code, cur.symbol, lang)}
                 {cur.code !== "KRW" && cur.code !== "JPY" ? ` ${cur.code}` : ""}
               </div>
             </div>

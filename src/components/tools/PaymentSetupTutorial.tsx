@@ -39,7 +39,7 @@ interface TutorialStep {
 interface AppGuide {
   id: AppId;
   name: string;
-  zhName: string;
+  zhName: L;
   tagline: L;
   badge: L;
   badgeCls: string;
@@ -55,7 +55,7 @@ const APPS: AppGuide[] = [
   {
     id: "alipay",
     name: "Alipay",
-    zhName: "支付宝",
+    zhName: t4("支付宝", "支付宝", "アリペイ（支付宝）", "알리페이 (支付宝)"),
     tagline: t4(
       "Best all-in-one app: payments, metro QR codes, DiDi taxis & menu translation in English.",
       "最全能必装 App：扫码支付、城市地铁码、英文滴滴打车与拍照翻译菜单一站搞定。",
@@ -124,7 +124,7 @@ const APPS: AppGuide[] = [
         desc: t4(
           "Tap Account (bottom right) → Bank Cards → Add Card. Enter your Visa or Mastercard number, expiry date, and CVV. Link 2 cards from different banks as backup.",
           "点击右下角 Account（我的）→ Bank Cards（银行卡）→ Add Card（添加银行卡），输入 Visa/Mastercard 卡号、有效期和 CVV。建议绑定 2 张不同银行的卡备用。",
-          "右下の「Account」→「Bank Cards」→「Add Card」からVisa・Mastercard・JCBなどの情報を入力します。万一の決済エラーに備え、異なるカード会社の2枚を登録しておくと安心です。",
+          "右下の「Account（マイページ／我的）」→「Bank Cards（銀行カード／银行卡）」→「Add Card（カード追加）」からVisa・Mastercard・JCBなどの情報を入力します。万一の決済エラーに備え、異なるカード会社の2枚を登録しておくと安心です。",
           "우측 하단 Account → Bank Cards → Add Card에서 Visa·Mastercard 등의 카드 정보를 입력하세요. 결제 오류에 대비해 서로 다른 카드사의 카드 2장을 등록해 두는 것이 안전합니다."
         ),
         callout: t4(
@@ -144,7 +144,7 @@ const APPS: AppGuide[] = [
         desc: t4(
           "Go to Account → Settings → Account & Security → Identity Information. Scan your passport photo page and take a quick selfie to unlock full limits and Metro/DiDi.",
           "进入 Account → Settings → Account & Security → Identity Information，拍摄护照资料页并完成人脸核验，即可提升消费限额并解锁地铁码和滴滴。",
-          "「Account」→「Settings」→「Account & Security」→「Identity Information」へ進み、パスポートの顔写真ページを撮影して顔認証を行います。これで利用上限が引き上げられ、地下鉄QRやDiDiも使えるようになります。",
+          "「Account（マイページ／我的）」→「Settings（設定）」→「Account & Security（アカウントとセキュリティ）」→「Identity Information（本人確認情報）」へ進み、パスポートの顔写真ページを撮影して顔認証を行います。これで利用上限が引き上げられ、地下鉄QRやDiDiも使えるようになります。",
           "Account → Settings → Account & Security → Identity Information에서 여권 사진 면을 스캔하고 얼굴 인증을 완료하세요. 결제 한도가 풀리고 지하철 QR과 디디(DiDi)도 바로 이용할 수 있습니다."
         ),
         callout: t4(
@@ -164,7 +164,7 @@ const APPS: AppGuide[] = [
         desc: t4(
           "On the blue top bar of Alipay: tap 'Scan' when you scan a shop's QR stand; tap 'Pay/Receive' when a cashier uses a barcode scanner on your phone.",
           "支付宝首页顶部蓝色栏里：看到桌牌二维码点「Scan（扫一扫）」；看到收银台扫码枪/扫码盒点「Pay/Receive（收付款）」出示你的码。",
-          "青い上部バーの「Scan」はお店側のQRコードを読み取るとき、「Pay/Receive」はコンビニなどで店員さんに自分のQRコードをスキャンしてもらうときに使います。",
+          "青い上部バーの「Scan（スキャン／扫一扫）」はお店側のQRコードを読み取るとき、「Pay/Receive（支払い・受取／收付款）」はコンビニなどで店員さんに自分のQRコードをスキャンしてもらうときに使います。",
           "홈 상단 파란 바에서 가게 QR 코드를 직접 찍을 때는 'Scan', 편의점 등에서 직원이 내 코드를 스캔할 때는 'Pay/Receive'를 누르면 됩니다."
         ),
         callout: t4(
@@ -179,7 +179,7 @@ const APPS: AppGuide[] = [
   {
     id: "wechat",
     name: "WeChat Pay",
-    zhName: "微信支付",
+    zhName: t4("微信支付", "微信支付", "ウィーチャットペイ（微信支付）", "위챗페이 (微信支付)"),
     tagline: t4(
       "Essential backup payment + required for restaurant table QR menus & chatting with hotels.",
       "必备第二支付渠道 + 餐厅桌码点餐、酒店/向导沟通刚需。",
@@ -303,7 +303,7 @@ const APPS: AppGuide[] = [
   {
     id: "tenpaygo",
     name: "TenPayGo",
-    zhName: "腾讯国际支付工具 TenPayGo",
+    zhName: t4("Tencent International Pay", "腾讯国际支付工具 TenPayGo", "テンセント公式国際決済", "텐센트 공식 국제 결제"),
     tagline: t4(
       "Tencent's standalone 2026 app for foreign visitors — sign up with email only, no WeChat account needed!",
       "腾讯 2026 专为外国游客推出的独立支付 App——仅用邮箱即可注册，无需下载完整版微信！",
@@ -427,7 +427,7 @@ const APPS: AppGuide[] = [
   {
     id: "nihao",
     name: "Nihao China",
-    zhName: "中国银联「你好中国」Nihao China",
+    zhName: t4("China UnionPay Nihao China", "中国银联「你好中国」Nihao China", "中国銀聯「Nihao China」", "중국 은련 'Nihao China'"),
     tagline: t4(
       "China UnionPay's official all-in-one foreigner app: scans UnionPay, Alipay & WeChat merchant QRs + 43-city metro.",
       "中国银联国际官方打造的来华全能 App：一码通扫银联/支付宝/微信商家码 + 全国 43 城地铁码。",
@@ -563,7 +563,9 @@ function RealisticAppScreen({ appId, stepIdx, lang }: { appId: AppId; stepIdx: n
             <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#1677FF] text-lg font-bold text-white shadow-xs">支</div>
             <div>
               <div className="text-sm font-bold text-slate-900">Alipay</div>
-              <div className="text-[10px] text-slate-400">International Sign Up</div>
+              <div className="text-[10px] text-slate-400">
+                {tr("International Sign Up", "海外用户注册", "海外ユーザー新規登録", "해외 사용자 가입")}
+              </div>
             </div>
           </div>
           <div className="mt-5 space-y-3">
@@ -589,7 +591,9 @@ function RealisticAppScreen({ appId, stepIdx, lang }: { appId: AppId; stepIdx: n
       return (
         <div className="flex h-full flex-col bg-slate-50">
           <div className="bg-[#1677FF] px-4 pb-5 pt-3 text-white">
-            <div className="text-xs font-semibold opacity-90">Account → Bank Cards</div>
+            <div className="text-xs font-semibold opacity-90">
+              {tr("Account → Bank Cards", "我的 → 银行卡", "Account（マイページ）→ 銀行カード", "Account → Bank Cards")}
+            </div>
             <div className="mt-1 text-base font-bold">{tr("Add Foreign Card", "添加国际银行卡", "海外カードを追加", "해외 카드 추가")}</div>
           </div>
           <div className="-mt-3 px-3.5">
@@ -634,7 +638,7 @@ function RealisticAppScreen({ appId, stepIdx, lang }: { appId: AppId; stepIdx: n
           </div>
           <div className="mt-3 flex items-center justify-between rounded-lg bg-emerald-50 px-3 py-2 text-[11px] font-medium text-emerald-700">
             <span>{tr("Verified Annual Limit", "认证后年额度", "認証後の年間上限", "인증 후 연간 한도")}</span>
-            <span className="font-bold">$50,000</span>
+            <span className="font-bold">{tr("$50,000", "约 $50,000", "約750万円相当", "연 약 5만 달러")}</span>
           </div>
         </div>
       );
@@ -699,16 +703,18 @@ function RealisticAppScreen({ appId, stepIdx, lang }: { appId: AppId; stepIdx: n
             </div>
             <div>
               <div className="text-sm font-bold text-slate-900">WeChat</div>
-              <div className="text-[10px] text-slate-400">Sign Up via Mobile</div>
+              <div className="text-[10px] text-slate-400">
+                {tr("Sign Up via Mobile", "手机号注册", "携帯番号で新規登録", "휴대폰 번호로 가입")}
+              </div>
             </div>
           </div>
           <div className="mt-4 space-y-2.5">
             <div className="flex justify-between border-b border-slate-100 pb-2 text-xs">
-              <span className="text-slate-400">Region</span>
-              <span className="font-semibold text-slate-800">{tr("United Kingdom (+44)", "United Kingdom (+44)", "Japan (+81)", "South Korea (+82)")}</span>
+              <span className="text-slate-400">{tr("Region", "国家/地区", "国・地域", "국가/지역")}</span>
+              <span className="font-semibold text-slate-800">{tr("United Kingdom (+44)", "United Kingdom (+44)", "日本 (+81)", "대한민국 (+82)")}</span>
             </div>
             <div className="flex justify-between border-b border-slate-100 pb-2 text-xs">
-              <span className="text-slate-400">Phone</span>
+              <span className="text-slate-400">{tr("Phone", "手机号", "携帯番号", "전화번호")}</span>
               <span className="font-semibold text-slate-800">{tr("7700 900123", "7700 900123", "90 1234 5678", "10 1234 5678")}</span>
             </div>
             <div className="mt-3 rounded-lg bg-[#07C160] py-2 text-center text-xs font-semibold text-white">
@@ -732,7 +738,7 @@ function RealisticAppScreen({ appId, stepIdx, lang }: { appId: AppId; stepIdx: n
               <div className="flex flex-col items-center rounded-lg bg-white/15 py-1 ring-2 ring-amber-300">
                 <Wallet className="h-6 w-6" />
                 <span className="mt-1.5 text-xs font-bold">Wallet</span>
-                <span className="text-[9px] opacity-85">¥0.00</span>
+                <span className="text-[9px] opacity-85">{lang === "ja" ? "0.00元" : "¥0.00"}</span>
               </div>
             </div>
             <div className="mt-3 rounded-lg bg-white p-2.5 text-[10px] text-slate-600">
@@ -792,7 +798,9 @@ function RealisticAppScreen({ appId, stepIdx, lang }: { appId: AppId; stepIdx: n
     return (
       <div className="flex h-full flex-col bg-white">
         <div className="bg-gradient-to-r from-teal-600 to-emerald-600 px-4 py-4 text-white">
-          <div className="text-[10px] uppercase tracking-wider opacity-80">Tencent · Foreign Visitor App</div>
+          <div className="text-[10px] uppercase tracking-wider opacity-80">
+            {tr("Tencent · Foreign Visitor App", "腾讯 · 外籍游客专用", "テンセント公式・訪中旅行者向け", "텐센트 · 외국인 여행자 전용")}
+          </div>
           <div className="mt-0.5 text-base font-bold">TenPayGo</div>
         </div>
         <div className="space-y-2.5 p-3.5">
@@ -846,7 +854,9 @@ function RealisticAppScreen({ appId, stepIdx, lang }: { appId: AppId; stepIdx: n
   return (
     <div className="flex h-full flex-col bg-white">
       <div className="bg-gradient-to-r from-[#C8102E] to-rose-700 px-4 py-4 text-white">
-        <div className="text-[10px] uppercase tracking-wider opacity-85">China UnionPay Official</div>
+        <div className="text-[10px] uppercase tracking-wider opacity-85">
+          {tr("China UnionPay Official", "中国银联官方", "中国銀聯公式アプリ", "중국 유니온페이 공식")}
+        </div>
         <div className="mt-0.5 text-base font-bold">Nihao China · 你好中国</div>
       </div>
       <div className="space-y-2.5 p-3.5">
@@ -866,7 +876,7 @@ function RealisticAppScreen({ appId, stepIdx, lang }: { appId: AppId; stepIdx: n
           <>
             <div className="rounded-xl bg-gradient-to-br from-[#C8102E] to-slate-900 p-3 text-white">
               <div className="text-[9px] uppercase opacity-80">UnionPay Tour Balance</div>
-              <div className="mt-2 text-lg font-bold">¥1,000.00</div>
+              <div className="mt-2 text-lg font-bold">{lang === "ja" ? "1,000元" : "¥1,000.00"}</div>
               <div className="mt-1 text-[9px] opacity-80">Or link Visa / Mastercard directly</div>
             </div>
             <div className="text-center text-[10px] text-slate-500">
@@ -930,7 +940,7 @@ export default function PaymentSetupTutorial({ lang }: { lang: Lang }) {
             {tr(
               "PART 1 · DOWNLOAD & BINDING TUTORIAL",
               "第一部分 · 4 大支付 App 下载与绑卡图解教程",
-              "PART 1 · 決済アプリ導入＆カード登録ガイド",
+              "ステップ1 · 決済アプリ導入＆カード登録ガイド",
               "PART 1 · 결제 앱 다운로드 및 카드 등록 가이드"
             )}
           </span>
@@ -971,7 +981,7 @@ export default function PaymentSetupTutorial({ lang }: { lang: Lang }) {
                   {tx(a.badge, lang)}
                 </span>
                 <span className="mt-2 text-base font-bold">{a.name}</span>
-                <span className={`text-xs ${active ? "text-slate-300" : "text-slate-500"}`}>{a.zhName}</span>
+                <span className={`text-xs ${active ? "text-slate-300" : "text-slate-500"}`}>{tx(a.zhName, lang)}</span>
               </button>
             );
           })}
@@ -983,7 +993,7 @@ export default function PaymentSetupTutorial({ lang }: { lang: Lang }) {
             <div>
               <div className="flex flex-wrap items-center gap-2">
                 <h3 className="text-xl font-bold text-slate-900">
-                  {app.name} <span className="text-base font-medium text-slate-500">({app.zhName})</span>
+                  {app.name} <span className="text-base font-medium text-slate-500">({tx(app.zhName, lang)})</span>
                 </h3>
                 <span className={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${app.badgeCls}`}>{tx(app.badge, lang)}</span>
               </div>
@@ -1087,7 +1097,7 @@ export default function PaymentSetupTutorial({ lang }: { lang: Lang }) {
                 {/* Bottom Tip Strip + iOS Home Indicator */}
                 <div className="border-t border-slate-800 bg-slate-900 px-4 pb-3 pt-3 text-[11px] leading-relaxed text-slate-100">
                   <div>
-                    <span className="font-bold text-amber-300">TIP: </span>
+                    <span className="font-bold text-amber-300">{tr("TIP: ", "提示：", "ポイント：", "팁: ")}</span>
                     {tx(step.callout, lang)}
                   </div>
                   <div className="mx-auto mt-3 h-1 w-24 rounded-full bg-white/30" />
@@ -1131,7 +1141,7 @@ export default function PaymentSetupTutorial({ lang }: { lang: Lang }) {
             {tr(
               "PART 2 · HOW TO PAY AT THE COUNTER",
               "第二部分 · 现场扫码支付的 3 种情况与一眼区分法",
-              "PART 2 · レジでのQR決済3パターン見分け方",
+              "ステップ2 · レジでのQR決済3パターン見分け方",
               "PART 2 · 현장 QR 결제 3가지 상황 한눈에 구분하기"
             )}
           </span>
@@ -1281,7 +1291,9 @@ export default function PaymentSetupTutorial({ lang }: { lang: Lang }) {
               <span className="text-base font-bold text-red-600">→</span>
               <div className="rounded-lg border-2 border-emerald-600 bg-white px-3 py-2">
                 <Banknote className="mx-auto h-5 w-5 text-emerald-600" />
-                <div className="mt-1 text-[11px] font-bold text-emerald-700">¥300–500</div>
+                <div className="mt-1 text-[11px] font-bold text-emerald-700">
+                  {lang === "ja" ? "300〜500元" : "¥300–500"}
+                </div>
               </div>
             </div>
 
@@ -1340,7 +1352,7 @@ export default function PaymentSetupTutorial({ lang }: { lang: Lang }) {
         </div>
       </div>
 
-      <ShowCard content={sc.content} close={sc.close} />
+      <ShowCard content={sc.content} close={sc.close} lang={lang} />
     </div>
   );
 }

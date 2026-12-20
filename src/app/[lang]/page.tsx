@@ -17,6 +17,7 @@ import { CityCard } from "@/components/CityCard";
 import { GuideCard } from "@/components/GuideCard";
 import { Faq } from "@/components/Faq";
 import { JsonLd } from "@/components/JsonLd";
+import { JaText } from "@/components/JaText";
 
 type P = { params: Promise<{ lang: string }> };
 
@@ -288,10 +289,10 @@ export default async function HomePage({ params }: P) {
             {tx(U.heroBadge, lang)}
           </div>
           <h1 className="mt-4 text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
-            {tx(U.heroH1, lang)}
+            <JaText text={tx(U.heroH1, lang)} lang={lang} />
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-base text-slate-200 sm:text-lg">
-            {tx(U.heroSub, lang)}
+            <JaText text={tx(U.heroSub, lang)} lang={lang} />
           </p>
           <div className="mx-auto mt-8 max-w-2xl text-left">
             <SearchBox lang={lang} />
@@ -337,11 +338,11 @@ export default async function HomePage({ params }: P) {
                   </div>
                   <h2 className="mt-1.5 text-base font-bold text-slate-900 sm:text-lg">
                     <Link href={href(lang, `/updates/${featuredUpdate.slug}`)} className="hover:text-red-600 hover:underline">
-                      {tx(featuredUpdate.title, lang)}
+                      <JaText text={tx(featuredUpdate.title, lang)} lang={lang} />
                     </Link>
                   </h2>
                   <p className="mt-1 line-clamp-2 text-xs text-slate-600 sm:text-sm">
-                    {tx(featuredUpdate.impactSummary, lang)}
+                    <JaText text={tx(featuredUpdate.impactSummary, lang)} lang={lang} />
                   </p>
                 </div>
                 <div className="flex shrink-0 flex-wrap items-center gap-2">
@@ -368,8 +369,12 @@ export default async function HomePage({ params }: P) {
         <section>
           <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
             <div>
-              <h2 className="text-2xl font-bold text-slate-900 sm:text-3xl">{tx(U.toolsTitle, lang)}</h2>
-              <p className="mt-1 text-sm text-slate-600">{tx(U.toolsSub, lang)}</p>
+              <h2 className="text-2xl font-bold text-slate-900 sm:text-3xl">
+                <JaText text={tx(U.toolsTitle, lang)} lang={lang} />
+              </h2>
+              <p className="mt-1 text-sm text-slate-600">
+                <JaText text={tx(U.toolsSub, lang)} lang={lang} />
+              </p>
             </div>
             <Link
               href={href(lang, "/tools")}
@@ -390,9 +395,11 @@ export default async function HomePage({ params }: P) {
                 <IconBox name={tool.icon} />
                 <div className="min-w-0 flex-1">
                   <h3 className="text-sm font-bold leading-snug text-slate-900 group-hover:text-red-600">
-                    {tx(tool.title, lang)}
+                    <JaText text={tx(tool.title, lang)} lang={lang} />
                   </h3>
-                  <p className="mt-1 line-clamp-3 text-xs leading-relaxed text-slate-600">{tx(tool.desc, lang)}</p>
+                  <p className="mt-1 line-clamp-3 text-xs leading-relaxed text-slate-600">
+                    <JaText text={tx(tool.desc, lang)} lang={lang} />
+                  </p>
                 </div>
               </Link>
             ))}
@@ -553,8 +560,12 @@ export default async function HomePage({ params }: P) {
                   <span className="rounded-full bg-red-50 px-2.5 py-0.5 font-semibold text-red-700">{tx(u.tag, lang)}</span>
                   <time dateTime={u.date}>{u.date}</time>
                 </div>
-                <h3 className="mt-3 text-base font-bold leading-snug text-slate-900 group-hover:text-red-600">{tx(u.title, lang)}</h3>
-                <p className="mt-2 line-clamp-2 flex-1 text-xs leading-relaxed text-slate-600">{tx(u.summary, lang)}</p>
+                <h3 className="mt-3 text-base font-bold leading-snug text-slate-900 group-hover:text-red-600">
+                  <JaText text={tx(u.title, lang)} lang={lang} />
+                </h3>
+                <p className="mt-2 line-clamp-2 flex-1 text-xs leading-relaxed text-slate-600">
+                  <JaText text={tx(u.summary, lang)} lang={lang} />
+                </p>
               </Link>
             ))}
           </div>

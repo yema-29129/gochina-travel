@@ -330,7 +330,7 @@ export const TOOLS: ToolMeta[] = [
     desc: {
       en: "Check if WhatsApp, iMessage, Google Maps, Instagram & ChatGPT work in China on roaming eSIM vs. hotel Wi-Fi, plus the best local China alternatives.",
       zh: "一键查询 18+ 常用 App（WhatsApp、iMessage、Gmail、TikTok、ChatGPT、海外网银）在漫游 eSIM 与酒店 Wi-Fi 下的状态及中国替代方案。",
-      ja: "WhatsApp・iMessage・LINE・Gmail・TikTok・ChatGPTなど18以上の中国利用可否と代替アプリを即確認。",
+      ja: "LINE・Googleマップ・PayPay・X・Instagramなど20以上の中国利用可否と代替アプリを即確認。",
       ko: "카카오톡, 구글, 인스타, 틱톡 등 18개 앱의 로밍 eSIM vs Wi-Fi 작동 여부 확인.",
     },
     related: ["internet-esim", "essential-apps", "no-chinese-phone-number"],

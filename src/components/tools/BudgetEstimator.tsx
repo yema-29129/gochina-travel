@@ -222,11 +222,16 @@ export default function BudgetEstimator({ lang }: { lang: Lang }) {
   const currency = CURRENCIES.find((c) => c.code === currencyCode) ?? CURRENCIES[0];
 
   const fmt = (cny: number) => {
-    const val = cny * currency.perCny;
-    return `${currency.symbol}${Math.round(val).toLocaleString("en-US")}`;
+    const val = Math.round(cny * currency.perCny).toLocaleString("en-US");
+    if (lang === "ja" && currency.code === "JPY") return `約${val}円`;
+    if (lang === "ja" && currency.code === "CNY") return `${val}元`;
+    return `${currency.symbol}${val}`;
   };
 
-  const fmtCny = (cny: number) => `¥${Math.round(cny).toLocaleString("en-US")}`;
+  const fmtCny = (cny: number) => {
+    const val = Math.round(cny).toLocaleString("en-US");
+    return lang === "ja" ? `${val}元` : `¥${val}`;
+  };
 
   const calc = useMemo(() => {
     const safeDays = Math.max(1, Math.min(60, days || 1));

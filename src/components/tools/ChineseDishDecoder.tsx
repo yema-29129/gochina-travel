@@ -11,7 +11,8 @@ import {
   ThumbsUp,
 } from "lucide-react";
 import { L, Lang, t4, tx } from "@/lib/i18n";
-import { ShowCard, useShowCard } from "@/components/ShowCard";
+import { downloadShowCardPng, ShowCard, useShowCard } from "@/components/ShowCard";
+import { SaveCardButton } from "@/components/SaveCardButton";
 
 interface DishEntry {
   id: string;
@@ -1142,20 +1143,36 @@ export default function ChineseDishDecoder({ lang }: { lang: Lang }) {
                     <div className="text-xl font-extrabold text-slate-900">{dish.zh}</div>
                     <div className="text-xs italic text-slate-500">{dish.pinyin}</div>
                   </div>
-                  <button
-                    type="button"
-                    onClick={() =>
-                      sc.show({
-                        zh: `您好，我想点一份：\n【${dish.zh}】\n谢谢！`,
-                        pinyin: `Nínhǎo, wǒ xiǎng diǎn yī fèn ${dish.pinyin}, xièxie!`,
-                        meaning: `${T(U.orderPrefix)} ${dish.zh} — ${T(dish.real)}`,
-                      })
-                    }
-                    className="inline-flex shrink-0 items-center gap-1 rounded-lg bg-red-600 px-2.5 py-1.5 text-xs font-semibold text-white transition hover:bg-red-700"
-                  >
-                    <Maximize2 className="h-3.5 w-3.5" />
-                    {T(U.showCardBtn)}
-                  </button>
+                  <div className="flex shrink-0 items-center gap-1.5">
+                    <SaveCardButton
+                      lang={lang}
+                      variant="pill"
+                      onSave={() =>
+                        downloadShowCardPng(
+                          {
+                            zh: `您好，我想点一份：\n【${dish.zh}】\n谢谢！`,
+                            pinyin: `Nínhǎo, wǒ xiǎng diǎn yī fèn ${dish.pinyin}, xièxie!`,
+                            meaning: `${T(U.orderPrefix)} ${dish.zh} — ${T(dish.real)}`,
+                          },
+                          `china-dish-${dish.id}.png`
+                        )
+                      }
+                    />
+                    <button
+                      type="button"
+                      onClick={() =>
+                        sc.show({
+                          zh: `您好，我想点一份：\n【${dish.zh}】\n谢谢！`,
+                          pinyin: `Nínhǎo, wǒ xiǎng diǎn yī fèn ${dish.pinyin}, xièxie!`,
+                          meaning: `${T(U.orderPrefix)} ${dish.zh} — ${T(dish.real)}`,
+                        })
+                      }
+                      className="inline-flex shrink-0 items-center gap-1 rounded-lg bg-red-600 px-2.5 py-1.5 text-xs font-semibold text-white transition hover:bg-red-700"
+                    >
+                      <Maximize2 className="h-3.5 w-3.5" />
+                      {T(U.showCardBtn)}
+                    </button>
+                  </div>
                 </div>
 
                 {/* Literal Funny Name Banner */}
@@ -1233,7 +1250,7 @@ export default function ChineseDishDecoder({ lang }: { lang: Lang }) {
         </div>
       )}
 
-      <ShowCard content={sc.content} close={sc.close} />
+      <ShowCard content={sc.content} close={sc.close} lang={lang} />
     </div>
   );
 }

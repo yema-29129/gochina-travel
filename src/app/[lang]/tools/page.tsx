@@ -9,6 +9,7 @@ import { UI } from "@/data/ui";
 import { PageHeader } from "@/components/PageHeader";
 import { IconBox } from "@/components/IconBox";
 import { JsonLd } from "@/components/JsonLd";
+import { JaText } from "@/components/JaText";
 
 type P = { params: Promise<{ lang: string }> };
 const title = t4(
@@ -42,8 +43,12 @@ export default async function ToolsPage({ params }: P) {
         {TOOLS.map((tool) => (
           <Link key={tool.id} href={href(lang, `/tools/${tool.id}`)} className="group flex flex-col rounded-xl border border-slate-200 bg-white p-5 hover:border-red-200 hover:shadow-md">
             <IconBox name={tool.icon} size="lg" />
-            <h2 className="mt-4 font-bold text-slate-900 group-hover:text-red-600">{tx(tool.title, lang)}</h2>
-            <p className="mt-1 flex-1 text-sm text-slate-600">{tx(tool.desc, lang)}</p>
+            <h2 className="mt-4 font-bold text-slate-900 group-hover:text-red-600">
+              <JaText text={tx(tool.title, lang)} lang={lang} />
+            </h2>
+            <p className="mt-1 flex-1 text-sm text-slate-600">
+              <JaText text={tx(tool.desc, lang)} lang={lang} />
+            </p>
             <span className="mt-4 flex items-center gap-1 text-sm font-semibold text-red-600">{t.openTool} <ArrowRight className="h-4 w-4" /></span>
           </Link>
         ))}

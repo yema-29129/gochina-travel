@@ -26,6 +26,11 @@ body {
   overflow-wrap: break-word;
 }
 
+.ja-budoux {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
 h1, h2 {
   text-wrap: balance;
 }

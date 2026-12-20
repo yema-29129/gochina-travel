@@ -35,6 +35,11 @@ function formatBudgetRange(rawBudget: string, currency: PlanCurrency, lang: Lang
     lang
   );
   if (currency === "CNY") {
+    if (lang === "ja") {
+      const jpyLow = Math.round((lowCny * 21) / 1000) * 1000;
+      const jpyHigh = Math.round((highCny * 21) / 1000) * 1000;
+      return `${lowCny.toLocaleString("en-US")}〜${highCny.toLocaleString("en-US")}元（約${jpyLow.toLocaleString("en-US")}〜${jpyHigh.toLocaleString("en-US")}円・${note}）`;
+    }
     if (lang === "ko") {
       const krwLow = Math.round((lowCny * 192) / 10000) * 10000;
       const krwHigh = Math.round((highCny * 192) / 10000) * 10000;
@@ -48,8 +53,11 @@ function formatBudgetRange(rawBudget: string, currency: PlanCurrency, lang: Lang
   const roundStep = currency === "KRW" ? 10000 : currency === "JPY" ? 1000 : 10;
   const lowVal = Math.round((lowCny * perCny) / roundStep) * roundStep;
   const highVal = Math.round((highCny * perCny) / roundStep) * roundStep;
+  if (lang === "ja" && currency === "JPY") {
+    return `約${lowVal.toLocaleString("en-US")}〜${highVal.toLocaleString("en-US")}円（${lowCny.toLocaleString("en-US")}〜${highCny.toLocaleString("en-US")}元・${note}）`;
+  }
   const suffix = currency === "KRW" || currency === "JPY" ? "" : ` ${currency}`;
-  return `${symbol}${lowVal.toLocaleString("en-US")}–${symbol}${highVal.toLocaleString("en-US")}${suffix} (¥${lowCny.toLocaleString("en-US")}–¥${highCny.toLocaleString("en-US")} · ${note})`;
+  return `${symbol}${lowVal.toLocaleString("en-US")}–${symbol}${highVal.toLocaleString("en-US")}${suffix} (${lang === "ja" ? `${lowCny.toLocaleString("en-US")}〜${highCny.toLocaleString("en-US")}元` : `¥${lowCny.toLocaleString("en-US")}–¥${highCny.toLocaleString("en-US")}`} · ${note})`;
 }
 
 const U = {
@@ -58,7 +66,7 @@ const U = {
   transport: t4("Transport:", "交通：", "移動：", "교통:"),
   tip: t4("Tip:", "贴士：", "ワンポイント：", "꿀팁:"),
   budgetLabel: t4("Estimated budget (per person)", "预估预算（人均）", "予算目安（1名あたり）", "예상 예산 (1인 기준)"),
-  visaLabel: t4("Visa / 240h transit fit", "签证 / 240 小时过境适配", "ビザ・免除適性", "비자 안내 (대한민국 여권)"),
+  visaLabel: t4("Visa / 240h transit fit", "签证 / 240 小时过境适配", "ビザ案内（日本パスポート）", "비자 안내 (대한민국 여권)"),
   cityGuide: t4("City guide", "城市指南", "都市ガイド", "도시 가이드"),
   checkVisa: t4("Verify visa eligibility", "验证免签资格", "ビザ免除条件を確認", "무비자 자격 확인"),
   ticketAlarm: t4("Set ticket release alarms", "设置放票闹钟", "チケット発売アラームを設定", "티켓 오픈 알람 설정"),
@@ -88,7 +96,9 @@ export function PlannerClient({ lang }: { lang: Lang }) {
   const displayVisaNote =
     lang === "ko"
       ? "30일 무비자 입국 적용 (대한민국 여권 · 2028년 12월 31일까지 연장 확정 — 별도 비자 불필요)"
-      : T(plan.transitNote);
+      : lang === "ja"
+        ? "日本パスポート30日間ビザ免除対象（2028年12月31日まで延長確定・事前ビザ申請不要でそのまま入国OK）"
+        : T(plan.transitNote);
   const cityIds = Array.from(new Set(plan.days.map((d) => d.cityId).filter((x): x is string => Boolean(x))));
 
   const formatDay = (day: number) =>

@@ -12,6 +12,7 @@ import { PageHeader } from "@/components/PageHeader";
 import { IconBox } from "@/components/IconBox";
 import { JsonLd } from "@/components/JsonLd";
 import { AdSlot } from "@/components/AdSlot";
+import { JaText } from "@/components/JaText";
 import { ToolRenderer } from "@/components/tools/registry";
 
 type P = { params: Promise<{ lang: string; id: string }> };
@@ -127,7 +128,7 @@ export default async function ToolPage({ params }: P) {
                   <li key={g.slug}>
                     <Link href={href(lang, `/guides/${g.slug}`)} className="flex items-center gap-3 rounded-lg p-2 text-sm text-slate-700 hover:bg-slate-50">
                       <IconBox name={g.icon} size="sm" />
-                      {tx(g.title, lang)}
+                      <JaText text={tx(g.title, lang)} lang={lang} />
                     </Link>
                   </li>
                 ))}
@@ -141,7 +142,7 @@ export default async function ToolPage({ params }: P) {
                 <li key={x.id}>
                   <Link href={href(lang, `/tools/${x.id}`)} className="flex items-center gap-3 rounded-lg p-2 text-sm text-slate-700 hover:bg-slate-50">
                     <IconBox name={x.icon} size="sm" />
-                    {tx(x.title, lang)}
+                    <JaText text={tx(x.title, lang)} lang={lang} />
                   </Link>
                 </li>
               ))}

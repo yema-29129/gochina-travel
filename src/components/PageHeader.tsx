@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import { href, Lang } from "@/lib/i18n";
 import { UI } from "@/data/ui";
+import { JaText } from "@/components/JaText";
 
 export function PageHeader({
   lang,
@@ -34,8 +35,14 @@ export function PageHeader({
             ))}
           </nav>
         )}
-        <h1 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">{title}</h1>
-        {subtitle && <p className="mt-2 max-w-3xl text-lg text-slate-600">{subtitle}</p>}
+        <h1 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
+          <JaText text={title} lang={lang} />
+        </h1>
+        {subtitle && (
+          <p className="mt-2 max-w-3xl text-lg text-slate-600">
+            <JaText text={subtitle} lang={lang} />
+          </p>
+        )}
         {children}
       </div>
     </div>

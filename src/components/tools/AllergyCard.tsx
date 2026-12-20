@@ -1,9 +1,10 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { Download, Maximize2, CupSoda, Check } from "lucide-react";
+import { Maximize2, CupSoda, Check } from "lucide-react";
 import { Lang, L, t4, tx } from "@/lib/i18n";
 import { ShowCard, useShowCard } from "@/components/ShowCard";
+import { SaveCardButton } from "@/components/SaveCardButton";
 
 type Group = "allergy" | "diet" | "taste";
 
@@ -14,6 +15,8 @@ interface Option {
   /** Chef-level Chinese instruction shown on the card */
   zh: string;
   pinyin: string;
+  /** Approximate Japanese Katakana pronunciation so Japanese readers can speak it */
+  katakana: string;
   /** Localized meaning of the Chinese instruction (shown to non-Chinese travellers) */
   meaning: L;
 }
@@ -30,6 +33,7 @@ const OPTIONS: Option[] = [
     ),
     zh: "🚨 致命花生过敏：严禁放【花生、花生碎、花生酱】，且绝对不能使用花生油炒菜！请务必用洗干净的炒锅和锅铲单独制作，误食一点点就会休克送医！",
     pinyin: "Wǒ duì huāshēng hé huāshēngyóu yánzhòng guòmǐn!",
+    katakana: "ウォー ドゥイ フアション ハー フアションヨウ イェンジョン グオミン！",
     meaning: t4(
       "Deadly peanut allergy: no peanuts, crushed peanuts or peanut butter, and absolutely no peanut oil for frying! Please cook my dish separately in a clean wok with a clean spatula — even a tiny amount will send me into shock and to hospital!",
       "",
@@ -43,6 +47,7 @@ const OPTIONS: Option[] = [
     label: t4("Tree Nut Allergy", "坚果过敏", "ナッツ類アレルギー", "견과류 알레르기"),
     zh: "🚨 严重坚果过敏：严禁放任何【核桃、腰果、杏仁、巴旦木、松子、开心果、夏威夷果】及坚果碎！",
     pinyin: "Bùnéng chī rènhé jiānguǒ (hétao, yāoguǒ)!",
+    katakana: "ブーノン チー レンハー ジェングオ！",
     meaning: t4(
       "Severe tree nut allergy: no walnuts, cashews, apricot kernels, almonds, pine nuts, pistachios, macadamias or any crushed nuts at all!",
       "",
@@ -61,6 +66,7 @@ const OPTIONS: Option[] = [
     ),
     zh: "🚨 麦麸/小麦严重过敏：绝对不能吃【面粉、面条、饺子皮、馒头、面包糠、油条】，且炒菜严禁放普通酱油（生抽/老抽）、豆瓣酱、甜面酱、蚝油和陈醋！请仅用【盐、白糖、大米醋和纯植物油】调味，勾芡仅限纯玉米/土豆淀粉！",
     pinyin: "Wǒ bùnéng chī miànfěn hé pǔtōng jiàngyóu!",
+    katakana: "ウォー ブーノン チー ミェンフェン ハー プートン ジャンヨウ！",
     meaning: t4(
       "Severe wheat/gluten allergy: no flour, noodles, dumpling wrappers, steamed buns, breadcrumbs or fried dough sticks, and no regular soy sauce (light or dark), chili bean paste, sweet bean sauce, oyster sauce or aged vinegar! Season only with salt, white sugar, rice vinegar and pure vegetable oil; thicken only with pure corn or potato starch!",
       "",
@@ -74,11 +80,12 @@ const OPTIONS: Option[] = [
     label: t4(
       "Crustacean / Shellfish Allergy",
       "甲壳类 / 贝类海鲜过敏",
-      "甲殻類・貝類アレルギー",
+      "えび・かに（甲殻類・貝類アレルギー）",
       "갑각류 / 조개류 해산물 알레르기"
     ),
     zh: "🚨 海鲜甲壳类严重过敏：严禁放【虾、虾仁、虾皮、虾米、螃蟹、贝类、生蚝】，且绝对不能放蚝油、虾酱、鱼露或海鲜汤底！",
     pinyin: "Wǒ duì hǎixiān, xiā hé háoyóu guòmǐn!",
+    katakana: "ウォー ドゥイ ハイシエン、シア ハー ハオヨウ グオミン！",
     meaning: t4(
       "Severe shellfish allergy: no shrimp, peeled shrimp, tiny dried shrimp, dried shrimp, crab, shellfish or oysters, and absolutely no oyster sauce, shrimp paste, fish sauce or seafood broth!",
       "",
@@ -92,6 +99,7 @@ const OPTIONS: Option[] = [
     label: t4("Sesame Allergy", "芝麻过敏", "ごまアレルギー", "참깨 알레르기"),
     zh: "🚨 芝麻严重过敏：菜里和表面严禁撒【白芝麻、黑芝麻】，出锅前绝对不能淋香油（麻油）或芝麻酱！",
     pinyin: "Bùnéng fàng zhīma hé xiāngyóu (máyóu)!",
+    katakana: "ブーノン ファン ジーマ ハー シアンヨウ！",
     meaning: t4(
       "Severe sesame allergy: no white or black sesame seeds in or on the food, and absolutely no sesame oil or sesame paste drizzled on before serving!",
       "",
@@ -105,6 +113,7 @@ const OPTIONS: Option[] = [
     label: t4("Dairy / Milk Allergy", "乳制品 / 牛奶过敏", "乳製品・牛乳アレルギー", "유제품 / 우유 알레르기"),
     zh: "⚠️ 乳制品过敏：不能吃任何【牛奶、奶油、黄油、芝士/奶酪、炼乳、奶粉】。",
     pinyin: "Bùnéng chī niúnǎi, huángyóu hé zhīshì.",
+    katakana: "ブーノン チー ニウナイ、ホワンヨウ ハー ジーシー。",
     meaning: t4(
       "Dairy allergy: no milk, cream, butter, cheese, condensed milk or milk powder.",
       "",
@@ -118,6 +127,7 @@ const OPTIONS: Option[] = [
     label: t4("Egg Allergy", "蛋类过敏", "卵アレルギー", "달걀 알레르기"),
     zh: "⚠️ 蛋类过敏：不能吃【鸡蛋、鸭蛋、鹌鹑蛋、皮蛋、咸蛋黄】以及含蛋液的挂糊油炸食品和蛋黄酱。",
     pinyin: "Bùnéng chī jīdàn hé yādàn.",
+    katakana: "ブーノン チー ジーダン ハー ヤーダン。",
     meaning: t4(
       "Egg allergy: no chicken eggs, duck eggs, quail eggs, century eggs or salted egg yolk, and no battered fried food made with egg or mayonnaise.",
       "",
@@ -131,6 +141,7 @@ const OPTIONS: Option[] = [
     label: t4("Buckwheat Allergy", "荞麦过敏", "そば（蕎麦）アレルギー", "메밀 알레르기"),
     zh: "🚨 荞麦过敏：绝对不能吃任何【荞麦面、荞麦茶、荞麦饼】及含荞麦成分的食品！",
     pinyin: "Wǒ duì qiáomài guòmǐn, bùnéng chī qiáomài!",
+    katakana: "ウォー ドゥイ チャオマイ グオミン、ブーノン チー チャオマイ！",
     meaning: t4(
       "Buckwheat allergy: no buckwheat noodles, buckwheat tea or any food containing buckwheat!",
       "",
@@ -144,6 +155,7 @@ const OPTIONS: Option[] = [
     label: t4("Soy / Soybean Allergy", "大豆/豆制品过敏", "大豆アレルギー", "대두(콩) 알레르기"),
     zh: "🚨 大豆过敏：不能吃【豆腐、豆浆、豆干、豆皮、毛豆】以及普通酱油和豆瓣酱，请用盐调味！",
     pinyin: "Wǒ duì dàdòu guòmǐn, bùnéng chī dòufu hé jiàngyóu!",
+    katakana: "ウォー ドゥイ ダードウ グオミン、ブーノン チー ドウフ ハー ジャンヨウ！",
     meaning: t4(
       "Soy allergy: no tofu, soy milk, edamame, soy sauce or bean paste — please season with salt only!",
       "",
@@ -157,6 +169,7 @@ const OPTIONS: Option[] = [
     label: t4("Peach / Stone Fruit Allergy", "桃子过敏", "桃（モモ）アレルギー", "복숭아 알레르기"),
     zh: "⚠️ 桃子过敏：不能吃或喝任何含【桃子、水蜜桃、黄桃、桃汁】的甜品、水果或饮品！",
     pinyin: "Wǒ duì táozi guòmǐn, bùnéng chī táozi!",
+    katakana: "ウォー ドゥイ タオズ グオミン、ブーノン チー タオズ！",
     meaning: t4(
       "Peach allergy: no fresh peach, yellow peach, peach syrup or peach-flavored drinks/desserts!",
       "",
@@ -175,6 +188,7 @@ const OPTIONS: Option[] = [
     ),
     zh: "🌙 清真饮食禁忌：我不吃【猪肉、排骨、培根、火腿肠、肉松】，且炒蔬菜和煮汤绝对不能使用猪油或猪骨汤，请用纯植物油！",
     pinyin: "Wǒ bù chī zhūròu hé zhūyóu, qǐng yòng zhíwùyóu.",
+    katakana: "ウォー ブー チー ジューロウ ハー ジューヨウ、チン ヨン ジーウーヨウ。",
     meaning: t4(
       "Halal diet: I don't eat pork, pork ribs, bacon, ham sausage or pork floss, and please never use lard or pork bone broth for vegetables or soup — use pure vegetable oil!",
       "",
@@ -193,6 +207,7 @@ const OPTIONS: Option[] = [
     ),
     zh: "🌱 严格纯素食：我不吃任何【猪肉、牛羊肉、鸡鸭肉（哪怕一点点肉末臊子都不行！）、鱼虾海鲜、鸡蛋、奶制品】，且炒菜不能用猪油、蚝油、鸡精或肉骨高汤！",
     pinyin: "Wǒ chī chúnsù, yīdiǎn ròumò, zhūyóu, háoyóu dōu bùnéng fàng!",
+    katakana: "ウォー チー チュンスー、ロウモー・ジューヨウ・ハオヨウ ドウ ブーノン ファン！",
     meaning: t4(
       "Strict vegan: I don't eat any pork, beef, lamb, chicken or duck (not even a little minced meat topping!), fish, shrimp or seafood, eggs or dairy, and please don't cook with lard, oyster sauce, chicken bouillon powder or meat-bone stock!",
       "",
@@ -211,6 +226,7 @@ const OPTIONS: Option[] = [
     ),
     zh: "🌶️❌ 完全免辣：我一点辣都不能吃，请不要放任何【干辣椒、鲜辣椒、辣椒油、红油、豆瓣酱和花椒】！",
     pinyin: "Qǐng zuò de wánquán bù là, yīdiǎn làjiāo dōu bùyào!",
+    katakana: "チン ズオ ダ ワンチュエン ブーラー、イーディエン ラージャオ ドウ ブーヤオ！",
     meaning: t4(
       "Not spicy at all: I can't eat any heat — please add no dried chili, fresh chili, chili oil, red oil, chili bean paste or Sichuan pepper!",
       "",
@@ -229,6 +245,7 @@ const OPTIONS: Option[] = [
     ),
     zh: "🌶️ 广东微辣/少少辣：只能接受一点点微辣提味，请少放辣椒。",
     pinyin: "Zhǐyào yīdiǎndiǎn wēilà, xièxie!",
+    katakana: "ジーヤオ イーディエンディエン ウェイラー、シェシェ！",
     meaning: t4(
       "Cantonese-level mild: I can only take a tiny hint of spice — please use very little chili.",
       "",
@@ -242,6 +259,7 @@ const OPTIONS: Option[] = [
     label: t4("No Cilantro / Coriander", "不要香菜", "パクチー（香菜）抜き", "고수 빼주세요"),
     zh: "🌿 不要香菜：出锅请绝对不要撒【香菜（芫荽）】！",
     pinyin: "Qǐng bùyào fàng xiāngcài!",
+    katakana: "チン ブーヤオ ファン シアンツァイ！",
     meaning: t4(
       "No cilantro: please never sprinkle cilantro (coriander) on the dish!",
       "",
@@ -255,6 +273,7 @@ const OPTIONS: Option[] = [
     label: t4("No Cumin / Sichuan Pepper / Star Anise", "不要孜然/花椒/八角", "クミン・花椒・八角抜き", "향신료(쯔란·화자오·팔각) 빼주세요"),
     zh: "🫚 不要重香料：我不习惯吃【孜然、花椒、八角（大料）和桂皮】，请尽量不要放！",
     pinyin: "Qǐng bùyào fàng zīrán, huājiāo hé bājiǎo!",
+    katakana: "チン ブーヤオ ファン ズーラン、ホワジャオ ハー バージャオ！",
     meaning: t4(
       "No strong spices: I'm not used to cumin, Sichuan peppercorn, star anise or cinnamon — please leave them out!",
       "",
@@ -268,6 +287,7 @@ const OPTIONS: Option[] = [
     label: t4("Cold / Iced Water (Not Hot Water)", "要冰水/常温水（不要热水）", "氷水・冷たい水ください（お湯NG）", "얼음물 / 찬물 주세요 (뜨거운 물 X)"),
     zh: "🧊 请给我【冰水或常温矿泉水】，谢谢！（不要滚烫的热开水）",
     pinyin: "Qǐng gěi wǒ bīngshuǐ huò chángwēn shuǐ, xièxie!",
+    katakana: "チン ゲイ ウォー ビンシュイ フオ チャンウェン シュイ、シェシェ！",
     meaning: t4(
       "Please bring me cold/iced water or room-temperature bottled water (not boiling hot water), thank you!",
       "",
@@ -281,6 +301,7 @@ const OPTIONS: Option[] = [
     label: t4("Less Oil & Less Salt", "少油少盐", "油・塩控えめ", "덜 기름지고 덜 짜게"),
     zh: "🥗 请帮忙做得清淡一点，【少油、少盐】，谢谢！",
     pinyin: "Qǐng shǎo yóu shǎo yán, xièxie!",
+    katakana: "チン シャオヨウ シャオイェン、シェシェ！",
     meaning: t4(
       "Please make it lighter with less oil and less salt, thank you!",
       "",
@@ -294,6 +315,7 @@ const OPTIONS: Option[] = [
     label: t4("No Added MSG", "不额外加味精", "化学調味料（味の素）控えめ", "조미료(MSG) 추가 안 함"),
     zh: "🧂 请尽量不要额外放【味精】。",
     pinyin: "Qǐng bùyào fàng wèijīng.",
+    katakana: "チン ブーヤオ ファン ウェイジン。",
     meaning: t4(
       "Please try not to add extra MSG.",
       "",
@@ -321,7 +343,12 @@ const GROUPS: { id: Group; title: L; tone: string }[] = [
   },
 ];
 
-const HEADER = "🔴 请给厨师看 SHOW TO WAITER & CHEF";
+const HEADER = t4(
+  "🔴 请给厨师看 · SHOW TO WAITER & CHEF",
+  "🔴 请给厨师与服务员看",
+  "🔴 请给厨师看（店員・料理人に提示）",
+  "🔴 请给厨师看 (직원 · 셰프에게 보여주세요)"
+);
 const OPENER_ALLERGY = "您好！我是外国游客，我有非常严重的食物过敏，误食会有生命危险！请厨师师傅务必帮我注意：";
 const OPENER_OTHER = "您好！我是外国游客，请厨师师傅帮我注意：";
 const OPENER_ALLERGY_MEANING = t4(
@@ -342,22 +369,23 @@ const STORE_KEY = "gochina-allergy-card";
 
 /* ---------------- Bubble tea builder data ---------------- */
 const BASES = [
-  { zh: "冰美式", label: t4("Iced Americano", "冰美式咖啡", "アイスアメリカーノ", "아이스 아메리카노") },
   { zh: "珍珠奶茶", label: t4("Pearl Milk Tea / Bubble Tea", "珍珠奶茶", "タピオカミルクティー", "버블티 / 펄 밀크티") },
-  { zh: "茉莉奶绿", label: t4("Jasmine Milk Tea", "茉莉奶绿", "ジャスミンミルクティー", "재스민 밀크티") },
-  { zh: "柠檬茶", label: t4("Lemon Tea", "手打柠檬茶", "レモンティー", "레몬티") },
-  { zh: "生椰拿铁", label: t4("Coconut Latte", "生椰拿铁", "ココナッツラテ", "코코넛 라떼") },
-  { zh: "鲜果茶", label: t4("Fruit Tea", "鲜果茶", "フレッシュフルーツティー", "생과일 티") },
+  { zh: "伯牙绝弦 / 茉莉奶绿", label: t4("Jasmine Milk Tea (CHAGEE)", "茉莉奶绿（霸王茶姬招牌）", "ジャスミンミルクティー（覇王茶姫系）", "재스민 밀크티 (패왕차희)") },
+  { zh: "芝士水果茶", label: t4("Cheese Fruit Tea (HEYTEA)", "芝士水果茶（喜茶招牌）", "チーズフルーツティー（喜茶系）", "치즈 과일티 (헤이티)") },
+  { zh: "生椰拿铁", label: t4("Coconut Latte (Luckin)", "生椰拿铁（瑞幸招牌）", "ココナッツラテ（瑞幸コーヒー）", "코코넛 라떼 (루이싱)") },
+  { zh: "冰美式", label: t4("Iced Americano", "冰美式咖啡", "アイスアメリカーノ", "아이스 아메리카노") },
+  { zh: "手打柠檬茶", label: t4("Hand-Smashed Lemon Tea", "手打柠檬茶", "フレッシュレモンティー", "레몬티") },
 ];
 const SIZES = [
   { zh: "中杯", label: t4("Medium (M)", "中杯", "Mサイズ", "중간 사이즈 (M)") },
   { zh: "大杯", label: t4("Large (L)", "大杯", "Lサイズ", "큰 사이즈 (L)") },
 ];
 const ICES = [
-  { zh: "少冰", label: t4("Less Ice", "少冰", "氷少なめ", "얼음 적게") },
-  { zh: "去冰", label: t4("No Ice Cubes", "去冰", "氷なし", "얼음 빼고") },
-  { zh: "正常冰", label: t4("Regular Ice", "正常冰", "氷ふつう", "얼음 보통") },
-  { zh: "热饮", label: t4("Hot", "热饮", "ホット", "따뜻하게") },
+  { zh: "少冰", label: t4("Less Ice", "少冰", "氷少なめ（冷たい）", "얼음 적게") },
+  { zh: "去冰", label: t4("No Ice (Cold)", "去冰（冷饮不加冰）", "氷なし（冷たい）", "얼음 빼고 (차갑게)") },
+  { zh: "常温", label: t4("Room Temp", "常温", "常温（冷やさない）", "상온 (미지근하게)") },
+  { zh: "正常冰", label: t4("Regular Ice", "正常冰", "氷ふつう（日本並み）", "얼음 보통") },
+  { zh: "热饮", label: t4("Hot", "热饮", "ホット（温かい）", "따뜻하게") },
 ];
 const SUGARS = [
   { zh: "不另外加糖", label: t4("0% Added Sugar", "不另外加糖", "無糖（追加砂糖なし）", "무가당 (설탕 X)") },
@@ -577,7 +605,7 @@ export default function AllergyCard({ lang }: { lang: Lang }) {
     ctx.font = `bold 46px ${fontFamily}`;
     ctx.textBaseline = "middle";
     ctx.textAlign = "center";
-    ctx.fillText(HEADER, W / 2, headerH / 2);
+    ctx.fillText(T(HEADER), W / 2, headerH / 2);
     ctx.textAlign = "left";
     ctx.textBaseline = "top";
     let y = headerH + pad;
@@ -741,7 +769,7 @@ export default function AllergyCard({ lang }: { lang: Lang }) {
         ) : (
           <>
             <div className="overflow-hidden rounded-xl border-4 border-red-600 bg-white">
-              <div className="bg-red-600 px-4 py-3 text-center text-base font-bold text-white sm:text-lg">{HEADER}</div>
+              <div className="bg-red-600 px-4 py-3 text-center text-base font-bold text-white sm:text-lg">{T(HEADER)}</div>
               <div className="space-y-3 p-4 sm:p-5">
                 <p className="text-lg font-bold leading-snug text-red-700">{opener}</p>
                 {lang !== "zh" && <p className="text-xs text-slate-500">{openerMeaning}</p>}
@@ -753,6 +781,11 @@ export default function AllergyCard({ lang }: { lang: Lang }) {
                       </div>
                       <div className="mt-1 text-xs italic text-slate-500">
                         {T(U.sayIt)} {o.pinyin}
+                        {lang === "ja" && (
+                          <span className="ml-1.5 not-italic font-medium text-red-700">
+                            （カタカナ読み：{o.katakana}）
+                          </span>
+                        )}
                       </div>
                       {lang !== "zh" && <div className="mt-1 text-xs text-slate-600">{T(o.meaning)}</div>}
                     </li>
@@ -776,13 +809,7 @@ export default function AllergyCard({ lang }: { lang: Lang }) {
               >
                 <Maximize2 className="h-4 w-4" /> {T(U.full)}
               </button>
-              <button
-                type="button"
-                onClick={saveImage}
-                className="inline-flex items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-4 py-3 text-sm font-semibold text-slate-800 hover:bg-slate-50"
-              >
-                <Download className="h-4 w-4" /> {T(U.save)} (PNG)
-              </button>
+              <SaveCardButton lang={lang} onSave={saveImage} />
             </div>
           </>
         )}
@@ -794,6 +821,11 @@ export default function AllergyCard({ lang }: { lang: Lang }) {
           <CupSoda className="h-5 w-5 text-red-600" /> {T(U.teaTitle)}
         </h3>
         <p className="mt-1 text-sm text-slate-600">{T(U.teaIntro)}</p>
+        {lang === "ja" && (
+          <div className="mt-2.5 rounded-lg border border-sky-200 bg-sky-50 px-3 py-2 text-xs text-sky-950">
+            🧊 <strong>中国ドリンクの注意点：</strong>日本では冷たい飲み物が標準ですが、中国では指定しないと常温やホットになることがあります。冷たく飲みたい時は「少冰」または「去冰（冷たい・氷なし）」を選びましょう！
+          </div>
+        )}
         {(
           [
             [U.base, BASES, base, setBase],
@@ -838,13 +870,7 @@ export default function AllergyCard({ lang }: { lang: Lang }) {
           >
             <Maximize2 className="h-4 w-4" /> {T(U.full)}
           </button>
-          <button
-            type="button"
-            onClick={saveTeaImage}
-            className="inline-flex items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-4 py-3 text-sm font-semibold text-slate-800 hover:bg-slate-50"
-          >
-            <Download className="h-4 w-4" /> {T(U.save)} (PNG)
-          </button>
+          <SaveCardButton lang={lang} onSave={saveTeaImage} />
         </div>
       </section>
 
@@ -857,7 +883,7 @@ export default function AllergyCard({ lang }: { lang: Lang }) {
         </ul>
       </section>
 
-      <ShowCard content={sc.content} close={sc.close} />
+      <ShowCard content={sc.content} close={sc.close} lang={lang} />
     </div>
   );
 }

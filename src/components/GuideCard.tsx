@@ -4,6 +4,7 @@ import { href, Lang, tx } from "@/lib/i18n";
 import type { Guide } from "@/data/types";
 import { UI } from "@/data/ui";
 import { IconBox } from "./IconBox";
+import { JaText } from "./JaText";
 
 export function GuideCard({ g, lang }: { g: Guide; lang: Lang }) {
   const t = UI[lang];
@@ -12,8 +13,12 @@ export function GuideCard({ g, lang }: { g: Guide; lang: Lang }) {
       <div className="flex items-start gap-4">
         <IconBox name={g.icon} />
         <div className="min-w-0 flex-1">
-          <h3 className="font-bold text-slate-900 group-hover:text-red-600">{tx(g.title, lang)}</h3>
-          <p className="mt-1 line-clamp-2 text-sm text-slate-600">{tx(g.summary, lang)}</p>
+          <h3 className="font-bold text-slate-900 group-hover:text-red-600">
+            <JaText text={tx(g.title, lang)} lang={lang} />
+          </h3>
+          <p className="mt-1 line-clamp-2 text-sm text-slate-600">
+            <JaText text={tx(g.summary, lang)} lang={lang} />
+          </p>
         </div>
       </div>
       <div className="mt-auto flex items-center justify-between pt-4 text-sm">

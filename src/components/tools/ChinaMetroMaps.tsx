@@ -38,10 +38,10 @@ function toKrwRange(base: string): string {
 
 function toJpyRange(base: string): string {
   const m = base.match(/(\d+)\s*[–-]\s*(\d+)/);
-  if (!m) return base;
+  if (!m) return base.replace(/¥(\d+)/g, "$1元");
   const lo = Math.round((Number(m[1]) * 21) / 5) * 5;
   const hi = Math.round((Number(m[2]) * 21) / 5) * 5;
-  return `${base}（約${lo.toLocaleString("en-US")}〜${hi.toLocaleString("en-US")}円）`;
+  return `${m[1]}〜${m[2]}元（約${lo.toLocaleString("en-US")}〜${hi.toLocaleString("en-US")}円）`;
 }
 
 const fareRange = (base: string, usd: string): L =>
@@ -609,7 +609,7 @@ export default function ChinaMetroMaps({ lang }: { lang: Lang }) {
               )}
             </p>
           </div>
-          <div className="relative sm:w-64">
+          <div className="relative shrink-0 sm:w-72">
             <Search className="pointer-events-none absolute left-3 top-2.5 h-4 w-4 text-slate-400" />
             <input
               type="text"
@@ -625,7 +625,7 @@ export default function ChinaMetroMaps({ lang }: { lang: Lang }) {
                 t4(
                   "Search city (e.g. Xi'an, 成都)...",
                   "搜索城市（如 西安 / 成都）...",
-                  "都市を検索（例：上海、青島）",
+                  "都市を検索（例：上海・北京）",
                   "도시 검색 (예: 상하이, 칭다오)",
                 ),
                 lang,

@@ -3,7 +3,7 @@
 import { useMemo, useState } from "react";
 import { AlertTriangle, CheckCircle2, Info, Receipt } from "lucide-react";
 import { Lang, t4, tx } from "@/lib/i18n";
-import { formatCurrencyAmount } from "@/lib/format";
+import { formatCNY, formatCurrencyAmount, formatExchangeRate } from "@/lib/format";
 
 type TaxTier = "standard_11" | "reduced_8";
 
@@ -27,11 +27,11 @@ const CURRENCIES: Currency[] = [
 ];
 
 const PRESETS = [
-  { amount: 180, label: t4("¥180 Below Min", "¥180 未满起退额", "¥180 最低額未満", "¥180 최소 금액 미달") },
-  { amount: 500, label: t4("¥500 Clothing", "¥500 服装鞋包", "¥500 衣類・靴・バッグ", "¥500 의류·신발·가방") },
-  { amount: 1500, label: t4("¥1,500 Silk / Gifts", "¥1,500 丝绸/礼品", "¥1,500 シルク・お土産", "¥1,500 실크·기념품") },
-  { amount: 3999, label: t4("¥3,999 DJI Pocket 3", "¥3,999 大疆 Pocket 3", "¥3,999 DJI Pocket 3", "¥3,999 DJI Pocket 3") },
-  { amount: 12000, label: t4("¥12,000 Luxury / Watch", "¥12,000 腕表/奢侈品", "¥12,000 高級品・腕時計", "¥12,000 명품·시계") },
+  { amount: 180, label: t4("¥180 Below Min", "¥180 未满起退额", "180元（最低額未満）", "¥180 최소 금액 미달") },
+  { amount: 500, label: t4("¥500 Clothing", "¥500 服装鞋包", "500元（衣類・バッグ）", "¥500 의류·신발·가방") },
+  { amount: 1500, label: t4("¥1,500 Silk / Gifts", "¥1,500 丝绸/礼品", "1,500元（シルク・土産）", "¥1,500 실크·기념품") },
+  { amount: 3999, label: t4("¥3,999 DJI Pocket 3", "¥3,999 大疆 Pocket 3", "3,999元（DJI Pocket 3）", "¥3,999 DJI Pocket 3") },
+  { amount: 12000, label: t4("¥12,000 Luxury / Watch", "¥12,000 腕表/奢侈品", "12,000元（高級品・時計）", "¥12,000 명품·시계") },
 ];
 
 export default function TaxRefundCalculator({ lang }: { lang: Lang }) {
@@ -108,7 +108,7 @@ export default function TaxRefundCalculator({ lang }: { lang: Lang }) {
                 t4(
                   "Total Receipt Amount in CNY (¥)",
                   "含税消费总金额（人民币 ¥）",
-                  "レシート合計金額（人民元 ¥）",
+                  "レシート合計金額（人民元・元）",
                   "영수증 총 결제 금액 (위안화 ¥)"
                 ),
                 lang
@@ -144,15 +144,21 @@ export default function TaxRefundCalculator({ lang }: { lang: Lang }) {
               >
                 {CURRENCIES.map((c) => (
                   <option key={c.code} value={c.code}>
-                    {c.code} {c.symbol}
+                    {c.code} {c.code === "JPY" && lang === "ja" ? "円" : c.symbol}
                   </option>
                 ))}
               </select>
               <input
                 type="number"
                 min={0.01}
-                step={currency.quotePerCny ? "1" : "0.01"}
-                value={currency.quotePerCny ? Math.round(1 / rate) : Number(rate.toFixed(2))}
+                step={currency.code === "JPY" ? "0.1" : currency.quotePerCny ? "1" : "0.01"}
+                value={
+                  currency.code === "JPY"
+                    ? Number((1 / rate).toFixed(1))
+                    : currency.quotePerCny
+                      ? Math.round(1 / rate)
+                      : Number(rate.toFixed(2))
+                }
                 onChange={(e) => {
                   const v = Math.max(0.01, Number(e.target.value));
                   setRate(currency.quotePerCny ? 1 / v : v);
@@ -162,9 +168,7 @@ export default function TaxRefundCalculator({ lang }: { lang: Lang }) {
               />
             </div>
             <p className="mt-1 text-xs text-slate-500">
-              {currency.quotePerCny
-                ? `1 CNY = ${tx(t4("approx. ", "约 ", "約", "약 "), lang)}${Math.round(1 / rate).toLocaleString("en-US")} ${currency.code}`
-                : `1 ${currency.code} = ¥${Number(rate.toFixed(2))} CNY`}
+              {formatExchangeRate(currency.code, rate, lang, currency.quotePerCny)}
             </p>
           </div>
         </div>
@@ -263,7 +267,7 @@ export default function TaxRefundCalculator({ lang }: { lang: Lang }) {
                   t4(
                     `Only ¥${calc.remainingToMin.toFixed(2)} more to unlock the ¥200 minimum tax refund!`,
                     `还差 ¥${calc.remainingToMin.toFixed(2)} 即可达到 ¥200 人民币最低起退门槛！`,
-                    `あと ¥${calc.remainingToMin.toFixed(2)} の購入で免税対象（最低200元）になります！`,
+                    `あと ${calc.remainingToMin.toFixed(0)}元 の購入で免税対象（最低200元）になります！`,
                     `¥${calc.remainingToMin.toFixed(2)}만 더 구매하시면 최소 환급 기준(200위안)을 충족해요!`
                   ),
                   lang,
@@ -298,9 +302,9 @@ export default function TaxRefundCalculator({ lang }: { lang: Lang }) {
                   lang
                 )}
               </div>
-              <div className="mt-1 text-2xl font-bold text-slate-900">¥{calc.rGross.toFixed(2)}</div>
+              <div className="mt-1 text-2xl font-bold text-slate-900">{formatCNY(calc.rGross, lang, 2)}</div>
               <div className="mt-1 text-xs text-slate-500">
-                ¥{calc.M.toFixed(2)} × {(calc.rRefund * 100).toFixed(0)}%
+                {formatCNY(calc.M, lang, 2)} × {(calc.rRefund * 100).toFixed(0)}%
               </div>
             </div>
 
@@ -316,7 +320,7 @@ export default function TaxRefundCalculator({ lang }: { lang: Lang }) {
                   lang
                 )}
               </div>
-              <div className="mt-1 text-2xl font-bold text-slate-700">-¥{calc.fAgency.toFixed(2)}</div>
+              <div className="mt-1 text-2xl font-bold text-slate-700">-{formatCNY(calc.fAgency, lang, 2)}</div>
               <div className="mt-1 text-xs text-slate-500">
                 {tx(
                   t4(
@@ -342,9 +346,10 @@ export default function TaxRefundCalculator({ lang }: { lang: Lang }) {
                   lang
                 )}
               </div>
-              <div className="mt-1 text-2xl font-bold text-emerald-800">¥{calc.rNet.toFixed(2)}</div>
+              <div className="mt-1 text-2xl font-bold text-emerald-800">{formatCNY(calc.rNet, lang, 2)}</div>
               <div className="mt-1 text-sm font-semibold text-emerald-700">
-                ≈ {formatCurrencyAmount(calc.rNetHome, currency.code, currency.symbol)}
+                {lang === "ja" ? "約" : "≈ "}
+                {formatCurrencyAmount(calc.rNetHome, currency.code, currency.symbol, lang)}
                 {currency.code !== "KRW" && currency.code !== "JPY" ? ` ${currency.code}` : ""}
               </div>
             </div>
@@ -361,7 +366,7 @@ export default function TaxRefundCalculator({ lang }: { lang: Lang }) {
                       t4(
                         "✅ Eligible for 2026 Paperless E-Refund & Fast Customs Check (≤ ¥10,000)",
                         "✅ 适用 2026 年电子无纸化及智能抽检便利政策（≤ ¥10,000）",
-                        "✅ 2026年ペーパーレス電子還付＆簡易税関確認の対象（¥10,000以下）",
+                        "✅ 2026年ペーパーレス電子還付＆簡易税関確認の対象（10,000元以下）",
                         "✅ 2026년 전자 무서류 환급 및 간편 세관 확인 대상 (¥10,000 이하)"
                       ),
                       lang,
@@ -404,7 +409,7 @@ export default function TaxRefundCalculator({ lang }: { lang: Lang }) {
                       t4(
                         "High-Value Purchase Notice (> ¥10,000): Allow Extra Time at Airport Customs",
                         "大额退税提醒（> ¥10,000）：请为机场海关人工查验预留充足时间",
-                        "高額購入の注意点（¥10,000超）：空港税関での対面確認に余裕を持ってお出かけください",
+                        "高額購入の注意点（10,000元超）：空港税関での対面確認に余裕を持ってお出かけください",
                         "고액 환급 안내 (¥10,000 초과): 공항 세관 대면 심사를 위해 시간을 넉넉히 잡으세요"
                       ),
                       lang,

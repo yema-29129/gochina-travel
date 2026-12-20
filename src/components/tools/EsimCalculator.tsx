@@ -134,24 +134,14 @@ const CARRIER_PRESETS: Record<Lang, { id: CarrierChoice; label: string; advice: 
   ],
 };
 
-const PHONE_MODELS: { id: string; status: PhoneStatus; openLockTip?: boolean; label: L }[] = [
-  {
-    id: "us-iphone",
-    status: "us_iphone_esim_only",
-    label: t4(
-      "iPhone 14 / 15 / 16 / 17 (Bought in USA)",
-      "iPhone 14 / 15 / 16 / 17（美国购买，无卡槽）",
-      "iPhone 14 / 15 / 16 / 17（米国版・SIMトレイなし）",
-      "iPhone 14 / 15 / 16 / 17 (미국 구매·유심 슬롯 없음)",
-    ),
-  },
+const PHONE_MODELS: { id: string; status: PhoneStatus; openLockTip?: boolean; hideInJa?: boolean; label: L }[] = [
   {
     id: "intl-iphone",
     status: "unlocked_esim",
     label: t4(
       "iPhone XS – 17 (EU / UK / AU / CA / SG / JP)",
       "iPhone XS ~ 17（欧/英/澳/加/新/日购买）",
-      "iPhone XS〜17（日本・欧米・豪・シンガポール等で購入・SIMフリー）",
+      "iPhone XS〜17（日本国内版・2021年10月以降は原則SIMフリー）",
       "iPhone XS~17 (한국·일본·유럽·호주 등 구매·언락)",
     ),
   },
@@ -161,8 +151,19 @@ const PHONE_MODELS: { id: string; status: PhoneStatus; openLockTip?: boolean; la
     label: t4(
       "Samsung S20–S25 / Google Pixel 5–9 (Unlocked)",
       "三星 S20–S25 / Google Pixel 5–9（无锁）",
-      "Samsung S20–S25 / Google Pixel 5–9（SIMフリー）",
+      "Google Pixel・Galaxy・Xperia 等（SIMフリー＆eSIM対応）",
       "갤럭시 S20–S25 / 구글 픽셀 5–9 (자급제·언락)",
+    ),
+  },
+  {
+    id: "us-iphone",
+    status: "us_iphone_esim_only",
+    hideInJa: true,
+    label: t4(
+      "iPhone 14 / 15 / 16 / 17 (Bought in USA)",
+      "iPhone 14 / 15 / 16 / 17（美国购买，无卡槽）",
+      "eSIM専用モデル（物理SIMトレイなし端末）",
+      "iPhone 14 / 15 / 16 / 17 (미국 구매·유심 슬롯 없음)",
     ),
   },
   {
@@ -171,7 +172,7 @@ const PHONE_MODELS: { id: string; status: PhoneStatus; openLockTip?: boolean; la
     label: t4(
       "Mainland China / HK Dual-SIM iPhone or iPhone X / 8 & older",
       "中国大陆/港澳双实体卡 iPhone 或老款 iPhone X/8 及更早",
-      "中国本土・香港版デュアルSIM iPhone または iPhone X / 8以前",
+      "iPhone X / 8以前・eSIM非対応Android・中国本土版デュアルSIM機",
       "중국 본토·홍콩판 듀얼 물리유심 iPhone 또는 iPhone X/8 이전 모델",
     ),
   },
@@ -182,7 +183,7 @@ const PHONE_MODELS: { id: string; status: PhoneStatus; openLockTip?: boolean; la
     label: t4(
       "US Carrier Contract Phone (AT&T / Verizon / T-Mobile still paying off)",
       "美国分期合约机（AT&T / Verizon / T-Mobile 未还清）",
-      "キャリアSIMロック端末（米国キャリア契約中・未解除の旧端末など）",
+      "SIMロック未解除（2021年9月以前のdocomo / au / SoftBank旧端末）",
       "통신사 락 걸린 단말기 (미국 AT&T / Verizon / T-Mobile 약정폰 등)",
     ),
   },
@@ -199,6 +200,7 @@ export default function EsimCalculator({ lang }: { lang: Lang }) {
   const [remoteWork, setRemoteWork] = useState<boolean>(false);
   const [needsPlus86, setNeedsPlus86] = useState<boolean>(false);
   const [downloaded, setDownloaded] = useState<boolean>(false);
+  const [showPaidForIncludedCarrier, setShowPaidForIncludedCarrier] = useState<boolean>(false);
 
   const calc = useMemo(() => {
     const base = 0.6;
@@ -210,43 +212,66 @@ export default function EsimCalculator({ lang }: { lang: Lang }) {
     // Strict, mutually exclusive real-world fixed total data tiers (NEVER recommend 30GB when 51GB needed!)
     let tierGb = 10;
     let priceRange = "$9–$15";
+    let priceRangeJa = "約1,350〜2,250円";
     let tripPrice = "$8.50";
+    let tripPriceJa = "約1,280円";
     let airaloPrice = "$18";
+    let airaloPriceJa = "約2,700円";
 
     if (rawEst <= 3) {
       tierGb = 3;
       priceRange = "$5–$8";
+      priceRangeJa = "約750〜1,200円";
       tripPrice = "$4.50";
+      tripPriceJa = "約680円";
       airaloPrice = "$8.50";
+      airaloPriceJa = "約1,280円";
     } else if (rawEst <= 5) {
       tierGb = 5;
       priceRange = "$7–$11";
+      priceRangeJa = "約1,050〜1,650円";
       tripPrice = "$6.50";
+      tripPriceJa = "約980円";
       airaloPrice = "$11.50";
+      airaloPriceJa = "約1,730円";
     } else if (rawEst <= 10) {
       tierGb = 10;
       priceRange = "$9–$15";
+      priceRangeJa = "約1,350〜2,250円";
       tripPrice = "$8.50";
+      tripPriceJa = "約1,280円";
       airaloPrice = "$18.00";
+      airaloPriceJa = "約2,700円";
     } else if (rawEst <= 20) {
       tierGb = 20;
       priceRange = "$12–$20";
+      priceRangeJa = "約1,800〜3,000円";
       tripPrice = "$11.50";
+      tripPriceJa = "約1,730円";
       airaloPrice = "$28.00";
+      airaloPriceJa = "約4,200円";
     } else if (rawEst <= 50) {
       tierGb = 50;
       priceRange = "$13–$18";
+      priceRangeJa = "約1,950〜2,700円";
       tripPrice = "$14.50";
+      tripPriceJa = "約2,180円";
       airaloPrice = "$28–$36";
+      airaloPriceJa = "約4,200〜5,400円";
     } else {
       tierGb = 100;
       priceRange = "$20–$30";
+      priceRangeJa = "約3,000〜4,500円";
       tripPrice = "$22.00";
+      tripPriceJa = "約3,300円";
       airaloPrice = "$28+ (top-up)";
+      airaloPriceJa = "約4,200円〜（追加チャージ）";
     }
 
     const homeCarrierLow = days * 10;
     const homeCarrierHigh = days * 12;
+    const jpCarrierCost = days * 980;
+    const tripDaysPick = days <= 3 ? 3 : days <= 5 ? 5 : days <= 7 ? 7 : days <= 10 ? 10 : days <= 15 ? 15 : 30;
 
     return {
       base,
@@ -256,12 +281,21 @@ export default function EsimCalculator({ lang }: { lang: Lang }) {
       isHeavy,
       tierGb,
       priceRange,
+      priceRangeJa,
       tripPrice,
+      tripPriceJa,
       airaloPrice,
+      airaloPriceJa,
       homeCarrierLow,
       homeCarrierHigh,
+      jpCarrierCost,
+      tripDaysPick,
     };
   }, [days, socialVideo, remoteWork]);
+
+  const ahamoCoversTrip = lang === "ja" && carrier === "ahamo" && days <= 15 && calc.rawEst <= 30;
+  const rakutenCoversTrip = lang === "ja" && carrier === "rakuten" && days <= 3 && calc.rawEst <= 2;
+  const jpCarrierCoversTrip = ahamoCoversTrip || rakutenCoversTrip;
 
   const showEsimCards = phoneStatus === "unlocked_esim" || phoneStatus === "us_iphone_esim_only";
   const regionLabelEn = includeHkMacau ? "Greater China (Mainland + HK/Macau)" : "Mainland China";
@@ -523,17 +557,53 @@ export default function EsimCalculator({ lang }: { lang: Lang }) {
           return (
             <div
               className={`mt-3 rounded-lg border p-3 text-xs leading-relaxed ${
-                picked.needExtraEsim
+                lang === "ja" && carrier === "rakuten" && !rakutenCoversTrip
                   ? "border-amber-200 bg-amber-50 text-amber-950"
-                  : "border-emerald-200 bg-emerald-50 text-emerald-950"
+                  : picked.needExtraEsim || (lang === "ja" && carrier === "ahamo" && !ahamoCoversTrip)
+                    ? "border-amber-200 bg-amber-50 text-amber-950"
+                    : "border-emerald-200 bg-emerald-50 text-emerald-950"
               }`}
             >
-              <span className="font-bold">
-                {picked.needExtraEsim
-                  ? tx(t4("Verdict: Buy eSIM below + keep home SIM ON (Data Roaming OFF) — ", "建议：下方买 eSIM + 原卡关漫游收短信 — ", "結論：下のeSIM追加がお得 — ", "결론: 아래 eSIM 추천 — "), lang)
-                  : tx(t4("Verdict: Built-in roaming works! — ", "结论：自带漫游可用 — ", "結論：追加eSIM不要でそのまま使える！ — ", "결론: 통신사 로밍 바로 이용 가능 — "), lang)}
-              </span>
-              {picked.advice}
+              {lang === "ja" && carrier === "ahamo" ? (
+                <div className="space-y-1.5">
+                  <div className="font-bold">
+                    {ahamoCoversTrip
+                      ? `✅ 結論：今回の${days}日間（目安約${Math.round(calc.rawEst)}GB）は追加eSIM不要！ahamoのまま無料で使えます`
+                      : `⚠️ 注意：今回の${days}日間／約${Math.round(calc.rawEst)}GBはahamo無料枠（15日間・30GB上限）を超える見込みです`}
+                  </div>
+                  <p>
+                    {ahamoCoversTrip
+                      ? "ahamoは追加申込・追加料金0円で中国でも30GB（海外利用15日間まで）高速ローミングOK。VPN不要でLINE・Google・Instagram・YouTubeがそのまま繋がります。"
+                      : "ahamoは海外で最初にデータ通信した日から15日経過すると最大128kbpsに速度制限されます（帰国まで解除不可）。16日以上の滞在または30GB超のヘビー利用は、下の中国eSIMを追加してください。"}
+                  </p>
+                  <div className="rounded bg-white/80 px-2.5 py-2 text-[11px] text-slate-800">
+                    <strong>ahamo中国直結の簡単設定（到着後10秒）：</strong>
+                    ①「設定」→「モバイル通信」→「ahamo」→「データローミング」を <strong>ON</strong> にするだけ（事前申込不要・0円）。
+                  </div>
+                </div>
+              ) : lang === "ja" && carrier === "rakuten" ? (
+                <div className="space-y-1.5">
+                  <div className="font-bold">
+                    {rakutenCoversTrip
+                      ? `✅ 結論：今回の${days}日間（目安約${Math.round(calc.rawEst)}GB）は楽天モバイルの月2GB無料枠で収まる見込みです！`
+                      : `💡 結論：今回の${days}日間（目安約${Math.round(calc.rawEst)}GB）は無料2GB枠を超える見込み — 下の低価格eSIM追加がお得です`}
+                  </div>
+                  <p>
+                    {rakutenCoversTrip
+                      ? "my 楽天モバイルで「海外ローミング（データ通信）」をONにしておけば、VPN不要でLINE・Googleがそのまま使えます。"
+                      : `楽天モバイルで追加チャージすると1GB=500円かかります。${calc.tierGb}GB固定の中国eSIM（${calc.tripPriceJa}〜）をサブ回線に追加する方がずっと割安です。`}
+                  </p>
+                </div>
+              ) : (
+                <>
+                  <span className="font-bold">
+                    {picked.needExtraEsim
+                      ? tx(t4("Verdict: Buy eSIM below + keep home SIM ON (Data Roaming OFF) — ", "建议：下方买 eSIM + 原卡关漫游收短信 — ", "結論：下のeSIM追加がお得 — ", "결론: 아래 eSIM 추천 — "), lang)
+                      : tx(t4("Verdict: Built-in roaming works! — ", "结论：自带漫游可用 — ", "結論：追加eSIM不要でそのまま使える！ — ", "결론: 통신사 로밍 바로 이용 가능 — "), lang)}
+                  </span>
+                  {picked.advice}
+                </>
+              )}
             </div>
           );
         })()}
@@ -674,7 +744,7 @@ export default function EsimCalculator({ lang }: { lang: Lang }) {
                     lang,
                   )}
                 </option>
-                {PHONE_MODELS.map((m) => (
+                {PHONE_MODELS.filter((m) => !(lang === "ja" && m.hideInJa)).map((m) => (
                   <option key={m.id} value={m.id}>
                     {tx(m.label, lang)}
                   </option>
@@ -730,53 +800,57 @@ export default function EsimCalculator({ lang }: { lang: Lang }) {
                   title: t4(
                     "Unlocked & eSIM Ready",
                     "无锁且支持 eSIM（含卡槽）",
-                    "SIMフリー＆eSIM対応（SIMスロットあり）",
+                    "SIMフリー＆eSIM対応（標準）",
                     "언락 & eSIM 지원 (유심 슬롯 포함)",
                   ),
                   sub: t4(
                     "Most EU / UK / AU / CA phones & Android flagships",
                     "绝大多数欧亚澳版 iPhone 及安卓旗舰",
-                    "日本・欧米・韓国版の最新iPhone・Android主力機種",
+                    "2021年10月以降に日本発売のiPhone・Androidは原則すべてSIMフリー",
                     "대부분의 한국·일본·유럽판 아이폰 및 갤럭시·픽셀",
                   ),
                 },
-                {
-                  id: "us_iphone_esim_only",
-                  title: t4(
-                    "US iPhone 14+ (No SIM Tray)",
-                    "美版 iPhone 14 及以后（无实体卡槽）",
-                    "米国版 iPhone 14以降（SIMトレイなし）",
-                    "미국판 iPhone 14 이상 (물리 유심 슬롯 없음)",
-                  ),
-                  sub: t4(
-                    "eSIM-only hardware bought in the United States",
-                    "美国购买的纯 eSIM 机型，机身无物理卡槽",
-                    "米国購入のeSIM専用モデル（物理SIM不可）",
-                    "미국에서 구매한 eSIM 전용 모델",
-                  ),
-                },
+                ...(lang !== "ja"
+                  ? [
+                      {
+                        id: "us_iphone_esim_only" as const,
+                        title: t4(
+                          "US iPhone 14+ (No SIM Tray)",
+                          "美版 iPhone 14 及以后（无实体卡槽）",
+                          "eSIM専用モデル（SIMトレイなし）",
+                          "미국판 iPhone 14 이상 (물리 유심 슬롯 없음)",
+                        ),
+                        sub: t4(
+                          "eSIM-only hardware bought in the United States",
+                          "美国购买的纯 eSIM 机型，机身无物理卡槽",
+                          "物理SIMスロットがないeSIM専用端末",
+                          "미국에서 구매한 eSIM 전용 모델",
+                        ),
+                      },
+                    ]
+                  : []),
                 {
                   id: "physical_only",
                   title: t4(
                     "Physical SIM Slot Only (Unlocked)",
                     "仅支持实体 SIM 卡（无锁）",
-                    "物理SIMのみ対応（SIMフリー）",
+                    "物理SIMのみ対応（eSIM非対応）",
                     "물리 유심 전용 (언락)",
                   ),
                   sub: t4(
                     "Older phones or Mainland China / HK iPhone models",
                     "较旧机型或中国大陆/港澳双卡版 iPhone",
-                    "旧モデル、または中国本土・香港版デュアルSIM機",
+                    "iPhone X / 8以前の旧機種・一部Android端末など",
                     "구형 스마트폰 또는 중국 본토·홍콩판 듀얼유심 모델",
                   ),
                 },
                 {
                   id: "carrier_locked",
-                  title: t4("Carrier Locked", "有运营商锁（合约机）", "SIMロックあり（キャリア契約機）", "통신사 락 걸림 (약정폰)"),
+                  title: t4("Carrier Locked", "有运营商锁（合约机）", "SIMロックあり（旧キャリア端末）", "통신사 락 걸림 (약정폰)"),
                   sub: t4(
                     "Still locked to AT&T, Verizon, T-Mobile, etc.",
                     "仍锁定在海外运营商合约期内",
-                    "AT&T・Verizon・T-Mobile等のロック解除前の端末",
+                    "2021年9月以前にdocomo・au・SoftBankで購入し未解除の端末",
                     "AT&T, Verizon, T-Mobile 등 해외 통신사 락 미해제 기기",
                   ),
                 },
@@ -908,7 +982,7 @@ export default function EsimCalculator({ lang }: { lang: Lang }) {
                 t4(
                   "Ordering Meituan delivery yourself, public Wi-Fi SMS login, Amap login & local calls.",
                   "自己注册美团点外卖、连公共 Wi-Fi 收验证码、高德登录及本地商家通话。",
-                  "美団（Meituan）でのフードデリバリー注文、公共Wi-FiのSMS認証、AMapログイン、現地への電話。",
+                  "美団（Meituan）でのフードデリバリー注文、公共Wi-FiのSMS認証、高徳地図（Amap）ログイン、現地への電話。",
                   "메이퇀 배달 직접 주문, 공공 와이파이 문자 인증, 고덕지도 로그인, 현지 매장 통화.",
                 ),
                 lang,
@@ -1016,7 +1090,7 @@ export default function EsimCalculator({ lang }: { lang: Lang }) {
                     t4(
                       `Est. cost: ~${calc.priceRange} USD — Save ~85% vs US/UK/AU home carrier roaming ($${calc.homeCarrierLow}–$${calc.homeCarrierHigh} for ${days} days)`,
                       `预计花费：约 ${calc.priceRange} 美元 — 比开通美/英/澳本国运营商漫游（${days} 天约 $${calc.homeCarrierLow}–$${calc.homeCarrierHigh}）立省 ~85%！`,
-                      `費用目安：約 ${calc.priceRange} USD — キャリア海外ローミング（${days}日間で$${calc.homeCarrierLow}〜$${calc.homeCarrierHigh}相当）より約85%お得！`,
+                      `費用目安：${calc.priceRangeJa} — 日本3大キャリアの海外定額（${days}日間で約${calc.jpCarrierCost.toLocaleString("en-US")}円）より大幅に節約！`,
                       `예상 비용: 약 ${calc.priceRange} USD — 통신사 해외 로밍(${days}일 기준 $${calc.homeCarrierLow}~$${calc.homeCarrierHigh}) 대비 약 85% 절약!`,
                     ),
                     lang,
@@ -1028,7 +1102,30 @@ export default function EsimCalculator({ lang }: { lang: Lang }) {
         })()}
       </div>
 
-      {/* STEP 2 OF RESULT FLOW: 2 High-Trust Matched Action Cards */}
+      {/* STEP 2 OF RESULT FLOW: 2 High-Trust Matched Action Cards (collapsed when ahamo/Rakuten covers trip!) */}
+      {jpCarrierCoversTrip && !showPaidForIncludedCarrier ? (
+        <div className="rounded-2xl border-2 border-emerald-300 bg-emerald-50/70 p-5">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <div className="text-sm font-bold text-emerald-950">
+                🎉 {carrier === "ahamo" ? "ahamo（30GB無料・15日間）" : "楽天モバイル（月2GB無料）"}で追加eSIMの購入は不要です！
+              </div>
+              <p className="mt-1 text-xs leading-relaxed text-emerald-900">
+                {carrier === "ahamo"
+                  ? `今回の${days}日間（目安約${Math.round(calc.rawEst)}GB）はahamoの海外ローミング無料枠内で収まります。現地到着後、「設定」→「モバイル通信」→「データローミング」をONにするだけでVPN不要でLINE・Googleが使えます。`
+                  : `今回の${days}日間（目安約${Math.round(calc.rawEst)}GB）は楽天モバイルの月2GB無料枠で十分カバーできます。出発前にmy 楽天モバイルで海外ローミングをONにしておきましょう。`}
+              </p>
+            </div>
+            <button
+              type="button"
+              onClick={() => setShowPaidForIncludedCarrier(true)}
+              className="shrink-0 rounded-lg border border-emerald-400 bg-white px-3.5 py-2 text-xs font-semibold text-emerald-900 hover:bg-emerald-100"
+            >
+              念のため予備eSIMプランも見る ▾
+            </button>
+          </div>
+        </div>
+      ) : (
       <div className="rounded-2xl border border-amber-200 bg-gradient-to-br from-amber-50/60 to-white p-5">
         <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center gap-2">
@@ -1106,7 +1203,7 @@ export default function EsimCalculator({ lang }: { lang: Lang }) {
                         )}
                   </span>
                   <span className="text-sm font-extrabold text-slate-900">
-                    ~{calc.tripPrice} USD ({calc.tierGb}GB)
+                    {lang === "ja" ? `${calc.tripPriceJa}（${calc.tierGb}GB）` : `~${calc.tripPrice} USD (${calc.tierGb}GB)`}
                   </span>
                 </div>
 
@@ -1145,10 +1242,10 @@ export default function EsimCalculator({ lang }: { lang: Lang }) {
                   </span>{" "}
                   {tx(
                     t4(
-                      `Pick [${days <= 10 ? "10 Days" : days <= 15 ? "15 Days" : "30 Days"}] + select [Total ${calc.tierGb}GB] Fixed Data (do NOT pick the default 1GB/day or 2GB/day daily-reset tab!). QR code arrives by email.`,
-                      `天数选 [${days <= 10 ? "10 天" : days <= 15 ? "15 天" : "30 天"}]；流量请认准点选 [Total ${calc.tierGb}GB] 固定总量（不要选默认 1GB/day 或 2GB/day 每日重置款！）。下单后二维码发邮箱。`,
-                      `日数は「${days <= 10 ? "10日間" : days <= 15 ? "15日間" : "30日間"}」、容量は「Total ${calc.tierGb}GB」固定総容量を選択してください（初期選択の1GB/日・2GB/日リセット型は避けましょう）。購入後メールでQRが届きます。`,
-                      `기간은 [${days <= 10 ? "10일" : days <= 15 ? "15일" : "30일"}], 데이터는 [Total ${calc.tierGb}GB] 고정 총용량 탭을 선택하세요(기본 1GB/일·2GB/일 리셋형 선택 금지!). 결제 후 이메일로 QR 코드가 발송됩니다.`,
+                      `Pick [${calc.tripDaysPick} Days] + select [Total ${calc.tierGb}GB] Fixed Data (do NOT pick the default 1GB/day or 2GB/day daily-reset tab!). QR code arrives by email.`,
+                      `天数选 [${calc.tripDaysPick} 天]；流量请认准点选 [Total ${calc.tierGb}GB] 固定总量（不要选默认 1GB/day 或 2GB/day 每日重置款！）。下单后二维码发邮箱。`,
+                      `日数は「${calc.tripDaysPick}日間」、容量は「Total ${calc.tierGb}GB」固定総容量を選択してください（初期選択の1GB/日・2GB/日リセット型は避けましょう）。購入後メールでQRが届きます。`,
+                      `기간은 [${calc.tripDaysPick}일], 데이터는 [Total ${calc.tierGb}GB] 고정 총용량 탭을 선택하세요(기본 1GB/일·2GB/일 리셋형 선택 금지!). 결제 후 이메일로 QR 코드가 발송됩니다.`,
                     ),
                     lang,
                   )}
@@ -1189,7 +1286,9 @@ export default function EsimCalculator({ lang }: { lang: Lang }) {
                       lang,
                     )}
                   </span>
-                  <span className="text-sm font-extrabold text-slate-900">~{calc.airaloPrice} USD</span>
+                  <span className="text-sm font-extrabold text-slate-900">
+                    {lang === "ja" ? calc.airaloPriceJa : `~${calc.airaloPrice} USD`}
+                  </span>
                 </div>
 
                 <div className="mt-2.5 text-base font-bold text-slate-900">
@@ -1448,6 +1547,7 @@ export default function EsimCalculator({ lang }: { lang: Lang }) {
           </div>
         )}
       </div>
+      )}
 
       {/* STEP 3 OF RESULT FLOW: Offline Cabin Activation 3-Step Card + 1-Click PNG Wallpaper Download */}
       <div className="rounded-2xl border border-slate-200 bg-white p-5">

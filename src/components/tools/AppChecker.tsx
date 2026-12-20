@@ -14,18 +14,25 @@ import {
   XCircle,
 } from "lucide-react";
 import { L, Lang, t4, tx } from "@/lib/i18n";
+import { JaText } from "@/components/JaText";
 
 type AppCategory = "messaging" | "social" | "maps" | "ai" | "finance";
 type Status = "works" | "partial" | "blocked";
 
 interface AppEntry {
   id: string;
-  name: string;
+  name: string | L;
   category: AppCategory;
   roamingStatus: Status;
   wifiStatus: Status;
   hkIpWarning?: boolean;
   bankGovWarning?: boolean;
+  /** Optional priority order for /ja (lower = higher on page) */
+  jaRank?: number;
+  /** Hide on /ja if irrelevant to Japanese users */
+  hideInJa?: boolean;
+  /** Show only on /ja (Japan-specific services) */
+  jaOnly?: boolean;
   roamingNote: L;
   wifiNote: L;
   alternative?: L;
@@ -324,31 +331,194 @@ const APPS: AppEntry[] = [
     id: "line",
     name: "LINE",
     category: "messaging",
+    jaRank: 1,
     roamingStatus: "works",
     wifiStatus: "blocked",
     roamingNote: t4(
       "Works normally for messages, stickers, and calls via international roaming eSIM.",
       "国际漫游 eSIM 下可正常收发消息、贴图与通话。",
-      "国際ローミングeSIMならトーク・スタンプ・通話とも通常通り利用可能。",
+      "国際ローミングeSIM（またはahamo・楽天ローミング）ならトーク・スタンプ・通話とも通常通り利用可能。",
       "로밍 eSIM으로 메시지·스티커·통화 정상 작동."
     ),
     wifiNote: t4(
       "Cannot connect on direct local Wi-Fi.",
       "直连本地 Wi-Fi 无法连接。",
-      "現地直接Wi-Fiでは接続不可。",
+      "ホテルや街の現地Wi-Fiでは接続不可。",
       "현지 직결 Wi-Fi 연결 불가."
     ),
     alternative: t4(
       "WeChat (for local contacts) + international roaming eSIM for family LINE chats",
       "当地联络用微信，与日本/台湾亲友联络保持漫游 eSIM 在线",
-      "現地連絡はWeChat、家族とのLINEはローミングeSIMを維持",
+      "現地連絡はWeChat、日本の家族・友人とのLINEはローミングeSIMを維持",
       "현지 연락은 위챗, 지인 LINE 연락은 로밍 eSIM 유지"
+    ),
+  },
+  {
+    id: "paypay",
+    name: "PayPay",
+    category: "finance",
+    jaRank: 2,
+    jaOnly: true,
+    roamingStatus: "blocked",
+    wifiStatus: "blocked",
+    roamingNote: t4(
+      "Cannot pay at Mainland China shops.",
+      "中国内地商户不支持 PayPay 扫码付款。",
+      "残高確認はローミングeSIMで開けますが、中国本土の店頭QR決済には使えません（Alipay+は訪日客向けのみ）。",
+      "중국 본토 가맹점 결제 미지원."
+    ),
+    wifiNote: t4(
+      "Cannot pay at Mainland China shops.",
+      "中国内地商户不支持 PayPay。",
+      "中国本土の店頭決済には非対応。",
+      "중국 본토 결제 불가."
+    ),
+    alternative: t4(
+      "Alipay or WeChat Pay linked to your Japanese Visa / Mastercard / JCB",
+      "支付宝或微信支付绑卡",
+      "Alipay（アリペイ）または WeChat Pay に日本のVisa・Mastercard・JCBを紐づけて利用",
+      "알리페이·위챗페이 해외카드 연동"
+    ),
+  },
+  {
+    id: "yahoo-japan",
+    name: "Yahoo! JAPAN",
+    category: "ai",
+    jaRank: 5,
+    jaOnly: true,
+    roamingStatus: "works",
+    wifiStatus: "partial",
+    roamingNote: t4(
+      "Works normally on roaming eSIM / ahamo.",
+      "国际漫游 eSIM 下可正常访问。",
+      "ローミングeSIMやahamo・楽天モバイルならニュース・天気・メール・乗換案内が通常通り使えます。",
+      "로밍 eSIM으로 정상 이용."
+    ),
+    wifiNote: t4(
+      "Slow or partially blocked on local Wi-Fi.",
+      "本地 Wi-Fi 下加载缓慢或部分服务受限。",
+      "現地Wi-Fiでは表示が非常に遅いか、一部サービスが開けないことがあります。",
+      "현지 Wi-Fi에서 느리거나 일부 제한."
+    ),
+    alternative: t4(
+      "Use roaming eSIM or Bing",
+      "使用漫游 eSIM 或 Bing",
+      "日本向け情報チェックはローミングeSIM回線のまま閲覧するのが確実",
+      "로밍 eSIM 이용 권장"
+    ),
+  },
+  {
+    id: "x-twitter",
+    name: "X (Twitter)",
+    category: "social",
+    jaRank: 4,
+    roamingStatus: "works",
+    wifiStatus: "blocked",
+    roamingNote: t4(
+      "Works smoothly for browsing & posting on international roaming eSIM.",
+      "国际漫游 eSIM 下可正常浏览和发帖。",
+      "ローミングeSIMやahamoならタイムライン閲覧・ポスト・DMとも快適に利用可能。",
+      "로밍 eSIM에서 정상 이용 가능."
+    ),
+    wifiNote: t4(
+      "Blocked on direct hotel or café Wi-Fi.",
+      "直连酒店或咖啡馆本地 Wi-Fi 无法连接。",
+      "ホテルやカフェの現地直接Wi-Fiでは利用不可。",
+      "현지 직결 Wi-Fi 차단."
+    ),
+    alternative: t4(
+      "Xiaohongshu / RedNote for live China travel updates",
+      "小红书查看当地实时旅游动态",
+      "現地のリアルタイム観光・混雑情報は小紅書（RedNote）が便利",
+      "현지 실시간 정보는 샤오홍슈 활용"
+    ),
+  },
+  {
+    id: "rakuten-pay",
+    name: t4("Rakuten Market / Rakuten Pay", "乐天市场 / 乐天支付", "楽天市場・楽天ペイ", "라쿠텐 마켓 · 라쿠텐 페이"),
+    category: "finance",
+    jaRank: 11,
+    jaOnly: true,
+    roamingStatus: "partial",
+    wifiStatus: "blocked",
+    roamingNote: t4(
+      "Shopping works on roaming eSIM, but Rakuten Pay cannot pay Chinese QR codes.",
+      "漫游可浏览乐天，但乐天支付不支持扫中国门店码。",
+      "楽天市場の閲覧はローミングeSIMでOK。ただし楽天ペイで中国店頭のQR決済はできません。",
+      "로밍으로 쇼핑 열람 가능, 중국 매장 결제 불가."
+    ),
+    wifiNote: t4(
+      "May fail to load on local Wi-Fi.",
+      "本地 Wi-Fi 下可能加载失败。",
+      "現地Wi-Fiでは読み込み失敗やセキュリティ確認が出やすい。",
+      "현지 Wi-Fi에서 접속 제한 가능."
+    ),
+    alternative: t4(
+      "Link your Rakuten Card inside Alipay / WeChat Pay (carry a backup card too)",
+      "在支付宝/微信绑定乐天卡并备一张副卡",
+      "楽天カード（Visa/MC/JCB）をAlipay・WeChat Payに登録（不正検知対策に別会社の予備カードも必須）",
+      "알리페이·위챗페이에 카드 등록"
+    ),
+  },
+  {
+    id: "mobile-suica",
+    name: t4("Mobile Suica / PASMO", "Suica / PASMO 交通卡", "モバイルSuica・PASMO", "모바일 스이카 · 파스모"),
+    category: "maps",
+    jaRank: 9,
+    jaOnly: true,
+    roamingStatus: "blocked",
+    wifiStatus: "blocked",
+    roamingNote: t4(
+      "FeliCa IC cards do not work on Chinese metro gates.",
+      "日本 FeliCa 交通卡无法在中国地铁刷闸。",
+      "中国の地下鉄・バス改札は規格（FeliCa非対応）が異なるため、モバイルSuica・PASMOは使えません。",
+      "중국 지하철 개찰구에서 사용 불가."
+    ),
+    wifiNote: t4(
+      "Not supported on Chinese transit.",
+      "中国公共交通不支持。",
+      "中国本土の交通機関では利用不可。",
+      "중국 대중교통 미지원."
+    ),
+    alternative: t4(
+      "Alipay Transport QR or tap foreign Visa/Mastercard/JCB in Beijing & Shanghai",
+      "支付宝出行乘车码或京沪直接拍外卡",
+      "Alipay内の「Transport」乗車QR（全49都市対応）、または北京・上海はVisa/MC/JCBタッチ決済で改札通過OK",
+      "알리페이 교통 QR 또는 해외카드 태그"
+    ),
+  },
+  {
+    id: "tabelog",
+    name: "食べログ",
+    category: "maps",
+    jaRank: 12,
+    jaOnly: true,
+    roamingStatus: "partial",
+    wifiStatus: "blocked",
+    roamingNote: t4(
+      "Opens on roaming eSIM, but covers Japan only (almost no Mainland China listings).",
+      "漫游可打开，但几乎不收录中国内地餐厅。",
+      "ローミングeSIMで開けますが、中国本土の店舗情報はほぼ未掲載です。",
+      "로밍으로 열리나 중국 본토 식당 정보 없음."
+    ),
+    wifiNote: t4(
+      "Slow or unavailable on local Wi-Fi.",
+      "本地 Wi-Fi 加载慢或不可用。",
+      "現地Wi-Fiでは読み込み不可・遅延あり。",
+      "현지 Wi-Fi 접속 불가."
+    ),
+    alternative: t4(
+      "Dianping (大衆点評) or AMap Global reviews",
+      "大众点评或高德地图门店评分",
+      "中国版食べログ「大衆点評（Dianping）」または「高徳地図（Amap）」の口コミ評価が最強",
+      "대중점평 또는 고덕지도 맛집 리뷰"
     ),
   },
   {
     id: "kakaotalk",
     name: "KakaoTalk",
     category: "messaging",
+    hideInJa: true,
     roamingStatus: "works",
     wifiStatus: "partial",
     roamingNote: t4(
@@ -422,8 +592,14 @@ const APPS: AppEntry[] = [
   },
   {
     id: "foreign-banking",
-    name: "Foreign Banking Apps",
+    name: t4(
+      "Foreign Banking Apps",
+      "海外手机银行 App",
+      "日本の銀行アプリ（メガバンク・ネット銀行）",
+      "한국·해외 은행 앱"
+    ),
     category: "finance",
+    jaRank: 15,
     roamingStatus: "partial",
     wifiStatus: "partial",
     bankGovWarning: true,
@@ -448,15 +624,21 @@ const APPS: AppEntry[] = [
   },
   {
     id: "gov-auth",
-    name: "Government Auth Apps",
+    name: t4(
+      "Government Auth Apps",
+      "海外政务认证 App",
+      "行政認証アプリ（マイナポータル等）",
+      "공공 인증 앱 (PASS·정부24 등)"
+    ),
     category: "finance",
+    jaRank: 16,
     roamingStatus: "partial",
     wifiStatus: "partial",
     bankGovWarning: true,
     roamingNote: t4(
       "Apps like Singpass, MyGov, ID.me, or Korean PASS/Joint Cert may block foreign IPs or require home SIM SMS.",
       "如 Singpass、MyGov、ID.me、韩国 PASS/공동인증서 等政务应用可能限制境外 IP 或依赖本国短信验证。",
-      "マイナポータル・Singpass・ID.me等は海外IP制限や自国SIM認証が必要な場合あり。",
+      "マイナポータル・e-Tax・ねんきんネット等の行政アプリは海外IP制限や日本SIMのSMS認証が必要な場合があります。",
       "PASS·정부24·Singpass·ID.me 등 공공 인증 앱은 해외 IP 차단 또는 본국 SMS 인증 필요."
     ),
     wifiNote: t4(
@@ -493,8 +675,9 @@ const APPS: AppEntry[] = [
   },
   {
     id: "food-delivery",
-    name: "Uber Eats / DoorDash",
+    name: t4("Uber Eats / DoorDash", "Uber Eats / DoorDash 外卖", "Uber Eats（フード配達）", "Uber Eats / 배달앱"),
     category: "maps",
+    jaRank: 14,
     roamingStatus: "blocked",
     wifiStatus: "blocked",
     roamingNote: t4(
@@ -522,7 +705,7 @@ const U = {
   searchPh: t4(
     "Search an app (e.g. WhatsApp, TikTok, ChatGPT, Google Maps, Banking)…",
     "搜索应用名称（如 WhatsApp、TikTok、ChatGPT、Google Maps、银行）…",
-    "アプリを検索（例：WhatsApp、TikTok、ChatGPT、Googleマップ、銀行）…",
+    "アプリを検索（例：LINE、Googleマップ、PayPay、Instagram）…",
     "앱 검색 (예: WhatsApp, TikTok, ChatGPT, 구글 지도, 은행)…"
   ),
   hkBannerTitle: t4(
@@ -534,7 +717,7 @@ const U = {
   hkBannerBody: t4(
     "International roaming eSIMs let you use WhatsApp, Instagram, Gmail & YouTube directly in China without switching networks. However, TikTok, ChatGPT, and Claude geo-block Hong Kong IP addresses — always pick an eSIM routed through Singapore (or Japan/US).",
     "使用国际漫游 eSIM 在中国无需切换网络即可直接使用 WhatsApp、Instagram、Gmail 和 YouTube。但 TikTok、ChatGPT 和 Claude 会屏蔽香港 IP——务必选择经新加坡（或日本/美国）路由的国际漫游 eSIM。",
-    "国際ローミングeSIMなら、WhatsApp・Instagram・Gmail・YouTubeが中国でもそのまま使えます。ただしTikTok・ChatGPT・Claudeは香港IPをブロックするため、シンガポール（または日本・米国）経由のeSIMを選びましょう。",
+    "国際ローミングeSIMなら、LINE・Instagram・Gmail・YouTubeが中国でもそのまま使えます。ただしTikTok・ChatGPT・Claudeは香港IPをブロックするため、シンガポール（または日本・米国）経由のeSIMを選びましょう。",
     "해외 로밍 eSIM을 쓰면 중국에서도 WhatsApp·인스타그램·Gmail·유튜브를 바로 쓸 수 있습니다. 단, TikTok·ChatGPT·Claude는 홍콩 IP를 차단하므로 반드시 싱가포르(또는 일본·미국) 라우팅 eSIM을 선택하세요."
   ),
   colRoaming: t4("Roaming eSIM (SG Route)", "国际漫游 eSIM（新加坡）", "ローミングeSIM（SG経由）", "로밍 eSIM (싱가포르)"),
@@ -552,26 +735,26 @@ const U = {
   localPackTitle: t4("5 Must-Install China Backup Apps (Work on Any Local Wi-Fi)", "5 款必装中国本地备用 App（直连本地 Wi-Fi 秒开）", "現地Wi-Fiでそのまま使える必須中国アプリ5選", "현지 Wi-Fi에서도 바로 되는 중국 필수 대체 앱 5가지"),
 };
 
-const LOCAL_BACKUPS: { name: string; role: L }[] = [
+const LOCAL_BACKUPS: { name: L; role: L }[] = [
   {
-    name: "AMap Global (高德国际版)",
-    role: t4("Accurate English maps, metro exits & walking routes", "英文精准地图、地铁出入口与步行导航", "英語対応の正確な地図・地下鉄出口・徒歩ルート", "정확한 영문 지도·지하철 출구·도보 길찾기"),
+    name: t4("AMap Global (高德国际版)", "高德地图国际版 (AMap)", "高徳地図（AMap 国際版）", "고덕지도 글로벌 (AMap)"),
+    role: t4("Accurate English maps, metro exits & walking routes", "英文精准地图、地铁出入口与步行导航", "英語・日本語検索対応の正確な地図・地下鉄出口・徒歩ルート", "정확한 영문 지도·지하철 출구·도보 길찾기"),
   },
   {
-    name: "Apple Maps (iPhone)",
+    name: t4("Apple Maps (iPhone)", "苹果地图 (iPhone)", "Appleマップ（iPhone標準）", "Apple 지도 (아이폰 기본)"),
     role: t4("Zero-offset China maps built right into iOS", "iOS 原生零偏移中国地图与公交导航", "iOS標準で位置ズレなしの中国地図", "iOS 기본 탑재·GPS 오차 없는 중국 지도"),
   },
   {
-    name: "DiDi (inside Alipay)",
-    role: t4("English ride-hailing with foreign card payment", "支付宝内全英文打车，直接外卡扣款", "Alipay内で英語配車＆海外カード決済", "알리페이 내 영문 택시 호출·해외카드 결제"),
+    name: t4("DiDi (inside Alipay)", "滴滴出行（支付宝小程序）", "DiDi（Alipay内ミニアプリ）", "디디 택시 (알리페이 미니앱)"),
+    role: t4("English ride-hailing with foreign card payment", "支付宝内全英文打车，直接外卡扣款", "Alipay内で配車＆海外カード決済（中国番号不要）", "알리페이 내 영문 택시 호출·해외카드 결제"),
   },
   {
-    name: "DeepSeek",
-    role: t4("Fast AI assistant on local Wi-Fi for menus & travel Q&A", "本地 Wi-Fi 直连 AI，翻译菜单与问答超快", "現地Wi-Fiで使えるAI（メニュー翻訳・相談）", "현지 Wi-Fi 직결 AI (메뉴 번역·여행 질문)"),
+    name: t4("DeepSeek", "DeepSeek AI", "DeepSeek（中国発AI）", "DeepSeek AI"),
+    role: t4("Fast AI assistant on local Wi-Fi for menus & travel Q&A", "本地 Wi-Fi 直连 AI，翻译菜单与问答超快", "現地Wi-Fiでそのまま使えるAI（メニュー翻訳・旅行相談）", "현지 Wi-Fi 직결 AI (메뉴 번역·여행 질문)"),
   },
   {
-    name: "Ele.me (inside Alipay)",
-    role: t4("Food & convenience delivery to hotel lobby with auto-translate", "支付宝内点外卖送到酒店大堂，自带翻译", "Alipay内でホテルへフード配達（自動翻訳付）", "알리페이 내 음식·편의점 배달 (자동 번역)"),
+    name: t4("Ele.me (inside Alipay)", "饿了么（支付宝外卖）", "Ele.me 餓了麼（Alipay内フード配達）", "어러머 Ele.me (알리페이 배달)"),
+    role: t4("Food & convenience delivery to hotel lobby with auto-translate", "支付宝内点外卖送到酒店大堂，自带翻译", "Alipay内でホテルロビーへ出前注文（自動翻訳付）", "알리페이 내 음식·편의점 배달 (자동 번역)"),
   },
 ];
 
@@ -606,19 +789,54 @@ export default function AppChecker({ lang }: { lang: Lang }) {
   const [cat, setCat] = useState<"all" | AppCategory>("all");
   const [onlyWarnings, setOnlyWarnings] = useState(false);
 
+  const getAppName = (a: AppEntry) => (typeof a.name === "string" ? a.name : T(a.name));
+
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return APPS.filter((a) => {
+    const list = APPS.filter((a) => {
+      if (lang === "ja" && a.hideInJa) return false;
+      if (lang !== "ja" && a.jaOnly) return false;
       if (cat !== "all" && a.category !== cat) return false;
       if (onlyWarnings && !a.hkIpWarning && !a.bankGovWarning) return false;
       if (!q) return true;
+      const appName = typeof a.name === "string" ? a.name : T(a.name);
       return (
-        a.name.toLowerCase().includes(q) ||
+        appName.toLowerCase().includes(q) ||
         T(a.roamingNote).toLowerCase().includes(q) ||
         T(a.wifiNote).toLowerCase().includes(q) ||
         (a.alternative && T(a.alternative).toLowerCase().includes(q))
       );
     });
+    if (lang === "ja") {
+      const jaOrder: Record<string, number> = {
+        line: 1,
+        "google-maps": 2,
+        instagram: 3,
+        "x-twitter": 4,
+        paypay: 5,
+        "yahoo-japan": 6,
+        "google-search": 7,
+        youtube: 8,
+        gmail: 9,
+        chatgpt: 10,
+        "apple-maps": 11,
+        "mobile-suica": 12,
+        "rakuten-pay": 13,
+        tabelog: 14,
+        uber: 15,
+        "food-delivery": 16,
+        "foreign-banking": 17,
+        "gov-auth": 18,
+        tiktok: 19,
+        whatsapp: 20,
+        deepseek: 21,
+        claude: 22,
+        netflix: 23,
+        spotify: 24,
+      };
+      return [...list].sort((a, b) => (jaOrder[a.id] ?? 99) - (jaOrder[b.id] ?? 99));
+    }
+    return list;
   }, [query, cat, onlyWarnings, lang]);
 
   return (
@@ -694,7 +912,9 @@ export default function AppChecker({ lang }: { lang: Lang }) {
             >
               {/* Header */}
               <div className="flex flex-wrap items-center justify-between gap-2">
-                <h3 className="text-base font-bold text-slate-900">{app.name}</h3>
+                <h3 className="text-base font-bold text-slate-900">
+                  <JaText text={getAppName(app)} lang={lang} />
+                </h3>
                 <div className="flex flex-wrap gap-1.5">
                   {app.hkIpWarning && (
                     <span className="inline-flex items-center gap-1 rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-bold text-amber-800">
@@ -715,8 +935,8 @@ export default function AppChecker({ lang }: { lang: Lang }) {
               <div className="mt-3 grid grid-cols-2 gap-2.5">
                 <div className="rounded-lg border border-slate-200 bg-slate-50 p-3">
                   <div className="flex items-center gap-1 text-[11px] font-semibold text-slate-500">
-                    <Smartphone className="h-3.5 w-3.5 text-slate-400" />
-                    {T(U.colRoaming)}
+                    <Smartphone className="h-3.5 w-3.5 shrink-0 text-slate-400" />
+                    <JaText text={T(U.colRoaming)} lang={lang} />
                   </div>
                   <div className="mt-1.5">
                     <StatusPill status={app.roamingStatus} lang={lang} />
@@ -726,8 +946,8 @@ export default function AppChecker({ lang }: { lang: Lang }) {
 
                 <div className="rounded-lg border border-slate-200 bg-slate-50 p-3">
                   <div className="flex items-center gap-1 text-[11px] font-semibold text-slate-500">
-                    <Wifi className="h-3.5 w-3.5 text-slate-400" />
-                    {T(U.colWifi)}
+                    <Wifi className="h-3.5 w-3.5 shrink-0 text-slate-400" />
+                    <JaText text={T(U.colWifi)} lang={lang} />
                   </div>
                   <div className="mt-1.5">
                     <StatusPill status={app.wifiStatus} lang={lang} />
@@ -769,8 +989,10 @@ export default function AppChecker({ lang }: { lang: Lang }) {
         </h2>
         <div className="mt-3 grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
           {LOCAL_BACKUPS.map((item) => (
-            <div key={item.name} className="rounded-lg border border-slate-100 bg-slate-50 p-3">
-              <div className="text-sm font-bold text-slate-900">{item.name}</div>
+            <div key={item.name.en} className="rounded-lg border border-slate-100 bg-slate-50 p-3">
+              <div className="text-sm font-bold text-slate-900">
+                <JaText text={T(item.name)} lang={lang} />
+              </div>
               <div className="mt-1 text-xs leading-relaxed text-slate-600">{T(item.role)}</div>
             </div>
           ))}

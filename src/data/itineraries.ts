@@ -613,7 +613,7 @@ export const ITINERARIES: ItineraryPlan[] = [
     summary: t4(
       "Built for a Friday-evening to Sunday-night weekend getaway: The Bund skyline, Yu Garden, Former French Concession cafes and Xintiandi with zero wasted transit.",
       "专为周五晚出发、周日晚返程的 2 晚 3 天短途打造：外滩夜景、豫园、武康路咖啡与新天地高效串联。",
-      "金曜夜発・日曜夜帰国の2泊3日に最適！外灘の夜景、豫園、旧フランス租界カフェ、新天地を無駄なく巡ります。",
+      "東京・大阪から直行便で約3時間！金曜夜発・日曜夜帰国の2泊3日に最適。外灘の夜景、豫園、旧フランス租界カフェ、新天地を無駄なく巡ります。",
       "금요일 퇴근 후 출발해 일요일 밤 돌아오는 한국인 최애 2박 3일 상하이 주말 코스! 와이탄 야경, 예원, 임시정부 청사, 우캉루 감성 카페까지 알차게 담았습니다."
     ),
     budget: t4(
@@ -638,7 +638,7 @@ export const ITINERARIES: ItineraryPlan[] = [
     summary: t4(
       "The sweet spot for a 3-night/4-day short break: pair Shanghai's skyline and French Concession with a 25-minute bullet train escape to Suzhou's classical gardens.",
       "3 晚 4 天黄金节奏：上海外滩摩天楼 + 法租界街拍 + 高铁 25 分钟打卡苏州园林与江南水乡。",
-      "3泊4日の王道バランス。上海の摩天楼とカフェ街に加え、高速鉄道25分で蘇州の古典庭園・水郷も楽しめます。",
+      "東京・大阪発の3連休＋有給1日に最適な3泊4日。上海の摩天楼とカフェ街に加え、高速鉄道25分で蘇州の古典庭園・水郷も楽しめます。",
       "연차 하루만 쓰면 딱 좋은 3박 4일 상하이 완벽 일정! 와이탄·예원·신천지에 더해 고속철 25분 거리의 주가각·쑤저우 수향마을까지 여유롭게 다녀옵니다."
     ),
     budget: t4(

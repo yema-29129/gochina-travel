@@ -3,7 +3,7 @@
 import { useMemo, useState } from "react";
 import { AlertTriangle, CheckCircle2, CreditCard, Maximize2, ShieldAlert } from "lucide-react";
 import { Lang, t4, tx } from "@/lib/i18n";
-import { formatCurrencyAmount, formatKRW } from "@/lib/format";
+import { formatCNY, formatCurrencyAmount, formatExchangeRate, formatJPY, formatKRW } from "@/lib/format";
 import { AffiliateBox } from "@/components/AffiliateBox";
 import { ShowCard, useShowCard } from "@/components/ShowCard";
 import { HelpContactCard } from "@/components/HelpContactCard";
@@ -29,12 +29,12 @@ const CURRENCIES: Currency[] = [
 ];
 
 const PRESETS = [
-  { amount: 18, label: t4("¥18 Metro / Bike", "¥18 地铁/单车", "¥18 地下鉄・シェア自転車", "¥18 지하철·공유자전거") },
-  { amount: 145, label: t4("¥145 Dim Sum", "¥145 早茶", "¥145 飲茶・ランチ", "¥145 딤섬·식사") },
-  { amount: 200, label: t4("¥200 Exact Limit", "¥200 刚好免手续费", "¥200 手数料無料の上限", "¥200 수수료 무료 한도") },
-  { amount: 205, label: t4("¥205 Hotpot (Trap!)", "¥205 火锅（触发坑！）", "¥205 火鍋（3%課金の罠！）", "¥205 훠궈 (수수료 주의!)") },
-  { amount: 553, label: t4("¥553 Bullet Train", "¥553 高铁票", "¥553 高速鉄道チケット", "¥553 고속열차 표") },
-  { amount: 1500, label: t4("¥1,500 Hotel", "¥1,500 酒店房费", "¥1,500 ホテル宿泊費", "¥1,500 호텔 숙박비") },
+  { amount: 18, label: t4("¥18 Metro / Bike", "¥18 地铁/单车", "18元 地下鉄・自転車", "¥18 지하철·공유자전거") },
+  { amount: 145, label: t4("¥145 Dim Sum", "¥145 早茶", "145元 飲茶・ランチ", "¥145 딤섬·식사") },
+  { amount: 200, label: t4("¥200 Exact Limit", "¥200 刚好免手续费", "200元 手数料無料上限", "¥200 수수료 무료 한도") },
+  { amount: 205, label: t4("¥205 Hotpot (Trap!)", "¥205 火锅（触发坑！）", "205元 火鍋（3%の罠！）", "¥205 훠궈 (수수료 주의!)") },
+  { amount: 553, label: t4("¥553 Bullet Train", "¥553 高铁票", "553元 新幹線チケット", "¥553 고속열차 표") },
+  { amount: 1500, label: t4("¥1,500 Hotel", "¥1,500 酒店房费", "1,500元 ホテル宿泊費", "¥1,500 호텔 숙박비") },
 ];
 
 type FtfMode = "zero" | "standard" | "custom";
@@ -110,7 +110,7 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
         t4(
           `Hello! Foreign cards are charged a 3% fee for single payments over ¥200. Could you please split this into ${calc.k} QR scans (${calc.splitParts.map((x) => `¥${x}`).join(" + ")})? Thank you very much!`,
           `您好！外国银行卡单笔超过 200 元会被收 3% 手续费，请问可以帮我拆成 ${calc.k} 笔扫码付款吗？（${amountsZh}）非常感谢！`,
-          `すみません！海外カードは1回200元を超えると3%の手数料がかかるため、${calc.k}回に分けてQR決済させていただいてもよろしいでしょうか？（例：${calc.splitParts.map((x) => `¥${x}`).join(" + ")}）よろしくお願いします！`,
+          `すみません！海外カードは1回200元を超えると3%の手数料がかかるため、${calc.k}回に分けてQR決済させていただいてもよろしいでしょうか？（例：${calc.splitParts.map((x) => `${x}元`).join(" + ")}）よろしくお願いします！`,
           `안녕하세요! 해외 카드는 1회 200위안 초과 시 3% 수수료가 붙어서요. 혹시 ${calc.k}번으로 나누어 QR 결제해도 될까요? (예: ${calc.splitParts.map((x) => `¥${x}`).join(" + ")}) 감사합니다!`
         ),
         lang,
@@ -120,7 +120,7 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
 
   return (
     <div className="space-y-6">
-      <ShowCard content={showCard.content} close={showCard.close} />
+      <ShowCard content={showCard.content} close={showCard.close} lang={lang} />
 
       {/* On /ko, surface the ¥200 Fee Calculator ABOVE the fold before the long visual tutorial */}
       {lang !== "ko" && <PaymentSetupTutorial lang={lang} />}
@@ -146,7 +146,7 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
                 t4(
                   "1) Link TWO cards from different banks (e.g., Chase Sapphire Visa + Apple Card/Capital One Mastercard) in BOTH Alipay and WeChat Pay—if one bank's fraud filter triggers, switch instantly. 2) Keep your US SIM turned ON (Data Roaming OFF) so bank 3D Secure SMS alerts arrive. 3) Street stalls using personal QR codes CANNOT accept foreign cards—always carry ¥300–¥500 (~$45–$70) cash as backup.",
                   "1）在支付宝和微信同时绑定两张不同银行的外卡（如 Visa + Mastercard），一张触发风控立刻切换；2）保持本国卡开机（关闭数据漫游）接收银行 3D Secure 短信验证码；3）街边小摊若只挂个人收款码无法扫外卡，务必随身备 ¥300–¥500 现金兜底。",
-                  "1）JCBカードもAlipay・WeChatPayに登録可能ですが、楽天カードや三井住友NL等は不正検知で一時ロックされることがあります。必ずVisa/Mastercardと2枚持ち（またはWiseデビット併用）を推奨。2）日本のカード会社は別途2.2%〜3.85%の海外事務手数料がかかるため、下の計算機で「カスタム」に入れて実質コストを確認できます。3）個人QR屋台用に現金300〜500元も携行を。",
+                  "1）JCBカードもAlipay・WeChatPayに登録可能ですが、楽天カードや三井住友NL等は不正検知で一時ロックされることがあります。必ずVisa/Mastercardと2枚持ち（またはWiseデビット併用）を推奨。2）日本のカード会社は別途2.2%〜3.85%の海外事務手数料がかかるため、下の計算機で「手動設定 (%)」を選んで実質コストを確認できます。3）個人QR屋台用に現金300〜500元も携行を。",
                   "1）네이버페이·카카오페이 앱에서 Alipay+ 로고가 있는 중국 가맹점 QR을 바로 결제할 수 있습니다(유니온페이/알리페이플러스 제휴). 단, 소규모 식당·택시까지 100% 커버하려면 알리페이·위챗페이에 트래블월렛·트래블로그·쏠트래블(해외수수료 0%!) 카드를 등록해 두는 것이 가장 확실합니다. 2）건당 200위안 초과 시 3% 수수료가 붙으므로 아래 계산기에서 분할결제 금액을 확인하세요. 3）노점상 개인 QR 대비 현금 300~500위안 지참 필수!",
                 ),
                 lang,
@@ -164,7 +164,7 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
             t4(
               "PART 3 · ¥200 FEE & DCC CALCULATOR",
               "第三部分 · 200 元手续费、银行货转费与 DCC 计算器",
-              "PART 3 · 200元手数料・海外事務手数料＆DCC計算ツール",
+              "ステップ3 · 200元手数料・海外事務手数料＆DCC計算ツール",
               "PART 3 · 200위안 수수료·해외결제 수수료 & DCC 계산기"
             ),
             lang
@@ -210,7 +210,7 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
           <div>
             <label className="block text-sm font-semibold text-slate-800">
               {tx(
-                t4("Bill Amount in CNY (¥)", "人民币账单金额 (¥)", "人民元でのお会計金額 (¥)", "위안화 결제 금액 (¥)"),
+                t4("Bill Amount in CNY (¥)", "人民币账单金额 (¥)", "人民元でのお会計金額（元）", "위안화 결제 금액 (¥)"),
                 lang
               )}
             </label>
@@ -230,7 +230,7 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
                 t4(
                   `Equivalent in ${currency.code} (${currency.symbol})`,
                   `折合外币 ${currency.code} (${currency.symbol})`,
-                  `${currency.code} 換算額 (${currency.symbol})`,
+                  `${currency.code === "JPY" ? "日本円換算額（円）" : `${currency.code} 換算額 (${currency.symbol})`}`,
                   `${currency.code} 환산 금액 (${currency.symbol})`
                 ),
                 lang
@@ -264,15 +264,21 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
               >
                 {CURRENCIES.map((c) => (
                   <option key={c.code} value={c.code}>
-                    {c.code} {c.symbol}
+                    {c.code} {c.code === "JPY" && lang === "ja" ? "円" : c.symbol}
                   </option>
                 ))}
               </select>
               <input
                 type="number"
                 min={0.01}
-                step={currency.quotePerCny ? "1" : "0.01"}
-                value={currency.quotePerCny ? Math.round(1 / rate) : Number(rate.toFixed(2))}
+                step={currency.code === "JPY" ? "0.1" : currency.quotePerCny ? "1" : "0.01"}
+                value={
+                  currency.code === "JPY"
+                    ? Number((1 / rate).toFixed(1))
+                    : currency.quotePerCny
+                      ? Math.round(1 / rate)
+                      : Number(rate.toFixed(2))
+                }
                 onChange={(e) => {
                   const v = Math.max(0.01, Number(e.target.value));
                   setRate(currency.quotePerCny ? 1 / v : v);
@@ -282,9 +288,7 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
               />
             </div>
             <p className="mt-1 text-xs text-slate-500">
-              {currency.quotePerCny
-                ? `1 CNY = ${tx(t4("approx. ", "约 ", "約", "약 "), lang)}${Math.round(1 / rate).toLocaleString("en-US")} ${currency.code}`
-                : `1 ${currency.code} = ¥${Number(rate.toFixed(2))} CNY`}{" "}
+              {formatExchangeRate(currency.code, rate, lang, currency.quotePerCny)}{" "}
               ({tx(t4("editable", "可手动微调", "編集可", "수정 가능"), lang)})
             </p>
           </div>
@@ -395,14 +399,14 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
               lang
             )}
           </div>
-          <div className="mt-1 text-2xl font-bold text-slate-900">¥{calc.tApp.toFixed(2)}</div>
+          <div className="mt-1 text-2xl font-bold text-slate-900">{formatCNY(calc.tApp, lang, 2)}</div>
           <div className="mt-1 text-xs text-slate-500">
             {calc.rApp > 0
               ? tx(
                   t4(
                     `Includes 3% fee (+¥${calc.appFeeCny.toFixed(2)})`,
                     `含 3% 国际卡费 (+¥${calc.appFeeCny.toFixed(2)})`,
-                    `3%の国際カード手数料込み (+¥${calc.appFeeCny.toFixed(2)})`,
+                    `3%の国際カード手数料込み (+${calc.appFeeCny.toFixed(2)}元)`,
                     `3% 해외카드 수수료 포함 (+¥${calc.appFeeCny.toFixed(2)})`
                   ),
                   lang
@@ -411,7 +415,7 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
                   t4(
                     "0% platform fee (≤ ¥200)",
                     "0% 平台手续费（≤ ¥200）",
-                    "アプリ手数料 0%（¥200以下）",
+                    "アプリ手数料 0%（200元以下）",
                     "플랫폼 수수료 0% (¥200 이하)"
                   ),
                   lang
@@ -431,13 +435,13 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
               lang
             )}
           </div>
-          <div className="mt-1 text-2xl font-bold text-slate-900">¥{calc.tFinal.toFixed(2)}</div>
+          <div className="mt-1 text-2xl font-bold text-slate-900">{formatCNY(calc.tFinal, lang, 2)}</div>
           <div className="mt-1 text-xs text-slate-500">
             {tx(
               t4(
                 `Bank FTF ${bankFtfPercent.toFixed(1)}% (+¥${calc.bankFeeCny.toFixed(2)})`,
                 `银行货转费 ${bankFtfPercent.toFixed(1)}% (+¥${calc.bankFeeCny.toFixed(2)})`,
-                `海外事務手数料 ${bankFtfPercent.toFixed(1)}% (+¥${calc.bankFeeCny.toFixed(2)})`,
+                `海外事務手数料 ${bankFtfPercent.toFixed(1)}% (+${calc.bankFeeCny.toFixed(2)}元)`,
                 `카드 해외 수수료 ${bankFtfPercent.toFixed(1)}% (+¥${calc.bankFeeCny.toFixed(2)})`
               ),
               lang,
@@ -451,19 +455,18 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
               t4(
                 `Final Statement (${currency.code})`,
                 `最终外币账单 (${currency.code})`,
-                `最終引き落とし目安 (${currency.code})`,
+                `最終引き落とし目安 (${currency.code === "JPY" ? "日本円" : currency.code})`,
                 `최종 외화 청구 예상액 (${currency.code})`
               ),
               lang
             )}
           </div>
           <div className="mt-1 text-2xl font-bold text-slate-900">
-            {formatCurrencyAmount(calc.tHome, currency.code, currency.symbol)}
+            {lang === "ja" && currency.code === "JPY" ? "約" : ""}
+            {formatCurrencyAmount(calc.tHome, currency.code, currency.symbol, lang)}
           </div>
           <div className="mt-1 text-xs text-slate-500">
-            {currency.quotePerCny
-              ? `@ 1 CNY = ${Math.round(1 / calc.E).toLocaleString("en-US")} ${currency.code}`
-              : `@ 1 ${currency.code} = ¥${Number(calc.E.toFixed(2))}`}
+            @ {formatExchangeRate(currency.code, calc.E, lang, currency.quotePerCny)}
           </div>
         </div>
 
@@ -484,9 +487,12 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
             )}
           </div>
           <div className={`mt-1 text-2xl font-bold ${calc.fWaste > 0 ? "text-red-700" : "text-emerald-700"}`}>
-            ¥{calc.fWaste.toFixed(2)}
+            {lang === "ja" && currency.code === "JPY"
+              ? `${formatJPY(calc.fWaste / calc.E, { approx: true, lang })}`
+              : formatCNY(calc.fWaste, lang, 2)}
           </div>
           <div className={`mt-1 text-xs font-semibold ${calc.fWaste > 0 ? "text-red-700" : "text-emerald-700"}`}>
+            {lang === "ja" && currency.code === "JPY" ? `${calc.fWaste.toFixed(2)}元 · ` : ""}
             {calc.wastePct.toFixed(2)}%{" "}
             {tx(t4("combined loss", "综合损耗率", "合計コスト増", "총 추가 부담률"), lang)}
           </div>
@@ -527,7 +533,7 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
                     t4(
                       `Tip: Your bank still charges ${bankFtfPercent.toFixed(1)}% FTF (¥${(calc.P * rBank).toFixed(2)}). Switching to a 0% FX card like Wise saves ¥${(calc.P * rBank).toFixed(2)} on this bill.`,
                       `提示：您的发卡行仍会收取 ${bankFtfPercent.toFixed(1)}% 货转费（¥${(calc.P * rBank).toFixed(2)}）。换成 Wise 等免货转卡，这笔还能再省 ¥${(calc.P * rBank).toFixed(2)}。`,
-                      `ヒント：カード会社側では別途 ${bankFtfPercent.toFixed(1)}% の海外事務手数料（¥${(calc.P * rBank).toFixed(2)}）がかかります。Wiseなどの低コストカードに切り替えると、このお会計だけで ¥${(calc.P * rBank).toFixed(2)} 節約できます。`,
+                      `ヒント：カード会社側では別途 ${bankFtfPercent.toFixed(1)}% の海外事務手数料（${formatJPY((calc.P * rBank) * 21, { approx: true, lang })}／${(calc.P * rBank).toFixed(2)}元）がかかります。Wiseなどの低コストカードに切り替えると、このお会計だけで ${formatJPY((calc.P * rBank) * 21, { approx: true, lang })} 節約できます。`,
                       `팁: 카드사 해외 결제 수수료 ${bankFtfPercent.toFixed(1)}%(¥${(calc.P * rBank).toFixed(2)})는 별도로 청구됩니다. Wise나 해외 수수료 무료 여행 카드를 쓰면 이번 결제에서 ¥${(calc.P * rBank).toFixed(2)}를 더 아낄 수 있어요.`
                     ),
                     lang,
@@ -547,7 +553,7 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
                   t4(
                     `Smart Action: Politely Split into ${calc.k} Scans (Save ¥${calc.appFeeCny.toFixed(2)})`,
                     `最优策略：礼貌请收银员拆成 ${calc.k} 笔 ≤200 元扫码（立省 ¥${calc.appFeeCny.toFixed(2)}）`,
-                    `おすすめ：店員さんに ${calc.k} 回に分けて決済をお願いする（¥${calc.appFeeCny.toFixed(2)} 節約）`,
+                    `おすすめ：店員さんに ${calc.k} 回に分けて決済をお願いする（${formatJPY(calc.appFeeCny * 21, { approx: true, lang })}／${calc.appFeeCny.toFixed(2)}元 節約）`,
                     `추천 전략: 직원에게 ${calc.k}번으로 나누어 결제 요청하기 (¥${calc.appFeeCny.toFixed(2)} 절약)`
                   ),
                   lang,
@@ -558,7 +564,7 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
                   t4(
                     `Because ¥${calc.P.toFixed(2)} exceeds ¥200, Alipay/WeChat charges 3% on the ENTIRE bill (not just the amount over ¥200). Ask the cashier to split it into ${calc.k} non-round amounts under ¥200 (avoiding exact ¥200 repeats lowers fraud-flag risk):`,
                     `因为 ¥${calc.P.toFixed(2)} 超过 200 元，支付宝/微信会按整笔金额收 3%（不是只按超出部分收）。礼貌请收银员拆成 ${calc.k} 笔非整 200 元的金额（避免连续死板的整 200 元可降低风控概率）：`,
-                    `¥${calc.P.toFixed(2)} は200元を超えているため、超過分だけでなく全額に対して3%の手数料がかかります。200元ちょうどの連続決済は不正検知にかかりやすいため、以下のように端数をつけた ${calc.k} 回に分けてもらうのがコツです：`,
+                    `${calc.P.toFixed(0)}元は200元を超えているため、超過分だけでなく全額に対して3%の手数料がかかります。200元ちょうどの連続決済は不正検知にかかりやすいため、以下のように端数をつけた ${calc.k} 回に分けてもらうのがコツです：`,
                     `¥${calc.P.toFixed(2)}는 200위안을 초과하므로 초과분이 아닌 전체 금액에 3% 수수료가 부과됩니다. 딱 200위안씩 연속 결제하면 카드 보안 차단에 걸릴 수 있으니, 아래처럼 200위안 미만으로 금액을 조금 다르게 나누어 ${calc.k}회 결제해 보세요:`
                   ),
                   lang,
@@ -570,7 +576,7 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
                     key={idx}
                     className="rounded-lg border border-amber-300 bg-white px-3 py-1 text-sm font-bold text-slate-900"
                   >
-                    #{idx + 1}: ¥{part.toFixed(2)}
+                    #{idx + 1}: {formatCNY(part, lang, 2)}
                   </span>
                 ))}
               </div>
@@ -668,7 +674,7 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
             t4(
               `If an ATM or hotel POS machine asks "Pay in ${currency.code} or CNY?", ALWAYS pick CNY (Decline Conversion). Choosing ${currency.code} lets the terminal add ~7% markup (an extra ~¥${calc.dccExtraCny.toFixed(2)} on this bill).`,
               `如果在 ATM 取现或酒店 POS 机刷卡时屏幕问“按 ${currency.code} 还是 CNY 结算？”，永远选人民币 CNY（拒绝转换）。选 ${currency.code} 会被终端加收约 7% 汇率差（按本笔金额约多花 ¥${calc.dccExtraCny.toFixed(2)}）。`,
-              `ATMやホテルの決済端末で「${currency.code} と CNY のどちらで決済しますか？」と聞かれたら、必ず「CNY（現地通貨・換算しない）」を選択してください。${currency.code} を選ぶと約7%の不利なレートが上乗せされます（今回の金額だと約 ¥${calc.dccExtraCny.toFixed(2)} の損）。`,
+              `ATMやホテルの決済端末で「${currency.code === "JPY" ? "日本円（JPY）" : currency.code} と 人民元（CNY）のどちらで決済しますか？」と聞かれたら、必ず「CNY（現地通貨・換算しない）」を選択してください。自国通貨を選ぶと約7%の不利なレートが上乗せされます（今回の金額だと${formatJPY(calc.dccExtraCny * 21, { approx: true, lang })}／約${calc.dccExtraCny.toFixed(2)}元の損）。`,
               `ATM이나 호텔 단말기에서 "${currency.code}로 결제할까요, CNY로 결제할까요?"라고 물으면 무조건 CNY(현지 통화 결제 / 환전 거절)를 선택하세요. ${currency.code}를 고르면 약 7%의 추가 환전 수수료가 붙습니다 (이번 금액 기준 약 ¥${calc.dccExtraCny.toFixed(2)} / ${formatKRW(calc.dccExtraCny * 192)} 손해).`
             ),
             lang,

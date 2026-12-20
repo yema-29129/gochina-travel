@@ -1,7 +1,10 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Check, Download, X } from "lucide-react";
+import { usePathname } from "next/navigation";
+import { X } from "lucide-react";
+import { isLang, Lang, t4, tx } from "@/lib/i18n";
+import { SaveCardButton } from "@/components/SaveCardButton";
 
 export interface ShowContent {
   zh: string;
@@ -32,7 +35,7 @@ function wrapLines(ctx: CanvasRenderingContext2D, text: string, maxWidth: number
   return out;
 }
 
-function downloadShowCardPng(content: ShowContent) {
+export function downloadShowCardPng(content: ShowContent, filename = "gochina-show-card.png") {
   const width = 1080;
   const padX = 80;
   const maxWidth = width - padX * 2;
@@ -113,7 +116,7 @@ function downloadShowCardPng(content: ShowContent) {
 
   const a = document.createElement("a");
   a.href = canvas.toDataURL("image/png");
-  a.download = "gochina-show-card.png";
+  a.download = filename;
   a.click();
 }
 
@@ -122,12 +125,21 @@ function downloadShowCardPng(content: ShowContent) {
  * Includes 1-click Save-as-PNG for 100% offline use in photo gallery.
  * Usage: const sc = useShowCard(); sc.show({zh, pinyin, meaning}); <ShowCard {...sc} />
  */
-export function ShowCard({ content, close }: { content: ShowContent | null; close: () => void }) {
-  const [saved, setSaved] = useState(false);
+export function ShowCard({
+  content,
+  close,
+  lang: langProp,
+}: {
+  content: ShowContent | null;
+  close: () => void;
+  lang?: Lang;
+}) {
+  const pathname = usePathname() || "";
+  const seg = pathname.split("/")[1] || "";
+  const lang: Lang = langProp ?? (isLang(seg) ? seg : "en");
 
   useEffect(() => {
     if (!content) return;
-    setSaved(false);
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && close();
     window.addEventListener("keydown", onKey);
     document.body.style.overflow = "hidden";
@@ -144,26 +156,22 @@ export function ShowCard({ content, close }: { content: ShowContent | null; clos
   if (!content) return null;
   const long = content.zh.length > 40;
 
-  const handleSave = (e: React.MouseEvent) => {
-    e.stopPropagation();
-    downloadShowCardPng(content);
-    setSaved(true);
-    setTimeout(() => setSaved(false), 2500);
-  };
+  const headerHint = tx(
+    t4(
+      "请看这里 · Please read",
+      "请看这里",
+      "请看这里（店員・運転手に提示）",
+      "请看这里 (현지인에게 보여주세요)"
+    ),
+    lang
+  );
 
   return (
     <div className="fixed inset-0 z-[100] flex flex-col bg-white" onClick={close} role="dialog" aria-modal="true">
       <div className="flex items-center justify-between gap-2 border-b border-slate-200 px-4 py-3">
-        <span className="text-sm font-medium text-slate-500">请看这里 · Please read</span>
+        <span className="text-sm font-medium text-slate-500">{headerHint}</span>
         <div className="flex items-center gap-2">
-          <button
-            type="button"
-            onClick={handleSave}
-            className="inline-flex items-center gap-1.5 rounded-full bg-slate-900 px-3.5 py-1.5 text-xs font-semibold text-white transition hover:bg-red-600"
-          >
-            {saved ? <Check className="h-4 w-4 text-emerald-400" /> : <Download className="h-4 w-4" />}
-            <span>{saved ? "Saved PNG" : "Save PNG / 保存 / 画像保存 / 저장"}</span>
-          </button>
+          <SaveCardButton lang={lang} variant="pill" onSave={() => downloadShowCardPng(content)} />
           <button type="button" onClick={close} className="rounded-full bg-slate-100 p-2" aria-label="Close">
             <X className="h-6 w-6" />
           </button>

@@ -20,7 +20,8 @@ import {
   Check,
 } from "lucide-react";
 import { Lang, L, t4, tx } from "@/lib/i18n";
-import { ShowCard, useShowCard } from "@/components/ShowCard";
+import { downloadShowCardPng, ShowCard, useShowCard } from "@/components/ShowCard";
+import { SaveCardButton } from "@/components/SaveCardButton";
 import { AffiliateBox } from "@/components/AffiliateBox";
 
 interface PharmacyRow {
@@ -625,9 +626,8 @@ export default function RescueCards({ lang }: { lang: Lang }) {
 
         <div className="grid gap-3 sm:grid-cols-2">
           {PHARMACY_ROWS.map((row) => (
-            <button
+            <div
               key={row.id}
-              type="button"
               onClick={() =>
                 sc.show({
                   zh: row.zh,
@@ -635,7 +635,19 @@ export default function RescueCards({ lang }: { lang: Lang }) {
                   meaning: `${T(row.symptom)} (${T(row.familiar)}) — ${T(row.safety)}`,
                 })
               }
-              className="group flex flex-col rounded-xl border border-slate-200 bg-white p-4 text-left transition hover:border-red-300 hover:shadow-md"
+              role="button"
+              tabIndex={0}
+              onKeyDown={(e) => {
+                if (e.key === "Enter" || e.key === " ") {
+                  e.preventDefault();
+                  sc.show({
+                    zh: row.zh,
+                    pinyin: row.pinyin,
+                    meaning: `${T(row.symptom)} (${T(row.familiar)}) — ${T(row.safety)}`,
+                  });
+                }
+              }}
+              className="group flex cursor-pointer flex-col rounded-xl border border-slate-200 bg-white p-4 text-left transition hover:border-red-300 hover:shadow-md"
             >
               <div className="flex items-start justify-between gap-2">
                 <div>
@@ -649,8 +661,24 @@ export default function RescueCards({ lang }: { lang: Lang }) {
               <div className="mt-3 rounded-lg bg-slate-50 p-3 text-sm font-semibold leading-snug text-slate-900">
                 {row.zh}
               </div>
-              <p className="mt-2 text-xs leading-relaxed text-slate-600">{T(row.safety)}</p>
-            </button>
+              <p className="mt-2 flex-1 text-xs leading-relaxed text-slate-600">{T(row.safety)}</p>
+              <div className="mt-3 flex justify-end">
+                <SaveCardButton
+                  lang={lang}
+                  variant="pill"
+                  onSave={() =>
+                    downloadShowCardPng(
+                      {
+                        zh: row.zh,
+                        pinyin: row.pinyin,
+                        meaning: `${T(row.symptom)} (${T(row.familiar)})`,
+                      },
+                      `china-pharmacy-${row.id}.png`
+                    )
+                  }
+                />
+              </div>
+            </div>
           ))}
         </div>
       </section>
@@ -699,6 +727,17 @@ export default function RescueCards({ lang }: { lang: Lang }) {
                         )}
                       </button>
                     )}
+                    <SaveCardButton
+                      lang={lang}
+                      variant="outline"
+                      className="!py-2 !px-3"
+                      onSave={() =>
+                        downloadShowCardPng(
+                          { zh: c.zh, pinyin: c.pinyin, meaning: T(c.meaning) },
+                          `china-rescue-${c.id}.png`
+                        )
+                      }
+                    />
                     <button
                       type="button"
                       onClick={() => sc.show({ zh: c.zh, pinyin: c.pinyin, meaning: T(c.meaning) })}
@@ -748,7 +787,7 @@ export default function RescueCards({ lang }: { lang: Lang }) {
 
       <AffiliateBox id="insurance" lang={lang} />
 
-      <ShowCard content={sc.content} close={sc.close} />
+      <ShowCard content={sc.content} close={sc.close} lang={lang} />
     </div>
   );
 }
