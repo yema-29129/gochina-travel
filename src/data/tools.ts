@@ -19,7 +19,7 @@ export const TOOLS: ToolMeta[] = [
     title: {
       en: "Visa-Free & 240-Hour Transit Route Checker",
       zh: "免签资格与 240 小时过境路线检查器",
-      ja: "30日ビザ免除＆240時間トランジット判定ツール",
+      ja: "30日ビザ免除＆240時間 判定ツール",
       ko: "30일 무비자 & 240시간 경유 노선 확인기",
     },
     seoTitle: {

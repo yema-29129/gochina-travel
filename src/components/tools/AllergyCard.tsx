@@ -5,6 +5,7 @@ import { Maximize2, CupSoda, Check } from "lucide-react";
 import { Lang, L, t4, tx } from "@/lib/i18n";
 import { ShowCard, useShowCard } from "@/components/ShowCard";
 import { SaveCardButton } from "@/components/SaveCardButton";
+import { JaText } from "@/components/JaText";
 
 type Group = "allergy" | "diet" | "taste";
 
@@ -447,7 +448,7 @@ const U = {
   customPh: t4(
     "e.g. kiwi / mango / garlic",
     "例如：猕猴桃 / 芒果 / 不要葱蒜",
-    "例：キウイ・マンゴー・ニンニク抜き",
+    "例：キウイ・マンゴー・ニンニク",
     "예: 키위 / 망고 / 마늘·오이 빼주세요"
   ),
   spiceRadioHint: t4(
@@ -751,7 +752,7 @@ export default function AllergyCard({ lang }: { lang: Lang }) {
                 setSel([]);
                 setCustomNote("");
               }}
-              className="font-medium text-slate-600 underline"
+              className="shrink-0 whitespace-nowrap font-medium text-slate-600 underline"
             >
               {T(U.clear)}
             </button>
@@ -769,7 +770,9 @@ export default function AllergyCard({ lang }: { lang: Lang }) {
         ) : (
           <>
             <div className="overflow-hidden rounded-xl border-4 border-red-600 bg-white">
-              <div className="bg-red-600 px-4 py-3 text-center text-base font-bold text-white sm:text-lg">{T(HEADER)}</div>
+              <div className="bg-red-600 px-4 py-3 text-center text-base font-bold text-white sm:text-lg">
+                <JaText text={T(HEADER)} lang={lang} />
+              </div>
               <div className="space-y-3 p-4 sm:p-5">
                 <p className="text-lg font-bold leading-snug text-red-700">{opener}</p>
                 {lang !== "zh" && <p className="text-xs text-slate-500">{openerMeaning}</p>}
@@ -805,7 +808,7 @@ export default function AllergyCard({ lang }: { lang: Lang }) {
               <button
                 type="button"
                 onClick={showFull}
-                className="inline-flex items-center justify-center gap-2 rounded-lg bg-red-600 px-4 py-3 text-sm font-semibold text-white hover:bg-red-700"
+                className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg bg-red-600 px-4 py-3 text-sm font-semibold text-white hover:bg-red-700"
               >
                 <Maximize2 className="h-4 w-4" /> {T(U.full)}
               </button>
@@ -866,7 +869,7 @@ export default function AllergyCard({ lang }: { lang: Lang }) {
           <button
             type="button"
             onClick={() => sc.show({ zh: teaSentence, meaning: lang !== "zh" ? teaMeaning : undefined })}
-            className="inline-flex items-center justify-center gap-2 rounded-lg bg-red-600 px-4 py-3 text-sm font-semibold text-white hover:bg-red-700"
+            className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg bg-red-600 px-4 py-3 text-sm font-semibold text-white hover:bg-red-700"
           >
             <Maximize2 className="h-4 w-4" /> {T(U.full)}
           </button>

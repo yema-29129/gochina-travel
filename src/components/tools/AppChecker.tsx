@@ -705,7 +705,7 @@ const U = {
   searchPh: t4(
     "Search an app (e.g. WhatsApp, TikTok, ChatGPT, Google Maps, Banking)…",
     "搜索应用名称（如 WhatsApp、TikTok、ChatGPT、Google Maps、银行）…",
-    "アプリを検索（例：LINE、Googleマップ、PayPay、Instagram）…",
+    "検索（例：LINE、PayPay、Google）",
     "앱 검색 (예: WhatsApp, TikTok, ChatGPT, 구글 지도, 은행)…"
   ),
   hkBannerTitle: t4(
@@ -846,8 +846,8 @@ export default function AppChecker({ lang }: { lang: Lang }) {
         <div className="flex items-start gap-3">
           <AlertTriangle className="mt-0.5 h-5 w-5 shrink-0 text-amber-600" />
           <div className="text-sm">
-            <div className="font-bold">{T(U.hkBannerTitle)}</div>
-            <p className="mt-1 leading-relaxed text-amber-900">{T(U.hkBannerBody)}</p>
+            <div className="font-bold"><JaText text={T(U.hkBannerTitle)} lang={lang} /></div>
+            <p className="mt-1 leading-relaxed text-amber-900"><JaText text={T(U.hkBannerBody)} lang={lang} /></p>
           </div>
         </div>
       </div>

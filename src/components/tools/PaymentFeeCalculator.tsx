@@ -7,6 +7,7 @@ import { formatCNY, formatCurrencyAmount, formatExchangeRate, formatJPY, formatK
 import { AffiliateBox } from "@/components/AffiliateBox";
 import { ShowCard, useShowCard } from "@/components/ShowCard";
 import { HelpContactCard } from "@/components/HelpContactCard";
+import { JaText } from "@/components/JaText";
 import PaymentSetupTutorial from "./PaymentSetupTutorial";
 
 interface Currency {
@@ -174,15 +175,18 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
 
       <div className="rounded-xl border border-slate-200 bg-white p-5 sm:p-6">
         <h2 className="text-lg font-bold text-slate-900">
-          {tx(
-            t4(
-              "Bill Amount & Card Settings",
-              "账单金额与银行卡费率设置",
-              "お会計金額とカード手数料の設定",
-              "결제 금액 및 카드 수수료 설정"
-            ),
-            lang
-          )}
+          <JaText
+            text={tx(
+              t4(
+                "Bill Amount & Card Settings",
+                "账单金额与银行卡费率设置",
+                "お会計金額とカード手数料の設定",
+                "결제 금액 및 카드 수수료 설정"
+              ),
+              lang
+            )}
+            lang={lang}
+          />
         </h2>
 
         {/* Quick presets */}
