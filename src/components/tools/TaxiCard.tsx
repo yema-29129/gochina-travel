@@ -159,6 +159,12 @@ const U = {
     "カードプレビュー（タップで全画面表示）",
     "카드 미리보기 (탭하여 전체 화면으로 보기)"
   ),
+  previewEmpty: t4(
+    "Card preview — enter an address to enable full screen",
+    "卡片预览（输入地址后即可全屏展示）",
+    "カードプレビュー（住所を入力すると全画面表示できます）",
+    "카드 미리보기 (주소를 입력하면 전체 화면으로 볼 수 있어요)"
+  ),
   emptyPreview: t4(
     "Enter your hotel's Chinese name & address above (or tap a preset) to generate a driver-ready card.",
     "请在上方输入酒店中文名和地址（或点击上方常用地标）即可生成司机展示卡。",
@@ -541,7 +547,7 @@ export default function TaxiCard({ lang }: { lang: Lang }) {
 
       {/* Live Preview */}
       <section>
-        <div className="mb-2 text-sm font-bold text-slate-700">{T(U.preview)}</div>
+        <div className="mb-2 text-sm font-bold text-slate-700">{T(hasInput ? U.preview : U.previewEmpty)}</div>
         {!hasInput ? (
           <div className="space-y-3">
             <div className="rounded-xl border-2 border-dashed border-slate-300 bg-slate-50 p-6 text-center text-sm text-slate-600">

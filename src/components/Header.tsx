@@ -70,9 +70,9 @@ export function Header({ lang }: { lang: Lang }) {
     <header className="no-print sticky top-0 z-40">
       <LangDetectBanner currentLang={lang} onVisibilityChange={setLangBannerVisible} />
 
-      {/* Hide red visa banner on /tools/visa-checker (no self-link); on <640px mobile hide when language banner is active so at most 1 banner stacks above navbar */}
-      {!isVisaChecker && (
-        <div className={`bg-red-600 text-white ${langBannerVisible ? "hidden sm:block" : ""}`}>
+      {/* Hide red visa banner on /tools/visa-checker (no self-link) and whenever LangDetectBanner is active so at most 1 non-nav banner stacks above navbar */}
+      {!isVisaChecker && !langBannerVisible && (
+        <div className="bg-red-600 text-white">
           <div className="mx-auto flex max-w-7xl items-center justify-center gap-2 px-3 py-1.5 text-xs sm:px-4 sm:py-2 sm:text-sm">
             <Megaphone className="h-3.5 w-3.5 shrink-0 sm:h-4 sm:w-4" />
             <span className="line-clamp-1 break-words [word-break:normal]">{t.alert}</span>
