@@ -979,7 +979,7 @@ const U = {
   searchPh: t4(
     "Search by Chinese, Pinyin, or English (e.g. donkey, lion, tofu, dumpling, beef)…",
     "搜索中文菜名、拼音或英文（如：驴打滚、狮子头、豆腐、小笼包）…",
-    "料理名・ピンインで検索（例：小籠包）",
+    "料理名・ピンインで検索",
     "중국어·병음·한국어 검색 (예: 당나귀, 사자, 두부, 샤오롱바오)…"
   ),
   fVeg: t4("Strict Veg (No Hidden Broth)", "纯素友好（无隐形肉汤）", "厳格菜食（隠し出汁なし）", "순수 채식 (숨은 육수 없음)"),
