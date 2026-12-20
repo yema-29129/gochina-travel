@@ -80,7 +80,7 @@ const METRO_CITIES: MetroCity[] = [
       t4(
         "Capital & Daxing Airport Express: Direct to PEK (¥25) & PKX (¥35) — tap Visa/MC!",
         "首都 / 大兴机场线：直达两座机场，闸机直接拍外卡！",
-        "首都／大興空港線：PEK（25元）・PKX（35元）へ直結。Visa／Mastercardタッチ決済対応！",
+        "首都／大興空港線：PEK 25元（約530円）・PKX 35元（約740円）へ直結。Visa／Mastercardタッチ決済対応！",
         "서우두·다싱 공항선: PEK(25위안)·PKX(35위안) 직통 — Visa/Mastercard 태그 승차 가능!",
       ),
     ],
@@ -116,7 +116,7 @@ const METRO_CITIES: MetroCity[] = [
       t4(
         "Maglev & Airport Link Line: 8-min Maglev (¥40 w/ ticket) & 40-min PVG↔SHA express",
         "磁悬浮 & 市域机场线：8 分钟磁悬浮 + 40 分钟浦东直达虹桥",
-        "リニア（8分／航空券提示40元）＆市域機場連絡線（浦東↔虹橋を約40分で直結）",
+        "リニア（8分／航空券提示 40元・約840円）＆市域機場連絡線（浦東↔虹橋を約40分で直結）",
         "자기부상열차(8분, 탑승권 제시 40위안) & 공항연결선(푸둥↔훙차오 40분 직통)",
       ),
     ],

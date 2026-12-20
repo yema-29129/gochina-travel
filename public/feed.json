@@ -2465,7 +2465,7 @@
       "title": "Xi'an Metro Map & Subway Guide",
       "title_zh": "西安地铁线路图与乘车指南",
       "summary": "Explore ancient Xi'an by metro in 2026: Line 2 to Bell Tower & Xi'an North HSR, Line 4 to Giant Wild Goose Pagoda, and Line 9 to Huaqing Pool & the Terracotta Warriors bus.",
-      "content_text": "11 lines; foreign card tap: Alipay QR; fares ¥2 – ¥10 (~$0.30–$1.40)",
+      "content_text": "12 lines; foreign card tap: Alipay QR; fares ¥2 – ¥10 (~$0.30–$1.40)",
       "date_modified": "2026-12-20T00:00:00+08:00",
       "tags": [
         "metro-map",
@@ -2475,7 +2475,7 @@
       "_gochina": {
         "type": "city_metro",
         "category": "transport",
-        "lines_count": 11,
+        "lines_count": 12,
         "tap_foreign_card": false,
         "alternates": {
           "en": "https://gochinadesk.com/en/metro/xian",

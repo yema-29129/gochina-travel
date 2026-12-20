@@ -117,7 +117,7 @@ export const TOOLS: ToolMeta[] = [
     seoTitle: {
       en: "China Metro & Subway Maps (2026 HD English): Shanghai, Beijing, Guangzhou, Shenzhen & 49 Cities",
       zh: "2026 中国全部城市地铁线路图大全（中英高清）：北京、上海、广州、深圳、成都、杭州等 49 城",
-      ja: "中国地下鉄路線図 2026 最新版（全49都市・日本語/英語）：上海・北京・広州・深圳・成都",
+      ja: "中国地下鉄路線図 2026 最新版（全49都市・日本語/英語）：上海・北京・広州・深セン・成都",
       ko: "중국 지하철 노선도 2026 최신판 (49개 도시 고화질): 상하이·베이징·광저우·선전·청두·항저우",
     },
     desc: {

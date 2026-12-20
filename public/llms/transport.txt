@@ -46,7 +46,7 @@
 
 | Chongqing (重庆轨道交通) | 13 | Alipay Transport QR | ¥2 – ¥10 (~$0.30–$1.40) | Line 10 (CKG Airport T2/T3 ↔ Chongqing North HSR ↔ Nanping, 35 min) | https://gochinadesk.com/en/metro/chongqing |
 
-| Xi'an (西安地铁) | 11 | Alipay Transport QR | ¥2 – ¥10 (~$0.30–$1.40) | Line 14 (Xi'an Xianyang Airport XIY ↔ Xi'an North HSR, 33 min, ¥16) | https://gochinadesk.com/en/metro/xian |
+| Xi'an (西安地铁) | 12 | Alipay Transport QR | ¥2 – ¥10 (~$0.30–$1.40) | Line 14 (Xi'an Xianyang Airport XIY ↔ Xi'an North HSR, 33 min, ¥16) | https://gochinadesk.com/en/metro/xian |
 
 | Hangzhou (杭州地铁) | 12 | Alipay Transport QR | ¥2 – ¥11 (~$0.30–$1.50) | Line 19 Express (HGH Airport ↔ Hangzhou East HSR ↔ West Lake Cultural Square, 25–35 min) | https://gochinadesk.com/en/metro/hangzhou |
 

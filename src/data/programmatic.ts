@@ -721,7 +721,7 @@ export const CITY_METROS: CityMetroSpec[] = [
     tapForeignCard: true,
     fareRange: t4("¥3 – ¥9 (~$0.40–$1.25)", "¥3 – ¥9", "3〜9元（約65〜190円）", "3~9위안 (약 600~1,800원)"),
     hours: t4("05:00 – 23:15", "05:00 – 23:15", "05:00〜23:15", "05:00~23:15"),
-    airportLine: t4("Capital Airport Express (¥25, 20 min) & Daxing Airport Express (¥35, 19 min)", "首都机场线（¥25，20 分钟）、大兴机场线（¥35，19 分钟）", "首都空港線（25元・20分）・大興空港線（35元・19分）", "수도공항선(25위안·20분) & 다싱공항선(35위안·19분)"),
+    airportLine: t4("Capital Airport Express (¥25, 20 min) & Daxing Airport Express (¥35, 19 min)", "首都机场线（¥25，20 分钟）、大兴机场线（¥35，19 分钟）", "首都空港線（25元・約530円／20分）・大興空港線（35元・約740円／19分）", "수도공항선(25위안·20분) & 다싱공항선(35위안·19분)"),
     keyLines: [
       t4("Line 1 (Red): Tiananmen West/East (Forbidden City) ↔ Wangfujing ↔ Guomao ↔ Universal Beijing Resort", "1 号线：天安门东/西（故宫）↔ 王府井 ↔ 国贸 ↔ 环球度假区", "1号線：天安門東/西（故宮）↔ 王府井 ↔ 国貿 ↔ ユニバーサル北京", "1호선: 천안문 동/서(자금성) ↔ 왕푸징 ↔ 궈마오 ↔ 유니버설 베이징"),
       t4("Line 4 (Teal): Beijing South Railway Station ↔ Xidan ↔ Summer Palace (Beigongmen)", "4 号线：北京南站 ↔ 西单 ↔ 颐和园（北宫门）", "4号線：北京南駅 ↔ 西単 ↔ 頤和園（北宮門）", "4호선: 베이징남역 ↔ 시단 ↔ 이화원(북궁문)"),
@@ -739,18 +739,18 @@ export const CITY_METROS: CityMetroSpec[] = [
   },
   {
     slug: "shenzhen",
-    cityName: t4("Shenzhen", "深圳", "深圳", "선전"),
+    cityName: t4("Shenzhen", "深圳", "深セン", "선전"),
     zhName: "深圳地铁",
     seoTitle: t4(
       "Shenzhen Metro Guide & Map (2026 HD): 17 Lines, HK Border, Huaqiangbei & Tap Card",
       "2026 深圳地铁线路图高清（中英双语）：福田/罗湖口岸、华强北与拍外卡指南",
-      "深圳地下鉄路線図 2026 最新版（日本語・英語）：香港国境・華強北・クレカタッチ対応",
+      "深セン地下鉄路線図 2026 最新版（日本語・英語）：香港国境・華強北・クレカタッチ対応",
       "선전 지하철 노선도 2026 최신판: 홍콩 국경·화창베이·해외카드 태그 승차"
     ),
     summary: t4(
       "Shenzhen Metro 17-line guide (2026): tap foreign Visa/Mastercard at gates, cross Luohu/Futian HK borders, and reach Huaqiangbei & SZX Airport fast.",
       "2026 深圳地铁 17 条线路速查：无缝对接罗湖口岸（1 号线）、福田口岸（4/10 号线）、深圳湾口岸（13 号线）与华强北，支持境外外卡拍闸。",
-      "2026年最新・全17路線の深圳地下鉄ガイド。羅湖（1号線）・福田口岸（4/10号線）・華強北へのアクセスと海外クレカタッチ決済を網羅。",
+      "2026年最新・全17路線の深セン地下鉄ガイド。羅湖（1号線）・福田口岸（4/10号線）・華強北へのアクセスと海外クレカタッチ決済を網羅。",
       "2026 최신 선전 지하철 17개 노선 가이드! 로우(1호선)·푸톈(4·10호선) 홍콩 국경 및 화창베이 노선, 해외카드 태그 승차 방법을 정리했습니다."
     ),
     linesCount: 17,
@@ -760,11 +760,11 @@ export const CITY_METROS: CityMetroSpec[] = [
     airportLine: t4("Line 11 Express (30 min from SZX Airport to Futian CBD)", "11 号线快线（30 分钟从宝安机场直达福田中心区）", "11号線快速（宝安空港〜福田CBD約30分）", "11호선 급행 (바오안공항 ↔ 푸톈 도심 30분)"),
     keyLines: [
       t4("Line 1 (Green): Luohu HK Border ↔ Dongmen ↔ Huaqiang Rd (Huaqiangbei) ↔ Window of the World", "1 号线：罗湖口岸 ↔ 东门 ↔ 华强路（华强北）↔ 世界之窗", "1号線：羅湖国境 ↔ 東門 ↔ 華強路（華強北）↔ 世界の窓", "1호선: 로우 국경 ↔ 둥먼 ↔ 화창루(화창베이) ↔ 세계의 창"),
-      t4("Line 4 (Red): Futian Checkpoint (HK Lok Ma Chau) ↔ Convention Center ↔ Shenzhen North HSR", "4 号线：福田口岸 ↔ 会展中心 ↔ 深圳北高铁站", "4号線：福田口岸 ↔ 会展中心 ↔ 深圳北新幹線駅", "4호선: 푸톈 국경 ↔ 컨벤션센터 ↔ 선전북 고속철역"),
-      t4("Line 11 (Purple): SZX Airport ↔ Qianhai ↔ Futian HSR Station", "11 号线：深圳宝安机场 ↔ 前海 ↔ 福田高铁站", "11号線：深圳宝安空港 ↔ 前海 ↔ 福田高速鉄道駅", "11호선: 선전 바오안공항 ↔ 첸하이 ↔ 푸톈 고속철역"),
+      t4("Line 4 (Red): Futian Checkpoint (HK Lok Ma Chau) ↔ Convention Center ↔ Shenzhen North HSR", "4 号线：福田口岸 ↔ 会展中心 ↔ 深圳北高铁站", "4号線：福田口岸 ↔ 会展中心 ↔ 深セン北新幹線駅", "4호선: 푸톈 국경 ↔ 컨벤션센터 ↔ 선전북 고속철역"),
+      t4("Line 11 (Purple): SZX Airport ↔ Qianhai ↔ Futian HSR Station", "11 号线：深圳宝安机场 ↔ 前海 ↔ 福田高铁站", "11号線：深セン宝安空港 ↔ 前海 ↔ 福田高速鉄道駅", "11호선: 선전 바오안공항 ↔ 첸하이 ↔ 푸톈 고속철역"),
     ],
     tips: [
-      t4("Shenzhen Metro accepts contactless foreign Visa/Mastercard and Alipay Shenzhen Metro QR at every station.", "深圳地铁全线支持拍境外 Visa/Mastercard 与支付宝深圳地铁乘车码。", "深圳地下鉄は海外Visa/Mastercardタッチ決済およびアリペイ深圳地下鉄QRに対応しています。", "선전 지하철은 전 역에서 해외 Visa/Mastercard 태그 및 알리페이 교통 QR을 지원합니다."),
+      t4("Shenzhen Metro accepts contactless foreign Visa/Mastercard and Alipay Shenzhen Metro QR at every station.", "深圳地铁全线支持拍境外 Visa/Mastercard 与支付宝深圳地铁乘车码。", "深セン地下鉄は海外Visa/Mastercardタッチ決済およびアリペイ深セン地下鉄QRに対応しています。", "선전 지하철은 전 역에서 해외 Visa/Mastercard 태그 및 알리페이 교통 QR을 지원합니다."),
     ],
     faq: [
       {
@@ -895,7 +895,7 @@ export const CITY_METROS: CityMetroSpec[] = [
       "西安地下鉄ガイド。2号線（鐘楼・西安北駅）、4号線（大雁塔）、9号線（華清池・兵馬俑行きバス乗換）の乗り方を解説。",
       "시안 지하철 가이드! 2호선(종루·시안북역), 4호선(대안탑), 9호선(화청지·병마용 셔틀 환승) 노선을 한눈에 확인하세요."
     ),
-    linesCount: 11,
+    linesCount: 12,
     tapForeignCard: false,
     fareRange: t4("¥2 – ¥10 (~$0.30–$1.40)", "¥2 – ¥10", "2〜10元（約45〜210円）", "2~10위안 (약 400~2,000원)"),
     hours: t4("06:00 – 23:30", "06:00 – 23:30", "06:00〜23:30", "06:00~23:30"),

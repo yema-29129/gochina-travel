@@ -55,7 +55,7 @@ const APPS: AppGuide[] = [
   {
     id: "alipay",
     name: "Alipay",
-    zhName: t4("支付宝", "支付宝", "アリペイ（支付宝）", "알리페이 (支付宝)"),
+    zhName: t4("支付宝", "支付宝", "アリペイ / 支付宝", "알리페이 / 支付宝"),
     tagline: t4(
       "Best all-in-one app: payments, metro QR codes, DiDi taxis & menu translation in English.",
       "最全能必装 App：扫码支付、城市地铁码、英文滴滴打车与拍照翻译菜单一站搞定。",
@@ -179,7 +179,7 @@ const APPS: AppGuide[] = [
   {
     id: "wechat",
     name: "WeChat Pay",
-    zhName: t4("微信支付", "微信支付", "ウィーチャットペイ（微信支付）", "위챗페이 (微信支付)"),
+    zhName: t4("微信支付", "微信支付", "ウィーチャットペイ / 微信支付", "위챗페이 / 微信支付"),
     tagline: t4(
       "Essential backup payment + required for restaurant table QR menus & chatting with hotels.",
       "必备第二支付渠道 + 餐厅桌码点餐、酒店/向导沟通刚需。",
@@ -398,7 +398,7 @@ const APPS: AppGuide[] = [
         callout: t4(
           "Also supports built-in AI menu translator & transit codes (e.g. Shenzhen)",
           "还自带 AI 菜单翻译与深圳等城市公交地铁码",
-          "AIメニュー翻訳や深圳などの交通QRコードも内蔵",
+          "AIメニュー翻訳や深センなどの交通QRコードも内蔵",
           "AI 메뉴 번역과 선전 등 주요 도시 대중교통 코드도 함께 지원"
         ),
       },
@@ -993,7 +993,12 @@ export default function PaymentSetupTutorial({ lang }: { lang: Lang }) {
             <div>
               <div className="flex flex-wrap items-center gap-2">
                 <h3 className="text-xl font-bold text-slate-900">
-                  {app.name} <span className="text-base font-medium text-slate-500">({tx(app.zhName, lang)})</span>
+                  {app.name}
+                  {lang === "ja" ? (
+                    <span className="text-base font-medium text-slate-500">（{tx(app.zhName, lang)}）</span>
+                  ) : (
+                    <>{" "}<span className="text-base font-medium text-slate-500">({tx(app.zhName, lang)})</span></>
+                  )}
                 </h3>
                 <span className={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${app.badgeCls}`}>{tx(app.badge, lang)}</span>
               </div>
