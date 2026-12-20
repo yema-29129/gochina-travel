@@ -9,7 +9,7 @@ const guide: Guide = {
     "China Internet Guide: Roaming eSIMs, Local SIMs & App Access",
     "中国上网指南：国际漫游 eSIM、本地电话卡与海外 App 访问",
     "中国インターネット・通信ガイド：ローミングeSIM・現地SIMと海外アプリ利用",
-    "중국 인터넷·통신 완벽 가이드: 로밍 eSIM·현지 유심 및 해외 앱 사용법"
+    "중국 인터넷 및 통신 완벽 가이드: 로밍 eSIM, 현지 유심 및 해외 앱 사용법"
   ),
   seoTitle: t4(
     "China VPN vs. Best eSIM for China (2026): WhatsApp, iMessage & Google Access",
@@ -21,7 +21,7 @@ const guide: Guide = {
     "China VPN vs. best eSIM for China (2026): compare roaming eSIMs, VPNs & local SIMs for WhatsApp, iMessage, Gmail & Google, plus data size tips.",
     "对比中国国际漫游 eSIM、传统 VPN、本地电话卡和本国漫游，详解 WhatsApp、iMessage 与 Google 访问方案及流量计算。",
     "中国向けの国際ローミングeSIM・VPN・現地SIM・海外ローミングを徹底比較。WhatsApp・iMessage・Google対応やデータ容量目安を解説します。",
-    "중국 국제 로밍 eSIM·VPN·현지 유심을 비교하고 WhatsApp·iMessage·구글 접속법과 여행 일수별 데이터 용량 계산법을 정리했습니다."
+    "중국 국제 로밍 eSIM, VPN, 현지 유심을 비교하고 카카오톡, WhatsApp, 구글 접속법과 여행 일수별 데이터 용량 계산법을 정리했습니다."
   ),
   updated: "2026-12-20",
   readMin: 11,

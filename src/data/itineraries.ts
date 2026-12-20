@@ -1,6 +1,6 @@
 import { L, t4 } from "@/lib/i18n";
 
-export type Duration = 5 | 8 | 12 | 14;
+export type Duration = 3 | 4 | 5 | 8 | 12 | 14;
 export type TravelStyle = "classics" | "food" | "nature" | "modern";
 
 export interface ItineraryDay {
@@ -25,10 +25,12 @@ export interface ItineraryPlan {
 }
 
 export const DURATIONS: { value: Duration; label: L }[] = [
-  { value: 5, label: t4("5 Days (Short Trip)", "5 天（短途精华）", "5日間（短期ハイライト）", "5일 (단기 핵심 코스)") },
-  { value: 8, label: t4("8 Days (240h Transit Sweet Spot)", "8 天（240 小时过境黄金期）", "8日間（240時間トランジット最適）", "8일 (240시간 경유 최적)") },
-  { value: 12, label: t4("12 Days (Deep First Trip)", "12 天（首次深度游）", "12日間（初めてのじっくり旅）", "12일 (첫 중국 심층 여행)") },
-  { value: 14, label: t4("14 Days (Grand Tour)", "14 天（全景大环线）", "14日間（中国周遊グランドツアー）", "14일 (중국 전역 대순환)") },
+  { value: 3, label: t4("3 Days (Weekend Blitz)", "3 天（周末快闪）", "3日間（週末2泊3日）", "2박 3일 (3일)") },
+  { value: 4, label: t4("4 Days (Long Weekend)", "4 天（小长假精华）", "4日間（3泊4日ショート）", "3박 4일 (4일)") },
+  { value: 5, label: t4("5 Days (Short Trip)", "5 天（短途精华）", "5日間（短期ハイライト）", "5일 (단기 핵심)") },
+  { value: 8, label: t4("8 Days (240h Transit Sweet Spot)", "8 天（240 小时过境黄金期）", "8日間（定番周遊）", "8일 (핵심 일주)") },
+  { value: 12, label: t4("12 Days (Deep First Trip)", "12 天（首次深度游）", "12日間（じっくり旅）", "12일 (심층 여행)") },
+  { value: 14, label: t4("14 Days (Grand Tour)", "14 天（全景大环线）", "14日間（中国大周遊）", "14일 (전국 대순환)") },
 ];
 
 export const STYLES: { id: TravelStyle; label: L; desc: L }[] = [
@@ -59,7 +61,7 @@ export const STYLES: { id: TravelStyle; label: L; desc: L }[] = [
       "Zhangjiajie Avatar peaks, Guilin Li River & Yunnan highlands",
       "张家界阿凡达奇峰、桂林漓江与云南高原",
       "張家界の奇岩群・桂林漓江・雲南の高原絶景を巡る",
-      "장자제 기암절벽·구이린 리강·윈난 고원 풍경"
+      "장가계 기암절벽·구이린 리강·윈난 고원 풍경"
     ),
   },
   {
@@ -364,9 +366,9 @@ const D = {
     ),
   },
   zjjArrive: {
-    city: t4("Zhangjiajie", "张家界", "張家界", "장자제"),
+    city: t4("Zhangjiajie", "张家界", "張家界", "장가계"),
     cityId: "zhangjiajie",
-    title: t4("Arrive in Zhangjiajie & Tianmen Mountain", "抵达张家界与天门山", "張家界到着＆天門山絶景ロープウェイ", "장자제 도착 & 천문산 케이블카"),
+    title: t4("Arrive in Zhangjiajie & Tianmen Mountain", "抵达张家界与天门山", "張家界到着＆天門山絶景ロープウェイ", "장가계 도착 & 천문산 케이블카"),
     activities: t4(
       "Ride the 7.5 km Tianmen Mountain cable car up to the Glass Skywalk and the 999 steps to Heaven's Gate.",
       "乘 7.5 公里天门山索道上山，走玻璃栈道并打卡 999 级天门洞台阶。",
@@ -377,7 +379,7 @@ const D = {
       "Domestic flight or high-speed train to Zhangjiajie West",
       "国内航班或高铁至张家界西站",
       "中国国内線または高速鉄道で張家界西駅へ",
-      "국내선 항공 또는 고속철로 장자제서역 이동"
+      "국내선 항공 또는 고속철로 장가계서역 이동"
     ),
     tip: t4(
       "Book Tianmen Mountain Route A/B timed tickets 3–5 days ahead; remember CCC power bank for flights.",
@@ -387,9 +389,9 @@ const D = {
     ),
   },
   zjjPark: {
-    city: t4("Zhangjiajie", "张家界", "張家界", "장자제"),
+    city: t4("Zhangjiajie", "张家界", "張家界", "장가계"),
     cityId: "zhangjiajie",
-    title: t4("Avatar Mountains (Zhangjiajie National Forest Park)", "阿凡达奇峰（张家界国家森林公园）", "『アバター』の絶景（張家界国家森林公園）", "아바타 절경 (장자제 국가삼림공원)"),
+    title: t4("Avatar Mountains (Zhangjiajie National Forest Park)", "阿凡达奇峰（张家界国家森林公园）", "『アバター』の絶景（張家界国家森林公園）", "아바타 절경 (장가계 국가삼림공원)"),
     activities: t4(
       "Enter at Wulingyuan East Gate: Bailong Elevator, Yuanjiajie (Hallelujah Mountain), Tianzi Mountain and Golden Whip Stream.",
       "从武陵源东门入园：百龙天梯、袁家界（哈利路亚山）、天子山与金鞭溪。",
@@ -508,6 +510,93 @@ const D = {
       "택스리펀 대상 물품은 미개봉·미사용 상태로 세관 검사가 편한 가방에 보관하세요."
     ),
   },
+  shTrendy: {
+    city: t4("Shanghai", "上海", "上海", "상하이"),
+    cityId: "shanghai",
+    title: t4("Xintiandi, Wukang Road & Cafe Hopping", "新天地、武康路与潮店咖啡打卡", "新天地・武康路おしゃれカフェ巡り＆ショッピング", "신천지 · 우캉루 핫플 카페 & 쇼핑"),
+    activities: t4(
+      "Morning coffee and photo walk along Wukang Road and Anfu Road in the Former French Concession, lunch near Xintiandi (Korean Provisional Government site nearby), then Tianzifang souvenir shopping before heading to the airport.",
+      "上午漫步武康路与安福路洋房街区喝咖啡拍照，中午在新天地用餐（附近可顺访大韩民国临时政府旧址），下午逛田子坊买伴手礼后返程。",
+      "午前は旧フランス租界の武康路・安福路でおしゃれカフェ巡り＆街歩き。新天地でランチを楽しんだ後、田子坊でお土産を買って空港へ。",
+      "오전에는 우캉루와 안푸루 유럽풍 거리에서 감성 카페 투어를 즐기고, 신천지(대한민국 임시정부 청사 인근)에서 점심 식사 후 티엔즈팡 쇼핑을 마치고 공항으로 이동합니다."
+    ),
+    transport: t4("Metro Line 10 / 11 + walking", "地铁 10 / 11 号线 + 步行", "地下鉄10・11号線＋徒歩", "지하철 10·11호선 + 도보"),
+    tip: t4(
+      "If flying out of Pudong (PVG), leave central Shanghai at least 3.5 hours before departure (Maglev from Longyang Rd takes just 8 min!).",
+      "若从浦东机场（PVG）返程，至少提前 3.5 小时从市区出发（龙阳路乘磁悬浮仅需 8 分钟）。",
+      "浦東空港（PVG）発の場合、出発3.5時間前には市内を出ましょう（龍陽路駅からリニアなら8分）。",
+      "푸둥공항(PVG) 귀국편은 출발 최소 3시간 30분 전에 시내에서 출발하세요(룽양루역 자기부상열차 8분 소요)."
+    ),
+  },
+  qdArrive: {
+    city: t4("Qingdao", "青岛", "青島（チンタオ）", "칭다오"),
+    title: t4("Arrive in Qingdao, Zhanqiao Pier & May Fourth Square", "抵达青岛、栈桥海滨与五四广场夜景", "青島到着・桟橋＆五四広場ライトアップ", "칭다오 도착 · 잔교 · 5·4 광장 야경"),
+    activities: t4(
+      "Fly direct (only 1.5h from Seoul Incheon!) into Qingdao Jiaodong Airport (TAO). Drop bags near May Fourth Square, stroll Zhanqiao Pier and St. Michael's Cathedral in the historic German quarter, and catch the waterfront light show.",
+      "直飞抵达青岛胶东机场（TAO），入住五四广场或市南区。下午逛栈桥、天主教堂与中山路老城区，晚上在五四广场看海滨灯光秀吃海鲜。",
+      "青島膠東空港（TAO）到着後、五四広場エリアにチェックイン。桟橋や旧ドイツ租界のカトリック教会を散策し、夜は海辺のライトアップと海鮮グルメを堪能。",
+      "인천에서 단 1시간 30분 직항으로 칭다오 자오둥공항(TAO) 도착! 5·4 광장 인근에 체크인 후 잔교, 천주교당 독일풍 구시가지를 산책하고 해변 라이트쇼를 감상합니다."
+    ),
+    transport: t4("Qingdao Metro Line 8 from TAO Airport (~55 min) or DiDi (~¥100)", "青岛地铁 8 号线直达市区（约 55 分钟）或滴滴（约 ¥100）", "地下鉄8号線で市内へ（約55分）またはDiDi（約100元）", "칭다오 지하철 8호선(약 55분) 또는 디디 택시(약 ¥100 / ₩19,000)"),
+    tip: t4(
+      "Download AMap (Gaode) before landing — Qingdao's seaside streets are hilly and DiDi taxis are cheap (¥15–25 per ride).",
+      "青岛老城多坡道，市内短途用滴滴打车仅 ¥15–25，非常划算。",
+      "青島旧市街は坂道が多いため、市内移動は安価なDiDi（15〜25元）の活用が便利です。",
+      "칭다오 구시가지는 언덕이 많아 디디 택시(회당 ¥15~25 / 약 ₩3,000~4,800)를 적극 활용하면 체력을 크게 아낄 수 있습니다."
+    ),
+  },
+  qdBeer: {
+    city: t4("Qingdao", "青岛", "青島（チンタオ）", "칭다오"),
+    title: t4("Tsingtao Beer Museum, Badaguan & Taidong Night Market", "青岛啤酒博物馆、八大关与台东夜市撸串", "青島ビール博物館・八大関＆台東夜市グルメ", "칭다오 맥주박물관 · 팔대관 · 타이둥 야시장"),
+    activities: t4(
+      "Tour the original 1903 Tsingtao Beer Museum and drink fresh unfiltered raw beer straight off the line. Stroll leafy Badaguan villas in the afternoon, then feast on spicy clams, grilled lamb skewers and bagged draft beer at Taidong Night Market.",
+      "上午参观 1903 青岛啤酒博物馆，畅饮刚下线的原浆生啤；下午逛八大关欧式洋房与第二海水浴场；晚上去台东夜市吃辣炒蛤蜊、羊肉串配塑料袋扎啤。",
+      "1903年創業の青島ビール博物館で工場直送の無濾過生ビールを試飲！午後は緑豊かな八大関を散歩し、夜は台東夜市でピリ辛アサリ炒めと羊串を満喫。",
+      "1903년 칭다오 맥주박물관에서 갓 뽑은 원장(무여과) 생맥주를 맛보세요! 오후엔 유럽풍 팔대관을 산책하고, 저녁엔 타이둥 야시장과 피차이위안에서 바지락볶음·양꼬치에 비닐봉지 생맥주를 즐깁니다."
+    ),
+    transport: t4("Metro Line 2 + DiDi", "地铁 2 号线 + 滴滴", "地下鉄2号線＋DiDi", "지하철 2호선 + 디디 택시"),
+    tip: t4(
+      "Book the Beer Museum A+B ticket online 1–2 days early on weekends; order Tsingtao Unfiltered (原浆) and IPA at the tasting bar.",
+      "周末建议提前 1–2 天预约啤酒博物馆，现场必点刚打出的「原浆」和黑啤。",
+      "週末はビール博物館の事前予約が安心。試飲バーでは「原漿（生ビール）」をぜひ味わってください。",
+      "주말에는 맥주박물관 입장권을 1~2일 전 미리 예매하세요. 현장 시음 바에서 '위안장(原浆)' 원장 생맥주는 필수입니다!"
+    ),
+  },
+  qdLaoshan: {
+    city: t4("Qingdao", "青岛", "青島（チンタオ）", "칭다오"),
+    title: t4("Signal Hill Panorama, MixC Shopping & Coastal Coffee", "信号山俯瞰红瓦绿树、万象城与海边咖啡", "信号山展望台・万象城ショッピング＆海辺カフェ", "신호산 전망대 · 완샹청 쇼핑 & 해변 카페"),
+    activities: t4(
+      "Climb Signal Hill Park (Xiaoyushan / Xinhaoshan) for Qingdao's iconic red-roof-and-blue-sea view, visit MixC Mall for Haidilao or Holiland souvenirs, and relax at a seaside cafe along Xiaomaidao Island before heading to the airport.",
+      "登信号山或小鱼山俯瞰“红瓦绿树、碧海蓝天”全景，中午去万象城吃海底捞并采买好利来/啤酒伴手礼，下午在小麦岛看海喝咖啡后返程。",
+      "信号山展望台から赤い屋根と青い海の絶景を一望。万象城で海底撈やホーリーランドのお土産を購入し、小麦島の海辺カフェでくつろいでから空港へ。",
+      "신호산 공원 회전 전망대에서 '붉은 지붕과 푸른 바다' 절경을 감상하고, 완샹청(MixC)에서 하이디라오 식사와 호리랜드·칭다오 맥주 기념품을 쇼핑한 뒤 샤오마이섬 산책 후 공항으로 이동합니다."
+    ),
+    transport: t4("DiDi + Metro Line 8 to TAO Airport", "滴滴 + 地铁 8 号线返程胶东机场", "DiDi＋地下鉄8号線で空港へ", "디디 + 지하철 8호선 자오둥공항 이동"),
+    tip: t4(
+      "Pack canned/bottled Tsingtao specialty beers in checked luggage (liquids >100 ml cannot go in carry-on).",
+      "特色瓶装/罐装青岛啤酒务必办理托运，切勿随身登机。",
+      "お土産の缶・瓶ビールは必ず預け入れ荷物に入れてください。",
+      "선물용 캔·병맥주와 맥주 젤리(액체류)는 반드시 위탁 수하물로 부치세요."
+    ),
+  },
+  zjjFenghuang: {
+    city: t4("Zhangjiajie", "张家界", "張家界", "장가계"),
+    cityId: "zhangjiajie",
+    title: t4("Tianmen Mountain Glass Walkway & 999 Steps", "天门山玻璃栈道、天门洞与 999 级天梯", "天門山ガラスの桟道・天門洞＆999段の階段", "천문산 유리잔도 · 천문동 999계단 & 귀국"),
+    activities: t4(
+      "Ride the world's longest mountain cableway right from downtown Zhangjiajie up Tianmen Mountain, walk the cliffside glass skywalk, descend through Heaven's Gate (999 steps or cliff escalators), then head to DYG Airport or high-speed train to Fenghuang.",
+      "从张家界市区乘坐亚洲最长高山索道直上天门山，体验悬崖玻璃栈道、穿山扶梯与天门洞 999 级台阶，下午前往荷花机场（DYG）返程或乘高铁去凤凰古城看夜景。",
+      "市内から世界最長クラスのロープウェイで天門山山頂へ。スリル満点のガラス桟道と天門洞（穿山エスカレーター利用可）を巡り、荷花空港（DYG）または高速鉄道で鳳凰古城へ。",
+      "장가계 시내에서 세계 최장급 케이블카를 타고 천문산 정상에 올라 절벽 유리잔도와 천문동(에스컬레이터 이용 가능)을 관람합니다. 부모님 동반 효도여행에도 걷기 부담이 적습니다."
+    ),
+    transport: t4("Tianmen Cableway (downtown) + 15 min taxi to DYG Airport", "市区天门山索道 + 打车 15 分钟直达荷花机场（DYG）", "天門山ロープウェイ＋空港までタクシー15分", "시내 천문산 케이블카 + 장가계 허화공항(DYG) 택시 15분"),
+    tip: t4(
+      "Book Tianmen Mountain Route A (cableway up, bus down) 3–7 days ahead; use the indoor cliff escalator instead of climbing 999 stairs if traveling with parents.",
+      "天门山强烈建议提前 3–7 天抢 A 线（索道上、环保车下）；带父母出行可坐穿山扶梯免爬 999 级台阶。",
+      "天門山は3〜7日前にAコース（ロープウェイ上り）を予約推奨。ご年配の方連れなら穿山エスカレーターを使えば999段を歩かずに済みます。",
+      "천문산은 3~7일 전 A코스(케이블카 상행) 예약이 정석입니다. 부모님 동반 시 999계단 대신 산속 에스컬레이터를 이용하면 무릎 부담이 없습니다."
+    ),
+  },
 };
 
 function makeDays(list: Omit<ItineraryDay, "day">[]): ItineraryDay[] {
@@ -515,6 +604,208 @@ function makeDays(list: Omit<ItineraryDay, "day">[]): ItineraryDay[] {
 }
 
 export const ITINERARIES: ItineraryPlan[] = [
+  /* ============================== SHORT 3-DAY & 4-DAY WEEKEND PLANS ============================== */
+  {
+    duration: 3,
+    style: "classics",
+    title: t4("3-Day Shanghai Weekend Classics (2N3D)", "3 天上海周末精华游（2 晚 3 天）", "上海 2泊3日 週末王道ハイライト", "상하이 2박 3일 주말 핵심 정복"),
+    route: t4("Shanghai (3d): The Bund · Yu Garden · Wukang Rd · Xintiandi", "上海（3 天）：外滩 · 豫园 · 武康路 · 新天地", "上海（3日）：外灘・豫園・武康路・新天地", "상하이 (2박 3일): 와이탄 · 예원 · 신천지 · 우캉루"),
+    summary: t4(
+      "Built for a Friday-evening to Sunday-night weekend getaway: The Bund skyline, Yu Garden, Former French Concession cafes and Xintiandi with zero wasted transit.",
+      "专为周五晚出发、周日晚返程的 2 晚 3 天短途打造：外滩夜景、豫园、武康路咖啡与新天地高效串联。",
+      "金曜夜発・日曜夜帰国の2泊3日に最適！外灘の夜景、豫園、旧フランス租界カフェ、新天地を無駄なく巡ります。",
+      "금요일 퇴근 후 출발해 일요일 밤 돌아오는 한국인 최애 2박 3일 상하이 주말 코스! 와이탄 야경, 예원, 임시정부 청사, 우캉루 감성 카페까지 알차게 담았습니다."
+    ),
+    budget: t4(
+      "¥1,800–3,000 (excl. international flights)",
+      "¥1,800–3,000（不含国际机票）",
+      "1,800〜3,000元（国際線航空券別）",
+      "¥1,800–3,000 (국제선 항공권 제외)"
+    ),
+    transitNote: t4(
+      "Fits 30-day visa-free entry (50 countries incl. Korea/Japan/EU) or 240-hour transit (A → PVG/SHA → C).",
+      "适用 50 国 30 天免签或 240 小时过境免签。",
+      "日本人30日間ビザ免除でそのまま入国可能（往復直行便OK）。",
+      "30일 무비자 입국 적용 (대한민국 여권 · 인천↔상하이 왕복 직항 OK)."
+    ),
+    days: makeDays([D.shArrive, D.shClassic, D.shTrendy]),
+  },
+  {
+    duration: 4,
+    style: "classics",
+    title: t4("4-Day Shanghai & Suzhou Water Town (3N4D)", "4 天上海与苏州水乡精华游（3 晚 4 天）", "上海＆蘇州水郷 3泊4日 クラシック旅", "상하이 & 쑤저우 수향마을 3박 4일 클래식"),
+    route: t4("Shanghai (3d) → Suzhou / Zhujiajiao Water Town (1d)", "上海（3 天）→ 苏州/朱家角古镇（1 天）", "上海（3日）→ 蘇州・朱家角水郷（1日）", "상하이 (3일) → 쑤저우·주가각 수향마을 (1일)"),
+    summary: t4(
+      "The sweet spot for a 3-night/4-day short break: pair Shanghai's skyline and French Concession with a 25-minute bullet train escape to Suzhou's classical gardens.",
+      "3 晚 4 天黄金节奏：上海外滩摩天楼 + 法租界街拍 + 高铁 25 分钟打卡苏州园林与江南水乡。",
+      "3泊4日の王道バランス。上海の摩天楼とカフェ街に加え、高速鉄道25分で蘇州の古典庭園・水郷も楽しめます。",
+      "연차 하루만 쓰면 딱 좋은 3박 4일 상하이 완벽 일정! 와이탄·예원·신천지에 더해 고속철 25분 거리의 주가각·쑤저우 수향마을까지 여유롭게 다녀옵니다."
+    ),
+    budget: t4(
+      "¥2,500–4,200 (excl. international flights)",
+      "¥2,500–4,200（不含国际机票）",
+      "2,500〜4,200元（国際線航空券別）",
+      "¥2,500–4,200 (국제선 항공권 제외)"
+    ),
+    transitNote: t4(
+      "Fits 30-day visa-free entry (50 countries) or 240-hour transit (Shanghai + Jiangsu allowed).",
+      "适用 30 天免签或 240 小时过境免签（上海+江苏联通）。",
+      "日本人30日間ビザ免除でそのまま入国可能。",
+      "30일 무비자 입국 적용 (대한민국 여권 · 별도 비자 불필요)."
+    ),
+    days: makeDays([D.shArrive, D.shClassic, D.shWaterTown, D.shTrendy]),
+  },
+  {
+    duration: 3,
+    style: "food",
+    title: t4("3-Day Qingdao Beer & Seafood Weekend (2N3D)", "3 天青岛原浆啤酒与海鲜周末游（2 晚 3 天）", "青島 2泊3日 ビール＆海鮮グルメ週末旅", "칭다오 2박 3일 맥주·양꼬치 주말 미식 특급"),
+    route: t4("Qingdao (3d): Zhanqiao Pier · Beer Museum · Taidong Night Market", "青岛（3 天）：栈桥 · 啤酒博物馆 · 台东夜市", "青島（3日）：桟橋・ビール博物館・台東夜市", "칭다오 (2박 3일): 잔교 · 맥주박물관 · 타이둥 야시장"),
+    summary: t4(
+      "Just 1.5 hours direct from Seoul: drink unfiltered Tsingtao raw beer at the 1903 brewery, eat spicy clams and lamb skewers at Taidong Night Market, and enjoy coastal views.",
+      "距离韩国仅 1.5 小时直飞：在 1903 啤酒博物馆喝刚下线原浆生啤，去台东夜市吃辣炒蛤蜊和羊肉串，轻松海滨度假。",
+      "日本・韓国から至近の海辺の街で、工場直送の無濾過青島ビールと海鮮・羊串を食べ尽くす2泊3日。",
+      "인천에서 비행 1시간 30분! 1903 칭다오 맥주박물관 원장 생맥주, 타이둥 야시장 양꼬치·바지락볶음, 독일풍 해변 산책까지 가성비 끝판왕 주말 미식 여행입니다."
+    ),
+    budget: t4(
+      "¥1,500–2,500 (excl. international flights)",
+      "¥1,500–2,500（不含国际机票）",
+      "1,500〜2,500元（国際線航空券別）",
+      "¥1,500–2,500 (국제선 항공권 제외)"
+    ),
+    transitNote: t4(
+      "Fits 30-day visa-free entry (50 countries) or 240-hour transit via Qingdao TAO Airport.",
+      "适用 30 天免签或青岛胶东机场 240 小时过境免签。",
+      "日本人30日間ビザ免除でそのまま入国可能。",
+      "30일 무비자 입국 적용 (대한민국 여권 · 인천/부산↔칭다오 직항)."
+    ),
+    days: makeDays([D.qdArrive, D.qdBeer, D.qdLaoshan]),
+  },
+  {
+    duration: 4,
+    style: "food",
+    title: t4("4-Day Qingdao Beer, Coast & Nightlife (3N4D)", "4 天青岛啤酒、海岸与美食深度游（3 晚 4 天）", "青島 3泊4日 ビール・海岸＆グルメ満喫", "칭다오 3박 4일 맥주·해변·야시장 완전정복"),
+    route: t4("Qingdao (4d): Old Town · Beer Museum · Badaguan · MixC & Coast", "青岛（4 天）：老城栈桥 · 啤酒博物馆 · 八大关 · 海滨万象城", "青島（4日）：旧市街・ビール博物館・八大関・万象城", "칭다오 (3박 4일): 구시가지 · 맥주박물관 · 팔대관 · 완샹청"),
+    summary: t4(
+      "An unhurried 3-night/4-day foodie escape in Qingdao with time for fresh seafood markets, craft Tsingtao raw beer, Badaguan villas, Signal Hill and coastal cafes.",
+      "3 晚 4 天慢节奏吃喝玩乐青岛：原浆啤酒博物馆、海鲜市场现加工、八大关漫步、信号山海景与万象城购物。",
+      "青島ビール博物館、海鮮市場、八大関の洋館街、信号山展望台まで余裕を持って楽しむ3泊4日グルメ旅。",
+      "서두르지 않고 즐기는 칭다오 3박 4일 미식·힐링 코스! 원장 생맥주, 바지락볶음, 팔대관 산책, 신호산 전망대와 완샹청 하이디라오 쇼핑까지 완벽하게 챙겼습니다."
+    ),
+    budget: t4(
+      "¥2,000–3,300 (excl. international flights)",
+      "¥2,000–3,300（不含国际机票）",
+      "2,000〜3,300元（国際線航空券別）",
+      "¥2,000–3,300 (국제선 항공권 제외)"
+    ),
+    transitNote: t4(
+      "Fits 30-day visa-free entry (50 countries) or 240-hour transit via Qingdao TAO Airport.",
+      "适用 30 天免签或青岛胶东机场 240 小时过境免签。",
+      "日本人30日間ビザ免除でそのまま入国可能。",
+      "30일 무비자 입국 적용 (대한민국 여권 · 별도 비자 불필요)."
+    ),
+    days: makeDays([D.qdArrive, D.qdBeer, D.qdLaoshan, D.depart]),
+  },
+  {
+    duration: 3,
+    style: "nature",
+    title: t4("3-Day Zhangjiajie Avatar Peaks & Tianmen (2N3D)", "3 天张家界阿凡达奇峰与天门山快线（2 晚 3 天）", "張家界 2泊3日 アバター奇岩＆天門山ハイライト", "장가계 2박 3일 천문산·아바타 절경 핵심 코스"),
+    route: t4("Zhangjiajie (3d): Wulingyuan Avatar Peaks · Bailong Elevator · Tianmen Mountain", "张家界（3 天）：武陵源阿凡达峰林 · 百龙天梯 · 天门山", "張家界（3日）：武陵源アバター奇岩・百龍エレベーター・天門山", "장가계 (2박 3일): 무릉원 아바타 봉우리 · 백룡엘리베이터 · 천문산"),
+    summary: t4(
+      "Direct flights into Zhangjiajie (DYG) make a punchy 2-night/3-day mountain getaway possible: Avatar Hallelujah Mountain, Bailong cliff elevator and Tianmen glass skywalk.",
+      "直飞张家界荷花机场（DYG），2 晚 3 天高效打卡武陵源阿凡达奇峰、百龙天梯与天门山玻璃栈道。",
+      "荷花空港（DYG）利用で2泊3日で巡る張家界ハイライト。アバター奇岩群と天門山ガラス桟道を凝縮。",
+      "인천·부산·청주 직항으로 떠나는 2박 3일 장가계 핵심 코스! 무릉원 아바타 절벽, 백룡엘리베이터, 천문산 유리잔도를 케이블카와 에스컬레이터로 편안하게 관람합니다."
+    ),
+    budget: t4(
+      "¥2,000–3,400 (excl. international flights)",
+      "¥2,000–3,400（不含国际机票）",
+      "2,000〜3,400元（国際線航空券別）",
+      "¥2,000–3,400 (국제선 항공권 제외)"
+    ),
+    transitNote: t4(
+      "Fits 30-day visa-free entry (50 countries) or 240-hour transit via Zhangjiajie DYG Airport.",
+      "适用 30 天免签或张家界荷花机场 240 小时过境免签。",
+      "日本人30日間ビザ免除でそのまま入国可能。",
+      "30일 무비자 입국 적용 (대한민국 여권 · 장가계 허화공항 DYG 직항)."
+    ),
+    days: makeDays([D.zjjArrive, D.zjjPark, D.zjjFenghuang]),
+  },
+  {
+    duration: 4,
+    style: "nature",
+    title: t4("4-Day Zhangjiajie Grand Nature & Filial Tour (3N4D)", "4 天张家界孝亲山水全览（3 晚 4 天）", "張家界 3泊4日 絶景＆親孝行ゆったり旅", "장가계 3박 4일 효도여행 · 천문산·무릉원 완전정복"),
+    route: t4("Zhangjiajie (4d): Wulingyuan (2d) · Tianmen Mountain (1d) · Return (1d)", "张家界（4 天）：武陵源（2 天）· 天门山（1 天）· 悠闲返程（1 天）", "張家界（4日）：武陵源（2日）・天門山（1日）・帰国（1日）", "장가계 (3박 4일): 무릉원(2일) · 천문산(1일) · 여유로운 귀국(1일)"),
+    summary: t4(
+      "The #1 comfortable pace for parents and families: two unhurried days in Wulingyuan plus Tianmen Mountain via cableway and indoor escalators, minimizing stair climbing.",
+      "最适合带父母的 3 晚 4 天舒适节奏：武陵源两日慢游 + 天门山全程索道扶梯，告别暴走疲惫。",
+      "ご両親との親孝行旅行に最適な3泊4日ゆったりプラン。ロープウェイとエスカレーターを駆使し、歩行負担を最小限に。",
+      "부모님 모시고 가기 가장 좋은 3박 4일 장가계 효도여행 정석 코스! 케이블카와 산속 에스컬레이터를 활용해 무릎 부담을 줄이고 아바타 절경과 천문산을 여유롭게 즐깁니다."
+    ),
+    budget: t4(
+      "¥2,600–4,200 (excl. international flights)",
+      "¥2,600–4,200（不含国际机票）",
+      "2,600〜4,200元（国際線航空券別）",
+      "¥2,600–4,200 (국제선 항공권 제외)"
+    ),
+    transitNote: t4(
+      "Fits 30-day visa-free entry (50 countries) or 240-hour transit via Zhangjiajie DYG Airport.",
+      "适用 30 天免签或张家界荷花机场 240 小时过境免签。",
+      "日本人30日間ビザ免除でそのまま入国可能。",
+      "30일 무비자 입국 적용 (대한민국 여권 · 별도 비자 불필요)."
+    ),
+    days: makeDays([D.zjjArrive, D.zjjPark, D.zjjFenghuang, D.depart]),
+  },
+  {
+    duration: 3,
+    style: "modern",
+    title: t4("3-Day Shanghai Skyline & Cyberpunk Cafes (2N3D)", "3 天上海摩天夜景与潮流打卡（2 晚 3 天）", "上海 2泊3日 摩天楼＆最新トレンド旅", "상하이 2박 3일 스카이라인 · 감성 핫플 주말"),
+    route: t4("Shanghai (3d): Lujiazui · The Bund · Anfu Rd · Xintiandi", "上海（3 天）：陆家嘴 · 外滩 · 安福路 · 新天地", "上海（3日）：陸家嘴・外灘・安福路・新天地", "상하이 (2박 3일): 루자쭈이 · 와이탄 · 안푸루 · 신천지"),
+    summary: t4(
+      "A sleek urban weekend focused on Shanghai's futuristic Lujiazui skyline, Maglev 300 km/h airport express, trendy Anfu Road concept stores and rooftop night views.",
+      "聚焦上海摩天都市美学：磁悬浮进城、陆家嘴三件套夜景、安福路买手店与外滩天际线。",
+      "リニアモーターカー、陸家嘴の超高層夜景、安福路の最新ショップ＆カフェを巡る都会派2泊3日。",
+      "자기부상열차, 루자쭈이 초고층 전망대, 안푸루·우캉루 핫플 편집숍과 와이탄 루프탑 야경까지 세련된 상하이 도시 주말 코스입니다."
+    ),
+    budget: t4(
+      "¥2,000–3,400 (excl. international flights)",
+      "¥2,000–3,400（不含国际机票）",
+      "2,000〜3,400元（国際線航空券別）",
+      "¥2,000–3,400 (국제선 항공권 제외)"
+    ),
+    transitNote: t4(
+      "Fits 30-day visa-free entry (50 countries) or 240-hour transit via Shanghai PVG/SHA.",
+      "适用 30 天免签或上海口岸 240 小时过境免签。",
+      "日本人30日間ビザ免除でそのまま入国可能。",
+      "30일 무비자 입국 적용 (대한민국 여권 · 인천/김포↔상하이 직항)."
+    ),
+    days: makeDays([D.shArrive, D.shTrendy, D.shClassic]),
+  },
+  {
+    duration: 4,
+    style: "modern",
+    title: t4("4-Day Shanghai & Chongqing 8D Blitz (3N4D)", "4 天上海与重庆 8D 赛博快闪（3 晚 4 天）", "上海＆重慶 3泊4日 サイバー都市特攻旅", "상하이 & 충칭 3박 4일 사이버 미래도시 특급"),
+    route: t4("Shanghai (2d) → Chongqing (2d)", "上海（2 天）→ 重庆（2 天）", "上海（2日）→ 重慶（2日）", "상하이 (2일) → 충칭 (2일)"),
+    summary: t4(
+      "High-energy 3-night/4-day contrast: Pudong's futuristic towers followed by a short flight to Chongqing's 8D mountain monorail and neon Hongyadong skyline.",
+      "高能量 3 晚 4 天双城赛博线：上海陆家嘴摩天群 + 飞赴重庆打卡李子坝穿楼轻轨与洪崖洞魔幻夜景。",
+      "上海・浦東の摩天楼と重慶のビル貫通モノレール＆洪崖洞のネオン夜景を3泊4日で制覇する弾丸ルート。",
+      "상하이 푸둥 스카이라인과 충칭 8D 건물 관통 모노레일·홍야동 야경을 3박 4일 만에 정복하는 강렬한 미래도시 특급 코스입니다."
+    ),
+    budget: t4(
+      "¥2,800–4,500 (excl. international flights)",
+      "¥2,800–4,500（不含国际机票）",
+      "2,800〜4,500元（国際線航空券別）",
+      "¥2,800–4,500 (국제선 항공권 제외)"
+    ),
+    transitNote: t4(
+      "Fits 30-day visa-free entry (50 countries) or 240-hour transit (enter Shanghai, exit Chongqing).",
+      "适用 30 天免签或 240 小时过境免签（上海入境、重庆出境）。",
+      "日本人30日間ビザ免除または240時間トランジット免除に対応。",
+      "30일 무비자 입국 적용 (대한민국 여권 · 국내선 탑승 시 CCC 보조배터리 필수)."
+    ),
+    days: makeDays([D.shArrive, D.shClassic, D.cqArrive, D.cqExplore]),
+  },
+
   /* ============================== CLASSICS ============================== */
   {
     duration: 5,
@@ -763,13 +1054,13 @@ export const ITINERARIES: ItineraryPlan[] = [
   {
     duration: 5,
     style: "nature",
-    title: t4("5-Day Avatar Peaks & Karst Rivers", "5 天阿凡达奇峰与漓江山水线", "5日間 張家界アバター絶景＆漓江山水", "5일 장자제 아바타 절벽 & 리강 산수"),
-    route: t4("Zhangjiajie (2d) → Guilin & Yangshuo (3d)", "张家界（2 天）→ 桂林与阳朔（3 天）", "張家界（2日）→ 桂林・陽朔（3日）", "장자제 (2일) → 구이린·양숴 (3일)"),
+    title: t4("5-Day Avatar Peaks & Karst Rivers", "5 天阿凡达奇峰与漓江山水线", "5日間 張家界アバター絶景＆漓江山水", "5일 장가계 아바타 절벽 & 리강 산수"),
+    route: t4("Zhangjiajie (2d) → Guilin & Yangshuo (3d)", "张家界（2 天）→ 桂林与阳朔（3 天）", "張家界（2日）→ 桂林・陽朔（3日）", "장가계 (2일) → 구이린·양숴 (3일)"),
     summary: t4(
       "China's two most surreal landscapes linked by bullet train: sandstone spires in Zhangjiajie and karst peaks on the Li River.",
       "高铁串联中国最震撼的两大自然奇观：张家界石英砂岩峰林与桂林漓江喀斯特山水。",
       "張家界の奇岩群と桂林・陽朔のカルスト山水画——中国屈指の二大絶景を高速鉄道で巡る5日間。",
-      "장자제의 기암절벽과 구이린 리강의 카르스트 풍경, 중국 최고의 두 대자연 절경을 고속철로 잇는 5일 코스입니다."
+      "장가계의 기암절벽과 구이린 리강의 카르스트 풍경, 중국 최고의 두 대자연 절경을 고속철로 잇는 5일 코스입니다."
     ),
     budget: t4(
       "¥2,800–4,600 (excl. international flights)",
@@ -781,7 +1072,7 @@ export const ITINERARIES: ItineraryPlan[] = [
       "Fits 240-hour visa-free transit (enter Zhangjiajie DYG / Changsha CSX, exit Guilin KWL).",
       "适配 240 小时过境免签（张家界/长沙入境，桂林出境）。",
       "240時間トランジット免除に対応（張家界または長沙入国→桂林出国）。",
-      "240시간 경유 무비자에 적합합니다 (장자제/창사 입국 → 구이린 출국)."
+      "240시간 경유 무비자에 적합합니다 (장가계/창사 입국 → 구이린 출국)."
     ),
     days: makeDays([D.zjjArrive, D.zjjPark, D.glArrive, D.glCycle, D.depart]),
   },
@@ -793,13 +1084,13 @@ export const ITINERARIES: ItineraryPlan[] = [
       "Chengdu (2d) → Chongqing (1d) → Zhangjiajie (2d) → Guilin/Yangshuo (3d)",
       "成都（2 天）→ 重庆（1 天）→ 张家界（2 天）→ 桂林阳朔（3 天）",
       "成都（2日）→ 重慶（1日）→ 張家界（2日）→ 桂林・陽朔（3日）",
-      "청두 (2일) → 충칭 (1일) → 장자제 (2일) → 구이린·양숴 (3일)"
+      "청두 (2일) → 충칭 (1일) → 장가계 (2일) → 구이린·양숴 (3일)"
     ),
     summary: t4(
       "Combine Chengdu's pandas with Zhangjiajie's floating peaks and Yangshuo's cycling paths.",
       "将成都大熊猫、张家界奇峰与阳朔遇龙河骑行融为一体。",
       "成都のジャイアントパンダ、張家界の奇岩絶景、陽朔の田園サイクリングを効率よく組み合わせた自然派コース。",
-      "청두의 판다, 장자제의 기암절벽, 양숴의 자전거 트레일까지 자연과 힐링을 모두 담은 알찬 코스입니다."
+      "청두의 판다, 장가계의 기암절벽, 양숴의 자전거 트레일까지 자연과 힐링을 모두 담은 알찬 코스입니다."
     ),
     budget: t4(
       "¥4,600–7,400 (excl. international flights)",
@@ -828,13 +1119,13 @@ export const ITINERARIES: ItineraryPlan[] = [
       "Chengdu (2d) → Yunnan Dali & Lijiang (3d) → Guilin/Yangshuo (2d) → Zhangjiajie (2d) → Shanghai (3d)",
       "成都（2 天）→ 云南大理丽江（3 天）→ 桂林阳朔（2 天）→ 张家界（2 天）→ 上海（3 天）",
       "成都（2日）→ 雲南・大理＆麗江（3日）→ 桂林・陽朔（2日）→ 張家界（2日）→ 上海（3日）",
-      "청두 (2일) → 윈난 다리·리장 (3일) → 구이린·양숴 (2일) → 장자제 (2일) → 상하이 (3일)"
+      "청두 (2일) → 윈난 다리·리장 (3일) → 구이린·양숴 (2일) → 장가계 (2일) → 상하이 (3일)"
     ),
     summary: t4(
       "Snow mountains in Yunnan, karst rivers in Yangshuo, and Avatar spires in Zhangjiajie, finishing in Shanghai.",
       "云南雪山、阳朔漓江、张家界峰林，最后从上海轻松返程。",
       "雲南の雪山と古鎮、陽朔の漓江、張家界の奇岩群を巡り、最後は国際線アクセス抜群の上海から帰国。",
-      "윈난의 설산, 양숴의 리강, 장자제의 기암절벽을 차례로 누비고 국제선 연결이 편한 상하이에서 마무리하는 일정입니다."
+      "윈난의 설산, 양숴의 리강, 장가계의 기암절벽을 차례로 누비고 국제선 연결이 편한 상하이에서 마무리하는 일정입니다."
     ),
     budget: t4(
       "¥7,200–11,800 (excl. international flights)",
@@ -858,13 +1149,13 @@ export const ITINERARIES: ItineraryPlan[] = [
       "Beijing (2d) → Zhangjiajie (2d) → Guilin/Yangshuo (2d) → Yunnan (3d) → Chengdu (2d) → Shanghai (3d)",
       "北京（2 天）→ 张家界（2 天）→ 桂林阳朔（2 天）→ 云南（3 天）→ 成都（2 天）→ 上海（3 天）",
       "北京（2日）→ 張家界（2日）→ 桂林・陽朔（2日）→ 雲南（3日）→ 成都（2日）→ 上海（3日）",
-      "베이징 (2일) → 장자제 (2일) → 구이린·양숴 (2일) → 윈난 (3일) → 청두 (2일) → 상하이 (3일)"
+      "베이징 (2일) → 장가계 (2일) → 구이린·양숴 (2일) → 윈난 (3일) → 청두 (2일) → 상하이 (3일)"
     ),
     summary: t4(
       "Great Wall, Zhangjiajie, Li River, Dali & Lijiang highlands, Pandas and Shanghai — maximum scenic variety.",
       "长城、张家界、漓江、大理丽江高原、大熊猫与上海，囊括中国最多元的地貌与风光。",
       "万里の長城・張家界・漓江・大理＆麗江の高原・パンダ・上海まで、中国の多彩な絶景を余すことなく堪能。",
-      "만리장성, 장자제, 리강, 다리·리장 고원, 판다, 상하이까지 중국의 가장 다채로운 풍경을 한 번에 담았습니다."
+      "만리장성, 장가계, 리강, 다리·리장 고원, 판다, 상하이까지 중국의 가장 다채로운 풍경을 한 번에 담았습니다."
     ),
     budget: t4(
       "¥8,800–14,000 (excl. international flights)",
@@ -945,13 +1236,13 @@ export const ITINERARIES: ItineraryPlan[] = [
       "Beijing (3d) → Chongqing (2d) → Chengdu (2d) → Zhangjiajie (2d) → Shanghai (3d)",
       "北京（3 天）→ 重庆（2 天）→ 成都（2 天）→ 张家界（2 天）→ 上海（3 天）",
       "北京（3日）→ 重慶（2日）→ 成都（2日）→ 張家界（2日）→ 上海（3日）",
-      "베이징 (3일) → 충칭 (2일) → 청두 (2일) → 장자제 (2일) → 상하이 (3일)"
+      "베이징 (3일) → 충칭 (2일) → 청두 (2일) → 장가계 (2일) → 상하이 (3일)"
     ),
     summary: t4(
       "Contrast Beijing's 798 Art District and Great Wall with Chongqing's 8D architecture, Bailong cliff elevator and Shanghai's skyline.",
       "把北京 798 与长城、重庆 8D 建筑、百龙崖壁天梯和上海天际线一次串联。",
       "北京798芸術区と万里の長城、重慶の8D建築、張家界の断崖エレベーター、上海摩天楼を巡る刺激的な12日間。",
-      "베이징 798 예술구와 만리장성, 충칭 8D 건축물, 장자제 절벽 엘리베이터, 상하이 스카이라인까지 극적인 대비를 만끽하세요."
+      "베이징 798 예술구와 만리장성, 충칭 8D 건축물, 장가계 절벽 엘리베이터, 상하이 스카이라인까지 극적인 대비를 만끽하세요."
     ),
     budget: t4(
       "¥7,000–11,200 (excl. international flights)",
@@ -975,7 +1266,7 @@ export const ITINERARIES: ItineraryPlan[] = [
       "Beijing (3d) → Xi'an (2d) → Chengdu (2d) → Chongqing (2d) → Zhangjiajie (2d) → Shanghai (3d)",
       "北京（3 天）→ 西安（2 天）→ 成都（2 天）→ 重庆（2 天）→ 张家界（2 天）→ 上海（3 天）",
       "北京（3日）→ 西安（2日）→ 成都（2日）→ 重慶（2日）→ 張家界（2日）→ 上海（3日）",
-      "베이징 (3일) → 시안 (2일) → 청두 (2일) → 충칭 (2일) → 장자제 (2일) → 상하이 (3일)"
+      "베이징 (3일) → 시안 (2일) → 청두 (2일) → 충칭 (2일) → 장가계 (2일) → 상하이 (3일)"
     ),
     summary: t4(
       "The full spectrum of China: 3,000 years of dynasties alongside the world's largest high-speed rail network and cyberpunk megacities.",

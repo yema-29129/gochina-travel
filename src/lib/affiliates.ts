@@ -167,7 +167,7 @@ export const AFFILIATES: Record<AffiliateId, { url: string; title: L; text: L; c
       en: "International clinics in China can cost hundreds of dollars per visit. Make sure you are covered.",
       zh: "中国的国际诊所每次就诊可能花费数百美元。请确保你有保险。",
       ja: "中国の外資系クリニックは1回の診察で数万円かかることがあります。必ず保険にご加入ください。",
-      ko: "중국 내 국제 병원은 1회 진료비가 수백 달러에 달할 수 있으니 여행자 보험을 꼭 준비하세요.",
+      ko: "중국 내 국제 병원은 1회 진료비가 수십만 원에 달할 수 있으니 여행자 보험을 꼭 준비하세요.",
     },
     cta: {
       en: "Compare travel insurance",

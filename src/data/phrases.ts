@@ -91,7 +91,43 @@ export const PHRASES: Phrase[] = [
       "찬물이나 얼음물 한 잔 주시겠어요?",
     ),
     zh: "请问可以给我一杯冷水（或加冰的水）吗？",
-    pinyin: "Qǐngwèn kěyǐ gěi wǒ yībēi lěngshuǐ ma?",
+    pinyin: "Qǐngwèn kěyǐ gěi wǒ yībēi lěngshuǐ huò jiābīng de shuǐ ma?",
+  },
+  {
+    id: "food-no-spices",
+    category: "food",
+    meaning: t4(
+      "No Sichuan pepper, star anise, or cumin, please.",
+      "不要花椒、八角和孜然，谢谢。",
+      "花椒・八角・クミン（香辛料）抜きでお願いします。",
+      "화자오·팔각·쯔란(향신료) 빼 주세요.",
+    ),
+    zh: "请不要放花椒、八角和孜然，谢谢！",
+    pinyin: "Qǐng bùyào fàng huājiāo, bājiǎo hé zīrán, xièxie!",
+  },
+  {
+    id: "food-less-salt",
+    category: "food",
+    meaning: t4(
+      "Less salt and less oil, please.",
+      "请少放盐、少放油，清淡一点。",
+      "塩と油を控えめにしてください。",
+      "덜 짜고 덜 기름지게 해 주세요.",
+    ),
+    zh: "请少放盐、少放油，做得清淡一点，谢谢！",
+    pinyin: "Qǐng shǎo fàng yán, shǎo fàng yóu, zuò de qīngdàn yīdiǎn, xièxie!",
+  },
+  {
+    id: "food-takeout",
+    category: "food",
+    meaning: t4(
+      "Could you pack the leftovers to go, please?",
+      "请问可以帮我打包带走吗？",
+      "残りをテイクアウト用に包んでもらえますか？",
+      "남은 음식 포장해 주실 수 있나요?",
+    ),
+    zh: "服务员，请问可以帮我打包带走吗？谢谢！",
+    pinyin: "Fúwùyuán, qǐngwèn kěyǐ bāng wǒ dǎbāo dàizǒu ma? Xièxie!",
   },
   {
     id: "food-bill",
@@ -239,7 +275,7 @@ export const PHRASES: Phrase[] = [
       "200위안 이하로 두 번 나누어 결제해도 될까요?",
     ),
     zh: "您好，外卡单笔超过 200 元有手续费，请问可以拆成两笔分开扫码吗？谢谢！",
-    pinyin: "Qǐngwèn kěyǐ chāichéng liǎng bǐ fēnkāi sǎomǎ ma? Xièxie!",
+    pinyin: "Nínhǎo, wàikǎ dānbǐ chāoguò èrbǎi yuán yǒu shǒuxùfèi, qǐngwèn kěyǐ chāichéng liǎng bǐ fēnkāi sǎomǎ ma? Xièxie!",
   },
   {
     id: "sh-cash",
@@ -276,18 +312,6 @@ export const PHRASES: Phrase[] = [
     ),
     zh: "太贵了，可以便宜一点吗？",
     pinyin: "Tài guì le, kěyǐ piányi yīdiǎn ma?",
-  },
-  {
-    id: "sh-no-thanks",
-    category: "shopping",
-    meaning: t4(
-      "Just looking, thank you.",
-      "我先随便看看，谢谢。",
-      "見ているだけです、ありがとうございます。",
-      "그냥 둘러보는 중이에요. 감사합니다.",
-    ),
-    zh: "我先随便看看，谢谢！",
-    pinyin: "Wǒ xiān suíbiàn kànkan, xièxie!",
   },
 
   /* ---------------- HOTEL (6) ---------------- */

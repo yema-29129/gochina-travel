@@ -320,7 +320,127 @@ const ATTRACTIONS: Attraction[] = [
       "휴관일 주의: 푸둥 동관은 화요일 휴관, 인민광장 본관은 월요일 휴관입니다.",
     ),
   },
+  {
+    id: "zhangjiajie_tianmen",
+    name: t4(
+      "Zhangjiajie National Forest Park & Tianmen Mountain",
+      "张家界国家森林公园 / 天门山索道",
+      "張家界国家森林公園・天門山ロープウェイ",
+      "장가계 국가삼림공원 · 천문산 케이블카",
+    ),
+    advanceDays: 7,
+    bjtHour: 0,
+    bjtMinute: 0,
+    releaseNote: t4(
+      "Timed cableway slots open 3–7 days ahead (sell out 3 days early in peak season)",
+      "提前 3–7 天分时段放票（旺季 A/B 线索道提前 3 天售罄）",
+      "3〜7日前に時間帯指定券発売（繁忙期は3日前に完売）",
+      "방문 3~7일 전 시간대별 예매 오픈 (성수기엔 3일 전 A/B 코스 매진)",
+    ),
+    closedWeekday: null,
+    closedNote: t4("Open daily", "全年开放", "年中無休", "연중무휴"),
+    difficulty: 4,
+    tip: t4(
+      "Book Line A (big cableway up) or Line B on Trip.com with your foreign passport 3–7 days ahead.",
+      "建议提前 3–7 天在 Trip.com 用护照锁定天门山 A/B 线时段票与武陵源 4 日票。",
+      "A線（大ロープウェイ上り）またはB線枠を3〜7日前にTrip.comでパスポート予約すると確実です。",
+      "천문산 A코스(대케이블카 상행) 또는 B코스 시간대를 3~7일 전 트립닷컴에서 한국 여권으로 미리 예매하세요.",
+    ),
+  },
+  {
+    id: "shanghai_disney",
+    name: t4(
+      "Shanghai Disneyland",
+      "上海迪士尼乐园",
+      "上海ディズニーランド",
+      "상하이 디즈니랜드",
+    ),
+    advanceDays: 30,
+    bjtHour: 0,
+    bjtMinute: 0,
+    releaseNote: t4(
+      "Tickets open up to 30 days ahead (Early Bird discounts 10+ days ahead)",
+      "提前 30 天开售（提前 10 天以上享早鸟优惠）",
+      "30日前から販売開始（10日以上前の早割あり）",
+      "방문 30일 전부터 예매 오픈 (10일 전 얼리버드 할인)",
+    ),
+    closedWeekday: null,
+    closedNote: t4("Open daily", "全年开放", "年中無休", "연중무휴"),
+    difficulty: 3,
+    tip: t4(
+      "Link your passport ticket inside the Shanghai Disney Resort app before arrival to buy Disney Premier Access.",
+      "购票后提前绑定上海迪士尼官方 App，入园刷护照原件，可实时看排队时间。",
+      "購入後すぐ公式アプリに紐付け、当日はパスポート原本で入園してください。",
+      "예매 후 상하이 디즈니 공식 앱에 여권 티켓을 미리 등록하면 입장 후 실시간 대기 시간 확인과 DPA 구매가 편합니다.",
+    ),
+  },
+  {
+    id: "tsingtao_beer",
+    name: t4(
+      "Tsingtao Beer Museum (Qingdao)",
+      "青岛啤酒博物馆",
+      "青島ビール博物館（青島）",
+      "칭다오 맥주박물관 (칭다오)",
+    ),
+    advanceDays: 7,
+    bjtHour: 0,
+    bjtMinute: 0,
+    releaseNote: t4(
+      "Tickets open 7 days ahead (weekends & holidays busy)",
+      "提前 7 天开售（周末与节假日建议提前锁定）",
+      "7日前から予約可能（週末・連休は事前購入推奨）",
+      "방문 7일 전부터 예매 가능 (주말·연휴 사전 예매 권장)",
+    ),
+    closedWeekday: null,
+    closedNote: t4("Open daily", "全年开放", "年中無休", "연중무휴"),
+    difficulty: 2,
+    tip: t4(
+      "Book the tasting ticket (includes freshly brewed unfiltered raw beer + honey peanuts).",
+      "推荐买含品鉴体验的门票（含原浆鲜啤 + 经典啤酒豆），刷护照或二维码入馆。",
+      "生ビール試飲＋ピーナッツ付きチケットがおすすめ。Trip.comで簡単予約できます。",
+      "원장 생맥주 시음권 포함 티켓을 트립닷컴에서 미리 예매하면 현장 대기 없이 QR로 바로 입장합니다.",
+    ),
+  },
 ];
+
+const TZ_FRIENDLY_KO: Record<string, string> = {
+  "Asia/Seoul": "한국 서울 (KST, UTC+9)",
+  "Asia/Tokyo": "일본 도쿄 (JST, UTC+9)",
+  "Asia/Shanghai": "중국 베이징·상하이 (CST, UTC+8)",
+  "Asia/Hong_Kong": "홍콩 (HKT, UTC+8)",
+  "Asia/Taipei": "대만 타이베이 (CST, UTC+8)",
+  "Asia/Singapore": "싱가포르 (SGT, UTC+8)",
+  "Asia/Bangkok": "태국 방콕 (ICT, UTC+7)",
+  "America/New_York": "미국 뉴욕 (EST/EDT)",
+  "America/Chicago": "미국 시카고 (CST/CDT)",
+  "America/Denver": "미국 덴버 (MST/MDT)",
+  "America/Los_Angeles": "미국 LA (PST/PDT)",
+  "America/Toronto": "캐나다 토론토 (EST/EDT)",
+  "America/Vancouver": "캐나다 밴쿠버 (PST/PDT)",
+  "Europe/London": "영국 런던 (GMT/BST)",
+  "Europe/Paris": "프랑스 파리 (CET/CEST)",
+  "Europe/Berlin": "독일 베를린 (CET/CEST)",
+  "Australia/Sydney": "호주 시드니 (AEST/AEDT)",
+};
+
+const TZ_FRIENDLY_JA: Record<string, string> = {
+  "Asia/Tokyo": "日本 東京 (JST, UTC+9)",
+  "Asia/Seoul": "韓国 ソウル (KST, UTC+9)",
+  "Asia/Shanghai": "中国 北京・上海 (CST, UTC+8)",
+  "Asia/Hong_Kong": "香港 (HKT, UTC+8)",
+  "Asia/Taipei": "台湾 台北 (CST, UTC+8)",
+  "Asia/Singapore": "シンガポール (SGT, UTC+8)",
+  "America/New_York": "米国 ニューヨーク (EST/EDT)",
+  "America/Los_Angeles": "米国 ロサンゼルス (PST/PDT)",
+  "Europe/London": "英国 ロンドン (GMT/BST)",
+  "Australia/Sydney": "豪州 シドニー (AEST/AEDT)",
+};
+
+function formatTzLabel(tz: string, lang: Lang): string {
+  if (lang === "ko" && TZ_FRIENDLY_KO[tz]) return TZ_FRIENDLY_KO[tz];
+  if (lang === "ja" && TZ_FRIENDLY_JA[tz]) return TZ_FRIENDLY_JA[tz];
+  return tz;
+}
 
 const PRESET_TIMEZONES = [
   "America/New_York",
@@ -408,9 +528,11 @@ function defaultFutureVisitDate(daysAhead = 14): string {
 }
 
 export default function TicketAlarm({ lang }: { lang: Lang }) {
-  const [attractionId, setAttractionId] = useState<string>("forbidden_city");
+  const defaultTz =
+    lang === "ko" ? "Asia/Seoul" : lang === "ja" ? "Asia/Tokyo" : lang === "zh" ? "Asia/Shanghai" : "America/New_York";
+  const [attractionId, setAttractionId] = useState<string>(lang === "ko" ? "zhangjiajie_tianmen" : "forbidden_city");
   const [visitDate, setVisitDate] = useState<string>("");
-  const [userTz, setUserTz] = useState<string>("America/New_York");
+  const [userTz, setUserTz] = useState<string>(defaultTz);
   const [detectedTz, setDetectedTz] = useState<string | null>(null);
   const [nowMs, setNowMs] = useState<number>(0);
 
@@ -424,16 +546,17 @@ export default function TicketAlarm({ lang }: { lang: Lang }) {
         setUserTz(tz);
       }
     } catch {
-      // Fallback stays America/New_York
+      // Fallback stays locale defaultTz
     }
   }, []);
 
   const tzOptions = useMemo(() => {
-    if (detectedTz && !PRESET_TIMEZONES.includes(detectedTz)) {
-      return [detectedTz, ...PRESET_TIMEZONES];
+    const base = [defaultTz, ...PRESET_TIMEZONES.filter((z) => z !== defaultTz)];
+    if (detectedTz && !base.includes(detectedTz)) {
+      return [detectedTz, ...base];
     }
-    return PRESET_TIMEZONES;
-  }, [detectedTz]);
+    return base;
+  }, [detectedTz, defaultTz]);
 
   const attraction = ATTRACTIONS.find((a) => a.id === attractionId) ?? ATTRACTIONS[0];
 
@@ -540,10 +663,10 @@ export default function TicketAlarm({ lang }: { lang: Lang }) {
             <label className="block text-sm font-semibold text-slate-800">
               {tx(
                 t4(
-                  "Attraction (10 Top Sights)",
-                  "热门景点（10 大必抢景点）",
-                  "人気スポット（予約必須トップ10）",
-                  "인기 관광지 (예약 필수 TOP 10)",
+                  `Attraction (${ATTRACTIONS.length} Top Sights)`,
+                  `热门景点（${ATTRACTIONS.length} 大必抢景点）`,
+                  `人気スポット（予約必須トップ${ATTRACTIONS.length}）`,
+                  `인기 관광지 (예약 필수 TOP ${ATTRACTIONS.length})`,
                 ),
                 lang,
               )}
@@ -600,7 +723,8 @@ export default function TicketAlarm({ lang }: { lang: Lang }) {
             >
               {tzOptions.map((tz) => (
                 <option key={tz} value={tz}>
-                  {tz} {tz === detectedTz ? tx(t4("(Auto-detected)", "（自动识别）", "（自動検出）", "(자동 감지)"), lang) : ""}
+                  {formatTzLabel(tz, lang)}{" "}
+                  {tz === detectedTz ? tx(t4("(Auto-detected)", "（自动识别）", "（自動検出）", "(자동 감지)"), lang) : ""}
                 </option>
               ))}
             </select>
@@ -704,13 +828,13 @@ export default function TicketAlarm({ lang }: { lang: Lang }) {
                   lang,
                 )}
               </div>
-              <div className="mt-2 text-lg font-bold text-slate-900">{calc.releaseBjtStr}</div>
+              <div className="mt-2 whitespace-nowrap text-base font-bold text-slate-900 sm:text-lg">{calc.releaseBjtStr}</div>
               <p className="mt-1 text-xs text-slate-600">{tx(attraction.tip, lang)}</p>
             </div>
 
             <div className="rounded-xl border border-red-200 bg-red-50 p-4">
               <div className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wide text-red-700">
-                <Bell className="h-4 w-4" />
+                <Bell className="h-4 w-4 shrink-0" />
                 {tx(
                   t4(
                     "Your Local Alarm Time (Set 5 Minutes Earlier!)",
@@ -721,14 +845,14 @@ export default function TicketAlarm({ lang }: { lang: Lang }) {
                   lang,
                 )}
               </div>
-              <div className="mt-2 text-lg font-bold text-red-700">{calc.alarmLocalStr}</div>
+              <div className="mt-2 whitespace-nowrap text-base font-bold text-red-700 sm:text-lg">{calc.alarmLocalStr}</div>
               <p className="mt-1 text-xs text-red-900">
                 {tx(
                   t4(
-                    `Exact release in ${userTz} (DST adjusted): ${calc.releaseLocalStr}. Log in 5 minutes early and pre-fill all travelers' passport numbers!`,
-                    `${userTz} 精确开抢时间（已自动含夏令时/冬令时换算）：${calc.releaseLocalStr}。请提前 5 分钟登录并填好同行人护照号！`,
-                    `${userTz} での正確な発売時刻（サマータイム対応）：${calc.releaseLocalStr}。5分前にログインして全員分のパスポート番号を事前入力しておきましょう！`,
-                    `${userTz} 기준 정확한 오픈 시각(서머타임 자동 반영): ${calc.releaseLocalStr}. 5분 전 미리 로그인해 일행 여권번호를 입력해 두세요!`,
+                    `Exact release in ${formatTzLabel(userTz, lang)} (DST adjusted): ${calc.releaseLocalStr}. Log in 5 minutes early and pre-fill all travelers' passport numbers!`,
+                    `${formatTzLabel(userTz, lang)} 精确开抢时间（已自动含夏令时/冬令时换算）：${calc.releaseLocalStr}。请提前 5 分钟登录并填好同行人护照号！`,
+                    `${formatTzLabel(userTz, lang)} での正確な発売時刻（サマータイム対応）：${calc.releaseLocalStr}。5分前にログインして全員分のパスポート番号を事前入力しておきましょう！`,
+                    `${formatTzLabel(userTz, lang)} 기준 정확한 오픈 시각(서머타임 자동 반영): ${calc.releaseLocalStr}. 5분 전 미리 로그인해 일행 여권번호를 입력해 두세요!`,
                   ),
                   lang,
                 )}
@@ -788,10 +912,10 @@ export default function TicketAlarm({ lang }: { lang: Lang }) {
         <summary className="cursor-pointer text-sm font-bold text-slate-900">
           {tx(
             t4(
-              "Full 10-Attraction Ticket Release Schedule",
-              "附表：10 大热门景点放票规则与闭馆日总览",
-              "人気10スポット チケット発売ルール・休館日一覧",
-              "인기 관광지 10곳 티켓 오픈 시간·휴관일 총정리",
+              `Full ${ATTRACTIONS.length}-Attraction Ticket Release Schedule`,
+              `附表：${ATTRACTIONS.length} 大热门景点放票规则与闭馆日总览`,
+              `人気${ATTRACTIONS.length}スポット チケット発売ルール・休館日一覧`,
+              `인기 관광지 ${ATTRACTIONS.length}곳 티켓 오픈 시간·휴관일 총정리`,
             ),
             lang,
           )}

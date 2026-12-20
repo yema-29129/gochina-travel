@@ -3,19 +3,23 @@
 import { useMemo, useState } from "react";
 import { AlertTriangle, CheckCircle2, Info, Receipt } from "lucide-react";
 import { Lang, t4, tx } from "@/lib/i18n";
+import { formatCurrencyAmount } from "@/lib/format";
 
 type TaxTier = "standard_11" | "reduced_8";
 
 interface Currency {
   code: string;
   symbol: string;
+  /** CNY per 1 unit of foreign currency (e.g. 1 USD = 7.2 CNY) */
   defaultRate: number;
+  /** If true (KRW / JPY), display & edit as "1 CNY = X KRW/JPY" for native intuition */
+  quotePerCny?: boolean;
 }
 
 const CURRENCIES: Currency[] = [
   { code: "USD", symbol: "$", defaultRate: 7.2 },
-  { code: "KRW", symbol: "₩", defaultRate: 0.0052 },
-  { code: "JPY", symbol: "¥", defaultRate: 0.048 },
+  { code: "KRW", symbol: "₩", defaultRate: 1 / 192, quotePerCny: true },
+  { code: "JPY", symbol: "¥", defaultRate: 1 / 21, quotePerCny: true },
   { code: "EUR", symbol: "€", defaultRate: 7.8 },
   { code: "GBP", symbol: "£", defaultRate: 9.15 },
   { code: "AUD", symbol: "A$", defaultRate: 4.75 },
@@ -146,16 +150,21 @@ export default function TaxRefundCalculator({ lang }: { lang: Lang }) {
               </select>
               <input
                 type="number"
-                min={0.0001}
-                step="any"
-                value={rate}
-                onChange={(e) => setRate(Math.max(0.0001, Number(e.target.value)))}
+                min={0.01}
+                step={currency.quotePerCny ? "1" : "0.01"}
+                value={currency.quotePerCny ? Math.round(1 / rate) : Number(rate.toFixed(2))}
+                onChange={(e) => {
+                  const v = Math.max(0.01, Number(e.target.value));
+                  setRate(currency.quotePerCny ? 1 / v : v);
+                }}
                 aria-label="Exchange rate"
                 className="w-full rounded-lg border border-slate-300 px-3 py-2.5 text-sm font-semibold text-slate-900 focus:border-red-500 focus:outline-none"
               />
             </div>
             <p className="mt-1 text-xs text-slate-500">
-              1 {currency.code} = ¥{rate} CNY
+              {currency.quotePerCny
+                ? `1 CNY = ${tx(t4("approx. ", "约 ", "約", "약 "), lang)}${Math.round(1 / rate).toLocaleString("en-US")} ${currency.code}`
+                : `1 ${currency.code} = ¥${Number(rate.toFixed(2))} CNY`}
             </p>
           </div>
         </div>
@@ -335,8 +344,8 @@ export default function TaxRefundCalculator({ lang }: { lang: Lang }) {
               </div>
               <div className="mt-1 text-2xl font-bold text-emerald-800">¥{calc.rNet.toFixed(2)}</div>
               <div className="mt-1 text-sm font-semibold text-emerald-700">
-                ≈ {currency.symbol}
-                {calc.rNetHome.toFixed(2)} {currency.code}
+                ≈ {formatCurrencyAmount(calc.rNetHome, currency.code, currency.symbol)}
+                {currency.code !== "KRW" && currency.code !== "JPY" ? ` ${currency.code}` : ""}
               </div>
             </div>
           </div>

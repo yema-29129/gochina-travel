@@ -36,11 +36,12 @@ const U = {
   easy: t4("Easy (1/3)", "简单（1/3）", "簡単（1/3）", "쉬움 (1/3)"),
   moderate: t4("Moderate (2/3)", "适中（2/3）", "普通（2/3）", "보통 (2/3)"),
   challenging: t4("More local (3/3)", "偏深度（3/3）", "やや上級（3/3）", "심화 (3/3)"),
-  metroTap: t4("Foreign card on metro", "地铁拍外卡", "地下鉄クレカタッチ", "지하철 해외카드 태그"),
-  yes: t4("Yes (supported)", "支持", "対応", "지원"),
+  metroTap: t4("Foreign card on metro", "地铁拍外卡", "地下鉄クレカタッチ", "지하철 / 시내 교통"),
+  yes: t4("Yes (supported)", "支持", "対応", "해외카드 태그 지원"),
   no: t4("Use Alipay QR", "用支付宝乘车码", "アリペイQR使用", "알리페이 QR 사용"),
-  transitTitle: t4("240-Hour Visa-Free Transit Boundary", "240 小时过境免签活动范围", "240時間トランジット免除の行動範囲", "240시간 경유 무비자 이동 범위"),
-  checkRoute: t4("Check your 240-hour route", "检查你的 240 小时过境路线", "240時間ルートを判定する", "240시간 경유 노선 확인하기"),
+  noMetro: t4("No metro (DiDi / Taxi)", "无地铁（滴滴/打车）", "地下鉄なし（DiDi・タクシー）", "지하철 없음 (디디·택시 이용)"),
+  transitTitle: t4("240-Hour Visa-Free Transit Boundary", "240 小时过境免签活动范围", "30日ビザ免除＆240時間トランジット範囲", "한국인 30일 무비자 입국 안내"),
+  checkRoute: t4("Check your 240-hour route", "检查你的 240 小时过境路线", "ビザ免除条件を確認", "무비자 자격 확인하기"),
   airportsTitle: t4("Airports & Getting into the City", "机场与进城交通", "空港・市内アクセス", "공항 및 시내 이동"),
   colAirport: t4("Airport", "机场", "空港", "공항"),
   colDist: t4("Distance", "距离", "距離", "거리"),
@@ -86,6 +87,7 @@ export default async function CityDetailPage({ params }: P) {
   const t = UI[lang];
   const cityName = tx(city.name, lang);
   const diffLabel = city.difficulty === 1 ? U.easy : city.difficulty === 2 ? U.moderate : U.challenging;
+  const hasNoMetro = ["zhangjiajie", "guilin", "yunnan"].includes(city.id);
 
   const destinationLd = {
     "@context": "https://schema.org",
@@ -177,7 +179,7 @@ export default async function CityDetailPage({ params }: P) {
             <div>
               <div className="text-xs text-slate-500">{tx(U.metroTap, lang)}</div>
               <div className={`text-sm font-bold ${city.tapCardOnMetro ? "text-emerald-700" : "text-slate-900"}`}>
-                {tx(city.tapCardOnMetro ? U.yes : U.no, lang)}
+                {tx(hasNoMetro ? U.noMetro : city.tapCardOnMetro ? U.yes : U.no, lang)}
               </div>
             </div>
           </div>
@@ -298,7 +300,34 @@ export default async function CityDetailPage({ params }: P) {
               </tbody>
             </table>
           </div>
-          <AffiliateBox id="tripTours" lang={lang} />
+          {city.id === "zhangjiajie" ? (
+            <div className="mt-4 rounded-xl border border-emerald-200 bg-emerald-50/70 p-4 text-sm text-emerald-950">
+              <div className="font-bold">
+                {tx(
+                  t4(
+                    "Zhangjiajie & Tianmen Mountain Advance Booking Tip",
+                    "张家界国家森林公园 & 天门山索道预约提示",
+                    "張家界国家森林公園・天門山ロープウェイ事前予約のコツ",
+                    "장가계 국가삼림공원 · 천문산 케이블카 사전 예매 팁"
+                  ),
+                  lang
+                )}
+              </div>
+              <p className="mt-1 text-xs leading-relaxed text-emerald-900">
+                {tx(
+                  t4(
+                    "Book Tianmen Mountain (Line A or B time slot) and Zhangjiajie National Forest Park (Wulingyuan 4-day pass) 3–7 days ahead on Trip.com with your foreign passport—no Chinese mini-program needed.",
+                    "天门山（A/B 线索道时段）与武陵源 4 日通票均建议提前 3–7 天用护照在 Trip.com 直接锁票，无需折腾微信小程序。",
+                    "天門山（A/B線時間帯枠）と武陵源4日間パスは、Trip.comなら外国パスポートで3〜7日前に簡単予約できます。",
+                    "천문산 케이블카(A/B 코스 시간대 지정)와 무릉원 4일 입장권은 성수기 3일 전 매진됩니다. 트립닷컴에서 한국 여권으로 미리 예매하면 중국 미니프로그램 없이 여권 스캔만으로 입장할 수 있습니다."
+                  ),
+                  lang
+                )}
+              </p>
+            </div>
+          ) : (
+            <AffiliateBox id="tripTours" lang={lang} />
+          )}
         </section>
 
         <AdSlot lang={lang} slot="inArticle" />

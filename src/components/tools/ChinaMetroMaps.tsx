@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import {
   CreditCard,
   ExternalLink,
+  Loader2,
   MapPin,
   Maximize2,
   Search,
@@ -27,8 +28,24 @@ interface MetroCity {
   touristLines?: L[];
 }
 
+function toKrwRange(base: string): string {
+  const m = base.match(/(\d+)\s*[–-]\s*(\d+)/);
+  if (!m) return base;
+  const lo = Math.round((Number(m[1]) * 192) / 10) * 10;
+  const hi = Math.round((Number(m[2]) * 192) / 10) * 10;
+  return `${base} (약 ₩${lo.toLocaleString("en-US")}–${hi.toLocaleString("en-US")})`;
+}
+
+function toJpyRange(base: string): string {
+  const m = base.match(/(\d+)\s*[–-]\s*(\d+)/);
+  if (!m) return base;
+  const lo = Math.round((Number(m[1]) * 21) / 5) * 5;
+  const hi = Math.round((Number(m[2]) * 21) / 5) * 5;
+  return `${base}（約${lo.toLocaleString("en-US")}〜${hi.toLocaleString("en-US")}円）`;
+}
+
 const fareRange = (base: string, usd: string): L =>
-  t4(`${base} (~${usd})`, `${base} (约 ${usd})`, `${base}（約${usd}）`, `${base} (약 ${usd})`);
+  t4(`${base} (~${usd})`, `${base}`, toJpyRange(base), toKrwRange(base));
 
 const METRO_CITIES: MetroCity[] = [
   // Top 15 Tourist Cities
@@ -549,9 +566,11 @@ export default function ChinaMetroMaps({ lang }: { lang: Lang }) {
     });
   }, [query, region]);
 
+  const [imgLoading, setImgLoading] = useState(true);
   const mapUrl = `https://www.metroman.cn/assets/img/metro/mapwebp/routemap_${city.code}_${mapLang}.webp`;
 
   const selectCity = (id: string) => {
+    if (id !== selectedId) setImgLoading(true);
     setSelectedId(id);
     setZoom(1);
     setImgError(false);
@@ -596,12 +615,18 @@ export default function ChinaMetroMaps({ lang }: { lang: Lang }) {
               type="text"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
+              onKeyDown={(e) => {
+                if (e.key === "Enter" && filteredCities.length === 1) {
+                  e.preventDefault();
+                  selectCity(filteredCities[0].id);
+                }
+              }}
               placeholder={tx(
                 t4(
                   "Search city (e.g. Xi'an, 成都)...",
-                  "搜索城市（如 西安 / Chengdu）...",
-                  "都市を検索（例：西安、成都、Shanghai）...",
-                  "도시 검색 (예: 시안, 청두, Shanghai)...",
+                  "搜索城市（如 西安 / 成都）...",
+                  "都市を検索（例：上海、青島）",
+                  "도시 검색 (예: 상하이, 칭다오)",
                 ),
                 lang,
               )}
@@ -647,7 +672,8 @@ export default function ChinaMetroMaps({ lang }: { lang: Lang }) {
               >
                 <span>{tx(c.name, lang)}</span>
                 <span className={`text-[10px] ${active ? "text-red-100" : "text-slate-400"}`}>
-                  {c.lines}L
+                  {c.lines}
+                  {lang === "ko" ? "노선" : lang === "ja" ? "路線" : lang === "zh" ? "线" : "L"}
                 </span>
                 {c.tapCard && (
                   <span
@@ -741,6 +767,7 @@ export default function ChinaMetroMaps({ lang }: { lang: Lang }) {
               <button
                 type="button"
                 onClick={() => {
+                  if (mapLang !== "en") setImgLoading(true);
                   setMapLang("en");
                   setImgError(false);
                 }}
@@ -751,6 +778,7 @@ export default function ChinaMetroMaps({ lang }: { lang: Lang }) {
               <button
                 type="button"
                 onClick={() => {
+                  if (mapLang !== "cn") setImgLoading(true);
                   setMapLang("cn");
                   setImgError(false);
                 }}
@@ -791,16 +819,38 @@ export default function ChinaMetroMaps({ lang }: { lang: Lang }) {
         </div>
 
         {/* Interactive Map Viewport */}
-        <div className="mt-4 overflow-auto rounded-xl border border-slate-200 bg-slate-50" style={{ maxHeight: "560px" }}>
+        <div
+          className={`relative mt-4 rounded-xl border border-slate-200 bg-slate-50 ${
+            zoom > 1 ? "overflow-auto" : "overflow-hidden"
+          }`}
+          style={zoom > 1 ? { maxHeight: "560px" } : undefined}
+        >
           {!imgError ? (
-            <div className="flex min-h-[320px] items-center justify-center p-2">
+            <div className="relative flex items-center justify-center p-2">
+              {imgLoading && (
+                <div className="absolute inset-0 z-10 flex flex-col items-center justify-center gap-2 bg-slate-50/90 py-20 text-xs font-medium text-slate-600">
+                  <Loader2 className="h-6 w-6 animate-spin text-red-600" />
+                  <span>
+                    {tx(
+                      t4("Loading HD metro map…", "正在加载高清地铁图…", "高画質路線図を読み込み中…", "고화질 지하철 노선도 불러오는 중…"),
+                      lang
+                    )}
+                  </span>
+                </div>
+              )}
               <img
                 key={`${city.code}-${mapLang}`}
                 src={mapUrl}
                 alt={`${city.name.en} (${city.name.zh}) Metro Subway Map`}
-                onError={() => setImgError(true)}
-                style={{ width: `${zoom * 100}%`, maxWidth: "none" }}
-                className="rounded-lg transition-all duration-200"
+                onLoad={() => setImgLoading(false)}
+                onError={() => {
+                  setImgLoading(false);
+                  setImgError(true);
+                }}
+                style={zoom > 1 ? { width: `${zoom * 100}%`, maxWidth: "none" } : undefined}
+                className={`rounded-lg transition-opacity duration-200 ${
+                  zoom > 1 ? "" : "h-auto max-h-[540px] w-full object-contain"
+                } ${imgLoading ? "min-h-[260px] opacity-0" : "opacity-100"}`}
               />
             </div>
           ) : (

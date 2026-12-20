@@ -538,7 +538,7 @@ export const ALLOWED_SPOTS: Spot[] = [
   { id: "qingdao", name: { en: "Qingdao", zh: "青岛", ja: "青島（チンタオ）", ko: "칭다오" }, area: { en: "Shandong", zh: "山东省", ja: "山東省", ko: "산둥성" }, province: "shandong" },
   { id: "luoyang", name: { en: "Luoyang / Shaolin Temple", zh: "洛阳/少林寺", ja: "洛陽・少林寺", ko: "뤄양·소림사" }, area: { en: "Henan", zh: "河南省", ja: "河南省", ko: "허난성" }, province: "henan" },
   { id: "wuhan", name: { en: "Wuhan / Three Gorges", zh: "武汉/三峡", ja: "武漢・三峡", ko: "우한·삼협" }, area: { en: "Hubei", zh: "湖北省", ja: "湖北省", ko: "후베이성" }, province: "hubei" },
-  { id: "zhangjiajie", name: { en: "Zhangjiajie", zh: "张家界", ja: "張家界", ko: "장가계 (장자제)" }, area: { en: "Hunan", zh: "湖南省", ja: "湖南省", ko: "후난성" }, province: "hunan" },
+  { id: "zhangjiajie", name: { en: "Zhangjiajie", zh: "张家界", ja: "張家界", ko: "장가계" }, area: { en: "Hunan", zh: "湖南省", ja: "湖南省", ko: "후난성" }, province: "hunan" },
   { id: "fenghuang", name: { en: "Fenghuang Ancient Town", zh: "凤凰古城", ja: "鳳凰古城", ko: "봉황고성" }, area: { en: "Hunan", zh: "湖南省", ja: "湖南省", ko: "후난성" }, province: "hunan" },
   { id: "guangzhou", name: { en: "Guangzhou", zh: "广州", ja: "広州", ko: "광저우" }, area: { en: "Guangdong", zh: "广东省", ja: "広東省", ko: "광둥성" }, province: "guangdong" },
   { id: "shenzhen", name: { en: "Shenzhen", zh: "深圳", ja: "深圳", ko: "선전" }, area: { en: "Guangdong", zh: "广东省", ja: "広東省", ko: "광둥성" }, province: "guangdong" },

@@ -26,7 +26,7 @@
 - [All China Metro Maps (49 Cities HD)](https://gochinadesk.com/en/tools/china-metro-maps): Browse zoomable English & Chinese subway maps for 49 Chinese cities, foreign Visa/MC tap status, fares and key tourist lines in one place.
 - [72-Hour Pre-Flight Personalized Checklist](https://gochinadesk.com/en/tools/packing-checklist): A checklist built for your phone, travel month and who you travel with. Progress is saved on your device.
 - [Chinese Food Allergy & Diet Card + Bubble Tea Card](https://gochinadesk.com/en/tools/allergy-card): Build a clear Chinese-English allergy communication card naming exact ingredients and oils to avoid. Show it full screen.
-- [Pharmacy Lookup & Emergency Show-Cards](https://gochinadesk.com/en/tools/rescue-cards): Pick a symptom to show the pharmacist the Chinese generic drug name, plus 5 full-screen rescue cards.
+- [Pharmacy Lookup & Emergency Show-Cards](https://gochinadesk.com/en/tools/rescue-cards): Pick a symptom to show the pharmacist the Chinese generic drug name, plus 10 full-screen rescue cards.
 - [Power Bank CCC Checker & Airport Transfer Time](https://gochinadesk.com/en/tools/powerbank-airport): Verify if your power bank meets China's 2026 domestic flight limit (≤100Wh + oval CCC mark) in 3 seconds, plus airport-to-airport transfer times.
 - [Tax Refund Calculator (Instant Refund)](https://gochinadesk.com/en/tools/tax-refund-calculator): Calculate how much China tax refund (9% net back on 11% VAT) you get from ¥200 minimum spend, including instant refund and airport customs rules.
 - [Currency Converter (CNY)](https://gochinadesk.com/en/tools/currency-converter): Convert CNY to USD, EUR, GBP, AUD, JPY & KRW in seconds for your China trip, adjust rates to match your bank, and avoid ATM DCC exchange markups.

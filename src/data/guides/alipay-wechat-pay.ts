@@ -9,7 +9,7 @@ const guide: Guide = {
     "Alipay & WeChat Pay for Foreigners (2026): Setup, ¥200 Fee & Fixes",
     "外国人使用支付宝和微信支付（2026）：外卡绑定、200 元手续费与拒付解决",
     "中国アリペイ・WeChatPay完全ガイド（2026）：クレカ登録・200元3%手数料・決済エラー対処",
-    "중국 알리페이·위챗페이 완벽 가이드 (2026): 해외카드 등록·200위안 수수료·결제 오류 해결"
+    "중국 알리페이 & 위챗페이 완벽 가이드 (2026): 해외카드 등록, 200위안 수수료, 결제 오류 해결"
   ),
   seoTitle: t4(
     "How to Pay in China (2026): Alipay, WeChat Pay, Apple Pay & ¥200 3% Fee",
@@ -21,7 +21,7 @@ const guide: Guide = {
     "How to pay in China with foreign cards (2026): set up Alipay, WeChat Pay & Apple Pay tap-to-ride, avoid the ¥200 3% fee, and fix declined payments.",
     "2026 外国人使用支付宝与微信支付绑外卡全攻略：Visa/Mastercard 绑卡、你好中国（Nihao China）与 Alipay TourCard 对比、200 元拆单省 3% 技巧、群收款及封号/拒付急救方案。",
     "日本人旅行者向け中国アリペイ・WeChatPay登録手順。Visa/Mastercard/JCB紐付け、Nihao China・TourCard比較、200元以下無料・200元超3%手数料の仕組み、決済失敗時の対処法を解説。",
-    "한국인 중국 여행 알리페이·위챗페이 해외 신용카드 등록 완벽 정리: Visa/Mastercard 연동, 니하오차이나(Nihao China)·TourCard 비교, 200위안 분할결제 팁, 결제 오류 30초 해결법."
+    "한국인 중국 여행 알리페이 및 위챗페이 해외카드 등록 완벽 정리: Visa/Mastercard 연동, 니하오차이나와 TourCard 비교, 200위안 분할결제 팁, 결제 오류 30초 해결법."
   ),
   updated: "2026-12-20",
   readMin: 12,

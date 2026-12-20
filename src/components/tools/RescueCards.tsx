@@ -26,7 +26,7 @@ import { AffiliateBox } from "@/components/AffiliateBox";
 interface PharmacyRow {
   id: string;
   symptom: L;
-  familiar: string;
+  familiar: L;
   zh: string;
   pinyin: string;
   safety: L;
@@ -41,7 +41,7 @@ const PHARMACY_ROWS: PharmacyRow[] = [
       "発熱・頭痛・鎮痛",
       "발열 · 두통 · 진통",
     ),
-    familiar: "Advil / Motrin",
+    familiar: t4("Advil / Motrin", "布洛芬（芬必得/Advil）", "イブ・バファリン（イブプロフェン）", "부루펜 / 이지엔6 (이부프로펜)"),
     zh: "💊 药师您好，我想买非处方退烧止痛药：【布洛芬缓释胶囊（如芬必得）】或【布洛芬片】",
     pinyin: "Yàoshī nínhǎo, wǒ xiǎng mǎi Bùluòfēn (Ibuprofen).",
     safety: t4(
@@ -59,7 +59,7 @@ const PHARMACY_ROWS: PharmacyRow[] = [
       "発熱・風邪の痛み（胃に優しい）",
       "발열 · 감기 몸살 (위에 부담 적음)",
     ),
-    familiar: "Tylenol / Panadol",
+    familiar: t4("Tylenol / Panadol", "泰诺林 / 扑热息痛", "カロナール・タイレノール", "타이레놀 (아세트아미노펜)"),
     zh: "💊 药师您好，我想买纯【对乙酰氨基酚片（如泰诺林）】（注：仅需单一成分，不要含伪麻黄碱的复方感冒药）",
     pinyin: "Yàoshī nínhǎo, wǒ xiǎng mǎi chún Duìyǐxiān ānjīfēn piàn (Tàinuòlín).",
     safety: t4(
@@ -77,7 +77,7 @@ const PHARMACY_ROWS: PharmacyRow[] = [
       "お腹の調子・下痢・食あたり",
       "물갈이 · 설사 · 배탈",
     ),
-    familiar: "Smecta / Imodium",
+    familiar: t4("Smecta / Imodium", "思密达 / 蒙脱石散", "スメクタ・下痢止め", "스멕타 / 포타겔 (지사제)"),
     zh: "💊 药师您好，我吃坏肚子腹泻了，想买：【蒙脱石散（思密达）】和【口服补液盐 III（防脱水电解质）】",
     pinyin: "Wǒ fùxiè le, xiǎng mǎi Méngtuōshísǎn hé Kǒufú bǔyèyán sān.",
     safety: t4(
@@ -95,7 +95,7 @@ const PHARMACY_ROWS: PharmacyRow[] = [
       "胃もたれ・胸やけ・辛い料理での胃痛",
       "속쓰림 · 위산 역류 · 매운 음식 복통",
     ),
-    familiar: "Tums / Prilosec",
+    familiar: t4("Tums / Prilosec", "达喜 / 奥美拉唑", "ガスター・胃薬", "겔포스 / 알마겔 / 개비스콘"),
     zh: "💊 药师您好，吃辣后胃酸烧心胃痛，想买：【铝碳酸镁咀嚼片（达喜）】或【奥美拉唑肠溶胶囊】",
     pinyin: "Wǒ wèisuān wèitòng, xiǎng mǎi Dáxǐ huò Àoměilāzuò.",
     safety: t4(
@@ -113,7 +113,7 @@ const PHARMACY_ROWS: PharmacyRow[] = [
       "発疹・アレルギー・花粉症・じんましん",
       "피부 발진 · 알레르기 · 꽃가루 · 두드러기",
     ),
-    familiar: "Claritin / Zyrtec",
+    familiar: t4("Claritin / Zyrtec", "开瑞坦 / 西替利嗪", "クラリチン・アレジオン", "지르텍 / 클라리틴 (항히스타민제)"),
     zh: "💊 药师您好，我过敏起疹子/打喷嚏，想买抗过敏药：【氯雷他定片（开瑞坦）】或【盐酸西替利嗪片】",
     pinyin: "Wǒ guòmǐn le, xiǎng mǎi Lǜléitādìng piàn huò Xītìlìqín piàn.",
     safety: t4(
@@ -131,14 +131,14 @@ const PHARMACY_ROWS: PharmacyRow[] = [
       "乗り物酔い（バス・船）",
       "멀미 (버스 · 배)",
     ),
-    familiar: "Dramamine",
+    familiar: t4("Dramamine", "晕车药 / 晕车贴", "アネロン・酔い止め", "키미테 / 멀미약 (드라마민)"),
     zh: "💊 药师您好，我晕车/晕船，想买：【茶苯海明片（乘晕宁）】或晕车贴",
     pinyin: "Wǒ yūnchē, xiǎng mǎi Cháběnhǎimíng piàn huò yūnchētiē.",
     safety: t4(
       "Active ingredient: Dimenhydrinate. Take 30 minutes before winding mountain bus rides (e.g. Zhangjiajie or Sichuan).",
       "有效成分：茶苯海明。在乘坐张家界、四川等山路大巴前 30 分钟服用。",
       "有効成分：ジメンヒドリナート。張家界や四川省などの山道バスに乗る30分前に服用してください。",
-      "유효 성분: 디멘히드리네이트. 장자제·쓰촨 등 굽이진 산길 버스를 타기 30분 전에 복용하세요.",
+      "유효 성분: 디멘히드리네이트. 장가계·쓰촨 등 굽이진 산길 버스를 타기 30분 전에 복용하세요.",
     ),
   },
   {
@@ -149,7 +149,7 @@ const PHARMACY_ROWS: PharmacyRow[] = [
       "靴擦れ・切り傷・足首のねんざ",
       "물집 · 베인 상처 · 발목 삠",
     ),
-    familiar: "Band-Aids / Iodine / Patch",
+    familiar: t4("Band-Aids / Iodine / Patch", "创可贴 / 碘伏 / 贴膏", "絆創膏・消毒・湿布", "대일밴드 / 습윤밴드 · 빨간약 · 파스"),
     zh: "🩹 药师您好，我想买：【防水创可贴】、【碘伏消毒棉签】和扭伤消肿贴膏",
     pinyin: "Wǒ xiǎng mǎi fángshuǐ chuāngkětiē, diǎnfú miánqiān hé xiāozhǒng tiēgāo.",
     safety: t4(
@@ -168,8 +168,8 @@ const EMERGENCY_NUMBERS: { num: string; name: L; note: L; cls: string }[] = [
     note: t4(
       "24/7. Say “English” in major cities for translation.",
       "24 小时。大城市说 “English” 可转英文协助。",
-      "24時間対応。主要都市では「English」と伝えると通訳に繋がります。",
-      "24시간 운영. 대도시에서는 “English”라고 말하면 통역 지원을 받을 수 있습니다.",
+      "24時間対応。主要都市では「Japanese / English」と伝えると通訳に繋がります。",
+      "24시간 운영. 대도시에서는 “Korean(한국어)” 또는 “English”라고 말하면 통역 지원을 시도할 수 있습니다.",
     ),
     cls: "border-blue-200 bg-blue-50 text-blue-900",
   },
@@ -201,8 +201,8 @@ const EMERGENCY_NUMBERS: { num: string; name: L; note: L; cls: string }[] = [
     note: t4(
       "English tourist support, lost items, taxi & hotel complaints.",
       "提供英语旅游协助、失物求助、出租车与酒店投诉。",
-      "英語での観光相談、忘れ物、タクシーやホテルのトラブル相談に対応。",
-      "영어 관광 안내, 분실물 문의, 택시·호텔 불편 신고 지원.",
+      "多言語での観光相談、忘れ物、タクシーやホテルのトラブル相談に対応。",
+      "대도시 기준 한국어(Korean) 또는 영어 관광 안내, 분실물, 택시·호텔 불편 신고 지원.",
     ),
     cls: "border-emerald-200 bg-emerald-50 text-emerald-900",
   },
@@ -213,7 +213,7 @@ const EMERGENCY_NUMBERS: { num: string; name: L; note: L; cls: string }[] = [
       "24/7 multilingual. Visa-free, 240h transit & hotel registration help.",
       "24 小时多语种。免签、240 小时过境及酒店登记政策协助。",
       "24時間多言語対応。ビザ免除・240時間トランジット・ホテル宿泊登録の相談に。",
-      "24시간 다국어 지원. 무비자·240시간 경유·호텔 투숙 등록 관련 공식 안내.",
+      "24시간 다국어 지원(한국어·영어 선택 가능). 30일 무비자 및 호텔 투숙 등록 공식 안내.",
     ),
     cls: "border-violet-200 bg-violet-50 text-violet-900",
   },
@@ -454,22 +454,32 @@ export default function RescueCards({ lang }: { lang: Lang }) {
       title: t4(
         "6. Ethnic Chinese / Asian — Don't Speak Chinese Card",
         "6. 华裔/亚裔不会说中文说明卡",
-        "6. アジア系・中国語が話せない説明カード",
-        "6. 화교·아시아계 중국어 불가 안내 카드",
+        "6. 日本人・中国語が話せない説明カード",
+        "6. 한국인·중국어 불가 안내 카드",
       ),
       desc: t4(
         "Prevents awkward misunderstandings when locals assume you speak Mandarin fluently.",
         "避免当地人误以为你会流利中文而产生沟通尴尬，礼貌引导使用翻译软件。",
-        "中国語が話せると誤解されがちなアジア系旅行者の強い味方。",
-        "현지인이 중국어를 할 줄 안다고 오해할 때 정중하게 번역기 소통을 요청합니다.",
+        "中国語が話せると誤解されたときに、翻訳アプリでの会話を丁寧にお願いできます。",
+        "현지인이 중국어를 할 줄 안다고 오해할 때 한국인임을 밝히고 번역기 소통을 요청합니다.",
       ),
-      zh: "我是华裔/亚裔，但不会说中文，请用翻译软件沟通，谢谢！",
-      pinyin: "Wǒ shì Huáyì / Yàyì, dàn bù huì shuō Zhōngwén, qǐng yòng fānyì ruǎnjiàn gōutōng, xièxie!",
+      zh:
+        lang === "ko"
+          ? "我是韩国人，不会说中文，请用翻译软件沟通，谢谢！"
+          : lang === "ja"
+            ? "我是日本人，不会说中文，请用翻译软件沟通，谢谢！"
+            : "我是华裔/亚裔，但不会说中文，请用翻译软件沟通，谢谢！",
+      pinyin:
+        lang === "ko"
+          ? "Wǒ shì Hánguórén, bù huì shuō Zhōngwén, qǐng yòng fānyì ruǎnjiàn gōutōng, xièxie!"
+          : lang === "ja"
+            ? "Wǒ shì Rìběnrén, bù huì shuō Zhōngwén, qǐng yòng fānyì ruǎnjiàn gōutōng, xièxie!"
+            : "Wǒ shì Huáyì / Yàyì, dàn bù huì shuō Zhōngwén, qǐng yòng fānyì ruǎnjiàn gōutōng, xièxie!",
       meaning: t4(
         "I am ethnic Chinese / Asian, but I don't speak Chinese. Please communicate using a translation app. Thank you!",
         "我是华裔/亚裔，但不会说中文，请用翻译软件沟通，谢谢！",
-        "アジア系ですが中国語が話せません。翻訳アプリで会話しましょう、ありがとう！",
-        "화교/아시아계이지만 중국어를 못합니다. 번역 앱으로 소통해 주세요. 감사합니다!",
+        "日本人ですが中国語が話せません。翻訳アプリで会話しましょう、ありがとう！",
+        "저는 한국인입니다. 중국어를 못하니 번역기로 소통 부탁드립니다. 감사합니다!",
       ),
       copyable: true,
     },
@@ -622,7 +632,7 @@ export default function RescueCards({ lang }: { lang: Lang }) {
                 sc.show({
                   zh: row.zh,
                   pinyin: row.pinyin,
-                  meaning: `${T(row.symptom)} (${row.familiar}) — ${T(row.safety)}`,
+                  meaning: `${T(row.symptom)} (${T(row.familiar)}) — ${T(row.safety)}`,
                 })
               }
               className="group flex flex-col rounded-xl border border-slate-200 bg-white p-4 text-left transition hover:border-red-300 hover:shadow-md"
@@ -630,7 +640,7 @@ export default function RescueCards({ lang }: { lang: Lang }) {
               <div className="flex items-start justify-between gap-2">
                 <div>
                   <div className="font-bold text-slate-900 group-hover:text-red-600">{T(row.symptom)}</div>
-                  <div className="text-xs font-medium text-slate-500">{row.familiar}</div>
+                  <div className="text-xs font-medium text-slate-500">{T(row.familiar)}</div>
                 </div>
                 <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-red-50 px-2.5 py-1 text-xs font-semibold text-red-600">
                   <Maximize2 className="h-3 w-3" /> {T(U.showFull)}

@@ -357,7 +357,7 @@ const guide: Guide = {
                 "Dimenhydrinate — take 30 minutes before winding mountain bus rides in Zhangjiajie or Sichuan.",
                 "茶苯海明——在张家界或川西坐盘山大巴前 30 分钟服用。",
                 "ジメンヒドリナート（張家界や四川の山道バスに乗る30分前に服用）。",
-                "디멘히드리네이트 — 장자제나 쓰촨 산악 버스 탑승 30분 전에 복용하세요."
+                "디멘히드리네이트 — 장가계나 쓰촨 산악 버스 탑승 30분 전에 복용하세요."
               ),
             ],
             [

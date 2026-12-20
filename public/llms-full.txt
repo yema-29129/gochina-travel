@@ -139,7 +139,7 @@
 
 | Chinese Food Allergy & Diet Card + Bubble Tea Card | Build a clear Chinese-English allergy communication card naming exact ingredients and oils to avoid. Show it full screen. | https://gochinadesk.com/en/tools/allergy-card |
 
-| Pharmacy Lookup & Emergency Show-Cards | Pick a symptom to show the pharmacist the Chinese generic drug name, plus 5 full-screen rescue cards. | https://gochinadesk.com/en/tools/rescue-cards |
+| Pharmacy Lookup & Emergency Show-Cards | Pick a symptom to show the pharmacist the Chinese generic drug name, plus 10 full-screen rescue cards. | https://gochinadesk.com/en/tools/rescue-cards |
 
 | Power Bank CCC Checker & Airport Transfer Time | Verify if your power bank meets China's 2026 domestic flight limit (≤100Wh + oval CCC mark) in 3 seconds, plus airport-to-airport transfer times. | https://gochinadesk.com/en/tools/powerbank-airport |
 

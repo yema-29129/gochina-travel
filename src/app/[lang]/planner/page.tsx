@@ -10,10 +10,10 @@ import { JsonLd } from "@/components/JsonLd";
 type P = { params: Promise<{ lang: string }> };
 
 const title = t4(
-  "China Itinerary Planner (2026): 5, 8, 12 & 14-Day Beijing, Shanghai & Xi'an Routes",
-  "中国行程规划器（5 / 8 / 12 / 14 天北京、上海、西安、成都高铁路线）",
-  "中国旅行プランナー（5・8・12・14日間モデルコース）",
-  "중국 여행 플래너 (5·8·12·14일 추천 일정)"
+  "China Itinerary Planner (2026): 3, 4, 5, 8, 12 & 14-Day Routes",
+  "中国行程规划器（3 / 4 / 5 / 8 / 12 / 14 天精选路线）",
+  "中国旅行プランナー（2泊3日・3泊4日〜14日間モデルコース）",
+  "중국 여행 플래너 (2박 3일 · 3박 4일 · 5~14일 추천 일정)"
 );
 const description = t4(
   "Build a realistic China itinerary (5 to 14 days) across Beijing, Shanghai, Xi'an, Chengdu & Chongqing with high-speed train times you can copy or print.",

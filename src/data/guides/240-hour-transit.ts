@@ -9,7 +9,7 @@ const guide: Guide = {
     "China 240-Hour Visa-Free Transit (2026): Rules, 65 Ports, HK Rail Trap & TIMATIC Card",
     "中国 240 小时过境免签（2026）：65 口岸、香港西九龙大坑与航司 TIMATIC 救命卡",
     "中国240時間トランジットビザ免除（2026）：全65口岸・香港高速鉄道の罠・空港TIMATIC提示カード",
-    "중국 240시간 경유 무비자 완벽 가이드 (2026): 65개 입국항·홍콩 고속철 주의·TIMATIC 카드"
+    "중국 240시간 경유 무비자 완벽 가이드 (2026): 65개 입국항, 홍콩 고속철 주의, TIMATIC 카드"
   ),
   seoTitle: t4(
     "China Transit Visa & 240-Hour Visa-Free Rules (2026): US Citizens, 65 Ports & TIMATIC Card",
@@ -380,13 +380,13 @@ const guide: Guide = {
                 "37. Changsha Huanghua International Airport (CSX); 38. Zhangjiajie Hehua International Airport (DYG)",
                 "37. 长沙黄花国际机场（CSX）；38. 张家界荷花国际机场（DYG）",
                 "37. 長沙黄花国際空港（CSX）／38. 張家界荷花国際空港（DYG）",
-                "37. 창사 황화 국제공항(CSX) / 38. 장자제 허화 국제공항(DYG)"
+                "37. 창사 황화 국제공항(CSX) / 38. 장가계 허화 국제공항(DYG)"
               ),
               t4(
                 "All of Hunan (incl. Changsha, Zhangjiajie 'Avatar' peaks, Fenghuang Ancient Town)",
                 "湖南省全域（含长沙、张家界阿凡达峰林、凤凰古城）",
                 "湖南省全域（長沙・張家界・鳳凰古城など）",
-                "후난성 전역 (창사·장자제·봉황고성 포함)"
+                "후난성 전역 (창사·장가계·봉황고성 포함)"
               ),
             ],
             [
@@ -614,7 +614,7 @@ const guide: Guide = {
                 "❌ Out of area. Sichuan only allows 11 cities such as Chengdu and Leshan, not Aba. Alternative: Zhangjiajie (all of Hunan is open).",
                 "❌ 越界。四川仅开放成都、乐山等 11 市，不含阿坝州。替代推荐：张家界（湖南全省开放）。",
                 "❌ エリア外。四川省は成都・楽山など11市のみでアバ州は不可。代替案：張家界（湖南省は全域OK）。",
-                "❌ 구역 이탈. 쓰촨성은 청두·러산 등 11개 시만 허용(아바주 제외). 추천 대안: 장자제(후난성 전역 허용)."
+                "❌ 구역 이탈. 쓰촨성은 청두·러산 등 11개 시만 허용(아바주 제외). 추천 대안: 장가계(후난성 전역 허용)."
               ),
             ],
             [

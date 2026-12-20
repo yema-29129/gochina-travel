@@ -208,7 +208,7 @@ const guide: Guide = {
               "Leave bulky jogging strollers at home: Wide 3-wheel jogging strollers or heavy double strollers are a nightmare in China. Classic sights (Forbidden City, Great Wall, Temple of Heaven, Yu Garden, Zhangjiajie), older hutongs, and many metro exits involve stairs, high thresholds, and narrow security-scanner lanes.",
               "千万别带笨重大轮推车：宽大的慢跑推车或重型双人车在中国寸步难行——故宫、长城、天坛、豫园、张家界、胡同以及不少老地铁口都有台阶、高门槛和狭窄安检通道。",
               "大型ベビーカーはNG：幅広の3輪バギーや重い双子用は中国では苦労します。故宮・万里の長城・天壇・豫園・張家界、古い胡同、駅の出入口には階段や高い段差、狭い保安検査レーンが多いためです。",
-              "부피 큰 디럭스 유모차는 금물: 폭이 넓은 대형 유모차나 무거운 쌍둥이 유모차는 중국에서 이동이 매우 힘듭니다. 자금성·만리장성·천단·예원·장자제, 오래된 후퉁, 지하철 출구 곳곳에 계단·높은 문턱·좁은 보안검색대가 많습니다."
+              "부피 큰 디럭스 유모차는 금물: 폭이 넓은 대형 유모차나 무거운 쌍둥이 유모차는 중국에서 이동이 매우 힘듭니다. 자금성·만리장성·천단·예원·장가계, 오래된 후퉁, 지하철 출구 곳곳에 계단·높은 문턱·좁은 보안검색대가 많습니다."
             ),
             t4(
               "The winning combo: Bring an ultralight, one-hand collapsible travel stroller (cabin-size / Babyzen YOYO or Bugaboo Butterfly style) that folds in 3 seconds for DiDi trunks and train overhead racks—PLUS a structured baby carrier or hip seat for temples, mountains, and rush-hour subways.",

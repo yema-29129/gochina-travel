@@ -47,13 +47,13 @@ export function HelpContactCard({
           "Free quick help for urgent payment snags — send us the error screenshot on WhatsApp (works with roaming eSIM) or WeChat (works on any hotel Wi-Fi).",
           "免费解答紧急支付与绑卡报错问题——直接把报错截图发到 WhatsApp（漫游 eSIM 可用）或微信（酒店 Wi-Fi 100% 可用）。",
           "エラー画面のスクショをWhatsAppまたはWeChatでお送りください。決済・登録トラブルを無料でお手伝いします。",
-          "결제 오류 스크린샷을 WhatsApp 또는 WeChat으로 보내주시면 무료로 빠르게 해결을 도와드립니다."
+          "결제 오류 스크린샷을 WeChat(중국 호텔 Wi-Fi에서도 100% 연결) 또는 이메일로 보내주시면 무료로 빠르게 해결을 도와드립니다."
         )
       : t4(
           "Free quick help for urgent payment or transport snags in China, or reach out for tailored itinerary assistance. Replies in English & Chinese.",
           "免费解答在华紧急支付/交通卡壳问题，或获取定制行程协助。支持中英文回复。",
           "中国滞在中の決済・移動トラブルの無料相談やカスタム旅程のご相談はWhatsApp・WeChatへどうぞ。",
-          "중국 여행 중 긴급 결제·교통 문제 무료 상담 및 맞춤 일정 문의는 WhatsApp 또는 WeChat으로 연락하세요."
+          "중국 여행 중 긴급 결제·교통 문제 무료 상담 및 맞춤 일정 문의는 WeChat 또는 이메일로 편하게 연락하세요."
         );
 
   const copyWechat = async () => {
@@ -85,16 +85,26 @@ export function HelpContactCard({
         </div>
 
         <div className="flex shrink-0 flex-col gap-2 sm:w-56">
-          <a
-            href={`${SITE.whatsappUrl}?text=${waText}`}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#25D366] px-4 py-2.5 text-sm font-bold text-white shadow-xs transition hover:bg-[#1fb857]"
-          >
-            <MessageCircle className="h-4 w-4" />
-            WhatsApp: {SITE.whatsapp}
-            <ExternalLink className="h-3.5 w-3.5 opacity-80" />
-          </a>
+          {lang !== "ko" ? (
+            <a
+              href={`${SITE.whatsappUrl}?text=${waText}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#25D366] px-4 py-2.5 text-sm font-bold text-white shadow-xs transition hover:bg-[#1fb857]"
+            >
+              <MessageCircle className="h-4 w-4" />
+              WhatsApp: {SITE.whatsapp}
+              <ExternalLink className="h-3.5 w-3.5 opacity-80" />
+            </a>
+          ) : (
+            <a
+              href={`mailto:${SITE.email}?subject=${encodeURIComponent("GoChina 중국 여행 문의")}`}
+              className="inline-flex items-center justify-center gap-2 rounded-xl bg-slate-900 px-4 py-2.5 text-sm font-bold text-white shadow-xs transition hover:bg-red-600"
+            >
+              <MessageCircle className="h-4 w-4" />
+              이메일 문의: {SITE.email}
+            </a>
+          )}
 
           <button
             type="button"

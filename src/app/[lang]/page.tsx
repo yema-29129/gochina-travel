@@ -52,7 +52,7 @@ const U = {
     "Plain-English guides and interactive tools for visas, Alipay & WeChat Pay, roaming eSIMs, bullet trains, 49-city metro maps, tickets and offline Chinese show-cards.",
     "面向国际游客的实用攻略与互动工具：签证免签、支付宝与微信支付、漫游 eSIM、高铁、全国地铁图、景点购票及离线中文展示卡。",
     "ビザ免除確認、アリペイ・ウィーチャットペイ設定、eSIM容量計算、新幹線予約、全国地下鉄マップ、チケット手配までこれ1つで完結。",
-    "무비자 확인, 알리페이·위챗페이 결제, 로밍 eSIM 계산기, 고속철도, 전국 지하철 노선도, 관광지 티켓 및 오프라인 중국어 카드까지 한 번에."
+    "무비자 확인, 알리페이 및 위챗페이 결제, 로밍 eSIM, 고속철도, 전국 지하철 노선도, 오프라인 중국어 카드까지 한 번에."
   ),
   toolsTitle: t4("17 Interactive China Travel Tools", "17 个中国旅行实用工具", "中国旅行に役立つ17の無料ツール", "중국 여행 필수 17가지 무료 도구"),
   toolsSub: t4(
@@ -89,31 +89,31 @@ const HUBS = [
     path: "/visa",
     Icon: ShieldCheck,
     cls: "bg-red-50 text-red-600",
-    title: t4("Visa & Entry", "签证与入境", "ビザ免除・入国手続き", "비자·입국 절차"),
+    title: t4("Visa & Entry", "签证与入境", "ビザ免除・入国手続き", "비자 및 입국 절차"),
     desc: t4(
       "50-country 30-day visa-free list, 240-hour transit rules (24 provinces / 65 ports), online arrival card and airport immigration.",
       "50 国 30 天免签名单、240 小时过境免签（24 省 65 口岸）、网上入境卡与机场边检攻略。",
       "日本含む50カ国の30日ビザ免除、240時間トランジット免除（24省65港）、オンライン入国カード解説。",
-      "한국 포함 50개국 30일 무비자, 240시간 경유 무비자(24개 성·65개 항구), 온라인 입국카드 안내."
+      "한국 포함 50개국 30일 무비자, 240시간 경유 무비자(24개 성, 65개 항구), 온라인 입국카드 안내."
     ),
   },
   {
     path: "/money",
     Icon: CreditCard,
     cls: "bg-blue-50 text-blue-600",
-    title: t4("Money, Payments & Internet", "支付、现金与网络", "決済・アリペイ・eSIM通信", "결제·알리페이·로밍 eSIM"),
+    title: t4("Money, Payments & Internet", "支付、现金与网络", "決済・アリペイ・eSIM通信", "결제, 알리페이 & 로밍 eSIM"),
     desc: t4(
       "Link foreign cards to Alipay, WeChat Pay, TenPayGo & UnionPay, avoid 3% fees over ¥200, plus Singapore-routed roaming eSIMs.",
       "支付宝/微信/TenPayGo/银联绑卡图解、规避 200 元以上 3% 手续费和 ATM 陷阱，以及新加坡路由漫游 eSIM。",
       "アリペイ・ウィーチャットペイへのクレカ登録、200元超の3%手数料回避、国際ローミングeSIM完全ガイド。",
-      "알리페이·위챗페이 해외카드 등록, 200위안 초과 3% 수수료 절약, 싱가포르 라우팅 로밍 eSIM 가이드."
+      "알리페이, 위챗페이 해외카드 등록, 200위안 초과 3% 수수료 절약, 싱가포르 라우팅 로밍 eSIM 가이드."
     ),
   },
   {
     path: "/transport",
     Icon: TrainFront,
     cls: "bg-emerald-50 text-emerald-600",
-    title: t4("Trains, Flights & Getting Around", "高铁、国内航班与市内交通", "新幹線・国内線・地下鉄＆DiDi", "고속철도·국내선·지하철·디디"),
+    title: t4("Trains, Flights & Getting Around", "高铁、国内航班与市内交通", "新幹線・国内線・地下鉄＆DiDi", "고속철도, 국내선, 지하철 & 디디"),
     desc: t4(
       "High-speed rail booking, domestic flight CCC power bank rules, 12 major airports, tap-card metros, DiDi and AMap.",
       "高铁购票与 12306 教程、国内航班充电宝 CCC 规定、12 大机场交通、地铁拍外卡、滴滴与高德地图。",
@@ -155,7 +155,7 @@ const HOME_FAQ: FaqItem[] = [
       "Passport holders from 50 countries (including Japan, South Korea, UK, Canada, EU/Schengen & Australia; 49 trial countries officially extended through Dec 31, 2028) enjoy 30-day unilateral visa-free entry. Travelers from 57 countries (including the US, Mexico, Indonesia & Vietnam) can use the 240-hour (10-day) visa-free transit rule when flying A → China → C (third country/region, including Hong Kong or Macau). Use our Visa-Free & 240-Hour Transit Checker to confirm your route.",
       "50 个国家的护照持有人（含日、韩、英、加、欧盟多国及澳大利亚，其中法国等 49 国已官宣延期至 2028 年 12 月 31 日）享有 30 天单方面免签入境。包括美国、墨西哥、印尼、越南在内的 57 国旅客在满足 A → 中国 → C（第三国或港澳台地区）路线时，可使用 240 小时（10 天）过境免签。请用我们的免签检查器确认你的路线。",
       "日本・韓国・英国・カナダ・欧州・豪州など50カ国のパスポート保有者は30日間ビザ免除で入国できます（うち49カ国は2028年12月31日まで延長確定）。米国・メキシコ・インドネシア等57カ国は第3国・地域（香港・マカオ含む）へ抜ける乗継ルートで240時間（10日間）ビザなし滞在が可能です。",
-      "한국·일본·영국·캐나다·유럽·호주 등 50개국 여권 소지자는 30일 무비자 입국이 가능합니다(49개국 2028년 12월 31일까지 연장 확정). 미국·멕시코·인도네시아·베트남 등 57개국은 제3국·지역(홍콩·마카오 포함)으로 출국하는 환승 노선 시 240시간(10일) 무비자 체류가 가능합니다."
+      "한국, 일본, 영국, 캐나다, 유럽, 호주 등 50개국 여권 소지자는 30일 무비자 입국이 가능합니다(49개국 2028년 12월 31일까지 연장 확정). 미국, 멕시코, 인도네시아, 베트남 등 57개국은 제3국 또는 지역(홍콩, 마카오 포함)으로 출국하는 환승 노선 시 240시간(10일) 무비자 체류가 가능합니다."
     ),
   },
   {
@@ -177,13 +177,13 @@ const HOME_FAQ: FaqItem[] = [
       "Will Google, WhatsApp and Instagram work in China?",
       "在中国能用 Google、WhatsApp 和 Instagram 吗？",
       "中国でLINE・Google・Instagram・WhatsAppは使えますか？",
-      "중국에서 카카오톡·구글·인스타그램·WhatsApp을 쓸 수 있나요?"
+      "중국에서 카카오톡, 구글, 인스타그램, WhatsApp을 쓸 수 있나요?"
     ),
     a: t4(
       "Not on local Chinese Wi-Fi or local SIM cards. The easiest solution is to install a Singapore-routed international roaming eSIM before departure — international data roaming gives seamless access to Google, WhatsApp, Instagram, TikTok & ChatGPT with zero configuration.",
       "连接中国本地 Wi-Fi 或使用中国本地 SIM 卡时无法直连。最省心的办法是出发前安装新加坡路由的国际漫游 eSIM——合规国际数据漫游零配置即可无缝使用 Google、WhatsApp、Instagram、TikTok 与 ChatGPT。",
       "ホテルのWi-Fiや中国現地SIMでは接続できません。最も確実なのは出発前にシンガポール経由の国際ローミングeSIMを入れておくこと。設定不要でLINE・Google・Instagram・TikTok・ChatGPTがそのまま使えます。",
-      "중국 현지 Wi-Fi나 현지 유심으로는 접속되지 않습니다. 출국 전 싱가포르 라우팅 국제 로밍 eSIM을 설치해 두면 별도 설정 없이 카카오톡·구글·인스타그램·틱톡·챗GPT를 그대로 쓸 수 있습니다."
+      "중국 현지 Wi-Fi나 현지 유심으로는 접속되지 않습니다. 출국 전 싱가포르 라우팅 국제 로밍 eSIM을 설치해 두면 별도 설정 없이 카카오톡, 구글, 인스타그램, 틱톡, 챗GPT를 그대로 쓸 수 있습니다."
     ),
   },
   {
@@ -225,7 +225,7 @@ const HOME_FAQ: FaqItem[] = [
       "Yes — violent street crime is very rare and public transport is modern and safe even at night. The main frustrations are digital (payments, maps, booking tickets with a passport), not physical safety. Keep emergency numbers handy: 110 (Police), 120 (Ambulance), 12345 (City hotline) and 12367 (Immigration).",
       "非常安全——街头暴力犯罪极少，公共交通现代且夜间也很安全。主要挑战是数字化门槛（支付、地图、护照实名预约）而非人身安全。记好紧急电话：110（报警）、120（急救）、12345（政务热线）、12367（移民管理局热线）。",
       "はい、非常に安全です。夜間でも公共交通機関や繁華街の治安は良好で、主なハードルは治安よりも決済・地図・事前予約などのデジタル手続きです。緊急番号は110（警察）・120（救急）・12367（入管英語窓口）を控えておきましょう。",
-      "네, 매우 안전합니다. 밤에도 대중교통과 도심 치안이 좋은 편이며, 실제 어려움은 치안보다 결제·지도·사전 예약 등 디지털 절차입니다. 긴급번호 110(경찰)·120(구급)·12367(출입국 영어 상담)을 메모해 두세요."
+      "네, 매우 안전합니다. 밤에도 대중교통과 도심 치안이 좋은 편이며, 실제 어려움은 치안보다 결제, 지도, 사전 예약 등 디지털 절차입니다. 긴급번호 110(경찰), 120(구급), 12367(출입국 상담)을 메모해 두세요."
     ),
   },
 ];

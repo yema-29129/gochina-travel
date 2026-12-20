@@ -10,14 +10,16 @@ interface Currency {
   name: L;
   /** Default CNY per 1 unit of this currency (e.g. 1 USD = 7.25 CNY) */
   cnyPerUnit: number;
+  /** Display/edit exchange rate as "1 CNY = X units" (KRW / JPY) */
+  quotePerCny?: boolean;
 }
 
 const CURRENCIES: Currency[] = [
   { code: "USD", symbol: "$", name: t4("US Dollar", "美元", "米ドル", "미국 달러"), cnyPerUnit: 7.25 },
   { code: "EUR", symbol: "€", name: t4("Euro", "欧元", "ユーロ", "유로"), cnyPerUnit: 7.85 },
   { code: "GBP", symbol: "£", name: t4("British Pound", "英镑", "英ポンド", "영국 파운드"), cnyPerUnit: 9.2 },
-  { code: "JPY", symbol: "¥", name: t4("Japanese Yen", "日元", "日本円", "일본 엔"), cnyPerUnit: 0.048 },
-  { code: "KRW", symbol: "₩", name: t4("South Korean Won", "韩元", "韓国ウォン", "대한민국 원"), cnyPerUnit: 0.0052 },
+  { code: "JPY", symbol: "¥", name: t4("Japanese Yen", "日元", "日本円", "일본 엔"), cnyPerUnit: 1 / 21, quotePerCny: true },
+  { code: "KRW", symbol: "₩", name: t4("South Korean Won", "韩元", "韓国ウォン", "대한민국 원"), cnyPerUnit: 1 / 192, quotePerCny: true },
   { code: "AUD", symbol: "A$", name: t4("Australian Dollar", "澳元", "豪ドル", "호주 달러"), cnyPerUnit: 4.75 },
   { code: "CAD", symbol: "C$", name: t4("Canadian Dollar", "加元", "カナダドル", "캐나다 달러"), cnyPerUnit: 5.25 },
   { code: "SGD", symbol: "S$", name: t4("Singapore Dollar", "新加坡元", "シンガポールドル", "싱가포르 달러"), cnyPerUnit: 5.4 },
@@ -57,7 +59,13 @@ const U = {
 
 export default function CurrencyConverter({ lang }: { lang: Lang }) {
   const T = (l: L) => tx(l, lang);
-  const [code, setCode] = useState("USD");
+  const defaultCode = lang === "ko" ? "KRW" : lang === "ja" ? "JPY" : "USD";
+  const orderedCurrencies = [
+    ...CURRENCIES.filter((c) => c.code === defaultCode),
+    ...CURRENCIES.filter((c) => c.code !== defaultCode),
+  ];
+
+  const [code, setCode] = useState(defaultCode);
   const [cnyToForeign, setCnyToForeign] = useState(true);
   const [amount, setAmount] = useState("200");
   const [customRates, setCustomRates] = useState<Record<string, number>>({});
@@ -87,12 +95,19 @@ export default function CurrencyConverter({ lang }: { lang: Lang }) {
 
   const result = cnyToForeign ? (rate > 0 ? num / rate : 0) : num * rate;
   const formatForeign = (val: number) =>
-    cur.code === "JPY" || cur.code === "KRW" ? Math.round(val).toLocaleString() : val.toFixed(2);
+    cur.code === "JPY" || cur.code === "KRW"
+      ? Math.round(val).toLocaleString("en-US")
+      : val.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+  const displayRateInput = cur.quotePerCny ? Math.round(1 / rate) : Number(rate.toFixed(3));
 
   const updateRate = (v: string) => {
     const parsed = Number(v);
-    if (!Number.isNaN(parsed) && parsed >= 0) {
-      setCustomRates((prev) => ({ ...prev, [code]: parsed }));
+    if (!Number.isNaN(parsed) && parsed > 0) {
+      setCustomRates((prev) => ({
+        ...prev,
+        [code]: cur.quotePerCny ? 1 / parsed : parsed,
+      }));
     }
   };
 
@@ -109,7 +124,7 @@ export default function CurrencyConverter({ lang }: { lang: Lang }) {
       <section className="rounded-xl border border-slate-200 bg-white p-5 sm:p-6">
         {/* Currency selector */}
         <div className="mb-4 flex flex-wrap gap-2">
-          {CURRENCIES.map((c) => (
+          {orderedCurrencies.map((c) => (
             <button
               key={c.code}
               type="button"
@@ -186,16 +201,33 @@ export default function CurrencyConverter({ lang }: { lang: Lang }) {
         <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-slate-100 pt-4 text-sm">
           <div className="flex flex-wrap items-center gap-2">
             <span className="text-slate-600">{T(U.rateLabel)}:</span>
-            <span className="font-semibold text-slate-900">1 {cur.code} =</span>
-            <input
-              type="number"
-              min={0}
-              step="0.001"
-              value={rate}
-              onChange={(e) => updateRate(e.target.value)}
-              className="w-24 rounded-md border border-slate-300 px-2 py-1 text-sm font-bold text-slate-900 focus:border-red-500 focus:outline-none"
-            />
-            <span className="font-semibold text-slate-900">CNY</span>
+            {cur.quotePerCny ? (
+              <>
+                <span className="font-semibold text-slate-900">1 CNY =</span>
+                <input
+                  type="number"
+                  min={1}
+                  step="1"
+                  value={displayRateInput}
+                  onChange={(e) => updateRate(e.target.value)}
+                  className="w-24 rounded-md border border-slate-300 px-2 py-1 text-sm font-bold text-slate-900 focus:border-red-500 focus:outline-none"
+                />
+                <span className="font-semibold text-slate-900">{cur.code}</span>
+              </>
+            ) : (
+              <>
+                <span className="font-semibold text-slate-900">1 {cur.code} =</span>
+                <input
+                  type="number"
+                  min={0}
+                  step="0.01"
+                  value={displayRateInput}
+                  onChange={(e) => updateRate(e.target.value)}
+                  className="w-24 rounded-md border border-slate-300 px-2 py-1 text-sm font-bold text-slate-900 focus:border-red-500 focus:outline-none"
+                />
+                <span className="font-semibold text-slate-900">CNY</span>
+              </>
+            )}
           </div>
           {customRates[code] !== undefined && (
             <button
@@ -218,7 +250,8 @@ export default function CurrencyConverter({ lang }: { lang: Lang }) {
               <div className="font-bold text-slate-900">¥{v}</div>
               <div className="text-xs text-slate-600">
                 ≈ {cur.symbol}
-                {formatForeign(rate > 0 ? v / rate : 0)} {cur.code}
+                {formatForeign(rate > 0 ? v / rate : 0)}
+                {cur.code !== "KRW" && cur.code !== "JPY" ? ` ${cur.code}` : ""}
               </div>
             </div>
           ))}

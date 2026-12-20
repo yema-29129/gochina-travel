@@ -485,12 +485,12 @@ const AIRPORTS: AirportItem[] = [
   {
     id: "dyg-kwl",
     code: "DYG / KWL",
-    tab: t4("Zhangjiajie / Guilin", "张家界 DYG / 桂林 KWL", "張家界 (DYG) / 桂林 (KWL)", "장자제 (DYG) / 구이린 (KWL)"),
+    tab: t4("Zhangjiajie / Guilin", "张家界 DYG / 桂林 KWL", "張家界 (DYG) / 桂林 (KWL)", "장가계 (DYG) / 구이린 (KWL)"),
     name: t4(
       "Zhangjiajie (DYG) & Guilin (KWL) Scenic Airports",
       "张家界荷花（DYG）/ 桂林两江（KWL）景区机场",
       "張家界荷花（DYG）・桂林両江（KWL）観光空港",
-      "장자제 허화 (DYG) / 구이린 량장 (KWL) 관광 공항",
+      "장가계 허화 (DYG) / 구이린 량장 (KWL) 관광 공항",
     ),
     badge: t4("Direct Scenic Gateways", "直飞网红山水景区", "絶景エリア直結", "인기 명승지 직항 관문"),
     distance: t4("6–28 km (4–17 mi)", "距市区 6–28 km (4–17 英里)", "市内まで 6〜28 km", "시내까지 6~28 km"),
@@ -500,11 +500,11 @@ const AIRPORTS: AirportItem[] = [
       "Frequent direct flights from Seoul & SE Asia — connecting via Seoul/HK straight into DYG or KWL often saves hours over domestic transfers.",
       "首尔及东南亚直飞航班极多，欧美游客经首尔或香港直飞张家界/桂林往往比国内中转省数小时。",
       "ソウルや東南アジアからの直行便が豊富。中国国内線乗継よりソウル・香港経由で直接入る方が数時間短縮できることも多いです。",
-      "인천·부산 및 동남아 직항편이 매우 많아, 중국 국내선 환승보다 장자제·구이린 직항을 이용하면 수 시간을 아낄 수 있습니다.",
+      "인천·부산 및 동남아 직항편이 매우 많아, 중국 국내선 환승보다 장가계·구이린 직항을 이용하면 수 시간을 아낄 수 있습니다.",
     ),
     options: [
       {
-        title: t4("🚕 DYG → Tianmen Mountain", "🚕 张家界机场 → 天门山索道", "🚕 張家界空港 → 天門山ロープウェイ", "🚕 장자제 공항 → 천문산 케이블카"),
+        title: t4("🚕 DYG → Tianmen Mountain", "🚕 张家界机场 → 天门山索道", "🚕 張家界空港 → 天門山ロープウェイ", "🚕 장가계 공항 → 천문산 케이블카"),
         time: t4("15 min", "仅 15 分钟", "わずか15分", "단 15분"),
         price: t4("¥20 (~$2.80)", "¥20 (约 $2.80)", "¥20（約$2.80）", "¥20 (약 $2.80)"),
         note: t4(

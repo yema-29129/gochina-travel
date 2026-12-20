@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import { AlertTriangle, CheckCircle2, CreditCard, Maximize2, ShieldAlert } from "lucide-react";
 import { Lang, t4, tx } from "@/lib/i18n";
+import { formatCurrencyAmount, formatKRW } from "@/lib/format";
 import { AffiliateBox } from "@/components/AffiliateBox";
 import { ShowCard, useShowCard } from "@/components/ShowCard";
 import { HelpContactCard } from "@/components/HelpContactCard";
@@ -14,6 +15,7 @@ interface Currency {
   defaultRate: number; // CNY per 1 unit of home currency
   en: string;
   zh: string;
+  quotePerCny?: boolean;
 }
 
 const CURRENCIES: Currency[] = [
@@ -22,8 +24,8 @@ const CURRENCIES: Currency[] = [
   { code: "GBP", symbol: "£", defaultRate: 9.15, en: "British Pound (GBP)", zh: "英镑 (GBP)" },
   { code: "AUD", symbol: "A$", defaultRate: 4.75, en: "Australian Dollar (AUD)", zh: "澳元 (AUD)" },
   { code: "CAD", symbol: "C$", defaultRate: 5.25, en: "Canadian Dollar (CAD)", zh: "加元 (CAD)" },
-  { code: "JPY", symbol: "¥", defaultRate: 0.048, en: "Japanese Yen (JPY)", zh: "日元 (JPY)" },
-  { code: "KRW", symbol: "₩", defaultRate: 0.0052, en: "South Korean Won (KRW)", zh: "韩元 (KRW)" },
+  { code: "JPY", symbol: "¥", defaultRate: 1 / 21, en: "Japanese Yen (JPY)", zh: "日元 (JPY)", quotePerCny: true },
+  { code: "KRW", symbol: "₩", defaultRate: 1 / 192, en: "South Korean Won (KRW)", zh: "韩元 (KRW)", quotePerCny: true },
 ];
 
 const PRESETS = [
@@ -59,8 +61,8 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
   const [cny, setCny] = useState<number>(260);
   const [currencyCode, setCurrencyCode] = useState<string>(defaultCurr.code);
   const [rate, setRate] = useState<number>(defaultCurr.defaultRate);
-  const [ftfMode, setFtfMode] = useState<FtfMode>("standard");
-  const [customFtf, setCustomFtf] = useState<number>(lang === "ja" ? 2.2 : 2.5);
+  const [ftfMode, setFtfMode] = useState<FtfMode>(lang === "ko" ? "zero" : "standard");
+  const [customFtf, setCustomFtf] = useState<number>(lang === "ja" ? 2.2 : lang === "ko" ? 1.5 : 2.5);
   const showCard = useShowCard();
 
   const currency = CURRENCIES.find((c) => c.code === currencyCode) ?? CURRENCIES[0];
@@ -92,7 +94,12 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
     return { P, E, rApp, tApp, tFinal, tHome, fWaste, wastePct, appFeeCny, bankFeeCny, dccExtraCny, splitParts, k };
   }, [cny, rate, rBank]);
 
-  const homeEquivalentInput = calc.E > 0 ? Number((calc.P / calc.E).toFixed(2)) : 0;
+  const homeEquivalentInput =
+    calc.E > 0
+      ? currency.quotePerCny
+        ? Math.round(calc.P / calc.E)
+        : Number((calc.P / calc.E).toFixed(2))
+      : 0;
 
   const openSplitCard = () => {
     const amountsZh = calc.splitParts.map((x) => `${x}元`).join(" + ");
@@ -115,8 +122,8 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
     <div className="space-y-6">
       <ShowCard content={showCard.content} close={showCard.close} />
 
-      {/* Part 1 & 2: Visual Download/Binding Tutorial (Alipay, WeChat Pay, TenPayGo, UnionPay Nihao China) + 3 QR Scenarios */}
-      <PaymentSetupTutorial lang={lang} />
+      {/* On /ko, surface the ¥200 Fee Calculator ABOVE the fold before the long visual tutorial */}
+      {lang !== "ko" && <PaymentSetupTutorial lang={lang} />}
 
       {/* Locale-Specific Real-World Card & Fraud-Block Rescue Panel */}
       <div className="rounded-xl border border-amber-200 bg-amber-50/70 p-4 sm:p-5 text-sm text-amber-950">
@@ -263,16 +270,22 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
               </select>
               <input
                 type="number"
-                min={0.0001}
-                step="0.01"
-                value={rate}
-                onChange={(e) => setRate(Math.max(0.0001, Number(e.target.value)))}
+                min={0.01}
+                step={currency.quotePerCny ? "1" : "0.01"}
+                value={currency.quotePerCny ? Math.round(1 / rate) : Number(rate.toFixed(2))}
+                onChange={(e) => {
+                  const v = Math.max(0.01, Number(e.target.value));
+                  setRate(currency.quotePerCny ? 1 / v : v);
+                }}
                 aria-label="Exchange rate"
                 className="w-full rounded-lg border border-slate-300 px-3 py-2.5 text-sm font-semibold text-slate-900 focus:border-red-500 focus:outline-none"
               />
             </div>
             <p className="mt-1 text-xs text-slate-500">
-              1 {currency.code} = ¥{rate} CNY ({tx(t4("editable", "可手动微调", "編集可", "수정 가능"), lang)})
+              {currency.quotePerCny
+                ? `1 CNY = ${tx(t4("approx. ", "约 ", "約", "약 "), lang)}${Math.round(1 / rate).toLocaleString("en-US")} ${currency.code}`
+                : `1 ${currency.code} = ¥${Number(rate.toFixed(2))} CNY`}{" "}
+              ({tx(t4("editable", "可手动微调", "編集可", "수정 가능"), lang)})
             </p>
           </div>
         </div>
@@ -307,7 +320,7 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
                     "Zero-FX Card / Wise / Revolut",
                     "免货转旅行卡 / Wise / Revolut",
                     "海外手数料無料カード / Wise / Revolut",
-                    "해외 수수료 무료 카드 / 트래블월렛·Wise·Revolut"
+                    "트래블월렛 · 트래블로그 · 토스 · 쏠트래블"
                   ),
                   lang
                 )}
@@ -445,11 +458,12 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
             )}
           </div>
           <div className="mt-1 text-2xl font-bold text-slate-900">
-            {currency.symbol}
-            {calc.tHome.toFixed(2)}
+            {formatCurrencyAmount(calc.tHome, currency.code, currency.symbol)}
           </div>
           <div className="mt-1 text-xs text-slate-500">
-            @ 1 {currency.code} = ¥{calc.E}
+            {currency.quotePerCny
+              ? `@ 1 CNY = ${Math.round(1 / calc.E).toLocaleString("en-US")} ${currency.code}`
+              : `@ 1 ${currency.code} = ¥${Number(calc.E.toFixed(2))}`}
           </div>
         </div>
 
@@ -655,14 +669,34 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
               `If an ATM or hotel POS machine asks "Pay in ${currency.code} or CNY?", ALWAYS pick CNY (Decline Conversion). Choosing ${currency.code} lets the terminal add ~7% markup (an extra ~¥${calc.dccExtraCny.toFixed(2)} on this bill).`,
               `如果在 ATM 取现或酒店 POS 机刷卡时屏幕问“按 ${currency.code} 还是 CNY 结算？”，永远选人民币 CNY（拒绝转换）。选 ${currency.code} 会被终端加收约 7% 汇率差（按本笔金额约多花 ¥${calc.dccExtraCny.toFixed(2)}）。`,
               `ATMやホテルの決済端末で「${currency.code} と CNY のどちらで決済しますか？」と聞かれたら、必ず「CNY（現地通貨・換算しない）」を選択してください。${currency.code} を選ぶと約7%の不利なレートが上乗せされます（今回の金額だと約 ¥${calc.dccExtraCny.toFixed(2)} の損）。`,
-              `ATM이나 호텔 단말기에서 "${currency.code}로 결제할까요, CNY로 결제할까요?"라고 물으면 무조건 CNY(현지 통화 결제 / 환전 거절)를 선택하세요. ${currency.code}를 고르면 약 7%의 추가 환전 수수료가 붙습니다 (이번 금액 기준 약 ¥${calc.dccExtraCny.toFixed(2)} 손해).`
+              `ATM이나 호텔 단말기에서 "${currency.code}로 결제할까요, CNY로 결제할까요?"라고 물으면 무조건 CNY(현지 통화 결제 / 환전 거절)를 선택하세요. ${currency.code}를 고르면 약 7%의 추가 환전 수수료가 붙습니다 (이번 금액 기준 약 ¥${calc.dccExtraCny.toFixed(2)} / ${formatKRW(calc.dccExtraCny * 192)} 손해).`
             ),
             lang,
           )}
         </p>
       </div>
 
-      <AffiliateBox id="wise" lang={lang} />
+      {lang === "ko" ? (
+        <div className="rounded-xl border border-emerald-200 bg-emerald-50/70 p-5 text-sm text-emerald-950">
+          <div className="font-bold">한국 여행자 추천 결제 조합: 트래블월렛·트래블로그 + 네이버페이·카카오페이</div>
+          <ul className="mt-2 list-disc space-y-1 pl-5 text-xs leading-relaxed text-emerald-900">
+            <li>
+              <strong>알리페이 + 트래블월렛 / 트래블로그 / 쏠트래블 / 토스 체크카드</strong>: 카드사 해외 결제 수수료 0%! 건당 200위안 이하 결제 시 총 수수료 0원으로 가장 유리합니다.
+            </li>
+            <li>
+              <strong>네이버페이 · 카카오페이 QR</strong>: Alipay+ 가맹점에서는 한국 앱 그대로 위안화 스캔 결제가 가능하며, 시즌별 포인트 적립 이벤트도 자주 진행됩니다.
+            </li>
+            <li>
+              <strong>200위안 초과 시 팁</strong>: 식당·쇼핑에서 200위안~600위안 결제 시 위 분할결제 요청 카드를 보여주면 알리페이 3% 수수료를 깔끔하게 아낄 수 있습니다.
+            </li>
+          </ul>
+        </div>
+      ) : (
+        <AffiliateBox id="wise" lang={lang} />
+      )}
+
+      {/* For /ko, render the step-by-step setup tutorial right below the calculator */}
+      {lang === "ko" && <PaymentSetupTutorial lang={lang} />}
 
       <HelpContactCard lang={lang} context="payment" />
     </div>

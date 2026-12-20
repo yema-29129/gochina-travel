@@ -35,6 +35,11 @@ function formatBudgetRange(rawBudget: string, currency: PlanCurrency, lang: Lang
     lang
   );
   if (currency === "CNY") {
+    if (lang === "ko") {
+      const krwLow = Math.round((lowCny * 192) / 10000) * 10000;
+      const krwHigh = Math.round((highCny * 192) / 10000) * 10000;
+      return `¥${lowCny.toLocaleString("en-US")}–¥${highCny.toLocaleString("en-US")} (약 ₩${krwLow.toLocaleString("en-US")}–₩${krwHigh.toLocaleString("en-US")} · ${note})`;
+    }
     const usdLow = Math.round((lowCny * 0.138) / 10) * 10;
     const usdHigh = Math.round((highCny * 0.138) / 10) * 10;
     return `¥${lowCny.toLocaleString("en-US")}–¥${highCny.toLocaleString("en-US")} (~$${usdLow.toLocaleString("en-US")}–$${usdHigh.toLocaleString("en-US")} USD · ${note})`;
@@ -43,7 +48,8 @@ function formatBudgetRange(rawBudget: string, currency: PlanCurrency, lang: Lang
   const roundStep = currency === "KRW" ? 10000 : currency === "JPY" ? 1000 : 10;
   const lowVal = Math.round((lowCny * perCny) / roundStep) * roundStep;
   const highVal = Math.round((highCny * perCny) / roundStep) * roundStep;
-  return `${symbol}${lowVal.toLocaleString("en-US")}–${symbol}${highVal.toLocaleString("en-US")} ${currency} (¥${lowCny.toLocaleString("en-US")}–¥${highCny.toLocaleString("en-US")} CNY · ${note})`;
+  const suffix = currency === "KRW" || currency === "JPY" ? "" : ` ${currency}`;
+  return `${symbol}${lowVal.toLocaleString("en-US")}–${symbol}${highVal.toLocaleString("en-US")}${suffix} (¥${lowCny.toLocaleString("en-US")}–¥${highCny.toLocaleString("en-US")} · ${note})`;
 }
 
 const U = {
@@ -52,7 +58,7 @@ const U = {
   transport: t4("Transport:", "交通：", "移動：", "교통:"),
   tip: t4("Tip:", "贴士：", "ワンポイント：", "꿀팁:"),
   budgetLabel: t4("Estimated budget (per person)", "预估预算（人均）", "予算目安（1名あたり）", "예상 예산 (1인 기준)"),
-  visaLabel: t4("Visa / 240h transit fit", "签证 / 240 小时过境适配", "ビザ・240時間トランジット適性", "비자 · 240시간 경유 적합성"),
+  visaLabel: t4("Visa / 240h transit fit", "签证 / 240 小时过境适配", "ビザ・免除適性", "비자 안내 (대한민국 여권)"),
   cityGuide: t4("City guide", "城市指南", "都市ガイド", "도시 가이드"),
   checkVisa: t4("Verify visa eligibility", "验证免签资格", "ビザ免除条件を確認", "무비자 자격 확인"),
   ticketAlarm: t4("Set ticket release alarms", "设置放票闹钟", "チケット発売アラームを設定", "티켓 오픈 알람 설정"),
@@ -61,7 +67,7 @@ const U = {
 export function PlannerClient({ lang }: { lang: Lang }) {
   const T = (l: L) => tx(l, lang);
   const t = UI[lang];
-  const [duration, setDuration] = useState<Duration>(lang === "ko" || lang === "ja" ? 5 : 8);
+  const [duration, setDuration] = useState<Duration>(lang === "ko" || lang === "ja" ? 4 : 8);
   const [style, setStyle] = useState<TravelStyle>("classics");
   const [currency, setCurrency] = useState<PlanCurrency>(defaultPlanCurrency(lang));
   const [copied, setCopied] = useState(false);
@@ -72,20 +78,24 @@ export function PlannerClient({ lang }: { lang: Lang }) {
       const sp = new URLSearchParams(window.location.search);
       const d = Number(sp.get("d"));
       const s = sp.get("s") as TravelStyle | null;
-      if ([5, 8, 12, 14].includes(d)) setDuration(d as Duration);
+      if ([3, 4, 5, 8, 12, 14].includes(d)) setDuration(d as Duration);
       if (s && ["classics", "food", "nature", "modern"].includes(s)) setStyle(s);
     } catch {}
   }, []);
 
   const plan = getItinerary(duration, style);
   const displayBudget = formatBudgetRange(plan.budget.en, currency, lang);
+  const displayVisaNote =
+    lang === "ko"
+      ? "30일 무비자 입국 적용 (대한민국 여권 · 2028년 12월 31일까지 연장 확정 — 별도 비자 불필요)"
+      : T(plan.transitNote);
   const cityIds = Array.from(new Set(plan.days.map((d) => d.cityId).filter((x): x is string => Boolean(x))));
 
   const formatDay = (day: number) =>
     tx(t4(`Day ${day}`, `第 ${day} 天`, `${day}日目`, `${day}일차`), lang);
 
   const buildPlainText = () => {
-    const header = `${T(plan.title)}\n${T(plan.route)}\n${T(U.budgetLabel)}: ${displayBudget}\n${T(U.visaLabel)}: ${T(plan.transitNote)}\n`;
+    const header = `${T(plan.title)}\n${T(plan.route)}\n${T(U.budgetLabel)}: ${displayBudget}\n${T(U.visaLabel)}: ${displayVisaNote}\n`;
     const body = plan.days
       .map(
         (d) =>
@@ -123,7 +133,7 @@ export function PlannerClient({ lang }: { lang: Lang }) {
       <section className="no-print rounded-xl border border-slate-200 bg-white p-5 sm:p-6">
         <div>
           <h2 className="mb-2.5 text-sm font-bold text-slate-800">{T(U.step1)}</h2>
-          <div className="grid gap-2 sm:grid-cols-4">
+          <div className="grid gap-2 grid-cols-2 sm:grid-cols-3 lg:grid-cols-6">
             {DURATIONS.map((d) => (
               <button
                 key={d.value}
@@ -229,7 +239,7 @@ export function PlannerClient({ lang }: { lang: Lang }) {
             <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-emerald-700" />
             <div>
               <div className="text-xs font-semibold text-emerald-800">{T(U.visaLabel)}</div>
-              <div className="mt-1 font-medium text-emerald-950">{T(plan.transitNote)}</div>
+              <div className="mt-1 font-medium text-emerald-950">{displayVisaNote}</div>
             </div>
           </div>
         </div>

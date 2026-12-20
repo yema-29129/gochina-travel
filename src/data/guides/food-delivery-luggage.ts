@@ -48,7 +48,7 @@ const guide: Guide = {
       "Ship a 20 kg suitcase between cities via SF Express (顺丰速运) for just ¥50–90 (under US$12) before hiking Huangshan, Zhangjiajie or Huashan.",
       "去爬黄山、张家界或华山不想扛大箱子？让酒店礼宾部叫顺丰速运跨省寄往下一站酒店，20 kg 大箱子陆运只要 50–90 元（不到 12 美元）。",
       "黄山・張家界・華山など山岳観光の前に大荷物を持ち歩きたくないときは、順豊速運（SF Express）の陸送で次の都市のホテルへ直送可能。20kgのスーツケースでも50〜90元（約1,000〜1,900円）と破格です。",
-      "황산·장자제·화산 등 산악 여행 전에 큰 캐리어를 들고 다니기 싫다면 순펑택배(顺丰速运) 육로 배송으로 다음 도시 호텔에 미리 보내세요. 20kg 캐리어도 50~90위안(약 1만~1.8만 원)이면 충분합니다."
+      "황산·장가계·화산 등 산악 여행 전에 큰 캐리어를 들고 다니기 싫다면 순펑택배(顺丰速运) 육로 배송으로 다음 도시 호텔에 미리 보내세요. 20kg 캐리어도 50~90위안(약 1만~1.8만 원)이면 충분합니다."
     ),
   ],
   sections: [
@@ -196,7 +196,7 @@ const guide: Guide = {
           "If you have a two-day mountain side trip—such as Huangshan, Zhangjiajie or Huashan—pack a small backpack for the hike and ship your large suitcases ahead to the hotel in your next city. Ground shipping for a 20 kg suitcase across provinces costs only ¥50–90 (under US$12).",
           "如果你要去爬黄山、张家界或华山，不想扛大箱子，只需背个轻便双肩包，把大箱子提前寄到两天后入住的下一座城市酒店前台。一个 20 kg 大箱子跨省陆运只要 50–90 元人民币（不到 12 美元）。",
           "黄山・張家界・華山などへ1泊2日の山岳観光に行くなら、軽いリュックだけで出発し、大きなスーツケースは2日後に泊まる次の都市のホテルへ先送りしましょう。省をまたぐ陸送でも20kgのスーツケースがわずか50〜90元（約1,000〜1,900円）です。",
-          "황산·장자제·화산 같은 1박 2일 산악 일정이 있다면 가벼운 백팩만 메고 이동하고, 큰 캐리어는 이틀 뒤 묵을 다음 도시 호텔 프런트로 미리 보내세요. 20kg 대형 캐리어도 타 성 육로 배송비가 50~90위안(약 1만~1.8만 원)에 불과합니다."
+          "황산·장가계·화산 같은 1박 2일 산악 일정이 있다면 가벼운 백팩만 메고 이동하고, 큰 캐리어는 이틀 뒤 묵을 다음 도시 호텔 프런트로 미리 보내세요. 20kg 대형 캐리어도 타 성 육로 배송비가 50~90위안(약 1만~1.8만 원)에 불과합니다."
         ),
         {
           type: "callout",

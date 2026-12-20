@@ -21,7 +21,7 @@ const REDDIT_ESSENTIAL_PHRASES: ExtendedPhrase[] = [
       "I am ethnic Chinese / Asian, but I don't speak Chinese",
       "我是华裔/亚裔，但不会说中文",
       "アジア系ですが中国語が話せません（翻訳アプリでお願いします）",
-      "화교/아시아계이지만 중국어를 못합니다 (번역기 사용 부탁)"
+      "저는 한국인입니다. 중국어를 못하니 번역기로 소통 부탁드립니다"
     ),
     zh: "我是华裔/亚裔，但不会说中文，请用翻译软件沟通，谢谢！",
     pinyin: "Wǒ shì Huáyì / Yàyì, dàn bù huì shuō Zhōngwén, qǐng yòng fānyì ruǎnjiàn gōutōng, xièxie!",
@@ -121,9 +121,41 @@ export default function Phrasebook({ lang }: { lang: Lang }) {
     }).catch(() => {});
   };
 
+  const localizedPhrases = useMemo(() => {
+    return ALL_PHRASES.map((p) => {
+      if (lang === "ko" && p.id === "ess-asian-no-chinese") {
+        return {
+          ...p,
+          meaning: t4(
+            p.meaning.en,
+            p.meaning.zh,
+            p.meaning.ja ?? p.meaning.en,
+            "저는 한국인입니다. 중국어를 못하니 번역기로 소통 부탁드립니다"
+          ),
+          zh: "我是韩国人，不会说中文，请用翻译软件沟通，谢谢！",
+          pinyin: "Wǒ shì Hánguórén, bù huì shuō Zhōngwén, qǐng yòng fānyì ruǎnjiàn gōutōng, xièxie!",
+        };
+      }
+      if (lang === "ko" && p.id === "food-menu") {
+        return {
+          ...p,
+          meaning: t4(
+            p.meaning.en,
+            p.meaning.zh,
+            p.meaning.ja ?? p.meaning.en,
+            "한국어 또는 사진 메뉴판이 있나요?"
+          ),
+          zh: "请问有韩文或带图片的菜单吗？",
+          pinyin: "Qǐngwèn yǒu Hánwén huò dài túpiàn de càidān ma?",
+        };
+      }
+      return p;
+    });
+  }, [lang]);
+
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return ALL_PHRASES.filter((p) => {
+    return localizedPhrases.filter((p) => {
       if (cat !== "all" && p.category !== cat) return false;
       if (!q) return true;
       return (
@@ -134,7 +166,7 @@ export default function Phrasebook({ lang }: { lang: Lang }) {
         p.pinyin.toLowerCase().includes(q)
       );
     });
-  }, [cat, query, lang]);
+  }, [cat, query, lang, localizedPhrases]);
 
   return (
     <div className="space-y-5">

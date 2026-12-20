@@ -509,12 +509,12 @@ const PROVINCES: ProvinceEntry[] = [
     klookDestQuery: "Zhangjiajie Tianmen Mountain tickets",
     cities: [
       {
-        city: t4("Zhangjiajie & Fenghuang", "张家界 / 凤凰古城", "張家界・鳳凰古城", "장자제 · 펑황고성"),
+        city: t4("Zhangjiajie & Fenghuang", "张家界 / 凤凰古城", "張家界・鳳凰古城", "장가계 · 펑황고성"),
         guideId: "zhangjiajie",
         spots: [
-          { name: t4("Zhangjiajie National Forest Park (武陵源阿凡达山)", "张家界森林公园 4 日票", "張家界国家森林公園（4日間券）", "장자제 국가삼림공원 (4일권)"), klookQuery: "Zhangjiajie National Forest Park ticket", priceUsd: "$32" },
+          { name: t4("Zhangjiajie National Forest Park (武陵源阿凡达山)", "张家界森林公园 4 日票", "張家界国家森林公園（4日間券）", "장가계 국가삼림공원 (4일권)"), klookQuery: "Zhangjiajie National Forest Park ticket", priceUsd: "$32" },
           { name: t4("Tianmen Mountain Cableway (天门山索道)", "天门山索道门票", "天門山ロープウェイ入場券", "천문산 케이블카 입장권"), klookQuery: "Tianmen Mountain Zhangjiajie ticket", priceUsd: "$38" },
-          { name: t4("Grand Canyon Glass Bridge (大峡谷玻璃桥)", "大峡谷玻璃桥", "張家界大峡谷ガラス橋", "장자제 대협곡 유리다리"), klookQuery: "Zhangjiajie Glass Bridge ticket", priceUsd: "$30" },
+          { name: t4("Grand Canyon Glass Bridge (大峡谷玻璃桥)", "大峡谷玻璃桥", "張家界大峡谷ガラス橋", "장가계 대협곡 유리다리"), klookQuery: "Zhangjiajie Glass Bridge ticket", priceUsd: "$30" },
           { name: t4("Fenghuang & Furong Ancient Towns (凤凰与芙蓉镇)", "凤凰古城 & 芙蓉镇", "鳳凰古城＆芙蓉鎮", "펑황고성 & 부용진"), klookQuery: "Fenghuang Furong Ancient Town tour", priceUsd: "$15" },
         ],
       },

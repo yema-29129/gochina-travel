@@ -431,7 +431,7 @@ const RAIL_CITIES = [
   { id: "Kunming", en: "Kunming", zh: "昆明", ja: "昆明", ko: "쿤밍" },
   { id: "Dali", en: "Dali", zh: "大理", ja: "大理", ko: "다리" },
   { id: "Lijiang", en: "Lijiang", zh: "丽江", ja: "麗江", ko: "리장" },
-  { id: "Zhangjiajie", en: "Zhangjiajie", zh: "张家界", ja: "張家界", ko: "장자제" },
+  { id: "Zhangjiajie", en: "Zhangjiajie", zh: "张家界", ja: "張家界", ko: "장가계" },
 ];
 
 /** Interactive Live China Train Search Launcher (Trip.com + Official 12306) */

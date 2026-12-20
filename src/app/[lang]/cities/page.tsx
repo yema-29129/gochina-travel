@@ -62,14 +62,14 @@ const FEATURED_TRIPS = [
     badge: t4("Nature & Cyberpunk", "自然奇观 + 赛博山城", "絶景＆近未来都市", "대자연 + 사이버펑크"),
     days: t4("12 Days", "12 天", "12日間", "12일"),
     title: t4("Pandas, Avatar Mountains & Karst", "大熊猫、阿凡达仙山与桂林山水", "パンダ・アバター絶景＆桂林山水", "판다·아바타 절벽 & 구이린 산수"),
-    route: t4("Chengdu → Chongqing → Zhangjiajie → Guilin", "成都 → 重庆 → 张家界 → 桂林", "成都 → 重慶 → 張家界 → 桂林", "청두 → 충칭 → 장자제 → 구이린"),
+    route: t4("Chengdu → Chongqing → Zhangjiajie → Guilin", "成都 → 重庆 → 张家界 → 桂林", "成都 → 重慶 → 張家界 → 桂林", "청두 → 충칭 → 장가계 → 구이린"),
     budget: t4("~$1,200–$1,800 USD", "约 $1,200–$1,800 美元", "約1,200〜1,800米ドル", "약 $1,200–$1,800 USD"),
     image: "https://images.unsplash.com/photo-1537531383496-f4749b8032cf?auto=format&fit=crop&w=900&q=80",
     summary: t4(
       "Giant Pandas, Chongqing's 8D monorail skyline, Zhangjiajie's floating peaks and bamboo rafting in Yangshuo.",
       "看大熊猫、打卡重庆轻轨穿楼与洪崖洞、探秘张家界阿凡达山与阳朔遇龙河竹筏。",
       "成都のジャイアントパンダ、重慶のビル貫通モノレールと洪崖洞、張家界の奇岩群、陽朔の竹いかだ下りを満喫。",
-      "청두 자이언트 판다, 충칭 빌딩 관통 모노레일과 홍야동, 장자제 기암절벽, 양숴 대나무 뗏목까지 한 번에 즐깁니다."
+      "청두 자이언트 판다, 충칭 빌딩 관통 모노레일과 홍야동, 장가계 기암절벽, 양숴 대나무 뗏목까지 한 번에 즐깁니다."
     ),
   },
   {
@@ -140,7 +140,7 @@ const HIGHLIGHTS = [
       "Karst peaks in Guilin, Avatar sandstone pillars in Zhangjiajie, rainbow Danxia hills in Gansu, and turquoise alpine lakes in Jiuzhaigou.",
       "桂林喀斯特峰林、张家界阿凡达悬浮山、张掖七彩丹霞与九寨沟翠海瀑布。",
       "桂林のカルスト峰林、張家界の『アバター』着想の石柱群、甘粛の七彩丹霞、九寨溝のエメラルドグリーンの湖沼群は必見です。",
-      "구이린 카르스트 봉우리, 장자제 아바타 기암괴석, 간쑤 칠채단하, 주자이거우 에메랄드빛 호수까지 경이로운 풍경이 이어집니다."
+      "구이린 카르스트 봉우리, 장가계 아바타 기암괴석, 간쑤 칠채단하, 주자이거우 에메랄드빛 호수까지 경이로운 풍경이 이어집니다."
     ),
   },
 ];

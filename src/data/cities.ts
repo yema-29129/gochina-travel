@@ -26,7 +26,7 @@ export const CITIES: City[] = [
       "北京はじめての観光サバイバルガイド（2026）：チケット予約・空港アクセス・地下鉄",
       "베이징 첫 방문 생존 가이드(2026): 입장권 예약, 공항 이동 & 지하철"
     ),
-    bestTime: t4("Apr–May, Sep–Oct", "4–5 月、9–10 月", "4〜5月、9〜10月", "4~5월, 9~10월"),
+    bestTime: t4("Apr–May, Sep–Oct", "4–5 月、9–10 月", "4〜5月、9〜10月", "봄·가을"),
     days: t4("3–4 days", "3–4 天", "3〜4日間", "3~4일"),
     budget: t4("¥500–900 / day", "每天 ¥500–900", "1日 ¥500〜900", "하루 ¥500~900"),
     difficulty: 2,
@@ -240,7 +240,7 @@ export const CITIES: City[] = [
       "上海はじめての観光サバイバルガイド（2026）：浦東vs虹橋空港・地下鉄・博物館",
       "상하이 첫 방문 생존 가이드(2026): 푸둥 vs 훙차오 공항, 지하철 & 박물관"
     ),
-    bestTime: t4("Mar–May, Oct–Nov", "3–5 月、10–11 月", "3〜5月、10〜11月", "3~5월, 10~11월"),
+    bestTime: t4("Mar–May, Oct–Nov", "3–5 月、10–11 月", "3〜5月、10〜11月", "봄·가을"),
     days: t4("3 days", "3 天", "3日間", "3일"),
     budget: t4("¥600–1,000 / day", "每天 ¥600–1,000", "1日 ¥600〜1,000", "하루 ¥600~1,000"),
     difficulty: 1,
@@ -458,7 +458,7 @@ export const CITIES: City[] = [
       "成都はじめての観光サバイバルガイド（2026）：天府vs双流空港・パンダ基地・240時間ルール",
       "청두 첫 방문 생존 가이드(2026): 톈푸 vs 솽류 공항, 판다 기지 & 240시간 규정"
     ),
-    bestTime: t4("Mar–Jun, Sep–Nov", "3–6 月、9–11 月", "3〜6月、9〜11月", "3~6월, 9~11월"),
+    bestTime: t4("Mar–Jun, Sep–Nov", "3–6 月、9–11 月", "3〜6月、9〜11月", "봄·가을"),
     days: t4("3 days", "3 天", "3日間", "3일"),
     budget: t4("¥400–700 / day", "每天 ¥400–700", "1日 ¥400〜700", "하루 ¥400~700"),
     difficulty: 2,
@@ -653,7 +653,7 @@ export const CITIES: City[] = [
           "Many direct flights from Korea and Southeast Asia. For travelers from Europe or America, connecting via Seoul or Hong Kong straight to Guilin often saves time compared with a domestic connection.",
           "韩国、东南亚有大量直飞桂林的航班。欧美游客从首尔或香港转机直飞桂林，往往比国内中转更省时间。",
           "韓国や東南アジアからの直行便が豊富。欧米からの旅行者も、中国国内乗継よりソウルや香港経由で桂林へ直行するほうが時短になることが多いです。",
-          "한국과 동남아에서 구이린 직항편이 많습니다. 구미권 여행객도 중국 국내 환승보다 서울이나 홍콩 경유 직항을 이용하는 편이 시간을 아끼는 경우가 많습니다."
+          "한국(인천·부산)에서 구이린 직항 또는 광저우·상하이 환승으로 편리하게 이동할 수 있습니다."
         ),
       },
     ],
@@ -704,7 +704,7 @@ export const CITIES: City[] = [
       "The “Avatar” sandstone pillars of Wulingyuan and Tianmen Mountain's cliff cableway. Cable-car time slots sell out 3 days ahead; the whole of Hunan is allowed on 240h transit.",
       "武陵源的“阿凡达”砂岩峰林和天门山的悬崖索道。索道时段票提前 3 天售罄；240 小时过境免签湖南全省可去。",
       "映画『アバター』のモデルとなった武陵源の奇岩群と、天門山の断崖絶壁ロープウェイ。ロープウェイの時間帯指定券は3日前には完売するため早めの予約が必須。240時間ビザ免除で湖南省全域を旅できます。",
-      "영화 <아바타>의 배경이 된 무릉원 석봉과 천문산 절벽 케이블카의 도시. 케이블카 시간대 티켓은 3일 전 매진되므로 사전 예매가 필수이며, 240시간 무비자 경유로 후난성 전역 여행이 가능합니다."
+      "영화 <아바타>의 배경이 된 무릉원 석봉과 천문산 절벽 케이블카의 도시. 한국인은 30일 무비자 입국이 가능하며, 성수기 케이블카 시간대 티켓은 3일 전 매진되므로 사전 예매가 필수입니다."
     ),
     seoTitle: t4(
       "Zhangjiajie First-Timer Guide (2026): Tianmen Mountain Cable Car Lines, Tickets & Airport",
@@ -712,9 +712,9 @@ export const CITIES: City[] = [
       "張家界はじめての観光ガイド（2026）：天門山ロープウェイA/B線・チケット予約・空港",
       "장가계 첫 방문 가이드(2026): 천문산 케이블카 코스, 입장권 & 공항"
     ),
-    bestTime: t4("Apr–Jun, Sep–Nov", "4–6 月、9–11 月", "4〜6月、9〜11月", "4~6월, 9~11월"),
-    days: t4("3 days", "3 天", "3日間", "3일"),
-    budget: t4("¥450–800 / day", "每天 ¥450–800", "1日 ¥450〜800", "하루 ¥450~800"),
+    bestTime: t4("Apr–Jun, Sep–Nov", "4–6 月、9–11 月", "4〜6月、9〜11月", "봄·가을"),
+    days: t4("3 days", "3 天", "3日間", "3박 4일"),
+    budget: t4("¥450–800 / day", "每天 ¥450–800", "1日 ¥450〜800", "하루 ¥450~800 (약 ₩86,000~154,000)"),
     difficulty: 3,
     tapCardOnMetro: false,
     airports: [
@@ -726,13 +726,13 @@ export const CITIES: City[] = [
           "Taxi to the Tianmen Mountain cableway lower station only 15 minutes (about ¥20). Taxi to Wulingyuan (Zhangjiajie National Forest Park) about 45 minutes (about ¥90–110).",
           "打车到天门山索道下站只要 15 分钟（约 ¥20）。打车去武陵源（张家界国家森林公园）约 45 分钟（约 ¥90–110）。",
           "天門山ロープウェイ下駅までタクシーでわずか15分（約¥20）。武陵源（張家界国家森林公園）までは約45分（約¥90〜110）。",
-          "천문산 케이블카 하부 승강장까지 택시로 단 15분(약 ¥20). 무릉원(장가계 국가삼림공원)까지는 약 45분(약 ¥90~110)."
+          "천문산 케이블카 하부 승강장까지 택시로 단 15분(약 ¥20 / ₩3,800). 무릉원(장가계 국가삼림공원)까지는 약 45분(약 ¥90~110 / ₩17,000~21,000)."
         ),
         trap: t4(
           "Many direct flights from Korea and Southeast Asia. Travelers from Europe or America often save time by connecting via Seoul or Hong Kong directly to Zhangjiajie instead of connecting domestically.",
           "韩国、东南亚有大量直飞张家界的航班。欧美游客从首尔或香港转机直飞张家界，往往比国内中转更省时间。",
           "韓国・東南アジアからの直行便が多数就航。欧米からの訪問者も中国国内乗継よりソウルや香港経由で直行するほうが効率的です。",
-          "한국과 동남아에서 장가계 직항편이 매우 많습니다. 구미권 여행객도 중국 국내 환승보다 서울이나 홍콩 경유 직항이 시간을 아끼는 경우가 많습니다."
+          "인천·부산·청주·대구 등 한국 주요 공항에서 장가계 허화 공항(DYG) 직항편이 다수 운항됩니다(비행 약 3시간 30분). 공항이 시내·천문산과 매우 가까워 도착 첫날부터 일정 소화가 편합니다."
         ),
       },
     ],
@@ -767,7 +767,7 @@ export const CITIES: City[] = [
         time: t4("1–2 days", "1–2 天", "1〜2日間", "1~2일"),
         tip: t4("Yuanjiajie and Tianzi Mountain are the “Avatar” pillars. Start at opening to beat tour groups.", "袁家界和天子山就是“阿凡达”峰林。开门即进园以避开旅行团。", "袁家界と天子山が『アバター』さながらの絶景エリア。団体客を避けるため開園と同時に入園しましょう。", "원가계와 천자산이 바로 <아바타> 속 석봉 절경입니다. 단체 관광객을 피하려면 개장 직후 입장하세요."),
       },
-      { name: t4("Fenghuang Ancient Town", "凤凰古城", "鳳凰古城", "봉황고성(펑황고성)"), zh: "凤凰古城", ticket: t4("Free to enter town", "进古城免费", "古城入場無料", "고성 입장 무료"), booking: t4("No booking needed.", "无需预约。", "予約不要。", "예약 불필요."), time: t4("1 day", "1 天", "1日", "1일"), tip: t4("About 1 h by bullet train. Stilt houses on the Tuojiang River at twilight. Inside the 240-hour area (all of Hunan).", "坐高铁约 1 小时。黄昏时沱江边的吊脚楼。在 240 小时允许区域内（湖南全省）。", "高速鉄道で約1時間。夕暮れ時に灯る沱江沿いの高床式木造家屋が幻想的。湖南省全域が240時間ビザ免除対象なので訪問OK。", "고속열차로 약 1시간 거리. 해 질 녘 퉈강변 전통 누각 야경이 환상적입니다. 후난성 전역이 240시간 무비자 허용 구역입니다.") },
+      { name: t4("Fenghuang Ancient Town", "凤凰古城", "鳳凰古城", "봉황고성(펑황고성)"), zh: "凤凰古城", ticket: t4("Free to enter town", "进古城免费", "古城入場無料", "고성 입장 무료"), booking: t4("No booking needed.", "无需预约。", "予約不要。", "예약 불필요."), time: t4("1 day", "1 天", "1日", "1일"), tip: t4("About 1 h by bullet train. Stilt houses on the Tuojiang River at twilight. Inside the 240-hour area (all of Hunan).", "坐高铁约 1 小时。黄昏时沱江边的吊脚楼。在 240 小时允许区域内（湖南全省）。", "高速鉄道で約1時間。夕暮れ時に灯る沱江沿いの高床式木造家屋が幻想的。湖南省全域が240時間ビザ免除対象なので訪問OK。", "장가계서역에서 고속열차로 약 1시간 거리. 해 질 녘 퉈강변 전통 누각 야경이 환상적입니다.") },
     ],
     food: [
       { name: t4("Tujia smoked pork", "土家腊肉", "トゥチャ族の燻製豚肉（土家臘肉）", "투자족 훈제 돼지고기(라러우)"), zh: "土家腊肉", pinyin: "Tǔjiā làròu", price: "¥40–80", note: t4("Smoked cured pork, often stir-fried with chili.", "烟熏腊肉，常与辣椒同炒。", "じっくり燻製した豚肉を唐辛子と炒めた香ばしい郷土料理。", "은은하게 훈연한 돼지고기를 고추와 함께 볶아낸 향토 요리.") },
@@ -783,13 +783,13 @@ export const CITIES: City[] = [
       "Hunan: the whole province (including Changsha, Zhangjiajie and Fenghuang Ancient Town). Entry/exit ports: Changsha Huanghua (CSX) and Zhangjiajie Hehua (DYG).",
       "湖南：全省（含长沙、张家界、凤凰古城）。适用出入境口岸：长沙黄花国际机场（CSX）和张家界荷花国际机场（DYG）。",
       "湖南省：全省が滞在可能（長沙・張家界・鳳凰古城を含む）。出入国は長沙黄花国際空港（CSX）と張家界荷花国際空港（DYG）。",
-      "후난성: 성 전역 허용(창사, 장가계, 봉황고성 포함). 출입국 공항은 창사 황화(CSX)와 장가계 허화(DYG)."
+      "대한민국 여권 소지자는 30일 무비자 입국이 가능해 장가계 공항(DYG) 직항 왕복으로 별도 비자 없이 자유롭게 여행할 수 있습니다(타 국적 240시간 경유 시에도 후난성 전역 허용)."
     ),
     nearby: t4("Fenghuang (1 h by train), Changsha (3.5 h), Chongqing (flight)", "凤凰（火车 1 小时）、长沙（3.5 小时）、重庆（坐飞机）", "鳳凰古城（鉄道1時間）、長沙（3.5時間）、重慶（飛行機）", "봉황고성(기차 1시간), 창사(3.5시간), 충칭(항공)"),
     faq: [
       { q: t4("Which Tianmen Mountain line should I choose?", "天门山应该选哪条线？", "天門山はA線とB線どちらを選ぶべき？", "천문산은 어떤 코스를 선택하는 게 좋나요?"), a: t4("Line A goes up by cableway and down by express cableway; Line B goes up by express cableway and down by the big cableway. Book 3–7 days ahead — peak slots sell out 3 days before.", "A 线索道上、快线索道下；B 线快线索道上、大索道下。提前 3–7 天预订——旺季时段提前 3 天售罄。", "A線は大ロープウェイ上り・快線下り、B線は快線上り・大ロープウェイ下りです。繁忙期は3日前に完売するため3〜7日前に予約しましょう。", "A코스는 대케이블카 상행·쾌속선 하행, B코스는 쾌속선 상행·대케이블카 하행입니다. 성수기에는 3일 전 매진되니 3~7일 전 예매하세요.") },
       { q: t4("How far is the airport from Tianmen Mountain?", "机场离天门山多远？", "空港から天門山まではどのくらいかかりますか？", "공항에서 천문산까지 얼마나 걸리나요?"), a: t4("About 15 minutes by taxi (about ¥20). Wulingyuan is about 45 minutes (¥90–110).", "打车约 15 分钟（约 ¥20）。到武陵源约 45 分钟（¥90–110）。", "タクシーで約15分（約¥20）と至近です。武陵源までは約45分（¥90〜110）。", "택시로 약 15분(약 ¥20)으로 매우 가깝습니다. 무릉원까지는 약 45분(¥90~110) 걸립니다.") },
-      { q: t4("Can I visit Zhangjiajie on 240-hour transit?", "240 小时过境免签可以去张家界吗？", "240時間トランジットビザ免除で張家界へ行けますか？", "240시간 무비자 경유로 장가계 방문이 가능한가요?"), a: t4("Yes. All of Hunan is allowed, and you can even enter or exit at Zhangjiajie airport (DYG).", "可以。湖南全省均可活动，甚至可以从张家界机场（DYG）出入境。", "はい。湖南省全域が対象で、張家界空港（DYG）からの直接の出入国も可能です。", "네. 후난성 전역이 허용되며 장가계 공항(DYG)을 통한 직접 출입국도 가능합니다.") },
+      { q: t4("Can I visit Zhangjiajie on 240-hour transit?", "240 小时过境免签可以去张家界吗？", "240時間トランジットビザ免除で張家界へ行けますか？", "한국인은 장가계 갈 때 비자가 필요한가요?"), a: t4("Yes. All of Hunan is allowed, and you can even enter or exit at Zhangjiajie airport (DYG).", "可以。湖南全省均可活动，甚至可以从张家界机场（DYG）出入境。", "はい。湖南省全域が対象で、張家界空港（DYG）からの直接の出入国も可能です。", "아니요! 대한민국 여권 소지자는 30일 무비자 입국 대상(2028년 12월 31일까지 연장)이므로 장가계 직항 왕복 시 비자 없이 여권만으로 입국할 수 있습니다.") },
       { q: t4("How many days do I need?", "需要几天？", "観光には何日必要ですか？", "며칠 정도 일정이 적당한가요?"), a: t4("Three days: one for Tianmen Mountain and two for Wulingyuan; add a day for Fenghuang.", "三天：天门山一天，武陵源两天；凤凰再加一天。", "基本は3日間（天門山1日＋武陵源2日）。鳳凰古城も巡るならさらに1日追加してください。", "3일을 추천합니다(천문산 1일 + 무릉원 2일). 봉황고성까지 다녀오려면 하루를 더하세요.") },
     ],
   },

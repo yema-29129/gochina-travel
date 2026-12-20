@@ -126,6 +126,45 @@ const OPTIONS: Option[] = [
     ),
   },
   {
+    id: "allergy_buckwheat",
+    group: "allergy",
+    label: t4("Buckwheat Allergy", "荞麦过敏", "そば（蕎麦）アレルギー", "메밀 알레르기"),
+    zh: "🚨 荞麦过敏：绝对不能吃任何【荞麦面、荞麦茶、荞麦饼】及含荞麦成分的食品！",
+    pinyin: "Wǒ duì qiáomài guòmǐn, bùnéng chī qiáomài!",
+    meaning: t4(
+      "Buckwheat allergy: no buckwheat noodles, buckwheat tea or any food containing buckwheat!",
+      "",
+      "そばアレルギー：そば麺・そば茶・そば粉を使った食品は一切食べられません！",
+      "메밀 알레르기: 메밀면, 메밀차, 메밀전병 등 메밀이 들어간 음식은 절대 먹을 수 없습니다!"
+    ),
+  },
+  {
+    id: "allergy_soy",
+    group: "allergy",
+    label: t4("Soy / Soybean Allergy", "大豆/豆制品过敏", "大豆アレルギー", "대두(콩) 알레르기"),
+    zh: "🚨 大豆过敏：不能吃【豆腐、豆浆、豆干、豆皮、毛豆】以及普通酱油和豆瓣酱，请用盐调味！",
+    pinyin: "Wǒ duì dàdòu guòmǐn, bùnéng chī dòufu hé jiàngyóu!",
+    meaning: t4(
+      "Soy allergy: no tofu, soy milk, edamame, soy sauce or bean paste — please season with salt only!",
+      "",
+      "大豆アレルギー：豆腐・豆乳・枝豆・醤油・豆板醤は不可。塩のみで味付けしてください！",
+      "대두(콩) 알레르기: 두부, 두유, 콩, 간장, 두반장은 먹을 수 없습니다. 소금으로만 간해 주세요!"
+    ),
+  },
+  {
+    id: "allergy_peach",
+    group: "allergy",
+    label: t4("Peach / Stone Fruit Allergy", "桃子过敏", "桃（モモ）アレルギー", "복숭아 알레르기"),
+    zh: "⚠️ 桃子过敏：不能吃或喝任何含【桃子、水蜜桃、黄桃、桃汁】的甜品、水果或饮品！",
+    pinyin: "Wǒ duì táozi guòmǐn, bùnéng chī táozi!",
+    meaning: t4(
+      "Peach allergy: no fresh peach, yellow peach, peach syrup or peach-flavored drinks/desserts!",
+      "",
+      "桃アレルギー：桃・黄桃・桃シロップ入りのフルーツやドリンク・デザートは食べられません！",
+      "복숭아 알레르기: 복숭아, 황도, 복숭아 시럽이나 복숭아 향이 들어간 과일·음료·디저트는 먹을 수 없습니다!"
+    ),
+  },
+  {
     id: "diet_halal",
     group: "diet",
     label: t4(
@@ -303,9 +342,16 @@ const STORE_KEY = "gochina-allergy-card";
 
 /* ---------------- Bubble tea builder data ---------------- */
 const BASES = [
+  { zh: "冰美式", label: t4("Iced Americano", "冰美式咖啡", "アイスアメリカーノ", "아이스 아메리카노") },
+  { zh: "珍珠奶茶", label: t4("Pearl Milk Tea / Bubble Tea", "珍珠奶茶", "タピオカミルクティー", "버블티 / 펄 밀크티") },
   { zh: "茉莉奶绿", label: t4("Jasmine Milk Tea", "茉莉奶绿", "ジャスミンミルクティー", "재스민 밀크티") },
+  { zh: "柠檬茶", label: t4("Lemon Tea", "手打柠檬茶", "レモンティー", "레몬티") },
   { zh: "生椰拿铁", label: t4("Coconut Latte", "生椰拿铁", "ココナッツラテ", "코코넛 라떼") },
   { zh: "鲜果茶", label: t4("Fruit Tea", "鲜果茶", "フレッシュフルーツティー", "생과일 티") },
+];
+const SIZES = [
+  { zh: "中杯", label: t4("Medium (M)", "中杯", "Mサイズ", "중간 사이즈 (M)") },
+  { zh: "大杯", label: t4("Large (L)", "大杯", "Lサイズ", "큰 사이즈 (L)") },
 ];
 const ICES = [
   { zh: "少冰", label: t4("Less Ice", "少冰", "氷少なめ", "얼음 적게") },
@@ -314,9 +360,9 @@ const ICES = [
   { zh: "热饮", label: t4("Hot", "热饮", "ホット", "따뜻하게") },
 ];
 const SUGARS = [
+  { zh: "不另外加糖", label: t4("0% Added Sugar", "不另外加糖", "無糖（追加砂糖なし）", "무가당 (설탕 X)") },
   { zh: "三分糖", label: t4("30% Sugar", "三分糖", "微糖（30%）", "당도 30%") },
   { zh: "五分糖", label: t4("50% Sugar", "五分糖", "甘さ控えめ（50%）", "당도 50%") },
-  { zh: "不另外加糖", label: t4("0% Added Sugar", "不另外加糖", "無糖（追加砂糖なし）", "무가당 (설탕 추가 안 함)") },
 ];
 const SERVES = [
   { zh: "打包带走", label: t4("To go", "打包带走", "テイクアウト", "포장 (테이크아웃)") },
@@ -360,9 +406,28 @@ const U = {
     "각 줄에서 하나씩 고르면 직원이 한눈에 알아보는 큰 글씨 주문 카드가 완성됩니다."
   ),
   base: t4("Drink", "饮品", "ドリンク", "음료"),
+  size: t4("Cup Size", "杯型", "サイズ", "컵 사이즈"),
   ice: t4("Ice", "冰量", "氷の量", "얼음량"),
   sugar: t4("Sugar", "甜度", "甘さ", "당도"),
   serve: t4("To go or dine in", "打包或堂食", "テイクアウト／店内", "포장 / 매장"),
+  customLabel: t4(
+    "Other allergy or request (optional — added to card)",
+    "其他过敏原或忌口要求（选填，将直接加入卡片）",
+    "その他のアレルギー・要望（任意・カードに追加）",
+    "기타 알레르기 / 추가 요청 (선택 입력 — 카드에 자동 추가)"
+  ),
+  customPh: t4(
+    "e.g. kiwi / mango / garlic",
+    "例如：猕猴桃 / 芒果 / 不要葱蒜",
+    "例：キウイ・マンゴー・ニンニク抜き",
+    "예: 키위 / 망고 / 마늘·오이 빼주세요"
+  ),
+  spiceRadioHint: t4(
+    "(Pick only one spice level)",
+    "（辣度二选一，互斥单选）",
+    "（辛さはどちらか1つのみ選択）",
+    "(맵기는 둘 중 하나만 선택)"
+  ),
   howTitle: t4("How it works", "使用说明", "使い方のポイント", "사용 안내"),
 };
 
@@ -415,10 +480,12 @@ function wrap(ctx: CanvasRenderingContext2D, text: string, maxW: number): string
 export default function AllergyCard({ lang }: { lang: Lang }) {
   const T = (l: L) => tx(l, lang);
   const [sel, setSel] = useState<string[]>([]);
+  const [customNote, setCustomNote] = useState<string>("");
   const [loaded, setLoaded] = useState(false);
   const sc = useShowCard();
 
   const [base, setBase] = useState(0);
+  const [size, setSize] = useState(0);
   const [ice, setIce] = useState(0);
   const [sugar, setSugar] = useState(0);
   const [serve, setServe] = useState(0);
@@ -439,14 +506,28 @@ export default function AllergyCard({ lang }: { lang: Lang }) {
   }, [sel, loaded]);
 
   const chosen = useMemo(() => OPTIONS.filter((o) => sel.includes(o.id)), [sel]);
-  const hasAllergy = chosen.some((o) => o.group === "allergy");
+  const hasAllergy = chosen.some((o) => o.group === "allergy") || Boolean(customNote.trim());
   const opener = hasAllergy ? OPENER_ALLERGY : OPENER_OTHER;
   const openerMeaning = T(hasAllergy ? OPENER_ALLERGY_MEANING : OPENER_OTHER_MEANING);
 
-  const toggle = (id: string) => setSel((s) => (s.includes(id) ? s.filter((x) => x !== id) : [...s, id]));
+  const SPICE_EXCLUSIVE = ["taste_nospicy", "taste_mild"];
+  const toggle = (id: string) =>
+    setSel((s) => {
+      if (s.includes(id)) return s.filter((x) => x !== id);
+      if (SPICE_EXCLUSIVE.includes(id)) {
+        return [...s.filter((x) => !SPICE_EXCLUSIVE.includes(x)), id];
+      }
+      return [...s, id];
+    });
 
-  const cardText = [opener, ...chosen.map((o, i) => `${i + 1}. ${o.zh}`), THANKS].join("\n");
-  const cardMeaning = [openerMeaning, ...chosen.map((o, i) => `${i + 1}. ${T(o.meaning)}`)].join(" ");
+  const customLineZh = customNote.trim() ? `⚠️ 额外忌口/过敏：请不要放【${customNote.trim()}】！` : "";
+  const allItemsZh = [...chosen.map((o) => o.zh), ...(customLineZh ? [customLineZh] : [])];
+  const cardText = [opener, ...allItemsZh.map((z, i) => `${i + 1}. ${z}`), THANKS].join("\n");
+  const cardMeaning = [
+    openerMeaning,
+    ...chosen.map((o, i) => `${i + 1}. ${T(o.meaning)}`),
+    ...(customNote.trim() ? [`${chosen.length + 1}. ${customNote.trim()}`] : []),
+  ].join(" ");
 
   const showFull = () =>
     sc.show({ zh: cardText, meaning: lang !== "zh" ? cardMeaning : undefined });
@@ -472,6 +553,9 @@ export default function AllergyCard({ lang }: { lang: Lang }) {
       add(`${i + 1}. ${stripEmoji(o.zh)}`, `bold 40px ${fontFamily}`, "#0f172a", 58, 6);
       add(o.pinyin, `italic 28px ${fontFamily}`, "#64748b", 40, 26);
     });
+    if (customLineZh) {
+      add(`${chosen.length + 1}. ${customLineZh}`, `bold 40px ${fontFamily}`, "#0f172a", 58, 24);
+    }
     add(THANKS, `bold 44px ${fontFamily}`, "#0f172a", 62, 0);
     const headerH = 120;
     const bodyH = rows.reduce((s, r) => s + r.lh + (r.gap || 0), 0);
@@ -505,23 +589,69 @@ export default function AllergyCard({ lang }: { lang: Lang }) {
     }
     ctx.font = `24px ${fontFamily}`;
     ctx.fillStyle = "#94a3b8";
-    ctx.fillText("GoChina", pad, H - 60);
+    ctx.fillText("gochinadesk.com · Offline Allergy Card", pad, H - 60);
     const a = document.createElement("a");
     a.href = canvas.toDataURL("image/png");
     a.download = "china-allergy-card.png";
     a.click();
   };
 
-  const teaSentence = `您好！我要一杯【${BASES[base].zh}】，【${ICES[ice].zh}】、【${SUGARS[sugar].zh}】，${SERVES[serve].zh}，谢谢！`;
+  const teaSentence = `您好！我要一杯【${SIZES[size].zh}】的【${BASES[base].zh}】，【${ICES[ice].zh}】、【${SUGARS[sugar].zh}】，${SERVES[serve].zh}，谢谢！`;
   const teaMeaning = tx(
     t4(
-      `Hello! One ${BASES[base].label.en}, ${ICES[ice].label.en.toLowerCase()}, ${SUGARS[sugar].label.en.toLowerCase()}, ${SERVES[serve].label.en.toLowerCase()}, thank you!`,
+      `Hello! One ${SIZES[size].label.en} ${BASES[base].label.en}, ${ICES[ice].label.en.toLowerCase()}, ${SUGARS[sugar].label.en.toLowerCase()}, ${SERVES[serve].label.en.toLowerCase()}, thank you!`,
       "",
-      `こんにちは！${BASES[base].label.ja}を1杯、${ICES[ice].label.ja}・${SUGARS[sugar].label.ja}、${SERVES[serve].label.ja}でお願いします！`,
-      `안녕하세요! ${BASES[base].label.ko} 한 잔, ${ICES[ice].label.ko}·${SUGARS[sugar].label.ko}, ${SERVES[serve].label.ko}으로 주세요. 감사합니다!`
+      `こんにちは！${SIZES[size].label.ja}の${BASES[base].label.ja}を1杯、${ICES[ice].label.ja}・${SUGARS[sugar].label.ja}、${SERVES[serve].label.ja}でお願いします！`,
+      `안녕하세요! ${SIZES[size].label.ko} ${BASES[base].label.ko} 한 잔, ${ICES[ice].label.ko} · ${SUGARS[sugar].label.ko}, ${SERVES[serve].label.ko}으로 주세요. 감사합니다!`
     ),
     lang
   );
+
+  const saveTeaImage = () => {
+    const W = 1080;
+    const H = 960;
+    const pad = 72;
+    const maxW = W - pad * 2;
+    const fontFamily = "'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif";
+    const canvas = document.createElement("canvas");
+    canvas.width = W;
+    canvas.height = H;
+    const ctx = canvas.getContext("2d");
+    if (!ctx) return;
+    ctx.fillStyle = "#0f172a";
+    ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = "#dc2626";
+    ctx.fillRect(0, 0, W, 24);
+    ctx.fillStyle = "#94a3b8";
+    ctx.font = `600 30px ${fontFamily}`;
+    ctx.textAlign = "center";
+    ctx.fillText("请看这里 · DRINK ORDER CARD", W / 2, 100);
+    ctx.fillStyle = "#ffffff";
+    ctx.font = `700 68px ${fontFamily}`;
+    const lines = wrap(ctx, teaSentence, maxW);
+    let y = 260;
+    for (const ln of lines) {
+      ctx.fillText(ln, W / 2, y);
+      y += 100;
+    }
+    if (lang !== "zh" && teaMeaning) {
+      ctx.fillStyle = "#cbd5e1";
+      ctx.font = `500 32px Inter, -apple-system, "Apple SD Gothic Neo", sans-serif`;
+      const mLines = wrap(ctx, teaMeaning, maxW);
+      y += 40;
+      for (const ln of mLines) {
+        ctx.fillText(ln, W / 2, y);
+        y += 48;
+      }
+    }
+    ctx.fillStyle = "#64748b";
+    ctx.font = `600 24px Inter, sans-serif`;
+    ctx.fillText("gochinadesk.com · Offline Drink Order Card", W / 2, H - 56);
+    const a = document.createElement("a");
+    a.href = canvas.toDataURL("image/png");
+    a.download = "china-drink-order-card.png";
+    a.click();
+  };
 
   const chip = (active: boolean) =>
     `rounded-lg border px-3 py-2 text-left text-sm transition ${
@@ -536,10 +666,16 @@ export default function AllergyCard({ lang }: { lang: Lang }) {
         <div className="space-y-5">
           {GROUPS.map((g) => (
             <div key={g.id}>
-              <h3 className={`mb-2 text-sm font-bold ${g.tone}`}>{T(g.title)}</h3>
+              <h3 className={`mb-2 text-sm font-bold ${g.tone}`}>
+                {T(g.title)}
+                {g.id === "taste" && (
+                  <span className="ml-2 text-xs font-normal text-slate-500">{T(U.spiceRadioHint)}</span>
+                )}
+              </h3>
               <div className="grid gap-2 sm:grid-cols-2">
                 {OPTIONS.filter((o) => o.group === g.id).map((o) => {
                   const on = sel.includes(o.id);
+                  const isSpiceRadio = SPICE_EXCLUSIVE.includes(o.id);
                   return (
                     <label
                       key={o.id}
@@ -548,9 +684,15 @@ export default function AllergyCard({ lang }: { lang: Lang }) {
                       }`}
                     >
                       <input
-                        type="checkbox"
+                        type={isSpiceRadio ? "radio" : "checkbox"}
+                        name={isSpiceRadio ? "spice-level" : undefined}
                         checked={on}
-                        onChange={() => toggle(o.id)}
+                        onClick={() => {
+                          if (isSpiceRadio && on) toggle(o.id);
+                        }}
+                        onChange={() => {
+                          if (!isSpiceRadio || !on) toggle(o.id);
+                        }}
                         className="mt-0.5 h-4 w-4 accent-red-600"
                       />
                       <span className="font-medium text-slate-800">{T(o.label)}</span>
@@ -560,11 +702,29 @@ export default function AllergyCard({ lang }: { lang: Lang }) {
               </div>
             </div>
           ))}
+          {/* Custom free-text allergen / request */}
+          <div className="border-t border-slate-100 pt-4">
+            <label className="mb-1.5 block text-xs font-bold text-slate-700">{T(U.customLabel)}</label>
+            <input
+              type="text"
+              value={customNote}
+              onChange={(e) => setCustomNote(e.target.value)}
+              placeholder={T(U.customPh)}
+              className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 focus:border-red-500 focus:outline-none"
+            />
+          </div>
         </div>
         <div className="mt-4 flex items-center justify-between text-xs text-slate-500">
           <span>{T(U.saved)}</span>
-          {sel.length > 0 && (
-            <button type="button" onClick={() => setSel([])} className="font-medium text-slate-600 underline">
+          {(sel.length > 0 || customNote.trim()) && (
+            <button
+              type="button"
+              onClick={() => {
+                setSel([]);
+                setCustomNote("");
+              }}
+              className="font-medium text-slate-600 underline"
+            >
               {T(U.clear)}
             </button>
           )}
@@ -574,7 +734,7 @@ export default function AllergyCard({ lang }: { lang: Lang }) {
       {/* Preview */}
       <section>
         <h3 className="mb-2 text-sm font-bold text-slate-700">{T(U.preview)}</h3>
-        {chosen.length === 0 ? (
+        {chosen.length === 0 && !customNote.trim() ? (
           <div className="rounded-xl border-2 border-dashed border-slate-200 p-6 text-center text-sm text-slate-500">
             {T(U.empty)}
           </div>
@@ -597,6 +757,13 @@ export default function AllergyCard({ lang }: { lang: Lang }) {
                       {lang !== "zh" && <div className="mt-1 text-xs text-slate-600">{T(o.meaning)}</div>}
                     </li>
                   ))}
+                  {customLineZh && (
+                    <li className="border-t border-slate-100 pt-3">
+                      <div className="text-base font-bold leading-snug text-slate-900">
+                        {chosen.length + 1}. {customLineZh}
+                      </div>
+                    </li>
+                  )}
                 </ol>
                 <p className="border-t border-slate-100 pt-3 text-lg font-bold text-slate-900">{THANKS}</p>
               </div>
@@ -614,7 +781,7 @@ export default function AllergyCard({ lang }: { lang: Lang }) {
                 onClick={saveImage}
                 className="inline-flex items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-4 py-3 text-sm font-semibold text-slate-800 hover:bg-slate-50"
               >
-                <Download className="h-4 w-4" /> {T(U.save)}
+                <Download className="h-4 w-4" /> {T(U.save)} (PNG)
               </button>
             </div>
           </>
@@ -630,13 +797,14 @@ export default function AllergyCard({ lang }: { lang: Lang }) {
         {(
           [
             [U.base, BASES, base, setBase],
+            [U.size, SIZES, size, setSize],
             [U.ice, ICES, ice, setIce],
             [U.sugar, SUGARS, sugar, setSugar],
           ] as const
         ).map(([title, list, val, set]) => (
           <div key={title.en} className="mt-4">
             <div className="mb-2 text-xs font-semibold uppercase tracking-wide text-slate-500">{T(title)}</div>
-            <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
+            <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
               {list.map((o, i) => (
                 <button key={o.zh} type="button" onClick={() => set(i)} className={chip(val === i)}>
                   <div className="flex items-center gap-1">
@@ -662,13 +830,22 @@ export default function AllergyCard({ lang }: { lang: Lang }) {
           <div className="text-xl font-bold leading-snug">{teaSentence}</div>
           {lang !== "zh" && <div className="mt-2 text-sm text-slate-300">{teaMeaning}</div>}
         </div>
-        <button
-          type="button"
-          onClick={() => sc.show({ zh: teaSentence, meaning: lang !== "zh" ? teaMeaning : undefined })}
-          className="mt-3 inline-flex w-full items-center justify-center gap-2 rounded-lg bg-red-600 px-4 py-3 text-sm font-semibold text-white hover:bg-red-700"
-        >
-          <Maximize2 className="h-4 w-4" /> {T(U.full)}
-        </button>
+        <div className="mt-3 grid grid-cols-2 gap-2">
+          <button
+            type="button"
+            onClick={() => sc.show({ zh: teaSentence, meaning: lang !== "zh" ? teaMeaning : undefined })}
+            className="inline-flex items-center justify-center gap-2 rounded-lg bg-red-600 px-4 py-3 text-sm font-semibold text-white hover:bg-red-700"
+          >
+            <Maximize2 className="h-4 w-4" /> {T(U.full)}
+          </button>
+          <button
+            type="button"
+            onClick={saveTeaImage}
+            className="inline-flex items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-4 py-3 text-sm font-semibold text-slate-800 hover:bg-slate-50"
+          >
+            <Download className="h-4 w-4" /> {T(U.save)} (PNG)
+          </button>
+        </div>
       </section>
 
       <section className="rounded-xl bg-slate-50 p-4 text-sm text-slate-700 sm:p-5">
