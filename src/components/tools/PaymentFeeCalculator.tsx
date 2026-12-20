@@ -157,8 +157,8 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
         </div>
       </div>
 
-      {/* Part 3: Inputs */}
-      <div id="fee-calculator" className="scroll-mt-28 border-t border-slate-200 pt-8">
+      {/* Part 3 (Part 1 on /ko): Inputs */}
+      <div id="fee-calculator" className={`scroll-mt-28 ${lang === "ko" ? "" : "border-t border-slate-200 pt-8"}`}>
         <span className="inline-flex items-center gap-1.5 rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700">
           <CreditCard className="h-3.5 w-3.5" />
           {tx(
@@ -166,7 +166,7 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
               "PART 3 · ¥200 FEE & DCC CALCULATOR",
               "第三部分 · 200 元手续费、银行货转费与 DCC 计算器",
               "ステップ3 · 200元手数料・海外事務手数料＆DCC計算ツール",
-              "PART 3 · 200위안 수수료·해외결제 수수료 & DCC 계산기"
+              "PART 1 · 200위안 수수료·해외결제 수수료 & DCC 계산기"
             ),
             lang
           )}
@@ -705,8 +705,8 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
         <AffiliateBox id="wise" lang={lang} />
       )}
 
-      {/* For /ko, render the step-by-step setup tutorial right below the calculator */}
-      {lang === "ko" && <PaymentSetupTutorial lang={lang} />}
+      {/* For /ko, render the step-by-step setup tutorial right below the calculator as PART 2 & PART 3 */}
+      {lang === "ko" && <PaymentSetupTutorial lang={lang} startPart={2} />}
 
       <HelpContactCard lang={lang} context="payment" />
     </div>

@@ -744,7 +744,7 @@ export const CITIES: City[] = [
       {
         name: t4("Tianmen Mountain", "天门山", "天門山", "천문산"),
         zh: "天门山",
-        ticket: t4("About ¥258–278 including cableway (varies by line)", "约 ¥258–278，含索道（因线路而异）", "約¥258〜278（ロープウェイ込・コース別）", "약 ¥258~278(케이블카 포함, 코스별 상이)"),
+        ticket: t4("About ¥258–278 including cableway (varies by line)", "约 ¥258–278，含索道（因线路而异）", "約¥258〜278（ロープウェイ込・コース別）", "약 ¥258~278 (약 ₩50,000~53,000 · 케이블카 포함, 코스별 상이)"),
         booking: t4(
           "Book 3–7 days ahead and choose a cableway line and time slot (A/B/C lines). In peak season time slots sell out 3 days ahead. Open all year.",
           "提前 3–7 天预订，选择索道线路和时段（A/B/C 线）。旺季索道时段票提前 3 天就会售罄。全年开放。",
@@ -762,7 +762,7 @@ export const CITIES: City[] = [
       {
         name: t4("Zhangjiajie National Forest Park (Wulingyuan)", "张家界国家森林公园（武陵源）", "張家界国家森林公園（武陵源）", "장가계 국가삼림공원(무릉원)"),
         zh: "张家界国家森林公园",
-        ticket: t4("About ¥225 (multi-day pass) + Bailong Elevator / cableways extra", "约 ¥225（多日通票）+ 百龙天梯/索道另付", "約¥225（複数日有効）＋百龍エレベーター・ロープウェイ別", "약 ¥225(다일권) + 백룡 엘리베이터·케이블카 별도"),
+        ticket: t4("About ¥225 (multi-day pass) + Bailong Elevator / cableways extra", "约 ¥225（多日通票）+ 百龙天梯/索道另付", "約¥225（複数日有効）＋百龍エレベーター・ロープウェイ別", "약 ¥225 (약 ₩43,000 · 다일권) + 백룡 엘리베이터·케이블카 별도"),
         booking: t4("Book 3–7 days ahead and choose cableway time slots. Open all year.", "提前 3–7 天预订并选择索道时段。全年开放。", "3〜7日前に予約し、ロープウェイの時間帯を指定。年中無休。", "3~7일 전 예약 및 케이블카 시간대 선택. 연중무휴."),
         time: t4("1–2 days", "1–2 天", "1〜2日間", "1~2일"),
         tip: t4("Yuanjiajie and Tianzi Mountain are the “Avatar” pillars. Start at opening to beat tour groups.", "袁家界和天子山就是“阿凡达”峰林。开门即进园以避开旅行团。", "袁家界と天子山が『アバター』さながらの絶景エリア。団体客を避けるため開園と同時に入園しましょう。", "원가계와 천자산이 바로 <아바타> 속 석봉 절경입니다. 단체 관광객을 피하려면 개장 직후 입장하세요."),
@@ -776,7 +776,7 @@ export const CITIES: City[] = [
     ],
     gettingAround: [
       t4("There is no metro. Use Didi or taxis between the city, Tianmen Mountain and Wulingyuan.", "这里没有地铁。市区、天门山和武陵源之间请用滴滴或出租车。", "地下鉄はありません。市街地・天門山・武陵源の移動はDidiやタクシーを利用します。", "지하철이 없으므로 시내·천문산·무릉원 간 이동은 디디나 택시를 이용하세요."),
-      t4("Don't haul a big suitcase up the mountain: have your hotel call SF Express to ship it to your next city's hotel (a 20 kg case costs ¥50–90 by land).", "别拖着大箱子上山：让酒店叫顺丰速运把箱子寄到下一座城市的酒店（20 公斤大箱子陆运 ¥50–90）。", "大きなスーツケースを持って山を移動するのはNG。ホテルから順豊速運（SF Express）で次の都市のホテルへ送れます（20kg陸送で¥50〜90）。", "큰 캐리어를 끌고 산에 가지 마세요. 호텔에서 순펑택배(SF Express)로 다음 도시 호텔까지 부칠 수 있습니다(20kg 육상 운송 ¥50~90)."),
+      t4("Don't haul a big suitcase up the mountain: have your hotel call SF Express to ship it to your next city's hotel (a 20 kg case costs ¥50–90 by land).", "别拖着大箱子上山：让酒店叫顺丰速运把箱子寄到下一座城市的酒店（20 公斤大箱子陆运 ¥50–90）。", "大きなスーツケースを持って山を移動するのはNG。ホテルから順豊速運（SF Express）で次の都市のホテルへ送れます（20kg陸送で¥50〜90）。", "큰 캐리어를 끌고 산에 가지 마세요. 호텔에서 순펑택배(SF Express)로 다음 도시 호텔까지 부칠 수 있습니다(20kg 육상 운송 ¥50~90 / 약 ₩9,600~17,300)."),
       t4("Expect many stairs and long walks — good shoes and rain gear.", "台阶多、步行距离长——请穿好鞋并带雨具。", "階段と長距離歩行が多いため、履き慣れたスニーカーと雨具は必携です。", "계단과 도보 구간이 많으므로 편한 운동화와 우비를 꼭 챙기세요."),
     ],
     transit240: t4(
@@ -788,7 +788,7 @@ export const CITIES: City[] = [
     nearby: t4("Fenghuang (1 h by train), Changsha (3.5 h), Chongqing (flight)", "凤凰（火车 1 小时）、长沙（3.5 小时）、重庆（坐飞机）", "鳳凰古城（鉄道1時間）、長沙（3.5時間）、重慶（飛行機）", "봉황고성(기차 1시간), 창사(3.5시간), 충칭(항공)"),
     faq: [
       { q: t4("Which Tianmen Mountain line should I choose?", "天门山应该选哪条线？", "天門山はA線とB線どちらを選ぶべき？", "천문산은 어떤 코스를 선택하는 게 좋나요?"), a: t4("Line A goes up by cableway and down by express cableway; Line B goes up by express cableway and down by the big cableway. Book 3–7 days ahead — peak slots sell out 3 days before.", "A 线索道上、快线索道下；B 线快线索道上、大索道下。提前 3–7 天预订——旺季时段提前 3 天售罄。", "A線は大ロープウェイ上り・快線下り、B線は快線上り・大ロープウェイ下りです。繁忙期は3日前に完売するため3〜7日前に予約しましょう。", "A코스는 대케이블카 상행·쾌속선 하행, B코스는 쾌속선 상행·대케이블카 하행입니다. 성수기에는 3일 전 매진되니 3~7일 전 예매하세요.") },
-      { q: t4("How far is the airport from Tianmen Mountain?", "机场离天门山多远？", "空港から天門山まではどのくらいかかりますか？", "공항에서 천문산까지 얼마나 걸리나요?"), a: t4("About 15 minutes by taxi (about ¥20). Wulingyuan is about 45 minutes (¥90–110).", "打车约 15 分钟（约 ¥20）。到武陵源约 45 分钟（¥90–110）。", "タクシーで約15分（約¥20）と至近です。武陵源までは約45分（¥90〜110）。", "택시로 약 15분(약 ¥20)으로 매우 가깝습니다. 무릉원까지는 약 45분(¥90~110) 걸립니다.") },
+      { q: t4("How far is the airport from Tianmen Mountain?", "机场离天门山多远？", "空港から天門山まではどのくらいかかりますか？", "공항에서 천문산까지 얼마나 걸리나요?"), a: t4("About 15 minutes by taxi (about ¥20). Wulingyuan is about 45 minutes (¥90–110).", "打车约 15 分钟（约 ¥20）。到武陵源约 45 分钟（¥90–110）。", "タクシーで約15分（約¥20）と至近です。武陵源までは約45分（¥90〜110）。", "택시로 약 15분(약 ¥20 / ₩3,800)으로 매우 가깝습니다. 무릉원까지는 약 45분(¥90~110 / 약 ₩17,300~21,100) 걸립니다.") },
       { q: t4("Can I visit Zhangjiajie on 240-hour transit?", "240 小时过境免签可以去张家界吗？", "240時間トランジットビザ免除で張家界へ行けますか？", "한국인은 장가계 갈 때 비자가 필요한가요?"), a: t4("Yes. All of Hunan is allowed, and you can even enter or exit at Zhangjiajie airport (DYG).", "可以。湖南全省均可活动，甚至可以从张家界机场（DYG）出入境。", "はい。湖南省全域が対象で、張家界空港（DYG）からの直接の出入国も可能です。", "아니요! 대한민국 여권 소지자는 30일 무비자 입국 대상(2028년 12월 31일까지 연장)이므로 장가계 직항 왕복 시 비자 없이 여권만으로 입국할 수 있습니다.") },
       { q: t4("How many days do I need?", "需要几天？", "観光には何日必要ですか？", "며칠 정도 일정이 적당한가요?"), a: t4("Three days: one for Tianmen Mountain and two for Wulingyuan; add a day for Fenghuang.", "三天：天门山一天，武陵源两天；凤凰再加一天。", "基本は3日間（天門山1日＋武陵源2日）。鳳凰古城も巡るならさらに1日追加してください。", "3일을 추천합니다(천문산 1일 + 무릉원 2일). 봉황고성까지 다녀오려면 하루를 더하세요.") },
     ],

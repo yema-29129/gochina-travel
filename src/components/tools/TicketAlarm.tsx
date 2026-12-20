@@ -411,16 +411,27 @@ const TZ_FRIENDLY_KO: Record<string, string> = {
   "Asia/Taipei": "대만 타이베이 (CST, UTC+8)",
   "Asia/Singapore": "싱가포르 (SGT, UTC+8)",
   "Asia/Bangkok": "태국 방콕 (ICT, UTC+7)",
+  "Asia/Jakarta": "인도네시아 자카르타 (WIB, UTC+7)",
+  "Asia/Dubai": "UAE 두바이 (GST, UTC+4)",
   "America/New_York": "미국 뉴욕 (EST/EDT)",
   "America/Chicago": "미국 시카고 (CST/CDT)",
   "America/Denver": "미국 덴버 (MST/MDT)",
   "America/Los_Angeles": "미국 LA (PST/PDT)",
   "America/Toronto": "캐나다 토론토 (EST/EDT)",
   "America/Vancouver": "캐나다 밴쿠버 (PST/PDT)",
+  "America/Mexico_City": "멕시코 멕시코시티 (CST, UTC-6)",
+  "America/Sao_Paulo": "브라질 상파울루 (BRT, UTC-3)",
   "Europe/London": "영국 런던 (GMT/BST)",
   "Europe/Paris": "프랑스 파리 (CET/CEST)",
   "Europe/Berlin": "독일 베를린 (CET/CEST)",
+  "Europe/Madrid": "스페인 마드리드 (CET, UTC+1)",
+  "Europe/Rome": "이탈리아 로마 (CET, UTC+1)",
+  "Europe/Amsterdam": "네덜란드 암스테르담 (CET, UTC+1)",
+  "Europe/Zurich": "스위스 취리히 (CET, UTC+1)",
+  "Europe/Stockholm": "스웨덴 스톡홀름 (CET, UTC+1)",
+  "Europe/Moscow": "러시아 모스크바 (MSK, UTC+3)",
   "Australia/Sydney": "호주 시드니 (AEST/AEDT)",
+  "Pacific/Auckland": "뉴질랜드 오클랜드 (NZDT, UTC+13)",
 };
 
 const TZ_FRIENDLY_JA: Record<string, string> = {
@@ -440,6 +451,17 @@ function formatTzLabel(tz: string, lang: Lang): string {
   if (lang === "ko" && TZ_FRIENDLY_KO[tz]) return TZ_FRIENDLY_KO[tz];
   if (lang === "ja" && TZ_FRIENDLY_JA[tz]) return TZ_FRIENDLY_JA[tz];
   return tz;
+}
+
+function renderTimeWithNoWrapTz(str: string) {
+  const m = str.match(/^(.*?)(\s+(?:GMT[+-]\d+(?::\d+)?|UTC[+-]\d+(?::\d+)?|[A-Z]{2,5}))$/);
+  if (!m) return str;
+  return (
+    <>
+      {m[1]}{" "}
+      <span className="whitespace-nowrap">{m[2].trim()}</span>
+    </>
+  );
 }
 
 const PRESET_TIMEZONES = [
@@ -815,9 +837,9 @@ export default function TicketAlarm({ lang }: { lang: Lang }) {
       {calc && (
         <div className="rounded-xl border border-slate-200 bg-white p-5 sm:p-6">
           <div className="grid gap-4 md:grid-cols-2">
-            <div className="rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <div className="rounded-xl border border-slate-200 bg-slate-50 p-4 sm:p-5">
               <div className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wide text-slate-500">
-                <Clock className="h-4 w-4" />
+                <Clock className="h-4 w-4 shrink-0" />
                 {tx(
                   t4(
                     "Official Beijing Release Time (UTC+8)",
@@ -828,11 +850,13 @@ export default function TicketAlarm({ lang }: { lang: Lang }) {
                   lang,
                 )}
               </div>
-              <div className="mt-2 whitespace-nowrap text-base font-bold text-slate-900 sm:text-lg">{calc.releaseBjtStr}</div>
-              <p className="mt-1 text-xs text-slate-600">{tx(attraction.tip, lang)}</p>
+              <div className="mt-2 break-keep text-[15px] font-bold leading-snug text-slate-900 sm:text-base">
+                {renderTimeWithNoWrapTz(calc.releaseBjtStr)}
+              </div>
+              <p className="mt-1.5 text-xs leading-relaxed text-slate-600">{tx(attraction.tip, lang)}</p>
             </div>
 
-            <div className="rounded-xl border border-red-200 bg-red-50 p-4">
+            <div className="rounded-xl border border-red-200 bg-red-50 p-4 sm:p-5">
               <div className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wide text-red-700">
                 <Bell className="h-4 w-4 shrink-0" />
                 {tx(
@@ -845,7 +869,9 @@ export default function TicketAlarm({ lang }: { lang: Lang }) {
                   lang,
                 )}
               </div>
-              <div className="mt-2 whitespace-nowrap text-base font-bold text-red-700 sm:text-lg">{calc.alarmLocalStr}</div>
+              <div className="mt-2 break-keep text-[15px] font-bold leading-snug text-red-700 sm:text-base">
+                {renderTimeWithNoWrapTz(calc.alarmLocalStr)}
+              </div>
               <p className="mt-1 text-xs text-red-900">
                 {tx(
                   t4(

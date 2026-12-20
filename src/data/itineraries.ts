@@ -350,12 +350,12 @@ const D = {
   shWaterTown: {
     city: t4("Shanghai / Suzhou", "上海 / 苏州", "上海 / 蘇州", "상하이 / 쑤저우"),
     cityId: "shanghai",
-    title: t4("Day Trip to Suzhou Gardens or Zhujiajiao Water Town", "苏州园林或朱家角水乡一日游", "蘇州古典庭園 または 朱家角水郷日帰り旅", "쑤저우 정원 또는 주자자오 수향마을 당일치기"),
+    title: t4("Day Trip to Suzhou Gardens or Zhujiajiao Water Town", "苏州园林或朱家角水乡一日游", "蘇州古典庭園 または 朱家角水郷日帰り旅", "쑤저우 정원 또는 주가각 (주자자오) 수향마을 당일치기"),
     activities: t4(
       "Take a 25-minute bullet train to Suzhou for the Humble Administrator's Garden and Pingjiang Road canals, or Metro Line 17 to Zhujiajiao.",
       "乘 25 分钟高铁去苏州逛拙政园和平江路，或乘地铁 17 号线去朱家角古镇。",
       "高速鉄道25分で蘇州へ出かけ、世界遺産の拙政園と平江路の運河を散策。手軽に楽しむなら地下鉄17号線で朱家角水郷古鎮へ。",
-      "고속철 25분 거리 쑤저우에서 졸정원과 평강로 운하를 거닐거나, 지하철 17호선으로 주자자오 수향마을을 가볍게 다녀오세요."
+      "고속철 25분 거리 쑤저우에서 졸정원과 평강로 운하를 거닐거나, 지하철 17호선으로 주가각 (주자자오) 수향마을을 가볍게 다녀오세요."
     ),
     transport: t4("High-speed train (Shanghai → Suzhou, 25 min)", "高铁（上海 → 苏州，25 分钟）", "高速鉄道（上海 → 蘇州・25分）", "고속철 (상하이 → 쑤저우, 25분)"),
     tip: t4(
@@ -634,12 +634,12 @@ export const ITINERARIES: ItineraryPlan[] = [
     duration: 4,
     style: "classics",
     title: t4("4-Day Shanghai & Suzhou Water Town (3N4D)", "4 天上海与苏州水乡精华游（3 晚 4 天）", "上海＆蘇州水郷 3泊4日 クラシック旅", "상하이 & 쑤저우 수향마을 3박 4일 클래식"),
-    route: t4("Shanghai (3d) → Suzhou / Zhujiajiao Water Town (1d)", "上海（3 天）→ 苏州/朱家角古镇（1 天）", "上海（3日）→ 蘇州・朱家角水郷（1日）", "상하이 (3일) → 쑤저우·주가각 수향마을 (1일)"),
+    route: t4("Shanghai (3d) → Suzhou / Zhujiajiao Water Town (1d)", "上海（3 天）→ 苏州/朱家角古镇（1 天）", "上海（3日）→ 蘇州・朱家角水郷（1日）", "상하이 (3일) → 쑤저우·주가각 (주자자오) 수향마을 (1일)"),
     summary: t4(
       "The sweet spot for a 3-night/4-day short break: pair Shanghai's skyline and French Concession with a 25-minute bullet train escape to Suzhou's classical gardens.",
       "3 晚 4 天黄金节奏：上海外滩摩天楼 + 法租界街拍 + 高铁 25 分钟打卡苏州园林与江南水乡。",
       "東京・大阪発の3連休＋有給1日に最適な3泊4日。上海の摩天楼とカフェ街に加え、高速鉄道25分で蘇州の古典庭園・水郷も楽しめます。",
-      "연차 하루만 쓰면 딱 좋은 3박 4일 상하이 완벽 일정! 와이탄·예원·신천지에 더해 고속철 25분 거리의 주가각·쑤저우 수향마을까지 여유롭게 다녀옵니다."
+      "연차 하루만 쓰면 딱 좋은 3박 4일 상하이 완벽 일정! 와이탄·예원·신천지에 더해 고속철 25분 거리의 주가각 (주자자오)·쑤저우 수향마을까지 여유롭게 다녀옵니다."
     ),
     budget: t4(
       "¥2,500–4,200 (excl. international flights)",

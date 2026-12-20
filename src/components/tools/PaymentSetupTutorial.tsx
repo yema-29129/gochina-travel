@@ -905,7 +905,7 @@ function RealisticAppScreen({ appId, stepIdx, lang }: { appId: AppId; stepIdx: n
   );
 }
 
-export default function PaymentSetupTutorial({ lang }: { lang: Lang }) {
+export default function PaymentSetupTutorial({ lang, startPart = 1 }: { lang: Lang; startPart?: number }) {
   const tr = (en: string, zh: string, ja: string, ko: string) => tx(t4(en, zh, ja, ko), lang);
   const [appId, setAppId] = useState<AppId>("alipay");
   const [stepIdx, setStepIdx] = useState<number>(0);
@@ -938,10 +938,10 @@ export default function PaymentSetupTutorial({ lang }: { lang: Lang }) {
           <span className="inline-flex items-center gap-1.5 rounded-full bg-red-50 px-3 py-1 text-xs font-semibold text-red-700">
             <Smartphone className="h-3.5 w-3.5" />
             {tr(
-              "PART 1 · DOWNLOAD & BINDING TUTORIAL",
+              `PART ${startPart} · DOWNLOAD & BINDING TUTORIAL`,
               "第一部分 · 4 大支付 App 下载与绑卡图解教程",
               "ステップ1 · 決済アプリ導入＆カード登録ガイド",
-              "PART 1 · 결제 앱 다운로드 및 카드 등록 가이드"
+              `PART ${startPart} · 결제 앱 다운로드 및 카드 등록 가이드`
             )}
           </span>
           <h2 className="mt-2 text-2xl font-bold text-slate-900">
@@ -1144,10 +1144,10 @@ export default function PaymentSetupTutorial({ lang }: { lang: Lang }) {
           <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-100 px-3 py-1 text-xs font-semibold text-amber-900">
             <ShieldCheck className="h-3.5 w-3.5" />
             {tr(
-              "PART 2 · HOW TO PAY AT THE COUNTER",
+              `PART ${startPart + 1} · HOW TO PAY AT THE COUNTER`,
               "第二部分 · 现场扫码支付的 3 种情况与一眼区分法",
               "ステップ2 · レジでのQR決済3パターン見分け方",
-              "PART 2 · 현장 QR 결제 3가지 상황 한눈에 구분하기"
+              `PART ${startPart + 1} · 현장 QR 결제 3가지 상황 한눈에 구분하기`
             )}
           </span>
           <h2 className="mt-2 text-2xl font-bold text-slate-900">
