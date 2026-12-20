@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, CheckCircle2, ExternalLink } from "lucide-react";
 import { href, isLang, LANGS, t4, tx } from "@/lib/i18n";
-import { absUrl, buildMetadata, breadcrumbLd } from "@/lib/seo";
+import { absUrl, buildMetadata, breadcrumbLd, faqLd } from "@/lib/seo";
+import { LAST_UPDATED, SITE } from "@/lib/site";
 import { TOOLS, getTool } from "@/data/tools";
+import { TOOL_GEO } from "@/data/tool-geo";
 import { getGuide } from "@/data/guides";
 import { CITY_METROS } from "@/data/programmatic";
 import { UI } from "@/data/ui";
@@ -12,6 +14,7 @@ import { PageHeader } from "@/components/PageHeader";
 import { IconBox } from "@/components/IconBox";
 import { JsonLd } from "@/components/JsonLd";
 import { AdSlot } from "@/components/AdSlot";
+import { Faq } from "@/components/Faq";
 import { JaText } from "@/components/JaText";
 import { ToolRenderer } from "@/components/tools/registry";
 
@@ -35,6 +38,7 @@ export default async function ToolPage({ params }: P) {
   if (!tool) notFound();
   const t = UI[lang];
   const title = tx(tool.title, lang);
+  const geo = TOOL_GEO[tool.id];
   const related = tool.related.map(getGuide).filter((g): g is NonNullable<typeof g> => !!g);
   const others = TOOLS.filter((x) => x.id !== tool.id).slice(0, 6);
 
@@ -44,13 +48,17 @@ export default async function ToolPage({ params }: P) {
         data={[
           {
             "@context": "https://schema.org",
-            "@type": "WebApplication",
+            "@type": ["WebApplication", "SoftwareApplication"],
             name: title,
             description: tx(tool.desc, lang),
             url: absUrl(lang, `/tools/${id}`),
             applicationCategory: "TravelApplication",
             operatingSystem: "Any (web browser)",
+            isAccessibleForFree: true,
             inLanguage: lang === "zh" ? "zh-Hans" : lang,
+            dateModified: LAST_UPDATED,
+            author: { "@type": "Organization", name: SITE.name, url: SITE.url },
+            publisher: { "@type": "Organization", name: SITE.name, url: SITE.url },
             offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
           },
           breadcrumbLd(lang, [
@@ -58,9 +66,28 @@ export default async function ToolPage({ params }: P) {
             { name: t.nav.tools, path: "/tools" },
             { name: title, path: `/tools/${id}` },
           ]),
+          ...(geo?.faq?.length ? [faqLd(lang, geo.faq)] : []),
         ]}
       />
-      <PageHeader lang={lang} title={title} subtitle={tx(tool.desc, lang)} crumbs={[{ path: "/tools", label: t.nav.tools }, { label: title }]} />
+      <PageHeader lang={lang} title={title} subtitle={tx(tool.desc, lang)} crumbs={[{ path: "/tools", label: t.nav.tools }, { label: title }]}>
+        <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1.5 text-xs text-slate-500">
+          <span className="inline-flex items-center gap-1 font-medium text-emerald-700">
+            <CheckCircle2 className="h-3.5 w-3.5" />
+            {tx(t4("Last verified:", "政策与数据核验：", "最終確認日：", "최종 검증일:"), lang)} {LAST_UPDATED}
+          </span>
+          {geo?.sourceLabel && geo?.sourceUrl && (
+            <a
+              href={geo.sourceUrl}
+              target="_blank"
+              rel="noopener noreferrer nofollow"
+              className="inline-flex items-center gap-1 font-medium text-slate-600 underline decoration-slate-300 underline-offset-2 hover:text-red-600"
+            >
+              {tx(t4("Source:", "官方信源：", "公式出典：", "공식 출처:"), lang)} {tx(geo.sourceLabel, lang)}
+              <ExternalLink className="h-3 w-3" />
+            </a>
+          )}
+        </div>
+      </PageHeader>
       <div className="mx-auto grid max-w-7xl gap-8 px-4 py-10 sm:px-6 lg:grid-cols-[1fr_300px]">
         <div className="min-w-0">
           <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7">
@@ -116,6 +143,35 @@ export default async function ToolPage({ params }: P) {
                 <ArrowRight className="h-4 w-4 shrink-0" />
               </Link>
             </div>
+          )}
+          {geo && (
+            <section className="mt-8 rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <h2 className="text-base font-bold text-slate-900">
+                  {tx(
+                    t4(
+                      "Key Facts & 2026 Quick Summary",
+                      "核心事实与 2026 规则速览",
+                      "重要ポイント＆2026年最新ルール要約",
+                      "핵심 사실 & 2026 최신 규정 요약"
+                    ),
+                    lang
+                  )}
+                </h2>
+                <span className="text-xs font-medium text-slate-500">
+                  {tx(t4("Verified", "核验日期", "確認日", "검증일"), lang)} {LAST_UPDATED}
+                </span>
+              </div>
+              <p className="mt-2.5 text-sm leading-relaxed text-slate-700">
+                <JaText text={tx(geo.answerSummary, lang)} lang={lang} />
+              </p>
+              {geo.faq.length > 0 && (
+                <div className="mt-5">
+                  <h3 className="mb-3 text-sm font-bold uppercase tracking-wide text-slate-500">{t.faq}</h3>
+                  <Faq items={geo.faq} lang={lang} defaultOpenIndex={null} />
+                </div>
+              )}
+            </section>
           )}
           <AdSlot lang={lang} slot="inArticle" />
         </div>

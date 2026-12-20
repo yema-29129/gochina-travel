@@ -24,11 +24,14 @@ export async function generateMetadata(): Promise<Metadata> {
     yandex: "e0f2285214d03852",
   };
   if (SITE.gscVerification) verification.google = SITE.gscVerification;
-  const otherVerification: Record<string, string> = {
-    "naver-site-verification": "a75e1b1135153a4a8bd9e624c9378d0307bb95c8",
-  };
+  const otherVerification: Record<string, string> = {};
+  if (SITE.naverVerification) otherVerification["naver-site-verification"] = SITE.naverVerification;
   if (SITE.bingVerification) otherVerification["msvalidate.01"] = SITE.bingVerification;
-  verification.other = otherVerification;
+  if (SITE.baiduVerification) otherVerification["baidu-site-verification"] = SITE.baiduVerification;
+  if (SITE.so360Verification) otherVerification["360-site-verification"] = SITE.so360Verification;
+  if (SITE.sogouVerification) otherVerification["sogou_site_verification"] = SITE.sogouVerification;
+  if (SITE.shenmaVerification) otherVerification["shenma-site-verification"] = SITE.shenmaVerification;
+  if (Object.keys(otherVerification).length > 0) verification.other = otherVerification;
   return {
     metadataBase: new URL(SITE.url),
     title: { default: SITE.name, template: `%s | ${SITE.name}` },
@@ -85,17 +88,24 @@ gtag('js', new Date());`,
             __html: `(function(){var h=location.hostname;if(h==="china.tmhzz.com"||h==="www.gochinadesk.com"){location.replace("https://gochinadesk.com"+location.pathname+location.search+location.hash);}})();`,
           }}
         />
-        {lang === "zh" && (
+        {lang === "zh" && SITE.baiduHmId && (
           <script
             dangerouslySetInnerHTML={{
               __html: `var _hmt = _hmt || [];
 (function() {
   var hm = document.createElement("script");
-  hm.src = "https://hm.baidu.com/hm.js?4becdacfbf2b7f4e6076134124f11006";
+  hm.src = "https://hm.baidu.com/hm.js?${SITE.baiduHmId}";
   var s = document.getElementsByTagName("script")[0];
   s.parentNode.insertBefore(hm, s);
 })();`,
             }}
+          />
+        )}
+        {SITE.cfAnalyticsToken && (
+          <script
+            defer
+            src="https://static.cloudflareinsights.com/beacon.min.js"
+            data-cf-beacon={JSON.stringify({ token: SITE.cfAnalyticsToken })}
           />
         )}
         {/* Third-party Travelpayouts emrldtp.cc script paused during Google AdSense review (returned HTTP 403). */}

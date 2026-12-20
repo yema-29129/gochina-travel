@@ -10,10 +10,23 @@ export const SITE = {
   wechat: "LMQQQM",
   /** Google Search Console HTML-tag verification code (content="..."). */
   gscVerification: process.env.NEXT_PUBLIC_GSC_VERIFICATION || "",
-  /** Bing Webmaster verification code (optional). */
+  /** Bing Webmaster verification code (powers Bing + ChatGPT Search). */
   bingVerification: process.env.NEXT_PUBLIC_BING_VERIFICATION || "C09F13C155CD1821058CACBCDCA96FDE",
+  /** Naver Search Advisor verification code (South Korea). */
+  naverVerification: process.env.NEXT_PUBLIC_NAVER_VERIFICATION || "a75e1b1135153a4a8bd9e624c9378d0307bb95c8",
+  /** Mainland China search engine verification codes (env-driven, optional). */
+  baiduVerification: process.env.NEXT_PUBLIC_BAIDU_VERIFICATION || "",
+  so360Verification: process.env.NEXT_PUBLIC_360_VERIFICATION || "",
+  sogouVerification: process.env.NEXT_PUBLIC_SOGOU_VERIFICATION || "",
+  shenmaVerification: process.env.NEXT_PUBLIC_SHENMA_VERIFICATION || "",
+  /** IndexNow key hosted at /public/<indexNowKey>.txt (powers Bing, ChatGPT Search, Copilot, Naver, Yandex). */
+  indexNowKey: process.env.INDEXNOW_KEY || "gochina-indexnow-2026-key-9f4e2a7c",
   /** Google Analytics 4 measurement ID, e.g. G-XXXXXXXXXX */
   gaId: process.env.NEXT_PUBLIC_GA_ID || "",
+  /** Baidu Tongji site ID (used on /zh for Mainland China visitor coverage). */
+  baiduHmId: process.env.NEXT_PUBLIC_BAIDU_HM_ID || "4becdacfbf2b7f4e6076134124f11006",
+  /** Optional Cloudflare Web Analytics beacon token (cookieless, works globally + Mainland China). */
+  cfAnalyticsToken: process.env.NEXT_PUBLIC_CF_ANALYTICS_TOKEN || "",
   /** Google AdSense publisher ID, e.g. ca-pub-1234567890123456 */
   adsenseClient: process.env.NEXT_PUBLIC_ADSENSE_CLIENT || "ca-pub-3412124316994451",
   /** AdSense ad unit slot IDs (optional; Auto ads work without them). */

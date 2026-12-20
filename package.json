@@ -7,7 +7,10 @@
     "geo": "node scripts/generate-geo.mjs",
     "build": "node scripts/generate-geo.mjs && next build && node scripts/sync-llms.mjs",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "submit:indexnow": "node scripts/submit-indexnow.mjs",
+    "submit:baidu": "node scripts/submit-baidu.mjs",
+    "submit:seo": "node scripts/submit-indexnow.mjs && node scripts/submit-baidu.mjs"
   },
   "dependencies": {
     "budoux": "^0.11.0",
