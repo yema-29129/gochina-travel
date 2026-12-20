@@ -23,6 +23,7 @@ import { CITIES } from "@/data/cities";
 import { UI } from "@/data/ui";
 import { CityCard } from "@/components/CityCard";
 import { ProvinceDestinationsHub } from "@/components/ProvinceDestinationsHub";
+import { DynamicBudgetText } from "@/components/CurrencyContext";
 import { Faq } from "@/components/Faq";
 import { HelpContactCard } from "@/components/HelpContactCard";
 import { JsonLd } from "@/components/JsonLd";
@@ -368,7 +369,19 @@ export default async function CitiesPage({ params }: P) {
                   <div className="mt-1 text-xs font-semibold text-red-600">{tx(trip.route, lang)}</div>
                   <p className="mt-2 flex-1 text-xs leading-relaxed text-slate-600">{tx(trip.summary, lang)}</p>
                   <div className="mt-3 flex items-center justify-between border-t border-slate-100 pt-3 text-xs">
-                    <span className="font-bold text-slate-900">{tx(trip.budget, lang)}</span>
+                    <span className="font-bold text-slate-900">
+                      {(() => {
+                        const m = trip.budget.en.match(/([\d,]+)\s*[–—~-]\s*\$?([\d,]+)/);
+                        if (m) {
+                          const lo = Number(m[1].replace(/,/g, ""));
+                          const hi = Number(m[2].replace(/,/g, ""));
+                          if (lo && hi) {
+                            return <DynamicBudgetText baseUnit="USD" low={lo} high={hi} lang={lang} />;
+                          }
+                        }
+                        return tx(trip.budget, lang);
+                      })()}
+                    </span>
                     <a
                       href={AFFILIATES.tripHotels.url}
                       target="_blank"
@@ -595,7 +608,7 @@ export default async function CitiesPage({ params }: P) {
                 title: t4("Pharmacy & Emergency Show-Cards", "药店买药与紧急求助全屏卡", "薬局・緊急ヘルプ全画面カード", "약국·긴급 상황 전체화면 카드"),
                 desc: t4(
                   "Symptom-to-Chinese-medicine lookup + 5 fullscreen rescue cards.",
-                  "症状对照中文药名 + 5 张全屏救急卡。",
+                  "症状对照中文药名 + 10 张全屏救急卡。",
                   "症状から中国語の市販薬名を検索でき、いざという時に見せる5枚の緊急カード付き。",
                   "증상별 중국 약품명 검색과 위급 시 바로 보여주는 5종 전체화면 카드를 제공합니다."
                 ),

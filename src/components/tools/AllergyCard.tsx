@@ -324,6 +324,20 @@ const OPTIONS: Option[] = [
       "가능하면 조미료(미원/MSG)는 추가로 넣지 말아 주세요."
     ),
   },
+  {
+    id: "taste_nogarlic",
+    group: "taste",
+    label: t4("No Garlic or Green Onion", "不要葱蒜", "ニンニク・ネギ抜き", "마늘·파 빼주세요"),
+    zh: "🧄 请不要放【大蒜、蒜末和葱花】，谢谢！",
+    pinyin: "Qǐng bùyào fàng dàsuàn hé cōng, xièxie!",
+    katakana: "チン ブーヤオ ファン ダースアン ハー ツォン、シェシェ！",
+    meaning: t4(
+      "Please leave out garlic, minced garlic and chopped scallions/green onions, thank you!",
+      "",
+      "ニンニク・刻みニンニク・ネギは入れないでください！",
+      "마늘, 다진 마늘, 파를 넣지 말아 주세요!"
+    ),
+  },
 ];
 
 const GROUPS: { id: Group; title: L; tone: string }[] = [
@@ -558,8 +572,16 @@ export default function AllergyCard({ lang }: { lang: Lang }) {
     ...(customNote.trim() ? [`${chosen.length + 1}. ${customNote.trim()}`] : []),
   ].join(" ");
 
+  const cardPinyin = chosen
+    .map((o) => (lang === "ja" ? `${o.pinyin}（${o.katakana}）` : o.pinyin))
+    .join("  ·  ");
+
   const showFull = () =>
-    sc.show({ zh: cardText, meaning: lang !== "zh" ? cardMeaning : undefined });
+    sc.show({
+      zh: cardText,
+      pinyin: cardPinyin || undefined,
+      meaning: lang !== "zh" ? cardMeaning : undefined,
+    });
 
   const saveImage = () => {
     const W = 1080;

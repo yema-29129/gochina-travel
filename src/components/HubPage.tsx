@@ -36,17 +36,21 @@ export function HubPage({
       <PageHeader lang={lang} title={tx(title, lang)} subtitle={tx(subtitle, lang)} crumbs={[{ label: tx(title, lang) }]} />
       <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6">
         {tools.length > 0 && (
-          <div className="mb-10 grid gap-4 md:grid-cols-2">
+          <div className={`mb-10 grid gap-4 ${tools.length === 1 ? "grid-cols-1" : "md:grid-cols-2"}`}>
             {tools.map((id) => {
               const tool = getTool(id)!;
               return (
-                <Link key={id} href={href(lang, `/tools/${id}`)} className="flex items-center gap-4 rounded-xl border-2 border-red-100 bg-white p-5 hover:border-red-300 hover:shadow-md">
+                <Link
+                  key={id}
+                  href={href(lang, `/tools/${id}`)}
+                  className="flex items-center gap-4 rounded-xl border-2 border-red-100 bg-white p-5 transition hover:border-red-300 hover:shadow-md"
+                >
                   <IconBox name={tool.icon} size="lg" />
-                  <div className="flex-1">
-                    <div className="font-bold text-slate-900">{tx(tool.title, lang)}</div>
-                    <div className="text-sm text-slate-600">{tx(tool.desc, lang)}</div>
+                  <div className="min-w-0 flex-1">
+                    <div className="font-bold text-slate-900 break-words [word-break:normal]">{tx(tool.title, lang)}</div>
+                    <div className="mt-1 text-sm leading-relaxed text-slate-600 break-words [word-break:normal]">{tx(tool.desc, lang)}</div>
                   </div>
-                  <ArrowRight className="h-5 w-5 text-red-500" />
+                  <ArrowRight className="h-5 w-5 shrink-0 text-red-500" />
                 </Link>
               );
             })}

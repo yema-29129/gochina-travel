@@ -13,10 +13,10 @@ export function GuideCard({ g, lang }: { g: Guide; lang: Lang }) {
       <div className="flex items-start gap-4">
         <IconBox name={g.icon} />
         <div className="min-w-0 flex-1">
-          <h3 className="font-bold text-slate-900 group-hover:text-red-600">
+          <h3 className="font-bold text-slate-900 break-words [word-break:normal] group-hover:text-red-600">
             <JaText text={tx(g.title, lang)} lang={lang} />
           </h3>
-          <p className="mt-1 line-clamp-2 text-sm text-slate-600">
+          <p className="mt-1 text-sm leading-relaxed text-slate-600 break-words [word-break:normal]">
             <JaText text={tx(g.summary, lang)} lang={lang} />
           </p>
         </div>

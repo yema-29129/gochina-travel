@@ -9,12 +9,21 @@ import { SaveCardButton } from "@/components/SaveCardButton";
 const STORE_KEY = "gochina-taxi-address";
 const SAVED_LIST_KEY = "gochina-taxi-saved-cards";
 
+type PlaceCategory = "hotel" | "train" | "airport" | "custom";
+
 interface SavedPlace {
   id: string;
-  label?: string;
+  category?: PlaceCategory;
   name: string;
   address: string;
 }
+
+const PLACE_CATS: { id: PlaceCategory; label: L }[] = [
+  { id: "hotel", label: t4("Hotel", "酒店", "ホテル", "호텔") },
+  { id: "train", label: t4("Train Station", "高铁站", "新幹線駅", "기차역") },
+  { id: "airport", label: t4("Airport", "机场", "空港", "공항") },
+  { id: "custom", label: t4("Custom", "自定义", "その他", "직접 지정") },
+];
 
 const JP_TO_CN_MAP: [RegExp, string][] = [
   [/国際空港/g, "国际机场"],
@@ -215,6 +224,7 @@ export default function TaxiCard({ lang }: { lang: Lang }) {
   const sc = useShowCard();
   const [name, setName] = useState("");
   const [address, setAddress] = useState("");
+  const [placeCat, setPlaceCat] = useState<PlaceCategory>("hotel");
   const [savedList, setSavedList] = useState<SavedPlace[]>([]);
   const [loaded, setLoaded] = useState(false);
 
@@ -274,10 +284,17 @@ export default function TaxiCard({ lang }: { lang: Lang }) {
     if (!hasInput) return;
     const item: SavedPlace = {
       id: `${Date.now()}`,
+      category: placeCat,
       name: name.trim() || address.trim().slice(0, 20),
       address: address.trim(),
     };
-    setSavedList((prev) => [item, ...prev.filter((x) => x.name !== item.name || x.address !== item.address)].slice(0, 8));
+    setSavedList((prev) => [item, ...prev.filter((x) => x.name !== item.name || x.address !== item.address)].slice(0, 10));
+  };
+
+  const fillExampleHotel = () => {
+    setName("上海外滩华尔道夫酒店");
+    setAddress("上海市黄浦区中山东一路2号");
+    setPlaceCat("hotel");
   };
 
   const downloadPng = () => {
@@ -444,27 +461,39 @@ export default function TaxiCard({ lang }: { lang: Lang }) {
         </div>
         <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
           <span>{T(U.savedHint)}</span>
-          <div className="flex items-center gap-3">
+          <div className="flex flex-wrap items-center gap-2">
             {hasInput && (
-              <button
-                type="button"
-                onClick={saveCurrentToList}
-                className="inline-flex items-center gap-1 font-semibold text-emerald-700 hover:text-emerald-800"
-              >
-                <BookmarkPlus className="h-3.5 w-3.5" /> {T(U.saveToList)}
-              </button>
-            )}
-            {hasInput && (
-              <button
-                type="button"
-                onClick={() => {
-                  setName("");
-                  setAddress("");
-                }}
-                className="inline-flex items-center gap-1 font-semibold text-slate-600 hover:text-red-600"
-              >
-                <Trash2 className="h-3.5 w-3.5" /> {T(U.clear)}
-              </button>
+              <>
+                <select
+                  value={placeCat}
+                  onChange={(e) => setPlaceCat(e.target.value as PlaceCategory)}
+                  aria-label="Category"
+                  className="min-h-[36px] rounded-lg border border-slate-200 bg-white px-2 py-1 text-xs font-semibold text-slate-700"
+                >
+                  {PLACE_CATS.map((c) => (
+                    <option key={c.id} value={c.id}>
+                      {T(c.label)}
+                    </option>
+                  ))}
+                </select>
+                <button
+                  type="button"
+                  onClick={saveCurrentToList}
+                  className="inline-flex min-h-[36px] items-center gap-1 rounded-lg border border-emerald-200 bg-emerald-50 px-2.5 py-1 font-semibold text-emerald-700 hover:bg-emerald-100"
+                >
+                  <BookmarkPlus className="h-3.5 w-3.5" /> {T(U.saveToList)}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setName("");
+                    setAddress("");
+                  }}
+                  className="inline-flex min-h-[36px] items-center gap-1 rounded-lg px-2 py-1 font-semibold text-slate-600 hover:bg-slate-100 hover:text-red-600"
+                >
+                  <Trash2 className="h-3.5 w-3.5" /> {T(U.clear)}
+                </button>
+              </>
             )}
           </div>
         </div>
@@ -473,31 +502,38 @@ export default function TaxiCard({ lang }: { lang: Lang }) {
           <div className="mt-4 border-t border-slate-100 pt-4">
             <div className="mb-2 text-xs font-bold uppercase tracking-wide text-slate-500">{T(U.savedListTitle)}</div>
             <div className="flex flex-wrap gap-2">
-              {savedList.map((item) => (
-                <div
-                  key={item.id}
-                  className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1.5 text-xs"
-                >
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setName(item.name);
-                      setAddress(item.address);
-                    }}
-                    className="font-semibold text-slate-800 hover:text-red-600"
+              {savedList.map((item) => {
+                const catObj = PLACE_CATS.find((c) => c.id === item.category) ?? PLACE_CATS[0];
+                return (
+                  <div
+                    key={item.id}
+                    className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1.5 text-xs"
                   >
-                    {item.name}
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => setSavedList((prev) => prev.filter((x) => x.id !== item.id))}
-                    aria-label="Remove saved place"
-                    className="text-slate-400 hover:text-red-600"
-                  >
-                    ×
-                  </button>
-                </div>
-              ))}
+                    <span className="rounded bg-slate-200 px-1.5 py-0.5 text-[10px] font-bold text-slate-700">
+                      {T(catObj.label)}
+                    </span>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setName(item.name);
+                        setAddress(item.address);
+                        if (item.category) setPlaceCat(item.category);
+                      }}
+                      className="font-semibold text-slate-800 hover:text-red-600"
+                    >
+                      {item.name}
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setSavedList((prev) => prev.filter((x) => x.id !== item.id))}
+                      aria-label="Remove saved place"
+                      className="flex h-6 w-6 items-center justify-center rounded text-slate-400 hover:bg-slate-200 hover:text-red-600"
+                    >
+                      ×
+                    </button>
+                  </div>
+                );
+              })}
             </div>
           </div>
         )}
@@ -507,13 +543,41 @@ export default function TaxiCard({ lang }: { lang: Lang }) {
       <section>
         <div className="mb-2 text-sm font-bold text-slate-700">{T(U.preview)}</div>
         {!hasInput ? (
-          <div className="rounded-xl border-2 border-dashed border-slate-300 bg-slate-50 p-6 text-center text-sm text-slate-600">
-            {T(U.emptyPreview)}
+          <div className="space-y-3">
+            <div className="rounded-xl border-2 border-dashed border-slate-300 bg-slate-50 p-6 text-center text-sm text-slate-600">
+              <p>{T(U.emptyPreview)}</p>
+              <button
+                type="button"
+                onClick={fillExampleHotel}
+                className="mt-3 inline-flex min-h-[40px] items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-4 py-2 text-xs font-semibold text-slate-800 transition hover:border-red-400 hover:text-red-700"
+              >
+                <Sparkles className="h-3.5 w-3.5 text-red-600" />
+                {tx(
+                  t4(
+                    "Try example hotel (Waldorf Astoria Shanghai)",
+                    "填入示例酒店（上海外滩华尔道夫酒店）",
+                    "サンプルホテルで試す（ウォルドーフ上海）",
+                    "예시 호텔로 테스트 (상하이 월도프 아스토리아)"
+                  ),
+                  lang
+                )}
+              </button>
+            </div>
+            <div className="grid gap-2 sm:grid-cols-2">
+              <button
+                type="button"
+                disabled
+                className="inline-flex min-h-[44px] w-full cursor-not-allowed items-center justify-center gap-2 rounded-lg bg-slate-200 px-5 py-3 text-sm font-semibold text-slate-500"
+              >
+                <Maximize2 className="h-5 w-5" /> {T(U.showFull)}
+              </button>
+              <SaveCardButton lang={lang} onSave={downloadPng} disabled className="w-full !min-h-[44px]" />
+            </div>
           </div>
         ) : (
           <>
             <div
-              onClick={() => sc.show({ zh: cardZh, meaning: cardMeaning })}
+              onClick={() => sc.show({ zh: cardZh, meaning: cardMeaning, theme: "dark" })}
               className="cursor-pointer whitespace-pre-line rounded-xl border-4 border-amber-400 bg-slate-900 p-6 text-2xl font-bold leading-snug text-amber-300 transition hover:bg-slate-800 sm:text-3xl"
             >
               {cardZh}
@@ -521,12 +585,12 @@ export default function TaxiCard({ lang }: { lang: Lang }) {
             <div className="mt-3 grid gap-2 sm:grid-cols-2">
               <button
                 type="button"
-                onClick={() => sc.show({ zh: cardZh, meaning: cardMeaning })}
-                className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-red-600 px-5 py-3.5 text-base font-semibold text-white hover:bg-red-700"
+                onClick={() => sc.show({ zh: cardZh, meaning: cardMeaning, theme: "dark" })}
+                className="inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-lg bg-red-600 px-5 py-3.5 text-base font-semibold text-white hover:bg-red-700"
               >
                 <Maximize2 className="h-5 w-5" /> {T(U.showFull)}
               </button>
-              <SaveCardButton lang={lang} onSave={downloadPng} className="w-full !py-3.5 !text-base" />
+              <SaveCardButton lang={lang} onSave={downloadPng} className="w-full !min-h-[48px] !py-3.5 !text-base" />
             </div>
           </>
         )}

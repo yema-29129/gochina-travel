@@ -11,6 +11,8 @@ export interface ShowContent {
   pinyin?: string;
   /** Translation shown small under the Chinese text (in the reader's language). */
   meaning?: string;
+  /** Visual theme: "light" (default) or "dark" (high-contrast navy + bright yellow, e.g. Taxi Card) */
+  theme?: "light" | "dark";
 }
 
 function wrapLines(ctx: CanvasRenderingContext2D, text: string, maxWidth: number): string[] {
@@ -67,22 +69,23 @@ export function downloadShowCardPng(content: ShowContent, filename = "gochina-sh
   canvas.width = width;
   canvas.height = height;
 
-  // White card background
-  ctx.fillStyle = "#ffffff";
+  // Card background (light or dark high-contrast)
+  const isDark = content.theme === "dark";
+  ctx.fillStyle = isDark ? "#0f172a" : "#ffffff";
   ctx.fillRect(0, 0, width, height);
 
-  // Top red bar
-  ctx.fillStyle = "#dc2626";
+  // Top accent bar
+  ctx.fillStyle = isDark ? "#facc15" : "#dc2626";
   ctx.fillRect(0, 0, width, 20);
 
-  ctx.fillStyle = "#64748b";
+  ctx.fillStyle = isDark ? "#94a3b8" : "#64748b";
   ctx.font = `600 28px Inter, -apple-system, "PingFang SC", sans-serif`;
   ctx.textAlign = "center";
-  ctx.fillText("请看这里 · SHOW TO LOCAL", width / 2, 82);
+  ctx.fillText(isDark ? "请打表 · TAXI ADDRESS CARD" : "请看这里 · SHOW TO LOCAL", width / 2, 82);
 
   // Main Chinese text
   let y = Math.max(headerH + 80, Math.round((height - bodyH) / 2) + zhSize * 0.4);
-  ctx.fillStyle = "#0f172a";
+  ctx.fillStyle = isDark ? "#fde047" : "#0f172a";
   ctx.font = `700 ${zhSize}px "PingFang SC", "Hiragino Sans", "Microsoft YaHei", sans-serif`;
   for (const line of zhLines) {
     ctx.fillText(line, width / 2, y);
@@ -91,7 +94,7 @@ export function downloadShowCardPng(content: ShowContent, filename = "gochina-sh
 
   if (pinyinLines.length) {
     y += 28;
-    ctx.fillStyle = "#475569";
+    ctx.fillStyle = isDark ? "#e2e8f0" : "#475569";
     ctx.font = `500 32px Inter, -apple-system, sans-serif`;
     for (const line of pinyinLines) {
       ctx.fillText(line, width / 2, y);
@@ -101,7 +104,7 @@ export function downloadShowCardPng(content: ShowContent, filename = "gochina-sh
 
   if (meaningLines.length) {
     y += 20;
-    ctx.fillStyle = "#64748b";
+    ctx.fillStyle = isDark ? "#94a3b8" : "#64748b";
     ctx.font = `500 28px Inter, -apple-system, "Apple SD Gothic Neo", "Hiragino Sans", sans-serif`;
     for (const line of meaningLines) {
       ctx.fillText(line, width / 2, y);
@@ -155,6 +158,7 @@ export function ShowCard({
 
   if (!content) return null;
   const long = content.zh.length > 40;
+  const isDark = content.theme === "dark";
 
   const headerHint = tx(
     t4(
@@ -167,22 +171,64 @@ export function ShowCard({
   );
 
   return (
-    <div className="fixed inset-0 z-[100] flex flex-col bg-white" onClick={close} role="dialog" aria-modal="true">
-      <div className="flex items-center justify-between gap-2 border-b border-slate-200 px-4 py-3">
-        <span className="text-sm font-medium text-slate-500">{headerHint}</span>
+    <div
+      className={`fixed inset-0 z-[100] flex flex-col ${isDark ? "bg-slate-950" : "bg-white"}`}
+      onClick={close}
+      role="dialog"
+      aria-modal="true"
+    >
+      <div
+        className={`flex items-center justify-between gap-2 border-b px-4 py-3 ${
+          isDark ? "border-slate-800 bg-slate-900" : "border-slate-200 bg-white"
+        }`}
+      >
+        <span className={`text-sm font-medium ${isDark ? "text-amber-300" : "text-slate-500"}`}>{headerHint}</span>
         <div className="flex items-center gap-2">
-          <SaveCardButton lang={lang} variant="pill" onSave={() => downloadShowCardPng(content)} />
-          <button type="button" onClick={close} className="rounded-full bg-slate-100 p-2" aria-label="Close">
+          <SaveCardButton
+            lang={lang}
+            variant="pill"
+            className={isDark ? "!min-h-[40px] !bg-amber-400 !text-slate-950 hover:!bg-amber-300" : "!min-h-[40px]"}
+            onSave={() => downloadShowCardPng(content)}
+          />
+          <button
+            type="button"
+            onClick={close}
+            className={`flex h-10 w-10 items-center justify-center rounded-full ${
+              isDark ? "bg-slate-800 text-white hover:bg-slate-700" : "bg-slate-100 text-slate-900 hover:bg-slate-200"
+            }`}
+            aria-label="Close"
+          >
             <X className="h-6 w-6" />
           </button>
         </div>
       </div>
       <div className="flex flex-1 flex-col items-center justify-center overflow-y-auto px-6 py-6 text-center">
-        <div className={`whitespace-pre-line font-bold leading-snug text-slate-900 ${long ? "text-3xl sm:text-5xl" : "text-5xl sm:text-7xl"}`}>
+        <div
+          className={`max-w-4xl whitespace-pre-line font-bold leading-snug [text-wrap:pretty] ${
+            isDark ? "text-amber-300" : "text-slate-900"
+          } ${long ? "text-2xl sm:text-4xl" : "text-4xl sm:text-7xl"}`}
+        >
           {content.zh}
         </div>
-        {content.pinyin && <div className="mt-6 text-xl text-slate-500">{content.pinyin}</div>}
-        {content.meaning && <div className="mt-3 max-w-2xl text-lg text-slate-400">{content.meaning}</div>}
+        {content.pinyin && (
+          <div
+            className={`mt-6 max-w-3xl rounded-xl border px-4 py-2.5 text-sm sm:text-base ${
+              isDark
+                ? "border-slate-800 bg-slate-900/90 text-slate-200"
+                : "border-slate-200 bg-slate-50 text-slate-600"
+            }`}
+          >
+            <span className="mr-1.5 font-semibold not-italic">
+              {tx(t4("Say it:", "发音：", "読み方：", "발음:"), lang)}
+            </span>
+            <span className="italic">{content.pinyin}</span>
+          </div>
+        )}
+        {content.meaning && (
+          <div className={`mt-3 max-w-2xl text-sm sm:text-base ${isDark ? "text-slate-400" : "text-slate-500"}`}>
+            {content.meaning}
+          </div>
+        )}
       </div>
     </div>
   );

@@ -55,7 +55,7 @@ const PHARMACY_ROWS: PharmacyRow[] = [
   {
     id: "acetaminophen",
     symptom: t4(
-      "Fever / Cold Pain (Stomach-gentle)",
+      "Cold, Fever & Pain Relief (Stomach-gentle)",
       "发烧 / 感冒疼痛（不伤胃）",
       "発熱・風邪の痛み（胃に優しい）",
       "발열 · 감기 몸살 (위에 부담 적음)",
@@ -592,8 +592,32 @@ export default function RescueCards({ lang }: { lang: Lang }) {
 
   return (
     <div className="space-y-10">
+      {/* Sticky Quick-Jump Anchor Bar so distressed travelers reach any card in 1 tap */}
+      <nav
+        aria-label={tx(t4("Quick jump to rescue sections", "紧急卡片快速跳转", "緊急カードへジャンプ", "긴급 카드 바로가기"), lang)}
+        className="no-print sticky top-[68px] z-20 -mx-2 flex flex-wrap gap-1.5 rounded-xl border border-slate-200 bg-white/95 p-2 shadow-xs backdrop-blur sm:mx-0"
+      >
+        {[
+          { id: "rescue-emergency", label: t4("Emergency Numbers", "紧急电话", "緊急番号", "긴급번호") },
+          { id: "rescue-pharmacy", label: t4("Pharmacy", "药店买药", "薬局", "약국") },
+          { id: "card-hospital", label: t4("Medical", "医院急诊", "病院・医療", "병원·응급") },
+          { id: "card-hotel", label: t4("Hotel & Police Reg", "酒店与报备", "ホテル・警察", "호텔·등록") },
+          { id: "card-taxi", label: t4("Transport & Trains", "交通与高铁", "交通・新幹線", "교통·기차") },
+          { id: "card-cash", label: t4("Payment / Cash", "支付与现金", "決済・現金", "결제·현금") },
+          { id: "card-didi-chat", label: t4("DiDi & Street Cards", "滴滴与街头卡", "DiDi・街中", "디디·생활") },
+        ].map((item) => (
+          <a
+            key={item.id}
+            href={`#${item.id}`}
+            className="inline-flex min-h-[36px] items-center rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-semibold text-slate-700 transition hover:border-red-300 hover:bg-red-50 hover:text-red-700"
+          >
+            {T(item.label)}
+          </a>
+        ))}
+      </nav>
+
       {/* Emergency Hotlines */}
-      <section>
+      <section id="rescue-emergency" className="scroll-mt-36">
         <h2 className="mb-3 flex items-center gap-2 text-lg font-bold text-slate-900">
           <Phone className="h-5 w-5 text-red-600" /> {T(U.emergTitle)}
         </h2>
@@ -616,7 +640,7 @@ export default function RescueCards({ lang }: { lang: Lang }) {
       </section>
 
       {/* Pharmacy Symptom Lookup */}
-      <section>
+      <section id="rescue-pharmacy" className="scroll-mt-36">
         <div className="mb-4">
           <h2 className="flex items-center gap-2 text-xl font-bold text-slate-900">
             <Pill className="h-5 w-5 text-red-600" /> {T(U.pharmTitle)}
@@ -684,7 +708,7 @@ export default function RescueCards({ lang }: { lang: Lang }) {
       </section>
 
       {/* 10 Street Rescue Cards */}
-      <section>
+      <section id="rescue-cards" className="scroll-mt-36">
         <div className="mb-4">
           <h2 className="flex items-center gap-2 text-xl font-bold text-slate-900">
             <ShieldAlert className="h-5 w-5 text-red-600" /> {T(U.cardsTitle)}
@@ -696,7 +720,7 @@ export default function RescueCards({ lang }: { lang: Lang }) {
           {rescueCards.map((c) => {
             const Icon = c.Icon;
             return (
-              <div key={c.id} className="rounded-xl border border-slate-200 bg-white p-4 sm:p-5">
+              <div key={c.id} id={`card-${c.id}`} className="scroll-mt-36 rounded-xl border border-slate-200 bg-white p-4 sm:p-5">
                 <div className="flex flex-wrap items-start justify-between gap-3">
                   <div className="flex items-start gap-3">
                     <span className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border ${c.accent}`}>

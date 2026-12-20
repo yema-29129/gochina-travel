@@ -3,9 +3,11 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { Globe, Menu, X, Megaphone, ChevronRight, Check } from "lucide-react";
+import { Globe, Menu, X, Megaphone, ChevronRight, Check, ChevronDown } from "lucide-react";
 import { LANGS, Lang, href, t4, tx } from "@/lib/i18n";
 import { UI } from "@/data/ui";
+import { LangDetectBanner } from "@/components/LangDetectBanner";
+import { GLOBAL_CURRENCIES, useCurrency } from "@/components/CurrencyContext";
 
 const LANG_MENU_NAMES: Record<Lang, { native: string; code: string }> = {
   en: { native: "English", code: "EN" },
@@ -19,17 +21,27 @@ export function Header({ lang }: { lang: Lang }) {
   const pathname = usePathname() || `/${lang}`;
   const [open, setOpen] = useState(false);
   const [langOpen, setLangOpen] = useState(false);
+  const [currOpen, setCurrOpen] = useState(false);
+  const [langBannerVisible, setLangBannerVisible] = useState(false);
   const langMenuRef = useRef<HTMLDivElement>(null);
+  const currMenuRef = useRef<HTMLDivElement>(null);
+  const { currency, setCurrency } = useCurrency();
 
   useEffect(() => {
-    if (!langOpen) return;
+    if (!langOpen && !currOpen) return;
     const onPointerDown = (e: MouseEvent) => {
       if (langMenuRef.current && !langMenuRef.current.contains(e.target as Node)) {
         setLangOpen(false);
       }
+      if (currMenuRef.current && !currMenuRef.current.contains(e.target as Node)) {
+        setCurrOpen(false);
+      }
     };
     const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === "Escape") setLangOpen(false);
+      if (e.key === "Escape") {
+        setLangOpen(false);
+        setCurrOpen(false);
+      }
     };
     document.addEventListener("mousedown", onPointerDown);
     document.addEventListener("keydown", onKeyDown);
@@ -37,7 +49,7 @@ export function Header({ lang }: { lang: Lang }) {
       document.removeEventListener("mousedown", onPointerDown);
       document.removeEventListener("keydown", onKeyDown);
     };
-  }, [langOpen]);
+  }, [langOpen, currOpen]);
 
   const links = [
     { path: "/visa", label: t.nav.visa },
@@ -52,19 +64,28 @@ export function Header({ lang }: { lang: Lang }) {
   const rest = pathname.replace(/^\/(en|zh|ja|ko)(?=\/|$)/, "");
   const switchTo = (l: Lang) => `/${l}${rest}`;
   const isActive = (p: string) => rest === p || rest.startsWith(p + "/");
+  const isVisaChecker = rest === "/tools/visa-checker";
 
   return (
     <header className="no-print sticky top-0 z-40">
-      <div className="bg-red-600 text-white">
-        <div className="mx-auto flex max-w-7xl items-center justify-center gap-2 px-4 py-2 text-sm">
-          <Megaphone className="h-4 w-4 shrink-0" />
-          <span className="truncate">{t.alert}</span>
-          <Link href={href(lang, "/tools/visa-checker")} className="inline-flex shrink-0 items-center font-semibold underline underline-offset-2">
-            {t.alertCta}
-            <ChevronRight className="h-4 w-4" />
-          </Link>
+      <LangDetectBanner currentLang={lang} onVisibilityChange={setLangBannerVisible} />
+
+      {/* Hide red visa banner on /tools/visa-checker (no self-link); on <640px mobile hide when language banner is active so at most 1 banner stacks above navbar */}
+      {!isVisaChecker && (
+        <div className={`bg-red-600 text-white ${langBannerVisible ? "hidden sm:block" : ""}`}>
+          <div className="mx-auto flex max-w-7xl items-center justify-center gap-2 px-3 py-1.5 text-xs sm:px-4 sm:py-2 sm:text-sm">
+            <Megaphone className="h-3.5 w-3.5 shrink-0 sm:h-4 sm:w-4" />
+            <span className="line-clamp-1 break-words [word-break:normal]">{t.alert}</span>
+            <Link
+              href={href(lang, "/tools/visa-checker")}
+              className="inline-flex min-h-[36px] shrink-0 items-center whitespace-nowrap font-semibold underline underline-offset-2 sm:min-h-0"
+            >
+              {t.alertCta}
+              <ChevronRight className="h-4 w-4" />
+            </Link>
+          </div>
         </div>
-      </div>
+      )}
 
       <div className="border-b border-slate-200 bg-white/95 backdrop-blur">
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6">
@@ -90,6 +111,69 @@ export function Header({ lang }: { lang: Lang }) {
           </nav>
 
           <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
+            {/* Global Currency Switcher (synced with Planner & Cities) */}
+            <div ref={currMenuRef} className="relative">
+              <button
+                type="button"
+                aria-label={tx(t4("Switch currency", "切换货币", "通貨を切り替え", "통화 변경"), lang)}
+                aria-haspopup="menu"
+                aria-expanded={currOpen}
+                onClick={() => {
+                  setCurrOpen((v) => !v);
+                  setLangOpen(false);
+                  setOpen(false);
+                }}
+                className={`flex h-10 items-center gap-1 rounded-lg border px-2.5 text-xs font-bold transition ${
+                  currOpen
+                    ? "border-slate-900 bg-slate-900 text-white"
+                    : "border-slate-200 bg-white text-slate-700 hover:border-slate-300 hover:bg-slate-50 hover:text-slate-900"
+                }`}
+              >
+                <span>{currency}</span>
+                <ChevronDown className="h-3.5 w-3.5 opacity-70" />
+              </button>
+
+              <div
+                role="menu"
+                aria-hidden={!currOpen}
+                className={`absolute right-0 top-full z-50 mt-2 w-36 origin-top-right overflow-hidden rounded-xl border border-slate-200 bg-white p-1.5 shadow-lg shadow-slate-900/10 transition duration-150 ${
+                  currOpen
+                    ? "pointer-events-auto visible scale-100 opacity-100"
+                    : "pointer-events-none invisible scale-95 opacity-0"
+                }`}
+              >
+                <div className="px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-slate-400">
+                  {tx(t4("Currency", "货币", "通貨", "통화"), lang)}
+                </div>
+                {GLOBAL_CURRENCIES.map((c) => {
+                  const active = c.code === currency;
+                  const sym = lang === "ja" && c.code === "JPY" ? "円" : lang === "ja" && c.code === "CNY" ? "元" : c.symbol;
+                  return (
+                    <button
+                      key={c.code}
+                      type="button"
+                      role="menuitem"
+                      tabIndex={currOpen ? 0 : -1}
+                      onClick={() => {
+                        setCurrency(c.code);
+                        setCurrOpen(false);
+                      }}
+                      className={`flex min-h-[36px] w-full items-center justify-between rounded-lg px-2.5 py-1.5 text-sm transition ${
+                        active
+                          ? "bg-red-50 font-semibold text-red-700"
+                          : "font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900"
+                      }`}
+                    >
+                      <span>
+                        {c.code} <span className="text-xs text-slate-400">{sym}</span>
+                      </span>
+                      {active && <Check className="h-4 w-4 text-red-600" />}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
             <div ref={langMenuRef} className="relative">
               <button
                 type="button"
@@ -99,9 +183,10 @@ export function Header({ lang }: { lang: Lang }) {
                 aria-expanded={langOpen}
                 onClick={() => {
                   setLangOpen((v) => !v);
+                  setCurrOpen(false);
                   setOpen(false);
                 }}
-                className={`flex h-9 w-9 items-center justify-center rounded-lg border transition ${
+                className={`flex h-10 w-10 items-center justify-center rounded-lg border transition ${
                   langOpen
                     ? "border-slate-900 bg-slate-900 text-white"
                     : "border-slate-200 bg-white text-slate-700 hover:border-slate-300 hover:bg-slate-50 hover:text-slate-900"
@@ -158,7 +243,7 @@ export function Header({ lang }: { lang: Lang }) {
                 setOpen(!open);
                 setLangOpen(false);
               }}
-              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-50 lg:hidden"
+              className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-50 lg:hidden"
             >
               {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
             </button>

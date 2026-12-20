@@ -1,7 +1,7 @@
 "use client";
 
-import { useMemo, useState } from "react";
-import { AlertTriangle, CheckCircle2, Clock, MapPin, Plane, Search, ShieldAlert, X, XCircle } from "lucide-react";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { AlertTriangle, Check, CheckCircle2, ChevronDown, Clock, MapPin, Plane, Search, ShieldAlert, X, XCircle } from "lucide-react";
 import { Lang, t4, tx } from "@/lib/i18n";
 import {
   ALL_SPOTS,
@@ -210,6 +210,26 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
 
   const [passport, setPassport] = useState(defaultPassport);
   const [passportQuery, setPassportQuery] = useState("");
+  const [passportOpen, setPassportOpen] = useState(false);
+  const passportComboRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!passportOpen) return;
+    const onDown = (e: MouseEvent) => {
+      if (passportComboRef.current && !passportComboRef.current.contains(e.target as Node)) {
+        setPassportOpen(false);
+      }
+    };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setPassportOpen(false);
+    };
+    document.addEventListener("mousedown", onDown);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("mousedown", onDown);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [passportOpen]);
   const [validity, setValidity] = useState<Validity>("gt6");
   const [regionA, setRegionA] = useState(defaultPassport);
   const [entryPort, setEntryPort] = useState("PVG");
@@ -441,41 +461,95 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
         </div>
 
         <div className="mt-5 grid gap-5 md:grid-cols-2">
-          {/* Input 1: Passport Country */}
-          <div>
+          {/* Input 1: Passport Country — Single Searchable Combobox */}
+          <div className="flex flex-col justify-between" ref={passportComboRef}>
             <label className="block text-sm font-semibold text-slate-800">
               1. {tr("Your Passport Country", "护照国籍", "パスポートの国籍", "여권 국적")}
             </label>
             <div className="relative mt-1.5">
-              <Search className="pointer-events-none absolute left-3 top-2.5 h-4 w-4 text-slate-400" />
-              <input
-                type="text"
-                value={passportQuery}
-                onChange={(e) => setPassportQuery(e.target.value)}
-                placeholder={tr(
-                  "Search country (e.g. United States, UK, Japan)...",
-                  "搜索国家（如美国、英国、日本）...",
-                  "国名で検索（例：日本、アメリカ、イギリス）...",
-                  "국가 검색 (예: 대한민국, 미국, 일본)...",
-                )}
-                className="w-full rounded-lg border border-slate-300 bg-slate-50 py-2 pl-9 pr-3 text-sm text-slate-900 focus:border-red-500 focus:bg-white focus:outline-none"
-              />
+              {(() => {
+                const selectedCountry = COUNTRIES.find((c) => c.code === passport) ?? COUNTRIES[0];
+                const selectedLabel = `${selectedCountry.flag} ${
+                  lang === "en" ? `${selectedCountry.en} (${selectedCountry.code})` : `${cName(selectedCountry)} (${selectedCountry.en})`
+                }`;
+                return (
+                  <>
+                    <button
+                      type="button"
+                      role="combobox"
+                      aria-expanded={passportOpen}
+                      aria-haspopup="listbox"
+                      onClick={() => {
+                        setPassportOpen((v) => !v);
+                        setPassportQuery("");
+                      }}
+                      className="flex min-h-[42px] w-full items-center justify-between gap-2 rounded-lg border border-slate-300 bg-white px-3 py-2 text-left text-sm font-medium text-slate-900 transition hover:border-slate-400 focus:border-red-500 focus:outline-none"
+                    >
+                      <span className="truncate">{selectedLabel}</span>
+                      <ChevronDown className={`h-4 w-4 shrink-0 text-slate-400 transition ${passportOpen ? "rotate-180" : ""}`} />
+                    </button>
+
+                    {passportOpen && (
+                      <div className="absolute left-0 right-0 top-full z-30 mt-1.5 overflow-hidden rounded-xl border border-slate-200 bg-white shadow-xl">
+                        <div className="relative border-b border-slate-100 p-2">
+                          <Search className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
+                          <input
+                            type="text"
+                            autoFocus
+                            value={passportQuery}
+                            onChange={(e) => setPassportQuery(e.target.value)}
+                            placeholder={tr(
+                              "Type country name or code (e.g. US, UK, Japan)...",
+                              "输入国家名或代码（如 美国、英国、日本）...",
+                              "国名・コードで検索（例：日本、アメリカ）...",
+                              "국가명 또는 코드 검색 (예: 대한민국, 미국)...",
+                            )}
+                            className="w-full rounded-lg border border-slate-200 bg-slate-50 py-2 pl-8 pr-3 text-sm text-slate-900 focus:border-red-500 focus:bg-white focus:outline-none"
+                          />
+                        </div>
+                        <ul role="listbox" className="max-h-60 overflow-y-auto p-1">
+                          {filteredCountries.length === 0 ? (
+                            <li className="px-3 py-2.5 text-xs text-slate-500">
+                              {tr("No matching country found.", "未找到匹配国家。", "該当する国が見つかりません。", "일치하는 국가가 없습니다.")}
+                            </li>
+                          ) : (
+                            filteredCountries.map((c) => {
+                              const active = c.code === passport;
+                              return (
+                                <li key={c.code}>
+                                  <button
+                                    type="button"
+                                    role="option"
+                                    aria-selected={active}
+                                    onClick={() => {
+                                      setPassport(c.code);
+                                      setPassportOpen(false);
+                                      setPassportQuery("");
+                                    }}
+                                    className={`flex w-full items-center justify-between gap-2 rounded-lg px-3 py-2 text-left text-sm transition ${
+                                      active ? "bg-red-50 font-semibold text-red-700" : "text-slate-700 hover:bg-slate-100"
+                                    }`}
+                                  >
+                                    <span className="truncate">
+                                      {c.flag} {lang === "en" ? `${c.en} (${c.code})` : `${cName(c)} (${c.en})`}
+                                    </span>
+                                    {active && <Check className="h-4 w-4 shrink-0 text-red-600" />}
+                                  </button>
+                                </li>
+                              );
+                            })
+                          )}
+                        </ul>
+                      </div>
+                    )}
+                  </>
+                );
+              })()}
             </div>
-            <select
-              value={passport}
-              onChange={(e) => setPassport(e.target.value)}
-              className="mt-2 w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900 focus:border-red-500 focus:outline-none"
-            >
-              {filteredCountries.map((c) => (
-                <option key={c.code} value={c.code}>
-                  {c.flag} {lang === "en" ? `${c.en} (${c.code})` : `${cName(c)} (${c.en})`}
-                </option>
-              ))}
-            </select>
           </div>
 
           {/* Input 2: Passport Validity */}
-          <div>
+          <div className="flex flex-col justify-between">
             <label className="block text-sm font-semibold text-slate-800">
               2. {tr("Passport Validity Remaining", "护照剩余有效期", "パスポートの残存有効期間", "여권 잔여 유효기간")}
             </label>
@@ -491,7 +565,7 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
                   key={opt.id}
                   type="button"
                   onClick={() => setValidity(opt.id)}
-                  className={`rounded-lg border px-3 py-2.5 text-xs font-semibold transition sm:text-sm ${
+                  className={`min-h-[42px] rounded-lg border px-3 py-2 text-xs font-semibold transition sm:text-sm ${
                     validity === opt.id
                       ? opt.id === "lt3"
                         ? "border-red-600 bg-red-50 text-red-700"
@@ -505,29 +579,31 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
             </div>
           </div>
 
-          {/* Input 3: Region A */}
-          <div>
-            <label className="block text-sm font-semibold text-slate-800">
-              3.{" "}
-              {tr(
-                "Immediate Origin BEFORE Mainland China (Region A)",
-                "飞进中国大陆前紧邻的起飞地（区域 A）",
-                "中国本土へ入る直前の出発地（エリアA）",
-                "중국 본토 입국 직전 출발지 (지역 A)",
-              )}
-            </label>
-            <p className="mt-0.5 text-xs text-slate-500">
-              {tr(
-                "Look at your LAST flight leg! e.g., NYC → Tokyo transit → Shanghai means you must select Japan. HK, Macau & Taiwan count separately.",
-                "看最后一段航程！例如 纽约 → 东京转机 → 上海，此处必须选日本。中国香港、中国澳门、中国台湾均算独立地区。",
-                "中国到着直前の便で判定されます！例：ニューヨーク→東京乗継→上海なら「日本」を選択。香港・マカオ・台湾も独立エリア扱いです。",
-                "중국 본토로 들어오기 직전 구간 기준입니다! 예: 뉴욕→도쿄 경유→상하이라면 '일본'을 선택하세요. 홍콩·마카오·대만도 별도 지역으로 인정됩니다.",
-              )}
-            </p>
+          {/* Input 3: Region A — anchored at bottom so 3 & 4 selects align strictly */}
+          <div className="flex flex-col justify-between">
+            <div>
+              <label className="block text-sm font-semibold text-slate-800">
+                3.{" "}
+                {tr(
+                  "Immediate Origin BEFORE Mainland China (Region A)",
+                  "飞进中国大陆前紧邻的起飞地（区域 A）",
+                  "中国本土へ入る直前の出発地（エリアA）",
+                  "중국 본토 입국 직전 출발지 (지역 A)",
+                )}
+              </label>
+              <p className="mt-0.5 text-xs text-slate-500">
+                {tr(
+                  "Look at your LAST flight leg! e.g., NYC → Tokyo transit → Shanghai means you must select Japan. HK, Macau & Taiwan count separately.",
+                  "看最后一段航程！例如 纽约 → 东京转机 → 上海，此处必须选日本。中国香港、中国澳门、中国台湾均算独立地区。",
+                  "中国到着直前の便で判定されます！例：ニューヨーク→東京乗継→上海なら「日本」を選択。香港・マカオ・台湾も独立エリア扱いです。",
+                  "중국 본토로 들어오기 직전 구간 기준입니다! 예: 뉴욕→도쿄 경유→상하이라면 '일본'을 선택하세요. 홍콩·마카오·대만도 별도 지역으로 인정됩니다.",
+                )}
+              </p>
+            </div>
             <select
               value={regionA}
               onChange={(e) => setRegionA(e.target.value)}
-              className="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900 focus:border-red-500 focus:outline-none"
+              className="mt-2 min-h-[42px] w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900 focus:border-red-500 focus:outline-none"
             >
               {REGIONS.map((r) => (
                 <option key={r.code} value={r.code}>
@@ -537,29 +613,31 @@ export default function VisaChecker({ lang }: { lang: Lang }) {
             </select>
           </div>
 
-          {/* Input 4: Region C */}
-          <div>
-            <label className="block text-sm font-semibold text-slate-800">
-              4.{" "}
-              {tr(
-                "Immediate Destination AFTER Mainland China (Region C)",
-                "离开中国大陆后紧邻的落脚地（区域 C）",
-                "中国本土を出た直後の到着地（エリアC）",
-                "중국 본토 출국 직후 도착지 (지역 C)",
-              )}
-            </label>
-            <p className="mt-0.5 text-xs text-slate-500">
-              {tr(
-                "Must be DIFFERENT from Region A for 240-hour transit (Hong Kong, Macau, Taiwan, Seoul or Tokyo all count).",
-                "240 小时过境免签要求区域 C 必须与区域 A 不同（香港、澳门、台湾、首尔或东京均算第三方地区）。",
-                "240時間トランジット免除ではエリアAと異なる国・地域が必須です（香港・マカオ・台湾・ソウル・東京なども第三国/地域扱い）。",
-                "240시간 경유 무비자는 지역 C가 지역 A와 반드시 달라야 합니다(홍콩·마카오·대만·서울·도쿄 모두 제3국/지역 인정).",
-              )}
-            </p>
+          {/* Input 4: Region C — anchored at bottom to align strictly with Input 3 */}
+          <div className="flex flex-col justify-between">
+            <div>
+              <label className="block text-sm font-semibold text-slate-800">
+                4.{" "}
+                {tr(
+                  "Immediate Destination AFTER Mainland China (Region C)",
+                  "离开中国大陆后紧邻的落脚地（区域 C）",
+                  "中国本土を出た直後の到着地（エリアC）",
+                  "중국 본토 출국 직후 도착지 (지역 C)",
+                )}
+              </label>
+              <p className="mt-0.5 text-xs text-slate-500">
+                {tr(
+                  "Must be DIFFERENT from Region A for 240-hour transit (Hong Kong, Macau, Taiwan, Seoul or Tokyo all count).",
+                  "240 小时过境免签要求区域 C 必须与区域 A 不同（香港、澳门、台湾、首尔或东京均算第三方地区）。",
+                  "240時間トランジット免除ではエリアAと異なる国・地域が必須です（香港・マカオ・台湾・ソウル・東京なども第三国/地域扱い）。",
+                  "240시간 경유 무비자는 지역 C가 지역 A와 반드시 달라야 합니다(홍콩·마카오·대만·서울·도쿄 모두 제3국/지역 인정).",
+                )}
+              </p>
+            </div>
             <select
               value={regionC}
               onChange={(e) => setRegionC(e.target.value)}
-              className="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900 focus:border-red-500 focus:outline-none"
+              className="mt-2 min-h-[42px] w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900 focus:border-red-500 focus:outline-none"
             >
               {REGIONS.map((r) => (
                 <option key={r.code} value={r.code}>

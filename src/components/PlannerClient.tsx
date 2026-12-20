@@ -6,8 +6,9 @@ import { ArrowRight, Bell, Building2, Check, Copy, Printer, Share2, ShieldCheck,
 import { href, Lang, L, t4, tx } from "@/lib/i18n";
 import { DURATIONS, Duration, getItinerary, STYLES, TravelStyle } from "@/data/itineraries";
 import { UI } from "@/data/ui";
+import { GlobalCurrency, useCurrency } from "@/components/CurrencyContext";
 
-type PlanCurrency = "USD" | "KRW" | "JPY" | "EUR" | "CNY";
+type PlanCurrency = GlobalCurrency;
 
 const CURRENCY_META: Record<PlanCurrency, { symbol: string; perCny: number }> = {
   USD: { symbol: "$", perCny: 0.138 },
@@ -77,7 +78,7 @@ export function PlannerClient({ lang }: { lang: Lang }) {
   const t = UI[lang];
   const [duration, setDuration] = useState<Duration>(lang === "ko" || lang === "ja" ? 4 : 8);
   const [style, setStyle] = useState<TravelStyle>("classics");
-  const [currency, setCurrency] = useState<PlanCurrency>(defaultPlanCurrency(lang));
+  const { currency, setCurrency } = useCurrency();
   const [copied, setCopied] = useState(false);
   const [shared, setShared] = useState(false);
 
@@ -225,16 +226,16 @@ export function PlannerClient({ lang }: { lang: Lang }) {
           <div className="flex items-start gap-2.5 rounded-lg bg-slate-50 p-3.5 text-sm">
             <Wallet className="mt-0.5 h-4 w-4 shrink-0 text-red-600" />
             <div className="min-w-0 flex-1">
-              <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="flex flex-col items-start gap-2 sm:flex-row sm:items-center sm:justify-between">
                 <span className="text-xs font-semibold text-slate-500">{T(U.budgetLabel)}</span>
-                <div className="no-print inline-flex rounded-md border border-slate-200 bg-white p-0.5 text-[11px] font-bold">
+                <div className="no-print flex flex-wrap gap-1 rounded-lg border border-slate-200 bg-white p-1 text-xs font-bold">
                   {(["USD", "KRW", "JPY", "EUR", "CNY"] as PlanCurrency[]).map((c) => (
                     <button
                       key={c}
                       type="button"
                       onClick={() => setCurrency(c)}
-                      className={`rounded px-1.5 py-0.5 transition ${
-                        currency === c ? "bg-slate-900 text-white" : "text-slate-600 hover:text-slate-900"
+                      className={`min-h-[40px] sm:min-h-[36px] rounded-md px-3 py-1.5 transition ${
+                        currency === c ? "bg-slate-900 text-white" : "text-slate-600 hover:bg-slate-100 hover:text-slate-900"
                       }`}
                     >
                       {c}
@@ -242,7 +243,7 @@ export function PlannerClient({ lang }: { lang: Lang }) {
                   ))}
                 </div>
               </div>
-              <div className="mt-1 font-bold text-slate-900">{displayBudget}</div>
+              <div className="mt-2 font-bold text-slate-900">{displayBudget}</div>
             </div>
           </div>
           <div className="flex items-start gap-2.5 rounded-lg bg-emerald-50 p-3.5 text-sm">

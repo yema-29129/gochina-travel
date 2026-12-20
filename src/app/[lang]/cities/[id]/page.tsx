@@ -22,6 +22,7 @@ import { getCityMetro, TRAIN_ROUTES } from "@/data/programmatic";
 import { UI } from "@/data/ui";
 import { FoodList } from "@/components/FoodList";
 import { AffiliateBox } from "@/components/AffiliateBox";
+import { DynamicBudgetText } from "@/components/CurrencyContext";
 import { AdSlot } from "@/components/AdSlot";
 import { Faq } from "@/components/Faq";
 import { JsonLd } from "@/components/JsonLd";
@@ -164,7 +165,19 @@ export default async function CityDetailPage({ params }: P) {
             <Wallet className="mt-0.5 h-4 w-4 shrink-0 text-red-600" />
             <div>
               <div className="text-xs text-slate-500">{tx(U.budget, lang)}</div>
-              <div className="text-sm font-bold text-slate-900">{tx(city.budget, lang)}</div>
+              <div className="text-sm font-bold text-slate-900">
+                {(() => {
+                  const m = city.budget.en.match(/([\d,]+)\s*[–—~-]\s*([\d,]+)/);
+                  if (m) {
+                    const lo = Number(m[1].replace(/,/g, ""));
+                    const hi = Number(m[2].replace(/,/g, ""));
+                    if (lo && hi) {
+                      return <DynamicBudgetText baseUnit="CNY" low={lo} high={hi} perDay lang={lang} />;
+                    }
+                  }
+                  return tx(city.budget, lang);
+                })()}
+              </div>
             </div>
           </div>
           <div className="flex items-start gap-2.5">

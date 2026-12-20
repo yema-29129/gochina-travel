@@ -18,6 +18,7 @@ import { GuideCard } from "@/components/GuideCard";
 import { Faq } from "@/components/Faq";
 import { JsonLd } from "@/components/JsonLd";
 import { JaText } from "@/components/JaText";
+import { HomeToolsTabs } from "@/components/HomeToolsTabs";
 
 type P = { params: Promise<{ lang: string }> };
 
@@ -284,7 +285,7 @@ export default async function HomePage({ params }: P) {
           className="absolute inset-0 h-full w-full object-cover opacity-40"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-slate-950/60 via-slate-950/50 to-slate-950/85" />
-        <div className="relative mx-auto max-w-5xl px-4 py-16 text-center sm:px-6 sm:py-24">
+        <div className="relative mx-auto max-w-5xl px-4 py-12 text-center sm:px-6 sm:py-16">
           <div className="inline-flex items-center rounded-full border border-white/20 bg-white/10 px-3.5 py-1 text-xs font-semibold text-amber-300 backdrop-blur">
             {tx(U.heroBadge, lang)}
           </div>
@@ -320,7 +321,7 @@ export default async function HomePage({ params }: P) {
         </div>
       </section>
 
-      <div className="mx-auto max-w-7xl space-y-16 px-4 py-12 sm:px-6">
+      <div className="mx-auto max-w-7xl space-y-12 px-4 py-10 sm:px-6">
         {/* Featured Breaking Policy Alert (CAAC Power Bank Update) */}
         {(() => {
           const featuredUpdate = POLICY_UPDATES_SORTED.find((u) => u.featured) ?? POLICY_UPDATES_SORTED[0];
@@ -341,7 +342,7 @@ export default async function HomePage({ params }: P) {
                       <JaText text={tx(featuredUpdate.title, lang)} lang={lang} />
                     </Link>
                   </h2>
-                  <p className="mt-1 line-clamp-2 text-xs text-slate-600 sm:text-sm">
+                  <p className="mt-1 text-xs leading-relaxed text-slate-600 break-words [word-break:normal] sm:text-sm">
                     <JaText text={tx(featuredUpdate.impactSummary, lang)} lang={lang} />
                   </p>
                 </div>
@@ -365,99 +366,54 @@ export default async function HomePage({ params }: P) {
           );
         })()}
 
-        {/* 12 Quick Tools Grid */}
+        {/* 17 Interactive Tools — Tabbed by Travel Stage (Before You Fly / Show-Cards / Getting Around) */}
         <section>
-          <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
-            <div>
-              <h2 className="text-2xl font-bold text-slate-900 sm:text-3xl">
-                <JaText text={tx(U.toolsTitle, lang)} lang={lang} />
-              </h2>
-              <p className="mt-1 text-sm text-slate-600">
-                <JaText text={tx(U.toolsSub, lang)} lang={lang} />
-              </p>
-            </div>
-            <Link
-              href={href(lang, "/tools")}
-              className="inline-flex items-center gap-1 text-sm font-semibold text-red-600 hover:underline"
-            >
-              {t.allTools} <ArrowRight className="h-4 w-4" />
-            </Link>
+          <div className="mb-4">
+            <h2 className="text-2xl font-bold text-slate-900 sm:text-3xl">
+              <JaText text={tx(U.toolsTitle, lang)} lang={lang} />
+            </h2>
+            <p className="mt-1 text-sm text-slate-600">
+              <JaText text={tx(U.toolsSub, lang)} lang={lang} />
+            </p>
           </div>
-          <div className="grid gap-3.5 sm:grid-cols-2 lg:grid-cols-4">
-            {FEATURED_TOOL_IDS.map((id) => TOOLS.find((t) => t.id === id))
-              .filter((tool): tool is NonNullable<typeof tool> => !!tool)
-              .map((tool) => (
-              <Link
-                key={tool.id}
-                href={href(lang, `/tools/${tool.id}`)}
-                className="group flex items-start gap-3.5 rounded-xl border border-slate-200 bg-white p-4 transition hover:border-red-200 hover:shadow-md"
-              >
-                <IconBox name={tool.icon} />
-                <div className="min-w-0 flex-1">
-                  <h3 className="text-sm font-bold leading-snug text-slate-900 group-hover:text-red-600">
-                    <JaText text={tx(tool.title, lang)} lang={lang} />
-                  </h3>
-                  <p className="mt-1 line-clamp-3 text-xs leading-relaxed text-slate-600">
-                    <JaText text={tx(tool.desc, lang)} lang={lang} />
-                  </p>
-                </div>
-              </Link>
-            ))}
-          </div>
-          {/* Compact bar surfacing the remaining 9 tools right on the homepage */}
-          <div className="mt-4 flex flex-wrap items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-3">
-            <span className="mr-1 text-xs font-bold uppercase tracking-wide text-slate-500">
-              {tx(t4("More Free Tools:", "更多实用工具：", "その他の無料ツール：", "더 많은 무료 도구:"), lang)}
-            </span>
-            {TOOLS.filter((tool) => !FEATURED_TOOL_IDS.includes(tool.id)).map((tool) => (
-              <Link
-                key={tool.id}
-                href={href(lang, `/tools/${tool.id}`)}
-                className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-semibold text-slate-700 transition hover:border-red-300 hover:bg-red-50 hover:text-red-700"
-              >
-                <span>{tx(tool.title, lang)}</span>
-              </Link>
-            ))}
-          </div>
+          <HomeToolsTabs lang={lang} allToolsLabel={t.allTools} />
         </section>
 
-        {/* 72-Hour Checklist Teaser + Blackout Dates Banner */}
-        <section className="grid gap-4 lg:grid-cols-2">
-          <div className="flex flex-col justify-between rounded-xl border border-emerald-200 bg-emerald-50 p-6">
-            <div>
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-100 px-3 py-1 text-xs font-semibold text-emerald-800">
-                <CheckSquare className="h-3.5 w-3.5" /> {tx(U.checklistBadge, lang)}
-              </span>
-              <h2 className="mt-3 text-xl font-bold text-emerald-950">{tx(U.checklistTitle, lang)}</h2>
-              <p className="mt-1.5 text-sm leading-relaxed text-emerald-900">{tx(U.checklistDesc, lang)}</p>
+        {/* Compact 72-Hour Checklist & Peak Holiday Callout Strip */}
+        <section className="grid gap-3 md:grid-cols-2">
+          <Link
+            href={href(lang, "/tools/packing-checklist")}
+            className="group flex items-center justify-between gap-4 rounded-xl border border-emerald-200 bg-emerald-50 px-5 py-4 transition hover:border-emerald-400"
+          >
+            <div className="min-w-0">
+              <div className="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-800">
+                <CheckSquare className="h-3.5 w-3.5 shrink-0" /> {tx(U.checklistBadge, lang)}
+              </div>
+              <div className="mt-1 text-base font-bold text-emerald-950 group-hover:text-emerald-700">
+                {tx(U.checklistTitle, lang)}
+              </div>
             </div>
-            <div className="mt-5">
-              <Link
-                href={href(lang, "/tools/packing-checklist")}
-                className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-700 px-4 py-2.5 text-sm font-semibold text-white hover:bg-emerald-800"
-              >
-                {tx(U.checklistCta, lang)} <ArrowRight className="h-4 w-4" />
-              </Link>
-            </div>
-          </div>
+            <span className="inline-flex min-h-[40px] shrink-0 items-center gap-1 rounded-lg bg-emerald-700 px-3.5 py-2 text-xs font-semibold text-white">
+              {tx(U.checklistCta, lang)} <ArrowRight className="h-3.5 w-3.5" />
+            </span>
+          </Link>
 
-          <div className="flex flex-col justify-between rounded-xl border border-amber-300 bg-amber-50 p-6">
-            <div>
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-100 px-3 py-1 text-xs font-semibold text-amber-900">
-                <AlertTriangle className="h-3.5 w-3.5" /> 2026
-              </span>
-              <h2 className="mt-3 text-xl font-bold text-amber-950">{tx(U.blackoutTitle, lang)}</h2>
-              <p className="mt-1.5 text-sm leading-relaxed text-amber-900">{tx(U.blackoutDesc, lang)}</p>
+          <Link
+            href={href(lang, "/guides/when-to-go")}
+            className="group flex items-center justify-between gap-4 rounded-xl border border-amber-300 bg-amber-50 px-5 py-4 transition hover:border-amber-500"
+          >
+            <div className="min-w-0">
+              <div className="inline-flex items-center gap-1.5 text-xs font-bold text-amber-900">
+                <AlertTriangle className="h-3.5 w-3.5 shrink-0" /> 2026–2027
+              </div>
+              <div className="mt-1 text-base font-bold text-amber-950 group-hover:text-amber-800">
+                {tx(U.blackoutTitle, lang)}
+              </div>
             </div>
-            <div className="mt-5">
-              <Link
-                href={href(lang, "/guides/when-to-go")}
-                className="inline-flex items-center gap-1.5 rounded-lg bg-amber-800 px-4 py-2.5 text-sm font-semibold text-white hover:bg-amber-900"
-              >
-                {tx(U.blackoutCta, lang)} <ArrowRight className="h-4 w-4" />
-              </Link>
-            </div>
-          </div>
+            <span className="inline-flex min-h-[40px] shrink-0 items-center gap-1 rounded-lg bg-amber-800 px-3.5 py-2 text-xs font-semibold text-white">
+              {tx(U.blackoutCta, lang)} <ArrowRight className="h-3.5 w-3.5" />
+            </span>
+          </Link>
         </section>
 
         {/* 3 Hub Cards */}
@@ -560,10 +516,10 @@ export default async function HomePage({ params }: P) {
                   <span className="rounded-full bg-red-50 px-2.5 py-0.5 font-semibold text-red-700">{tx(u.tag, lang)}</span>
                   <time dateTime={u.date}>{u.date}</time>
                 </div>
-                <h3 className="mt-3 text-base font-bold leading-snug text-slate-900 group-hover:text-red-600">
+                <h3 className="mt-3 text-base font-bold leading-snug text-slate-900 break-words [word-break:normal] group-hover:text-red-600">
                   <JaText text={tx(u.title, lang)} lang={lang} />
                 </h3>
-                <p className="mt-2 line-clamp-2 flex-1 text-xs leading-relaxed text-slate-600">
+                <p className="mt-2 flex-1 text-xs leading-relaxed text-slate-600 break-words [word-break:normal]">
                   <JaText text={tx(u.summary, lang)} lang={lang} />
                 </p>
               </Link>

@@ -39,13 +39,13 @@ export function CityCard({ c, lang }: { c: City; lang: Lang }) {
       </div>
 
       <div className="flex flex-1 flex-col p-4">
-        <p className="line-clamp-3 text-sm leading-relaxed text-slate-600">
+        <p className="text-sm leading-relaxed text-slate-600 break-words [word-break:normal]">
           <JaText text={tx(c.summary, lang)} lang={lang} />
         </p>
         <div className="mt-4 mt-auto flex flex-nowrap items-center justify-between gap-2 border-t border-slate-100 pt-3 text-xs text-slate-500">
           <span className="inline-flex min-w-0 items-center gap-1 leading-snug">
             <Calendar className="h-3.5 w-3.5 shrink-0" />
-            <span className="truncate">{tx(c.days, lang)} · {tx(c.bestTime, lang)}</span>
+            <span className="break-words">{tx(c.days, lang)} · {tx(c.bestTime, lang)}</span>
           </span>
           <span className="inline-flex shrink-0 items-center gap-1 whitespace-nowrap text-xs font-semibold text-red-600 group-hover:underline">
             {tx(U.explore, lang)} <ArrowRight className="h-3.5 w-3.5 shrink-0" />

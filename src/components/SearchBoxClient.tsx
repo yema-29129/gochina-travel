@@ -81,7 +81,11 @@ export function SearchBoxClient({ lang, index }: { lang: Lang; index: Item[] }) 
       <div className="mt-4 flex flex-wrap items-center justify-center gap-2 text-sm">
         <span className="text-white/80">{t.popular}</span>
         {popular.map((p) => (
-          <Link key={p.path} href={href(lang, p.path)} className="rounded-full bg-white/15 px-3 py-1 text-white backdrop-blur hover:bg-white/25">
+          <Link
+            key={p.path}
+            href={href(lang, p.path)}
+            className="inline-flex min-h-[36px] items-center rounded-full bg-white/15 px-3.5 py-1.5 text-white backdrop-blur transition hover:bg-white/25"
+          >
             {p.label}
           </Link>
         ))}

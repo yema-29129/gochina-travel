@@ -23,7 +23,7 @@ const QUICK_DAYS: { d: number; label: L }[] = [
   { d: 30, label: t4("30 days (Visa-free)", "30 天免签", "30日間（ビザ免除）", "30일 (무비자 체류)") },
 ];
 
-type CarrierChoice = "none" | "att" | "verizon" | "tmobile" | "ahamo" | "rakuten" | "jp_big3" | "skt" | "kt" | "lgu" | "mvno";
+type CarrierChoice = "none" | "att" | "verizon" | "tmobile" | "uk_eu" | "ca_au" | "other_intl" | "ahamo" | "rakuten" | "jp_big3" | "skt" | "kt" | "lgu" | "mvno";
 
 const CARRIER_PRESETS: Record<Lang, { id: CarrierChoice; label: string; advice: string; needExtraEsim: boolean }[]> = {
   en: [
@@ -50,10 +50,31 @@ const CARRIER_PRESETS: Record<Lang, { id: CarrierChoice; label: string; advice: 
     },
     {
       id: "mvno",
-      label: "Mint / Visible / Other MVNO",
+      label: "Mint / Visible / US MVNO",
       needExtraEsim: true,
       advice:
-        "Enable Wi-Fi Calling before leaving the US so you can receive bank 2FA texts over hotel Wi-Fi/eSIM data, and pre-install a Singapore-routed China roaming eSIM below.",
+        "Enable Wi-Fi Calling before leaving the US so you can receive bank 2FA texts over hotel Wi-Fi/eSIM data, and pre-install a Singapore-routed China roaming eSIM below. On US eSIM-only iPhones (iPhone 14–17, no physical SIM tray), dual active eSIM lets you keep your US line ON with Data Roaming OFF while running the China eSIM for 5G data!",
+    },
+    {
+      id: "uk_eu",
+      label: "UK / Europe (EE, O2, Vodafone, Orange)",
+      needExtraEsim: true,
+      advice:
+        "Most UK/EU carriers charge £2.50–£7/day or steep per-MB rates in China (except select Vodafone/O2/Three global passes). Keep your UK/EU SIM ON with Data Roaming OFF to receive FREE bank 3DS/2FA SMS, and use a Singapore-routed China roaming eSIM below for ~$9–$15 total.",
+    },
+    {
+      id: "ca_au",
+      label: "Canada / Australia (Rogers, Bell, Telstra, Optus)",
+      needExtraEsim: true,
+      advice:
+        "Rogers/Bell Roam Like Home ($15–$16 CAD/day) and Telstra/Optus ($5–$10 AUD/day) add up fast. Turn OFF Data Roaming on your home line (keep line ON for free incoming bank 2FA SMS) and pre-install a $9–$15 China roaming eSIM below.",
+    },
+    {
+      id: "other_intl",
+      label: "Other International Carrier",
+      needExtraEsim: true,
+      advice:
+        "Keep your home SIM turned ON with Data Roaming OFF (incoming SMS is free on nearly all carriers worldwide so bank 2FA texts still arrive) and set a Singapore-routed China roaming eSIM as your active Cellular Data line.",
     },
   ],
   zh: [
@@ -541,7 +562,7 @@ export default function EsimCalculator({ lang }: { lang: Lang }) {
               key={c.id}
               type="button"
               onClick={() => setCarrier(carrier === c.id ? "none" : c.id)}
-              className={`rounded-lg border px-3 py-1.5 text-xs font-semibold transition ${
+              className={`min-h-[40px] rounded-lg border px-3.5 py-2 text-xs font-semibold transition ${
                 carrier === c.id
                   ? "border-sky-700 bg-sky-700 text-white"
                   : "border-sky-200 bg-white text-sky-900 hover:border-sky-400"
@@ -654,7 +675,7 @@ export default function EsimCalculator({ lang }: { lang: Lang }) {
                 key={q.d}
                 type="button"
                 onClick={() => setDays(q.d)}
-                className={`rounded-full border px-3 py-1 text-xs font-semibold transition ${
+                className={`min-h-[40px] rounded-full border px-3.5 py-2 text-xs font-semibold transition ${
                   days === q.d
                     ? "border-red-600 bg-red-600 text-white"
                     : "border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100"
@@ -717,7 +738,7 @@ export default function EsimCalculator({ lang }: { lang: Lang }) {
             <button
               type="button"
               onClick={() => setShowCheckGuide((v) => !v)}
-              className="inline-flex items-center gap-1 text-xs font-semibold text-red-600 hover:text-red-700"
+              className="inline-flex min-h-[40px] items-center gap-1 rounded-lg border border-red-200 bg-red-50/70 px-3 py-2 text-xs font-semibold text-red-700 transition hover:bg-red-100"
             >
               {tx(t4("Check Carrier Lock", "检查运营商锁方法", "SIMロックの確認方法", "통신사 락 확인 방법"), lang)}
               {showCheckGuide ? <ChevronUp className="h-3.5 w-3.5" /> : <ChevronDown className="h-3.5 w-3.5" />}

@@ -22,19 +22,31 @@ function detectBrowserLang(): Lang | null {
   return null;
 }
 
-export function LangDetectBanner({ currentLang }: { currentLang: Lang }) {
+export function LangDetectBanner({
+  currentLang,
+  onVisibilityChange,
+}: {
+  currentLang: Lang;
+  onVisibilityChange?: (visible: boolean) => void;
+}) {
   const pathname = usePathname() || `/${currentLang}`;
   const [suggested, setSuggested] = useState<Lang | null>(null);
 
   useEffect(() => {
     try {
-      if (sessionStorage.getItem("gochina_lang_banner_dismissed") === "1") return;
+      if (sessionStorage.getItem("gochina_lang_banner_dismissed") === "1") {
+        onVisibilityChange?.(false);
+        return;
+      }
     } catch {}
     const detected = detectBrowserLang();
     if (detected && detected !== currentLang) {
       setSuggested(detected);
+      onVisibilityChange?.(true);
+    } else {
+      onVisibilityChange?.(false);
     }
-  }, [currentLang]);
+  }, [currentLang, onVisibilityChange]);
 
   if (!suggested) return null;
 
@@ -44,32 +56,35 @@ export function LangDetectBanner({ currentLang }: { currentLang: Lang }) {
 
   const dismiss = () => {
     setSuggested(null);
+    onVisibilityChange?.(false);
     try {
       sessionStorage.setItem("gochina_lang_banner_dismissed", "1");
     } catch {}
   };
 
   return (
-    <div className="no-print border-b border-sky-200 bg-sky-50 px-4 py-2 text-xs text-sky-950">
-      <div className="mx-auto flex max-w-7xl items-center justify-center gap-3">
-        <span className="inline-flex items-center gap-1.5 font-medium">
-          <Globe className="h-3.5 w-3.5 shrink-0 text-sky-700" />
-          {copy.prompt}
+    <div className="no-print border-b border-sky-200 bg-sky-50 px-3 py-1.5 text-xs text-sky-950 sm:px-4">
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 sm:justify-center sm:gap-3">
+        <span className="inline-flex min-w-0 items-center gap-1.5 font-medium">
+          <Globe className="h-4 w-4 shrink-0 text-sky-700" />
+          <span className="break-words">{copy.prompt}</span>
         </span>
-        <a
-          href={targetHref}
-          className="rounded-full bg-sky-700 px-3 py-0.5 font-semibold text-white transition hover:bg-sky-800"
-        >
-          {copy.cta}
-        </a>
-        <button
-          type="button"
-          onClick={dismiss}
-          aria-label="Dismiss language suggestion"
-          className="rounded p-0.5 text-sky-700 hover:bg-sky-100"
-        >
-          <X className="h-3.5 w-3.5" />
-        </button>
+        <div className="flex shrink-0 items-center gap-1.5">
+          <a
+            href={targetHref}
+            className="inline-flex min-h-[40px] items-center whitespace-nowrap rounded-full bg-sky-700 px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-sky-800"
+          >
+            {copy.cta}
+          </a>
+          <button
+            type="button"
+            onClick={dismiss}
+            aria-label="Dismiss language suggestion"
+            className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg text-sky-700 transition hover:bg-sky-100"
+          >
+            <X className="h-4 w-4" />
+          </button>
+        </div>
       </div>
     </div>
   );
