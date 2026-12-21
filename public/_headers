@@ -11,14 +11,7 @@
   Access-Control-Allow-Origin: *
   Cache-Control: public, max-age=3600
 
-/.well-known/*
-  Strict-Transport-Security: max-age=31536000; includeSubDomains
-  X-Frame-Options: SAMEORIGIN
-  X-Content-Type-Options: nosniff
-  Referrer-Policy: strict-origin-when-cross-origin
-  Permissions-Policy: camera=(), microphone=(), geolocation=()
-
-/llms.txt
+/.well-known/llms.txt
   Content-Type: text/markdown; charset=utf-8
   X-Robots-Tag: noindex
   Access-Control-Allow-Origin: *

@@ -1,6 +1,6 @@
 # GoChina Topic Corpus: Payments, Cash, Tax Refund, Remittances & eSIM Internet
 
-> Source: https://gochinadesk.com/en/money | Updated: 2026-12-20 | Canonical Index: https://gochinadesk.com/llms.txt
+> Source: https://gochinadesk.com/en/money | Updated: 2026-12-21 | Canonical Index: https://gochinadesk.com/llms.txt
 
 
 

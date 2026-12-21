@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, BookOpen, CalendarDays, CheckCircle2, Compass, Sparkles, Users, Wrench } from "lucide-react";
 import { href, isLang, LANGS, t4, tx, type Lang } from "@/lib/i18n";
-import { absUrl, buildMetadata, breadcrumbLd, faqLd } from "@/lib/seo";
+import { absUrl, buildMetadata, breadcrumbLd, DEFAULT_OG_IMAGE, faqLd } from "@/lib/seo";
 import { SITE } from "@/lib/site";
 import { POLICY_UPDATES, POLICY_UPDATES_SORTED, getPolicyUpdate, type PolicyUpdate } from "@/data/updates";
 import { getTool } from "@/data/tools";
@@ -91,8 +91,15 @@ export default async function PolicyUpdateDetailPage({ params }: P) {
     datePublished: update.date,
     dateModified: update.date,
     inLanguage: lang === "zh" ? "zh-Hans" : lang,
-    author: { "@type": "Organization", name: SITE.name, url: SITE.url },
-    publisher: { "@type": "Organization", name: SITE.name, url: SITE.url },
+    image: [DEFAULT_OG_IMAGE],
+    author: { "@type": "Organization", "@id": `${SITE.url}/#organization`, name: SITE.name, url: SITE.url },
+    publisher: {
+      "@type": "Organization",
+      "@id": `${SITE.url}/#organization`,
+      name: SITE.name,
+      url: SITE.url,
+      logo: { "@type": "ImageObject", url: `${SITE.url}/icon.svg` },
+    },
     mainEntityOfPage: { "@type": "WebPage", "@id": pageUrl },
   };
 

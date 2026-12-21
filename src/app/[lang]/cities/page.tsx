@@ -18,7 +18,7 @@ import {
 } from "lucide-react";
 import { notFound } from "next/navigation";
 import { href, isLang, LANGS, t4, tx } from "@/lib/i18n";
-import { buildMetadata, breadcrumbLd, faqLd } from "@/lib/seo";
+import { buildMetadata, breadcrumbLd, collectionPageLd, faqLd } from "@/lib/seo";
 import { CITIES } from "@/data/cities";
 import { UI } from "@/data/ui";
 import { CityCard } from "@/components/CityCard";
@@ -239,6 +239,12 @@ export default async function CitiesPage({ params }: P) {
             { name: t.home, path: "/" },
             { name: t.nav.cities, path: "/cities" },
           ]),
+          collectionPageLd(lang, {
+            title: tx(title, lang),
+            description: tx(description, lang),
+            path: "/cities",
+            items: CITIES.map((c) => ({ name: tx(c.name, lang), path: `/cities/${c.id}` })),
+          }),
           faqLd(lang, DEST_FAQS),
         ]}
       />

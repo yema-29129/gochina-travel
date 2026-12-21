@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight } from "lucide-react";
 import { href, isLang, t4, tx } from "@/lib/i18n";
-import { buildMetadata, breadcrumbLd } from "@/lib/seo";
+import { buildMetadata, breadcrumbLd, collectionPageLd } from "@/lib/seo";
 import { TOOLS } from "@/data/tools";
 import { UI } from "@/data/ui";
 import { PageHeader } from "@/components/PageHeader";
@@ -37,7 +37,17 @@ export default async function ToolsPage({ params }: P) {
   const t = UI[lang];
   return (
     <>
-      <JsonLd data={breadcrumbLd(lang, [{ name: t.home, path: "/" }, { name: tx(title, lang), path: "/tools" }])} />
+      <JsonLd
+        data={[
+          breadcrumbLd(lang, [{ name: t.home, path: "/" }, { name: tx(title, lang), path: "/tools" }]),
+          collectionPageLd(lang, {
+            title: tx(title, lang),
+            description: tx(description, lang),
+            path: "/tools",
+            items: TOOLS.map((tool) => ({ name: tx(tool.title, lang), path: `/tools/${tool.id}` })),
+          }),
+        ]}
+      />
       <PageHeader lang={lang} title={tx(title, lang)} subtitle={tx(description, lang)} crumbs={[{ label: t.nav.tools }]} />
       <div className="mx-auto grid max-w-7xl gap-4 px-4 py-10 sm:px-6 md:grid-cols-2 lg:grid-cols-3">
         {TOOLS.map((tool) => (

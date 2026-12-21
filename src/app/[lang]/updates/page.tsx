@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Newspaper } from "lucide-react";
 import { isLang, LANGS, t4, tx, type Lang } from "@/lib/i18n";
-import { buildMetadata, breadcrumbLd } from "@/lib/seo";
+import { buildMetadata, breadcrumbLd, collectionPageLd } from "@/lib/seo";
 import { POLICY_UPDATES_SORTED } from "@/data/updates";
 import { UI } from "@/data/ui";
 import { PageHeader } from "@/components/PageHeader";
@@ -76,10 +76,18 @@ export default async function UpdatesIndexPage({ params }: P) {
   if (!isLang(lang)) notFound();
   const t = UI[lang];
 
-  const ld = breadcrumbLd(lang, [
-    { name: t.home, path: "/" },
-    { name: tx(CRUMB_LABEL, lang), path: "/updates" },
-  ]);
+  const ld = [
+    breadcrumbLd(lang, [
+      { name: t.home, path: "/" },
+      { name: tx(CRUMB_LABEL, lang), path: "/updates" },
+    ]),
+    collectionPageLd(lang, {
+      title: tx(HEADER_TITLE, lang),
+      description: tx(HEADER_SUBTITLE, lang),
+      path: "/updates",
+      items: POLICY_UPDATES_SORTED.map((u) => ({ name: tx(u.title, lang), path: `/updates/${u.slug}` })),
+    }),
+  ];
 
   return (
     <>

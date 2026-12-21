@@ -5,7 +5,7 @@ import type { GuideCategory, ToolId } from "@/data/types";
 import { GUIDES } from "@/data/guides";
 import { getTool } from "@/data/tools";
 import { UI } from "@/data/ui";
-import { breadcrumbLd } from "@/lib/seo";
+import { breadcrumbLd, collectionPageLd } from "@/lib/seo";
 import { PageHeader } from "./PageHeader";
 import { GuideCard } from "./GuideCard";
 import { IconBox } from "./IconBox";
@@ -30,9 +30,31 @@ export function HubPage({
   children?: React.ReactNode;
 }) {
   const t = UI[lang];
+  const hubItems = [
+    ...tools.map((id) => {
+      const tool = getTool(id)!;
+      return { name: tx(tool.title, lang), path: `/tools/${id}` };
+    }),
+    ...categories.flatMap((c) =>
+      GUIDES.filter((g) => g.category === c).map((g) => ({
+        name: tx(g.title, lang),
+        path: `/guides/${g.slug}`,
+      }))
+    ),
+  ];
   return (
     <>
-      <JsonLd data={breadcrumbLd(lang, [{ name: t.home, path: "/" }, { name: tx(title, lang), path }])} />
+      <JsonLd
+        data={[
+          breadcrumbLd(lang, [{ name: t.home, path: "/" }, { name: tx(title, lang), path }]),
+          collectionPageLd(lang, {
+            title: tx(title, lang),
+            description: tx(subtitle, lang),
+            path,
+            items: hubItems,
+          }),
+        ]}
+      />
       <PageHeader lang={lang} title={tx(title, lang)} subtitle={tx(subtitle, lang)} crumbs={[{ label: tx(title, lang) }]} />
       <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6">
         {tools.length > 0 && (

@@ -1,8 +1,96 @@
 import type { Metadata } from "next";
 import { LANGS, Lang, L, OG_LOCALE, tx } from "./i18n";
-import { SITE } from "./site";
+import { LAST_UPDATED, SITE } from "./site";
 import { getKeywordsForPath } from "./keywords";
 import { SEO_META_EN } from "./seo-meta-en";
+
+export const DEFAULT_OG_IMAGE = `${SITE.url}/og-default.png`;
+
+/**
+ * Cleanly tighten oversized CJK (ja/ko/zh) SERP titles at natural clause boundaries
+ * without mid-word truncation or awkward trailing punctuation.
+ */
+function tightenCjkTitle(raw: string, maxLen: number): string {
+  const s = raw.trim();
+  if (s.length <= maxLen) return s;
+
+  // Split at main headline/subtitle divider first (：, : , — , ｜)
+  const colonMatch = s.match(/^(.+?)([：:]\s*| — |｜)(.+)$/);
+  if (colonMatch) {
+    const [, head, sep, tail] = colonMatch;
+    if (head.length <= maxLen) {
+      // Try keeping head + as many clean sub-clauses from tail as fit
+      const sepClean = sep.includes("：") ? "：" : sep.includes("｜") ? "｜" : sep.includes("—") ? " — " : ": ";
+      const parts = tail.split(/([、，,·・]|\s*&\s*|\s+and\s+|\s+및\s+|\s+と\s+)/);
+      let acc = head;
+      let added = false;
+      for (let i = 0; i < parts.length; i += 2) {
+        const chunk = parts[i]?.trim();
+        const joiner = added ? (parts[i - 1] ?? "・") : sepClean;
+        if (!chunk) continue;
+        const candidate = `${acc}${joiner}${chunk}`;
+        if (candidate.length <= maxLen) {
+          acc = candidate;
+          added = true;
+        } else {
+          break;
+        }
+      }
+      if (acc.length >= 12) return acc.replace(/[：:、，,·・—\-\s]+$/, "");
+    }
+  }
+
+  // Fallback: cut at last natural clause/space delimiter before maxLen
+  const cutArea = s.slice(0, maxLen);
+  const delimiters = ["：", "｜", "—", "、", "·", "・", "，", "）", ")", " "];
+  let best = -1;
+  for (const d of delimiters) {
+    const idx = cutArea.lastIndexOf(d);
+    if (idx >= Math.floor(maxLen * 0.55)) {
+      const endPos = d === "）" || d === ")" ? idx + 1 : idx;
+      if (endPos > best) best = endPos;
+    }
+  }
+  const trimmed = (best > 0 ? s.slice(0, best) : cutArea).replace(/[：:、，,·・—\-\s（(]+$/, "");
+  // Balance unclosed parentheses if any
+  if ((trimmed.match(/（/g) || []).length > (trimmed.match(/）/g) || []).length) {
+    return trimmed.replace(/（[^）]*$/, "").replace(/[：:、，,·・—\-\s]+$/, "");
+  }
+  if ((trimmed.match(/\(/g) || []).length > (trimmed.match(/\)/g) || []).length) {
+    return trimmed.replace(/\([^)]*$/, "").replace(/[：:、，,·・—\-\s]+$/, "");
+  }
+  return trimmed;
+}
+
+/**
+ * Cleanly tighten oversized CJK (ja/ko/zh) meta descriptions at sentence/clause boundaries.
+ */
+function tightenCjkDesc(raw: string, maxLen: number, lang: Lang): string {
+  const s = raw.trim();
+  if (s.length <= maxLen) return s;
+
+  const cutArea = s.slice(0, maxLen - 1);
+  const delimiters = ["。", "！", "？", ". ", "；", "、", "，", "·", "・", ", ", " "];
+  let best = -1;
+  for (const d of delimiters) {
+    const idx = cutArea.lastIndexOf(d);
+    if (idx >= Math.floor(maxLen * 0.55)) {
+      const endPos = d === "。" || d === "！" || d === "？" ? idx + 1 : idx;
+      if (endPos > best) best = endPos;
+    }
+  }
+  let trimmed = (best > 0 ? s.slice(0, best) : cutArea).replace(/[：:、，,;；·・—\-\s（(]+$/, "");
+  if ((trimmed.match(/（/g) || []).length > (trimmed.match(/）/g) || []).length) {
+    trimmed = trimmed.replace(/（[^）]*$/, "").replace(/[：:、，,;；·・—\-\s]+$/, "");
+  }
+  if ((trimmed.match(/\(/g) || []).length > (trimmed.match(/\)/g) || []).length) {
+    trimmed = trimmed.replace(/\([^)]*$/, "").replace(/[：:、，,;；·・—\-\s]+$/, "");
+  }
+  if (!/[。！？.!?]$/.test(trimmed)) {
+    trimmed += lang === "ko" ? "." : "。";
+  }
+  return trimmed;
+}
 
 /** Absolute URL for a language + path. path must start with "/" ("/" = home), never ends with a trailing slash. */
 export function absUrl(lang: Lang, path: string) {
@@ -53,8 +141,11 @@ export function buildMetadata(opts: {
   const shouldNoindex = opts.noindex ?? !isPathIndexableForLang(lang, path);
   const cleanPath = path === "/" || path === "" ? "/" : path.replace(/\/+$/, "");
   const enOverride = lang === "en" ? SEO_META_EN[cleanPath] : undefined;
-  const t = enOverride?.title ?? tx(title, lang);
-  const d = enOverride?.description ?? tx(description, lang);
+  const rawTitle = enOverride?.title ?? tx(title, lang);
+  const rawDesc = enOverride?.description ?? tx(description, lang);
+  const t = lang === "en" ? rawTitle : tightenCjkTitle(rawTitle, lang === "ko" ? 42 : 38);
+  const d = lang === "en" ? rawDesc : tightenCjkDesc(rawDesc, lang === "ko" ? 115 : 105, lang);
+  const resolvedImage = image || DEFAULT_OG_IMAGE;
   return {
     title: t,
     description: d,
@@ -67,9 +158,9 @@ export function buildMetadata(opts: {
       description: d,
       siteName: SITE.name,
       locale: OG_LOCALE[lang],
-      images: image ? [{ url: image }] : undefined,
+      images: [{ url: resolvedImage, width: 1200, height: 630, alt: t }],
     },
-    twitter: { card: image ? "summary_large_image" : "summary", title: t, description: d, images: image ? [image] : undefined },
+    twitter: { card: "summary_large_image", title: t, description: d, images: [resolvedImage] },
     robots: shouldNoindex ? { index: false, follow: true } : { index: true, follow: true },
   };
 }
@@ -145,7 +236,7 @@ export function articleLd(lang: Lang, opts: { title: string; description: string
     dateModified: opts.updated,
     datePublished: opts.updated,
     mainEntityOfPage: absUrl(lang, opts.path),
-    image: opts.image ? [opts.image] : undefined,
+    image: [opts.image || DEFAULT_OG_IMAGE],
     author: { "@type": "Organization", "@id": `${SITE.url}/#organization`, name: SITE.name, url: SITE.url },
     publisher: {
       "@type": "Organization",
@@ -153,6 +244,37 @@ export function articleLd(lang: Lang, opts: { title: string; description: string
       name: SITE.name,
       url: SITE.url,
       logo: { "@type": "ImageObject", url: `${SITE.url}/icon.svg` },
+    },
+  };
+}
+
+export function collectionPageLd(
+  lang: Lang,
+  opts: {
+    title: string;
+    description: string;
+    path: string;
+    items: { name: string; path: string }[];
+  }
+) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: opts.title,
+    description: opts.description,
+    url: absUrl(lang, opts.path),
+    inLanguage: lang === "zh" ? "zh-Hans" : lang,
+    dateModified: LAST_UPDATED,
+    isPartOf: { "@id": `${SITE.url}/#website` },
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: opts.items.length,
+      itemListElement: opts.items.map((it, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        name: it.name,
+        url: absUrl(lang, it.path),
+      })),
     },
   };
 }
