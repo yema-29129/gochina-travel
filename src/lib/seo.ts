@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { LANGS, Lang, L, OG_LOCALE, tx } from "./i18n";
 import { SITE } from "./site";
 import { getKeywordsForPath } from "./keywords";
+import { SEO_META_EN } from "./seo-meta-en";
 
 /** Absolute URL for a language + path. path must start with "/" ("/" = home), never ends with a trailing slash. */
 export function absUrl(lang: Lang, path: string) {
@@ -50,8 +51,10 @@ export function buildMetadata(opts: {
 }): Metadata {
   const { lang, path, title, description, image, type = "website" } = opts;
   const shouldNoindex = opts.noindex ?? !isPathIndexableForLang(lang, path);
-  const t = tx(title, lang);
-  const d = tx(description, lang);
+  const cleanPath = path === "/" || path === "" ? "/" : path.replace(/\/+$/, "");
+  const enOverride = lang === "en" ? SEO_META_EN[cleanPath] : undefined;
+  const t = enOverride?.title ?? tx(title, lang);
+  const d = enOverride?.description ?? tx(description, lang);
   return {
     title: t,
     description: d,
@@ -97,6 +100,40 @@ export function faqLd(lang: Lang, faq: { q: L; a: L }[]) {
   };
 }
 
+export function organizationLd(lang?: Lang) {
+  const desc =
+    lang === "zh"
+      ? "GoChina（GoChinaDesk）是面向国际旅客的中国自由行实操工具与官方政策核验平台，覆盖免签政策、外卡移动支付、漫游 eSIM、高铁与 49 城双语地铁图。"
+      : lang === "ja"
+        ? "GoChina（GoChinaDesk）は訪中旅行者向けの独立系実用ガイド＆ツール集。ビザ免除・アリペイ決済・中国eSIM・新幹線・49都市地下鉄路線図を公式発表に基づき検証・更新しています。"
+        : lang === "ko"
+          ? "GoChina(GoChinaDesk)는 중국 자유여행자를 위한 독립 실전 가이드 및 무료 도구 플랫폼입니다. 무비자 정책, 알리페이·위챗페이, 로밍 eSIM, 고속철도, 49개 도시 지하철 노선도를 공식 출처 기반으로 검증합니다."
+          : "GoChina (GoChinaDesk) is an independent China travel field guide and toolkit for international visitors, covering verified visa-free policies, Alipay/WeChat Pay foreign card setup, roaming eSIMs, high-speed rail, and 49-city metro maps.";
+  return {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": `${SITE.url}/#organization`,
+    name: SITE.name,
+    alternateName: ["GoChinaDesk", "GoChina Travel Guide"],
+    url: SITE.url,
+    logo: {
+      "@type": "ImageObject",
+      url: `${SITE.url}/icon.svg`,
+    },
+    description: desc,
+    email: SITE.email,
+    contactPoint: [
+      {
+        "@type": "ContactPoint",
+        contactType: "editorial and corrections",
+        email: SITE.email,
+        availableLanguage: ["English", "Chinese", "Japanese", "Korean"],
+      },
+    ],
+    sameAs: SITE.socials.map((s) => s.url),
+  };
+}
+
 export function articleLd(lang: Lang, opts: { title: string; description: string; path: string; updated: string; image?: string }) {
   return {
     "@context": "https://schema.org",
@@ -109,7 +146,13 @@ export function articleLd(lang: Lang, opts: { title: string; description: string
     datePublished: opts.updated,
     mainEntityOfPage: absUrl(lang, opts.path),
     image: opts.image ? [opts.image] : undefined,
-    author: { "@type": "Organization", name: SITE.name, url: SITE.url },
-    publisher: { "@type": "Organization", name: SITE.name, url: SITE.url },
+    author: { "@type": "Organization", "@id": `${SITE.url}/#organization`, name: SITE.name, url: SITE.url },
+    publisher: {
+      "@type": "Organization",
+      "@id": `${SITE.url}/#organization`,
+      name: SITE.name,
+      url: SITE.url,
+      logo: { "@type": "ImageObject", url: `${SITE.url}/icon.svg` },
+    },
   };
 }

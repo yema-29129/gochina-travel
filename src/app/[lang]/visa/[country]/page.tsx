@@ -3,7 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, CheckCircle2, FileText, ShieldCheck } from "lucide-react";
 import { href, isLang, LANGS, t4, tx } from "@/lib/i18n";
-import { buildMetadata, breadcrumbLd, faqLd } from "@/lib/seo";
+import { articleLd, buildMetadata, breadcrumbLd, faqLd } from "@/lib/seo";
+import { LAST_UPDATED } from "@/lib/site";
 import { COUNTRY_VISAS, getCountryVisa } from "@/data/programmatic";
 import { UI } from "@/data/ui";
 import { PageHeader } from "@/components/PageHeader";
@@ -148,6 +149,12 @@ export default async function CountryVisaPage({ params }: P) {
             { name: t.nav.visa, path: "/visa" },
             { name: tx(spec.country, lang), path: `/visa/${country}` },
           ]),
+          articleLd(lang, {
+            title,
+            description: tx(spec.summary, lang),
+            path: `/visa/${country}`,
+            updated: LAST_UPDATED,
+          }),
           faqLd(lang, allFaqs),
         ]}
       />

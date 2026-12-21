@@ -3,7 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, CheckCircle2, CreditCard, MapPin } from "lucide-react";
 import { href, isLang, LANGS, t4, tx } from "@/lib/i18n";
-import { buildMetadata, breadcrumbLd, faqLd } from "@/lib/seo";
+import { articleLd, buildMetadata, breadcrumbLd, faqLd } from "@/lib/seo";
+import { LAST_UPDATED } from "@/lib/site";
 import { CITY_METROS, getCityMetro } from "@/data/programmatic";
 import { UI } from "@/data/ui";
 import { PageHeader } from "@/components/PageHeader";
@@ -121,6 +122,12 @@ export default async function CityMetroPage({ params }: P) {
             { name: t.nav.transport, path: "/transport" },
             { name: heading, path: `/metro/${city}` },
           ]),
+          articleLd(lang, {
+            title: heading,
+            description: tx(spec.summary, lang),
+            path: `/metro/${city}`,
+            updated: LAST_UPDATED,
+          }),
           faqLd(lang, allFaqs),
         ]}
       />

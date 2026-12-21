@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AlertTriangle, ArrowRight, CreditCard, ShieldCheck, TrainFront } from "lucide-react";
 import { href, isLang, LANGS, t2, t4, tx } from "@/lib/i18n";
-import { absUrl, buildMetadata, faqLd } from "@/lib/seo";
+import { absUrl, buildMetadata, faqLd, organizationLd } from "@/lib/seo";
 import { SITE } from "@/lib/site";
 import { TOOLS } from "@/data/tools";
 import { CITIES } from "@/data/cities";
@@ -25,16 +25,16 @@ type P = { params: Promise<{ lang: string }> };
 const HERO_IMG = "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=1600&q=80";
 
 const META_TITLE = t4(
-  "GoChina — China Travel Guide 2026: 240h Visa-Free, Alipay, eSIM & Trains",
-  "GoChina — 2026 外国人来华旅游指南：免签查询、支付宝绑卡、eSIM 与高铁工具",
-  "GoChina — 2026年 中国旅行完全ガイド｜30日ビザ免除・アリペイ・eSIM・新幹線",
-  "GoChina — 2026 중국 여행 완벽 가이드｜30일 무비자·알리페이·eSIM·고속철도"
+  "China Travel Guide 2026: Visa-Free, Alipay & eSIM",
+  "2026 外国人来华旅游指南：免签、支付宝、eSIM 与高铁工具",
+  "2026年 中国旅行ガイド｜30日ビザ免除・アリペイ・eSIM",
+  "2026 중국 여행 가이드｜30일 무비자·알리페이·eSIM·고속철"
 );
 const META_DESC = t4(
-  "Plan China without friction: 240-hour visa-free & 30-day checker, Alipay/WeChat Pay foreign card setup, roaming eSIM calculator, 12306 bullet trains, 49-city HD metro maps & instant tax refund tools.",
-  "外国人赴华一站式实操指南：30 天免签与 240 小时过境自查、支付宝微信绑外卡、漫游 eSIM 流量计算、12306 高铁、全国 49 城双语地铁图与 200 元即买即退计算器。",
-  "初めての中国旅行も安心。日本人30日間ビザ免除チェック、アリペイ・WeChatPay設定、中国eSIM容量計算、新幹線12306予約、全国49都市地下鉄路線図、200元即時免税ガイドまで完全網羅。",
-  "한국인 중국 자유여행 올인원: 30일 무비자·240시간 경유 확인, 알리페이·위챗페이 해외카드 등록, 중국 eSIM 계산기, 12306 고속철도, 전국 49개 도시 지하철 노선도, 200위안 즉시 택스리펀까지."
+  "Free 2026 China travel toolkit: 240h transit & 30-day visa checker, Alipay/WeChat Pay setup, roaming eSIM calculator, 12306 trains & 49-city metro maps.",
+  "外国人赴华免费实操工具站：30 天免签与 240 小时过境自查、支付宝微信绑外卡、漫游 eSIM 流量计算、12306 高铁与全国 49 城双语地铁图。",
+  "2026年最新の中国旅行実用ツール集。日本人30日ビザ免除判定、アリペイ・WeChatPay設定、中国eSIM容量計算、新幹線12306、全国49都市地下鉄路線図を網羅。",
+  "2026 중국 자유여행 무료 실전 도구: 한국인 30일 무비자·240시간 경유 확인, 알리페이·위챗페이 해외카드 등록, 중국 eSIM 계산기, 12306 고속철·49개 도시 지하철 노선도."
 );
 
 const U = {
@@ -259,18 +259,15 @@ export default async function HomePage({ params }: P) {
   const websiteLd = {
     "@context": "https://schema.org",
     "@type": "WebSite",
+    "@id": `${SITE.url}/#website`,
     name: SITE.name,
+    alternateName: "GoChinaDesk",
     url: absUrl(lang, "/"),
     inLanguage: lang === "zh" ? "zh-Hans" : lang,
+    publisher: { "@id": `${SITE.url}/#organization` },
   };
 
-  const orgLd = {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    name: SITE.name,
-    url: SITE.url,
-    sameAs: SITE.socials.map((s) => s.url),
-  };
+  const orgLd = organizationLd(lang);
 
   return (
     <>

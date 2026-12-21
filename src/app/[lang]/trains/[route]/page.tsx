@@ -3,7 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, CheckCircle2, Clock, TrainFront } from "lucide-react";
 import { href, isLang, LANGS, t4, tx } from "@/lib/i18n";
-import { buildMetadata, breadcrumbLd, faqLd } from "@/lib/seo";
+import { articleLd, buildMetadata, breadcrumbLd, faqLd } from "@/lib/seo";
+import { LAST_UPDATED } from "@/lib/site";
 import { TRAIN_ROUTES, getTrainRoute } from "@/data/programmatic";
 import { UI } from "@/data/ui";
 import { PageHeader } from "@/components/PageHeader";
@@ -115,6 +116,12 @@ export default async function TrainRoutePage({ params }: P) {
             { name: t.nav.transport, path: "/transport" },
             { name: title, path: `/trains/${route}` },
           ]),
+          articleLd(lang, {
+            title,
+            description: tx(spec.summary, lang),
+            path: `/trains/${route}`,
+            updated: LAST_UPDATED,
+          }),
           faqLd(lang, allFaqs),
         ]}
       />
