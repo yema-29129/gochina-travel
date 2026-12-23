@@ -6,7 +6,7 @@ export const SITE = {
   url: (process.env.NEXT_PUBLIC_SITE_URL || "https://gochinadesk.com").replace(/\/$/, ""),
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "hello@gochinadesk.com",
   whatsapp: "+852 6075 6760",
-  whatsappUrl: "https://wa.me/85260756760",
+  whatsappUrl: "https://api.whatsapp.com/send/?phone=85260756760",
   wechat: "LMQQQM",
   /** Google Search Console HTML-tag verification code (content="..."). */
   gscVerification: process.env.NEXT_PUBLIC_GSC_VERIFICATION || "",

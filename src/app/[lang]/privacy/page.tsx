@@ -5,6 +5,7 @@ import { buildMetadata, breadcrumbLd } from "@/lib/seo";
 import { LAST_UPDATED, SITE } from "@/lib/site";
 import { PageHeader } from "@/components/PageHeader";
 import { JsonLd } from "@/components/JsonLd";
+import { SafeEmail } from "@/components/SafeEmail";
 
 type P = { params: Promise<{ lang: string }> };
 const title = t4("Privacy Policy", "隐私政策", "プライバシーポリシー", "개인정보 처리방침");
@@ -83,11 +84,12 @@ export default async function PrivacyPage({ params }: P) {
     {
       h: t4("7. Contact regarding privacy", "7. 隐私相关联系", "7. プライバシーに関するお問い合わせ", "7. 개인정보 관련 문의"),
       p: t4(
-        `If you have any questions about this Privacy Policy or wish to exercise your privacy rights under GDPR or CCPA, please contact us at ${SITE.email}. Last updated: ${LAST_UPDATED}.`,
-        `如果你对本隐私政策有任何疑问，或希望行使 GDPR / CCPA 下的隐私权利，请通过 ${SITE.email} 联系我们。最后更新日期：${LAST_UPDATED}。`,
-        `本プライバシーポリシーに関するご質問や、GDPR・CCPAに基づくプライバシー権利の行使をご希望の場合は、${SITE.email} までご連絡ください。最終更新日：${LAST_UPDATED}。`,
-        `본 개인정보 처리방침에 대한 문의 사항이 있거나 GDPR 또는 CCPA에 따른 개인정보 보호 권리를 행사하고자 하는 경우 ${SITE.email}로 연락해 주세요. 최종 업데이트: ${LAST_UPDATED}.`
+        `If you have any questions about this Privacy Policy or wish to exercise your privacy rights under GDPR or CCPA, please email our editorial desk below. Last updated: ${LAST_UPDATED}.`,
+        `如果你对本隐私政策有任何疑问，或希望行使 GDPR / CCPA 下的隐私权利，请通过下方邮箱联系我们。最后更新日期：${LAST_UPDATED}。`,
+        `本プライバシーポリシーに関するご質問や、GDPR・CCPAに基づくプライバシー権利の行使をご希望の場合は、下記のメールアドレスまでご連絡ください。最終更新日：${LAST_UPDATED}。`,
+        `본 개인정보 처리방침에 대한 문의 사항이 있거나 GDPR 또는 CCPA에 따른 개인정보 보호 권리를 행사하고자 하는 경우 아래 이메일로 연락해 주세요. 최종 업데이트: ${LAST_UPDATED}.`
       ),
+      showEmail: true,
     },
   ];
 
@@ -100,6 +102,11 @@ export default async function PrivacyPage({ params }: P) {
           <section key={i} className="rounded-xl border border-slate-200 bg-white p-6">
             <h2 className="text-lg font-bold text-slate-900">{tx(s.h, lang)}</h2>
             <p className="mt-2 leading-relaxed text-slate-700">{tx(s.p, lang)}</p>
+            {"showEmail" in s && s.showEmail && (
+              <p className="mt-2 text-sm text-slate-700">
+                Email: <SafeEmail className="select-all font-semibold text-slate-900" />
+              </p>
+            )}
           </section>
         ))}
         <section className="rounded-xl border border-slate-200 bg-slate-50 p-6 text-sm leading-relaxed text-slate-700">
@@ -148,7 +155,7 @@ export default async function PrivacyPage({ params }: P) {
             </li>
             <li>
               <a
-                href="https://www.aboutads.info/choices/"
+                href="https://optout.aboutads.info/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-medium text-red-700 underline underline-offset-2 hover:text-red-800"

@@ -252,8 +252,10 @@ export default async function CitiesPage({ params }: P) {
       {/* 1. INTREPID-STYLE FULL-BLEED EDITORIAL HERO */}
       <section className="relative overflow-hidden bg-slate-950 text-white">
         <img
-          src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=1800&q=80"
+          src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&fm=webp&w=1400&q=75"
           alt="Great Wall of China"
+          fetchPriority="high"
+          decoding="async"
           className="absolute inset-0 h-full w-full object-cover opacity-45"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/60 to-slate-950/30" />
@@ -362,7 +364,7 @@ export default async function CitiesPage({ params }: P) {
             {FEATURED_TRIPS.map((trip, i) => (
               <div key={i} className="flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs transition hover:shadow-md">
                 <div className="relative h-44 overflow-hidden bg-slate-200">
-                  <img src={trip.image} alt={tx(trip.title, lang)} className="h-full w-full object-cover" />
+                  <img src={trip.image} alt={tx(trip.title, lang)} loading="lazy" decoding="async" className="h-full w-full object-cover" />
                   <span className="absolute left-3 top-3 rounded-full bg-slate-900/85 px-2.5 py-0.5 text-[11px] font-bold text-white">
                     {tx(trip.badge, lang)}
                   </span>

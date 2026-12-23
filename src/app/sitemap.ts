@@ -24,6 +24,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/for-agents", priority: 0.5, freq: "monthly" },
     { path: "/about", priority: 0.4, freq: "yearly" },
     { path: "/contact", priority: 0.4, freq: "yearly" },
+    { path: "/privacy", priority: 0.2, freq: "yearly" },
+    { path: "/terms", priority: 0.2, freq: "yearly" },
+    { path: "/disclaimer", priority: 0.2, freq: "yearly" },
   ];
 
   const dynamicPaths = [

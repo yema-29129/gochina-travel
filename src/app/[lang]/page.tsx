@@ -22,7 +22,7 @@ import { HomeToolsTabs } from "@/components/HomeToolsTabs";
 
 type P = { params: Promise<{ lang: string }> };
 
-const HERO_IMG = "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=1600&q=80";
+const HERO_IMG = "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&fm=webp&w=1400&q=75";
 
 const META_TITLE = t4(
   "China Travel Guide 2026: Visa-Free, Alipay & eSIM",
@@ -279,6 +279,8 @@ export default async function HomePage({ params }: P) {
         <img
           src={HERO_IMG}
           alt="Great Wall of China"
+          fetchPriority="high"
+          decoding="async"
           className="absolute inset-0 h-full w-full object-cover opacity-40"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-slate-950/60 via-slate-950/50 to-slate-950/85" />

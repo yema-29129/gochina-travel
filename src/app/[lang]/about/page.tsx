@@ -7,6 +7,7 @@ import { absUrl, buildMetadata, breadcrumbLd, organizationLd } from "@/lib/seo";
 import { LAST_UPDATED, SITE } from "@/lib/site";
 import { PageHeader } from "@/components/PageHeader";
 import { JsonLd } from "@/components/JsonLd";
+import { SafeEmail } from "@/components/SafeEmail";
 
 type P = { params: Promise<{ lang: string }> };
 
@@ -109,10 +110,10 @@ export default async function AboutPage({ params }: P) {
           `${SITE.name}의 17개 무료 도구, 49개 도시 고화질 지하철 노선도, 60편 이상의 가이드는 로그인이나 유료 결제 없이 100% 무료로 제공됩니다. 서버 및 지속적인 정책 검증 비용을 충당하기 위해 명확히 구분된 광고(Google AdSense)와 실제 추천하는 여행 서비스(트립닷컴, 로밍 eSIM 등)의 제휴 링크를 포함합니다. 다만 상업적 제휴는 비자 판정, 수수료 계산, 안전 경고에 절대 영향을 미치지 않습니다.`
         ),
         t4(
-          `Every guide displays its last-verified date (currently ${LAST_UPDATED}) in both visible text and structured metadata. If you notice a newly changed metro fare, airline check-in rule, or port policy during your trip in China, email us at ${SITE.email}—verified corrections are typically published within 48 hours and pushed to search engines immediately.`,
-          `每篇指南都在页面正文与结构化元数据中标明最后核验日期（当前版本：${LAST_UPDATED}）。如果你在来华旅途中发现地铁票价调整、航司值机口径变化或新口岸政策，欢迎发邮件至 ${SITE.email} 反馈——经核实的更新通常在 48 小时内上线并同步推送搜索引擎。`,
-          `各ガイドには最終確認日（現在：${LAST_UPDATED}）を本文と構造化データの両方に明記しています。現地で地下鉄運賃の変更や空港ルールの更新に気づかれた場合は、${SITE.email} までご連絡ください。事実確認が取れた修正は原則48時間以内に反映します。`,
-          `모든 가이드에는 본문과 구조화 데이터 모두에 최종 검증일(현재 기준: ${LAST_UPDATED})이 표시됩니다. 중국 현지 여행 중 바뀐 지하철 요금, 항공사 체크인 기준, 출입국 규정을 발견하시면 ${SITE.email}으로 제보해 주세요. 확인된 수정 사항은 통상 48시간 이내에 반영됩니다.`
+          `Every guide displays its last-verified date (currently ${LAST_UPDATED}) in both visible text and structured metadata. If you notice a newly changed metro fare, airline check-in rule, or port policy during your trip in China, email our editorial desk via the Contact page below—verified corrections are typically published within 48 hours and pushed to search engines immediately.`,
+          `每篇指南都在页面正文与结构化元数据中标明最后核验日期（当前版本：${LAST_UPDATED}）。如果你在来华旅途中发现地铁票价调整、航司值机口径变化或新口岸政策，欢迎通过下方联系页面发邮件反馈——经核实的更新通常在 48 小时内上线并同步推送搜索引擎。`,
+          `各ガイドには最終確認日（現在：${LAST_UPDATED}）を本文と構造化データの両方に明記しています。現地で地下鉄運賃の変更や空港ルールの更新に気づかれた場合は、下記のお問い合わせページまたは編集部メールまでご連絡ください。事実確認が取れた修正は原則48時間以内に反映します。`,
+          `모든 가이드에는 본문과 구조화 데이터 모두에 최종 검증일(현재 기준: ${LAST_UPDATED})이 표시됩니다. 중국 현지 여행 중 바뀐 지하철 요금, 항공사 체크인 기준, 출입국 규정을 발견하시면 아래 문의 페이지 또는 편집부 이메일로 제보해 주세요. 확인된 수정 사항은 통상 48시간 이내에 반영됩니다.`
         ),
       ],
     },
@@ -206,7 +207,8 @@ export default async function AboutPage({ params }: P) {
               lang
             )}
           </div>
-          <div className="flex flex-wrap gap-4 font-semibold">
+          <div className="flex flex-wrap items-center gap-4 font-semibold">
+            <SafeEmail className="select-all text-slate-700" />
             <Link href={href(lang, "/contact")} className="text-red-600 hover:underline">
               {tx(t4("Contact us →", "联系我们 →", "お問い合わせ →", "문의하기 →"), lang)}
             </Link>

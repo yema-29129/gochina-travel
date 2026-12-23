@@ -3,6 +3,7 @@ import { Phone } from "lucide-react";
 import { href, Lang, t4, tx } from "@/lib/i18n";
 import { UI } from "@/data/ui";
 import { SITE } from "@/lib/site";
+import { SafeEmail } from "@/components/SafeEmail";
 
 type FooterLink = { path: string; label: ReturnType<typeof t4> };
 
@@ -127,7 +128,7 @@ export function Footer({ lang }: { lang: Lang }) {
               </div>
               <div>
                 Email:{" "}
-                <span className="select-all font-medium text-slate-200">{SITE.email}</span>
+                <SafeEmail className="select-all font-medium text-slate-200" />
               </div>
               {lang !== "ja" && (
                 <div>

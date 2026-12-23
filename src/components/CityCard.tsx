@@ -21,6 +21,7 @@ export function CityCard({ c, lang }: { c: City; lang: Lang }) {
           src={c.image}
           alt={`${tx(c.name, lang)} (${c.zh})`}
           loading="lazy"
+          decoding="async"
           className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-slate-950/15 to-transparent" />

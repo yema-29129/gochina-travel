@@ -5,6 +5,7 @@ import Link from "next/link";
 import { MessageCircle, Check, Copy, ExternalLink, Mail, BookOpen } from "lucide-react";
 import { href, Lang, t4, tx } from "@/lib/i18n";
 import { SITE } from "@/lib/site";
+import { SafeEmail, SafeEmailButton } from "@/components/SafeEmail";
 
 export function HelpContactCard({
   lang,
@@ -88,13 +89,13 @@ export function HelpContactCard({
         <div className="flex shrink-0 flex-col gap-2 sm:w-60">
           {lang === "ja" ? (
             <>
-              <a
-                href={`mailto:${SITE.email}?subject=${encodeURIComponent("GoChina 中国旅行サポート問い合わせ")}`}
+              <SafeEmailButton
+                subject="GoChina 中国旅行サポート問い合わせ"
                 className="inline-flex items-center justify-center gap-2 rounded-xl bg-slate-900 px-4 py-2.5 text-sm font-bold text-white shadow-xs transition hover:bg-red-600"
               >
                 <Mail className="h-4 w-4" />
                 メールで相談する
-              </a>
+              </SafeEmailButton>
               <Link
                 href={href(lang, "/guides/alipay-wechat-pay")}
                 className="inline-flex items-center justify-center gap-2 rounded-xl border border-slate-300 bg-slate-50 px-4 py-2 text-xs font-semibold text-slate-800 transition hover:bg-slate-100"
@@ -104,16 +105,16 @@ export function HelpContactCard({
               </Link>
             </>
           ) : lang === "ko" ? (
-            <a
-              href={`mailto:${SITE.email}?subject=${encodeURIComponent("GoChina 중국 여행 문의")}`}
+            <SafeEmailButton
+              subject="GoChina 중국 여행 문의"
               className="inline-flex items-center justify-center gap-2 rounded-xl bg-slate-900 px-4 py-2.5 text-sm font-bold text-white shadow-xs transition hover:bg-red-600"
             >
               <Mail className="h-4 w-4" />
-              이메일 문의: {SITE.email}
-            </a>
+              <span>이메일 문의: <SafeEmail className="" /></span>
+            </SafeEmailButton>
           ) : (
             <a
-              href={`${SITE.whatsappUrl}?text=${waText}`}
+              href={`${SITE.whatsappUrl}&text=${waText}`}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#25D366] px-4 py-2.5 text-sm font-bold text-white shadow-xs transition hover:bg-[#1fb857]"

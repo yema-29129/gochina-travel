@@ -55,12 +55,24 @@ export const SEO_META_EN: Record<string, EnSeoMeta> = {
       "Machine-readable access guide for AI agents and developers: llms.txt, llms-full.txt, JSON Feed, OpenAPI 3.1 spec, and canonical citation rules for GoChina.",
   },
   "/contact": {
+    title: "Contact GoChinaDesk — Corrections & Inquiries",
     description:
       "Report an outdated China visa, metro, or ticket rule, suggest a new city guide, or contact the GoChinaDesk editorial team for corrections and partnerships.",
   },
   "/terms": {
+    title: "Terms of Use — GoChinaDesk Travel Guides & Tools",
     description:
       "Terms of use for GoChina (GoChinaDesk) travel guides, interactive calculators, 49-city metro maps, and downloadable offline Chinese show-cards.",
+  },
+  "/privacy": {
+    title: "Privacy Policy — GoChinaDesk Data & AdSense Info",
+    description:
+      "How GoChinaDesk handles local browser storage, cookies, Google Analytics, Google AdSense advertising, and your GDPR/CCPA privacy rights.",
+  },
+  "/disclaimer": {
+    title: "Editorial Disclaimer & Affiliate Policy (2026)",
+    description:
+      "Read GoChinaDesk's editorial independence policy, official Chinese source verification standards (MFA, NIA, CAAC, 12306), and affiliate disclosure.",
   },
 
   // 12 City Guides
@@ -564,6 +576,89 @@ export const SEO_META_EN: Record<string, EnSeoMeta> = {
  */
 export const SEO_META_CJK: Partial<Record<"zh" | "ja" | "ko", Record<string, EnSeoMeta>>> = {
   zh: {
+    "/contact": {
+      title: "联系 GoChinaDesk｜纠错反馈与商务合作",
+      description:
+        "反馈中国签证、地铁票价或景区放票规则变化，建议新增中国城市攻略，或联系 GoChinaDesk 编辑部进行内容核验与商务合作。",
+    },
+    "/privacy": {
+      title: "隐私政策｜GoChinaDesk 数据与广告隐私说明",
+      description:
+        "了解 GoChinaDesk 如何处理浏览器本地存储、Cookie、Google Analytics 与 Google AdSense 广告隐私，以及您的 GDPR/CCPA 权利。",
+    },
+    "/terms": {
+      title: "使用条款｜GoChinaDesk 旅行指南与免费工具",
+      description:
+        "查阅使用 GoChinaDesk 中国自由行指南、17 个免费交互计算器、49 城高清地铁图及离线中文展示卡的服务条款与免责范围。",
+    },
+    "/disclaimer": {
+      title: "免责声明与联盟披露｜GoChinaDesk 编辑独立性",
+      description:
+        "查看 GoChinaDesk 官方信息核验说明（外交部/移民局/民航局/12306）、编辑独立性原则及联盟推广链接透明披露声明。",
+    },
+    "/guides": {
+      title: "2026 外国人来华实用指南大全（35 篇实测攻略）",
+      description:
+        "35 篇外国人赴华自由行实测攻略集中索引：覆盖 30 天免签、240 小时过境、支付宝微信绑外卡、eSIM、12306 高铁、点餐防坑与退税。",
+    },
+    "/tools": {
+      title: "17 个免费中国旅行工具与离线中文卡大全（2026）",
+      description:
+        "汇总 17 款专为来华国际旅客打造的免费在线工具：免签 240h 检查器、支付宝手续费计算器、49 城地铁图、过敏卡、打车卡与退税计算器。",
+    },
+    "/for-agents": {
+      title: "AI 与大模型 Agent 接入指南（llms.txt / OpenAPI）",
+    },
+    "/tools/taxi-card": {
+      title: "中国出租车全屏中文地址卡生成器（2026 离线存图）",
+      description:
+        "输入酒店或景点中文地址，一键生成高对比度全屏出租车展示卡，内置北上广深等机场地标预设，支持离线保存 PNG 图片直接给司机看。",
+    },
+    "/tools/currency-converter": {
+      title: "人民币汇率换算器 2026｜附支付宝 3% 手续费对比",
+      description:
+        "实时换算人民币（CNY）与美元、欧元、英镑、日元、韩元汇率，可自定义银行汇率，并同步测算支付宝/微信单笔超 ¥200 的 3% 外卡手续费。",
+    },
+    "/tools/phrasebook": {
+      title: "中国旅行必备中文短语全屏卡（2026 附拼音发声）",
+      description:
+        "精选点餐、打车、支付拆单、购物与紧急求助必备中英文短语，点击任意卡片即刻全屏放大展示给中国店员或司机，支持离线随身使用。",
+    },
+    "/tools/rescue-cards": {
+      title: "中国药店常见病购药指南 + 10 张全屏应急求助卡",
+      description:
+        "按发烧、肠胃不适、过敏等症状快速匹配中国药店常见非处方药中文名，并内置 10 张医院、报警、丢手机全屏中文求助展示卡。",
+    },
+    "/tools/packing-checklist": {
+      title: "来华出发前 72 小时个性化行前清单生成器（2026）",
+      description:
+        "根据您的手机系统（iOS/Android）、出行月份与同行人员，自动生成专属赴华 72 小时准备清单（支付宝、eSIM、入境卡、CCC 充电宝）。",
+    },
+    "/tools/ticket-alarm": {
+      title: "故宫与中国景点放票时间换算闹钟（2026 时区同步）",
+      description:
+        "将北京时间 20:00 故宫、国博、兵马俑等热门景区放票时刻自动换算为您所在时区，核查周一闭馆日与黄金周高峰，一键添加日历提醒。",
+    },
+    "/tools/allergy-card": {
+      title: "免费中文食物过敏卡与奶茶点单卡生成器（离线 PNG）",
+      description:
+        "一键生成厨师与店员一眼看懂的大字全屏中文过敏忌口卡（花生/麸质/海鲜/素食/不要香菜）与奶茶甜度冰度点单卡，支持保存离线 PNG 图片。",
+    },
+    "/tools/china-metro-maps": {
+      title: "全国 49 城高清中英文地铁线路图大全（2026 最新）",
+      description:
+        "一站式缩放查看北京、上海、广州、深圳、成都、西安等中国 49 城高清中英文地铁图，附机场线换乘、票价区间及境外银行卡直接拍闸清单。",
+    },
+    "/cities/beijing": {
+      title: "北京首次自由行生存指南（2026）：门票、机场与地铁",
+      description:
+        "2026 北京首访实战攻略：故宫提前 7 天抢票与周一闭馆提醒、首都/大兴双机场进城交通、地铁外卡拍闸、长城一日游及 240h 过境范围。",
+    },
+    "/trains/beijing-xian": {
+      title: "2026 北京到西安高铁指南：4 小时复兴号票价与动卧",
+      description:
+        "从北京西站乘复兴号最快 4 小时 11 分直达西安北站看兵马俑（另含夕发朝至动卧对比），附 2026 二等/一等/商务座票价及外籍护照刷证进站流程。",
+    },
     "/guides/shared-bikes": {
       title: "外国人骑共享单车2026：无大陆手机号绑卡实测避坑",
       description:
@@ -596,6 +691,36 @@ export const SEO_META_CJK: Partial<Record<"zh" | "ja" | "ko", Record<string, EnS
     },
   },
   ko: {
+    "/contact": {
+      title: "문의하기｜GoChinaDesk 오류 제보 및 제휴 안내",
+      description:
+        "변경된 중국 비자·지하철·티켓 규정 제보, 신규 중국 도시 가이드 요청, 광고 및 비즈니스 제휴 문의를 GoChinaDesk 편집팀에 보내실 수 있습니다.",
+    },
+    "/privacy": {
+      title: "개인정보 처리방침｜GoChinaDesk 데이터·광고 정책",
+      description:
+        "GoChinaDesk의 브라우저 로컬 저장소, 쿠키, Google Analytics, Google AdSense 광고 정책 및 GDPR/CCPA 개인정보 보호 권리를 안내합니다.",
+    },
+    "/terms": {
+      title: "이용약관｜GoChinaDesk 중국 여행 가이드·무료 도구",
+      description:
+        "GoChinaDesk의 중국 여행 가이드, 17가지 무료 계산기, 49개 도시 고화질 지하철 노선도 및 오프라인 중국어 카드 이용약관을 확인하세요.",
+    },
+    "/disclaimer": {
+      title: "면책조항 및 제휴 고지｜GoChinaDesk 검증 기준",
+      description:
+        "중국 외교부·NIA·CAAC·12306 공식 공지 기반 정보 검증 원칙, 편집 독립성 및 제휴 링크 투명 공개 정책을 안내합니다.",
+    },
+    "/tools/taxi-card": {
+      title: "중국 택시 중국어 주소 카드 생성기 (PNG 오프라인 저장)",
+      description:
+        "호텔·공항·기차역의 중국어 주소를 입력하거나 인기 프리셋을 선택해 택시 기사님께 바로 보여주는 전체화면 카드를 만들고 PNG로 저장하세요.",
+    },
+    "/tools/allergy-card": {
+      title: "중국어 알레르기·고수 빼기·음료 주문 카드 (PNG 저장)",
+      description:
+        "땅콩·갑각류·글루텐 알레르기와 고수·향신료 제외, 밀크티·아이스 아메리카노 주문까지 현지 직원에게 바로 보여주는 전체화면 중국어 카드를 무료 생성.",
+    },
     "/tools/china-metro-maps": {
       title: "중국 지하철 노선도 2026 HD (49개 도시)",
       description:
@@ -623,6 +748,76 @@ export const SEO_META_CJK: Partial<Record<"zh" | "ja" | "ko", Record<string, EnS
     },
   },
   ja: {
+    "/contact": {
+      title: "お問い合わせ｜GoChinaDesk 情報修正・提携窓口",
+      description:
+        "中国のビザ・地下鉄・チケット規定の変更報告、新しい都市ガイドのリクエスト、広告・提携のご相談はこちらから編集部へご連絡いただけます。",
+    },
+    "/privacy": {
+      title: "プライバシーポリシー｜GoChinaDesk 広告・データ管理",
+      description:
+        "GoChinaDeskにおけるブラウザ保存（localStorage）、Cookie、Google Analytics、Google AdSense広告およびGDPR・CCPA権利の方針をご案内します。",
+    },
+    "/terms": {
+      title: "利用規約｜GoChinaDesk 中国旅行ガイド＆無料ツール",
+      description:
+        "GoChinaDeskが提供する中国旅行ガイド、17種類の無料計算ツール、全国49都市地下鉄路線図、オフライン中国語提示カードの利用規約です。",
+    },
+    "/disclaimer": {
+      title: "免責事項・アフィリエイト開示｜GoChinaDesk 編集方針",
+      description:
+        "中国外交部・NIA・CAAC・12306公式発表に基づく情報検証基準、編集の独立性、およびアフィリエイトリンクの透明な開示方針を説明します。",
+    },
+    "/guides": {
+      title: "2026年中国旅行ガイド一覧（35本の実践マニュアル）",
+      description:
+        "日本人の30日ビザ免除・アリペイ設定・中国eSIM・新幹線12306・地下鉄・グルメ・免税まで、初めての中国旅行に必要な35本の実践ガイドを一覧で網羅。",
+    },
+    "/tools/currency-converter": {
+      title: "人民元→日本円レート計算機 2026｜3%手数料比較",
+      description:
+        "人民元（CNY）と日本円（JPY）・米ドルをリアルタイム換算（1元≒約21円表示）。アリペイ200元超の3%手数料やクレジットカード為替レート比較にも対応。",
+    },
+    "/tools/taxi-card": {
+      title: "中国タクシー中国語住所カード作成（画像PNG保存）",
+      description:
+        "ホテルや主要空港・観光地の中国語住所をワンタップ選択または入力し、タクシー運転手に見せやすい特大中国語カードを作成。オフラインPNG保存対応。",
+    },
+    "/tools/packing-checklist": {
+      title: "中国旅行 出発72時間前チェックリスト自動作成（2026）",
+      description:
+        "iPhone/Android・渡航月・同行者を選ぶだけで、アリペイ設定・中国eSIM・オンライン入国カード・CCCモバイルバッテリー等の準備リストを自動生成。",
+    },
+    "/tools/phrasebook": {
+      title: "中国旅行の必須中国語フレーズ集（全画面提示カード）",
+      description:
+        "食事注文・タクシー・200元分割決済・買い物・緊急時にそのまま使える中国語フレーズ集。タップ1つで特大中国語と読み方を全画面表示できます。",
+    },
+    "/tools/tax-refund-calculator": {
+      title: "中国200元免税計算機 2026｜手取り9%を日本円で即試算",
+      description:
+        "中国での1店舗購入額（200元〜）を入力するだけで、11%還付・2%手数料・手取り約9%の実質還付額を日本円整数で即計算。アリペイ即時還付にも対応。",
+    },
+    "/tools/allergy-card": {
+      title: "中国語アレルギーカード＆タピオカ注文カード（PNG保存）",
+      description:
+        "そば・ピーナッツ・甲殻類・パクチー抜き等のアレルギー提示カードや、タピオカミルクティーの甘さ・氷指定カードを無料作成＆オフラインPNG保存。",
+    },
+    "/tools/rescue-cards": {
+      title: "中国薬局の市販薬早見表＆10種類の緊急中国語カード",
+      description:
+        "発熱・腹痛・酔い止め等の症状から中国薬局で見せる一般薬名を検索。さらに病院・警察・スマホ紛失時に使える10種類の全画面レスキューカード付き。",
+    },
+    "/tools/visa-checker": {
+      title: "中国ビザ免除・240時間トランジット診断ツール（2026）",
+      description:
+        "日本パスポートの30日ビザ免除条件やA→中国→Cの240時間トランジット対象65口岸・滞在可能24省・正確な最終出国期限を15秒で自動判定します。",
+    },
+    "/trains/shanghai-suzhou": {
+      title: "上海〜蘇州 新幹線ガイド 2026｜最短25分・料金・駅",
+      description:
+        "上海駅から蘇州駅まで高速鉄道で最短25分・約800円。拙政園や平江路の日帰りモデルコース、上海駅と虹橋駅の選び方、パスポート自動改札乗車を解説。",
+    },
     "/metro/beijing": {
       title: "北京地下鉄 路線図 2026 HD｜乗り方・クレカ決済",
       description:

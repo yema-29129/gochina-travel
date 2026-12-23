@@ -7,6 +7,7 @@ import { SITE } from "@/lib/site";
 import { PageHeader } from "@/components/PageHeader";
 import { JsonLd } from "@/components/JsonLd";
 import { HelpContactCard } from "@/components/HelpContactCard";
+import { SafeEmailButton } from "@/components/SafeEmail";
 
 type P = { params: Promise<{ lang: string }> };
 const title = t4("Contact Us", "联系我们", "お問い合わせ", "문의하기");
@@ -69,9 +70,7 @@ export default async function ContactPage({ params }: P) {
 
         <div className="rounded-2xl border-2 border-red-100 bg-white p-6">
           <div className="text-sm font-semibold uppercase text-red-600">{tx(t4("Email", "电子邮箱", "メールアドレス", "이메일"), lang)}</div>
-          <a href={`mailto:${SITE.email}`} className="mt-1 inline-block text-2xl font-bold text-slate-900 hover:text-red-600">
-            {SITE.email}
-          </a>
+          <SafeEmailButton className="mt-1 inline-block text-left text-2xl font-bold text-slate-900 hover:text-red-600" />
           <p className="mt-2 text-sm text-slate-600">
             {tx(t4("We read every message and reply in English or Chinese.", "我们阅读每一封来信，支持英文或中文回复。", "いただいたメッセージはすべて拝見し、英語または中国語にてご返信いたします。", "보내주신 모든 메시지를 확인하며, 영어 또는 중국어로 회신해 드립니다."), lang)}
           </p>

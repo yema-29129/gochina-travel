@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { isLang, LANGS, t4, tx } from "@/lib/i18n";
-import { buildMetadata, breadcrumbLd } from "@/lib/seo";
+import { absUrl, buildMetadata, breadcrumbLd, DEFAULT_OG_IMAGE } from "@/lib/seo";
+import { LAST_UPDATED, SITE } from "@/lib/site";
 import { UI } from "@/data/ui";
 import { PageHeader } from "@/components/PageHeader";
 import { PlannerClient } from "@/components/PlannerClient";
@@ -39,7 +40,27 @@ export default async function PlannerPage({ params }: P) {
 
   return (
     <>
-      <JsonLd data={breadcrumbLd(lang, [{ name: t.home, path: "/" }, { name: t.nav.planner, path: "/planner" }])} />
+      <JsonLd
+        data={[
+          {
+            "@context": "https://schema.org",
+            "@type": ["WebApplication", "SoftwareApplication"],
+            name: tx(title, lang),
+            description: tx(description, lang),
+            url: absUrl(lang, "/planner"),
+            applicationCategory: "TravelApplication",
+            operatingSystem: "Web",
+            isAccessibleForFree: true,
+            inLanguage: lang === "zh" ? "zh-Hans" : lang,
+            dateModified: LAST_UPDATED,
+            image: DEFAULT_OG_IMAGE,
+            author: { "@type": "Organization", "@id": `${SITE.url}/#organization`, name: SITE.name, url: SITE.url },
+            publisher: { "@type": "Organization", "@id": `${SITE.url}/#organization`, name: SITE.name, url: SITE.url },
+            offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+          },
+          breadcrumbLd(lang, [{ name: t.home, path: "/" }, { name: t.nav.planner, path: "/planner" }]),
+        ]}
+      />
       <PageHeader lang={lang} title={tx(title, lang)} subtitle={tx(description, lang)} crumbs={[{ label: t.nav.planner }]} />
       <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6">
         <PlannerClient lang={lang} />
