@@ -157,9 +157,9 @@ export const SEO_META_EN: Record<string, EnSeoMeta> = {
       "How foreigners book Forbidden City, Tiananmen Square, Terracotta Army & National Museum tickets: exact release times, passport entry & Trip.com tips.",
   },
   "/guides/bubble-tea-coffee": {
-    title: "Order Bubble Tea & Coffee in China (2026 Guide)",
+    title: "Order Bubble Tea in China + Free Chinese Card",
     description:
-      "How foreigners order at Luckin Coffee, CHAGEE, HEYTEA & MIXUE via Alipay mini-programs—plus sweetness, ice-level Chinese terms & top drinks to try.",
+      "Order Luckin, CHAGEE, HEYTEA & MIXUE with zero Chinese: free printable Bubble Tea Chinese Ordering Card (sugar/ice levels) + Alipay mini-program guide.",
   },
   "/guides/china-apostille-legalisation": {
     title: "Apostille for China (2026): Hague & Legalisation",
@@ -247,9 +247,9 @@ export const SEO_META_EN: Record<string, EnSeoMeta> = {
       "Can you travel China without a +86 SIM? Yes—for 95% of trips. Learn exact workarounds for Alipay, hotel Wi-Fi, food delivery, attractions & power banks.",
   },
   "/guides/online-arrival-card": {
-    title: "China Online Arrival Card (NIA 12367) 2026 Guide",
+    title: "China Arrival Card 2026: Step-by-Step + NIA QR",
     description:
-      "Skip paper airport forms: how to file China's free NIA 12367 Online Arrival Card 24–72 hours before flight, QR screenshot tips & who is exempt.",
+      "Fill out China's official NIA 12367 Online Arrival Card in 3 mins: exact 24–72h timing rules, free pre-flight checklist, QR screenshot tips & visa checker.",
   },
   "/guides/safety-health": {
     title: "China Travel Safety, Pharmacies & 220V Plugs 2026",
@@ -267,9 +267,9 @@ export const SEO_META_EN: Record<string, EnSeoMeta> = {
       "Unlock HelloRide, Meituan & DiDi shared bikes in China for ¥1.5–2 per 30 min using Alipay or WeChat—plus white 'P' parking zone rules & fine appeals.",
   },
   "/guides/shopping-tax-refund": {
-    title: "China ¥200 Tax Refund (2026): 9% Net & Alipay",
+    title: "China ¥200 Tax Refund Rules (2026): Step-by-Step",
     description:
-      "Claim ~9% net VAT back in China with the ¥200 minimum spend: instant in-store Refund-upon-Purchase via Alipay, July 2026 paperless rules & airport customs.",
+      "2026 China departure tax refund rules: ¥200 minimum spend, ~9% net back, instant Alipay in-store refund, paperless customs under ¥10,000 + free calculator.",
   },
   "/guides/solo-travel-china": {
     title: "Solo Travel in China (2026): Safety, Food & Tips",
@@ -334,9 +334,9 @@ export const SEO_META_EN: Record<string, EnSeoMeta> = {
       "Check China's 2026–2027 public holidays, Golden Week blackout dates, and school breaks before booking flights, bullet trains, and Forbidden City tickets.",
   },
   "/tools/currency-converter": {
-    title: "CNY to USD Converter (2026) & Alipay Fee Guide",
+    title: "CNY to USD Converter (2026): Live Rate + 3% Fee",
     description:
-      "Convert Chinese Yuan (CNY) to USD, EUR, GBP, JPY & KRW instantly—plus see how the ¥200 Alipay/WeChat Pay 3% foreign-card fee affects your spend.",
+      "Convert Chinese Yuan (CNY) to USD, EUR, GBP, JPY & KRW live—plus compare Alipay/WeChat 3% foreign-card fees over ¥200 and avoid 5–8% ATM DCC markups.",
   },
   "/tools/esim-calculator": {
     title: "China eSIM Data Calculator & Carrier 2FA Check",
@@ -369,9 +369,9 @@ export const SEO_META_EN: Record<string, EnSeoMeta> = {
       "Match symptoms to exact Chinese generic OTC pharmacy drug names and open 10 full-screen Chinese emergency show-cards for police, hospitals & lost phones.",
   },
   "/tools/tax-refund-calculator": {
-    title: "China Tax Refund Calculator (2026): ¥200 Min",
+    title: "¥200 China Tax Refund Calculator (2026): Net Back",
     description:
-      "Calculate your exact China departure tax refund (~9% net after 2% agency fee) from the ¥200 minimum spend—supports instant Alipay refund & paperless rules.",
+      "Free 2026 China tax refund calculator: enter your RMB spend (¥200+ min) to see 11% VAT, 2% agency fee, exact ~9% net payout in USD/KRW/JPY & Alipay rules.",
   },
   "/tools/taxi-card": {
     title: "Chinese Taxi Address Card Generator (Save PNG)",
@@ -555,5 +555,103 @@ export const SEO_META_EN: Record<string, EnSeoMeta> = {
     title: "Xi'an Metro Map & Guide (2026 HD): Line 9 & Bell",
     description:
       "Explore Xi'an by metro in 2026: Line 2 to Bell Tower & Xi'an North HSR, Line 4 to Giant Wild Goose Pagoda & Line 9 to Terracotta Warriors shuttle.",
+  },
+};
+
+/**
+ * Handcrafted high-CTR native CJK overrides for priority GSC / Bing blue-ocean pages
+ * (strictly <= 32 CJK chars raw title, zero literal machine translation).
+ */
+export const SEO_META_CJK: Partial<Record<"zh" | "ja" | "ko", Record<string, EnSeoMeta>>> = {
+  zh: {
+    "/guides/shared-bikes": {
+      title: "外国人骑共享单车2026：无大陆手机号绑卡实测避坑",
+      description:
+        "没有中国+86手机号也能骑哈啰、美团、青桔共享单车！2026实测支付宝/微信绑海外护照与外卡开锁、白线P区停放防扣费与申诉攻略，附手续费计算器。",
+    },
+    "/guides/alipay-wechat-pay": {
+      title: "支付宝微信绑外卡2026：海外护照免3%手续费实测",
+      description:
+        "无大陆银行卡/手机号也能用！2026实测支付宝与微信绑定海外Visa/Mastercard图解、单笔200元免3%手续费拆单技巧，内置实时手续费计算器。",
+    },
+    "/guides/online-arrival-card": {
+      title: "中国电子入境卡2026：提前几天填+官方NIA扫码教程",
+      description:
+        "2026中国NIA 12367网上入境卡3分钟填报教程：最早提前3个月（建议起飞前24–72小时）、离线二维码截图过边检实测与行前自查清单。",
+    },
+    "/guides/shopping-tax-refund": {
+      title: "中国离境退税2026：满200元即买即退9%实操+计算器",
+      description:
+        "2026中国离境退税新政：起退点降至200元、实际到手约9%、支付宝即买即退与1万元以下无纸化海关核验流程，内置免费退税计算器。",
+    },
+    "/tools/tax-refund-calculator": {
+      title: "中国离境退税计算器2026：满200元秒算9%到手金额",
+      description:
+        "免费2026中国退税计算器：输入消费人民币（200元起退），一键算出11%增值税、2%代理费与约9%实际到手退税额，支持美元/日元/韩元换算。",
+    },
+    "/guides/bubble-tea-coffee": {
+      title: "中国点奶茶咖啡攻略2026：瑞幸霸王茶姬+点单中文卡",
+      description:
+        "不懂中文也能点瑞幸、霸王茶姬、喜茶与蜜雪冰城：附免费全屏中文奶茶点单卡（甜度/冰度一键生成）与支付宝小程序点单截图指南。",
+    },
+  },
+  ko: {
+    "/tools/china-metro-maps": {
+      title: "중국 지하철 노선도 2026 HD (49개 도시)",
+      description:
+        "상하이·베이징·광저우·선전·청두·시안 등 중국 49개 도시 고화질(HD) 확대 지하철 노선도. 공항철도, 원화 환산 요금, 해외카드 태그 승차 여부를 한눈에 확인.",
+    },
+    "/guides/shopping-tax-refund": {
+      title: "중국 200위안 택스리펀 2026: 9% 즉시환급",
+      description:
+        "2026 중국 출국 택스리펀 완벽 정리: 최소 200위안부터 실수령 약 9% 환급, 알리페이 매장 즉시환급, 1만 위안 이하 무서류 세관 통과 + 무료 환급 계산기.",
+    },
+    "/tools/tax-refund-calculator": {
+      title: "중국 택스리펀 계산기 2026 (200위안·9% 환급)",
+      description:
+        "중국 쇼핑 금액(200위안 이상)을 입력하면 11% 부가세·2% 수수료·실수령 9% 환급액을 원화(KRW)로 즉시 계산합니다. 알리페이 즉시환급 조건 포함.",
+    },
+    "/guides/online-arrival-card": {
+      title: "중국 온라인 입국카드 2026｜며칠 전·작성법",
+      description:
+        "중국 공식 NIA 12367 온라인 입국카드 3분 작성법: 출발 24~72시간 전 추천(최대 3개월 전 가능), QR 스크린샷 오프라인 사용법과 출국 전 체크리스트.",
+    },
+    "/guides/bubble-tea-coffee": {
+      title: "중국 밀크티·커피 주문법 2026 + 중국어 카드",
+      description:
+        "루이싱커피·패왕차희·헤이티·미쉐빙청 주문 완벽 가이드: 당도·얼음 선택용 무료 전체화면 중국어 음료 주문 카드와 알리페이 미니프로그램 사용법.",
+    },
+  },
+  ja: {
+    "/metro/beijing": {
+      title: "北京地下鉄 路線図 2026 HD｜乗り方・クレカ決済",
+      description:
+        "2026年最新版・北京地下鉄全27路線の高画質(HD)路線図＆乗り方。海外Visa/Mastercardタッチ決済、首都・大興空港線の円換算運賃、故宮アクセスを解説。",
+    },
+    "/metro/shanghai": {
+      title: "上海地下鉄 路線図 2026 HD｜リニア・クレカ決済",
+      description:
+        "2026年最新版・上海地下鉄全20路線の高画質(HD)路線図＆乗り方。浦東空港リニア・2号線、海外クレカタッチ乗車、外灘・ディズニーへの最短ルートを解説。",
+    },
+    "/metro/shenzhen": {
+      title: "深セン地下鉄 路線図 2026 HD｜香港越境・乗り方",
+      description:
+        "2026年最新版・深セン地下鉄全17路線の高画質(HD)路線図＆乗り方。香港西九龍・羅湖・福田口岸の接続、華強北、宝安空港線、海外クレカタッチ対応を解説。",
+    },
+    "/guides/online-arrival-card": {
+      title: "中国オンライン入国カード 2026｜何日前から・手順",
+      description:
+        "中国公式NIA 12367オンライン入国カードの登録手順：出発24〜72時間前推奨（最大3か月前から可）、QRスクショのオフライン提示と出発前チェックリスト。",
+    },
+    "/tools/china-metro-maps": {
+      title: "中国地下鉄 路線図 2026 HD（全49都市・拡大可）",
+      description:
+        "上海・北京・深セン・広州・成都・西安など中国49都市の高画質(HD)地下鉄路線図。空港アクセス、日本円換算の運賃目安、海外クレカタッチ対応一覧付き。",
+    },
+    "/guides/shopping-tax-refund": {
+      title: "中国200元免税手続き 2026｜9%即時還付＆計算機",
+      description:
+        "2026年中国出国免税（タックスリファンド）完全ガイド：最低200元から手取り約9%還付、アリペイ店舗即時還付、1万元未満ペーパーレス手続き＋無料計算機。",
+    },
   },
 };

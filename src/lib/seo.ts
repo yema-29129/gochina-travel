@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { LANGS, Lang, L, OG_LOCALE, tx } from "./i18n";
 import { LAST_UPDATED, SITE } from "./site";
 import { getKeywordsForPath } from "./keywords";
-import { SEO_META_EN } from "./seo-meta-en";
+import { SEO_META_CJK, SEO_META_EN } from "./seo-meta-en";
 
 export const DEFAULT_OG_IMAGE = `${SITE.url}/og-default.png`;
 
@@ -140,11 +140,11 @@ export function buildMetadata(opts: {
   const { lang, path, title, description, image, type = "website" } = opts;
   const shouldNoindex = opts.noindex ?? !isPathIndexableForLang(lang, path);
   const cleanPath = path === "/" || path === "" ? "/" : path.replace(/\/+$/, "");
-  const enOverride = lang === "en" ? SEO_META_EN[cleanPath] : undefined;
-  const rawTitle = enOverride?.title ?? tx(title, lang);
-  const rawDesc = enOverride?.description ?? tx(description, lang);
-  const t = lang === "en" ? rawTitle : tightenCjkTitle(rawTitle, lang === "ko" ? 42 : 38);
-  const d = lang === "en" ? rawDesc : tightenCjkDesc(rawDesc, lang === "ko" ? 115 : 105, lang);
+  const override = lang === "en" ? SEO_META_EN[cleanPath] : SEO_META_CJK[lang]?.[cleanPath];
+  const rawTitle = override?.title ?? tx(title, lang);
+  const rawDesc = override?.description ?? tx(description, lang);
+  const t = lang === "en" || override?.title ? rawTitle : tightenCjkTitle(rawTitle, lang === "ko" ? 42 : 38);
+  const d = lang === "en" || override?.description ? rawDesc : tightenCjkDesc(rawDesc, lang === "ko" ? 115 : 105, lang);
   const resolvedImage = image || DEFAULT_OG_IMAGE;
   return {
     title: t,
@@ -225,7 +225,10 @@ export function organizationLd(lang?: Lang) {
   };
 }
 
-export function articleLd(lang: Lang, opts: { title: string; description: string; path: string; updated: string; image?: string }) {
+export function articleLd(
+  lang: Lang,
+  opts: { title: string; description: string; path: string; updated: string; published?: string; image?: string }
+) {
   return {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -234,7 +237,7 @@ export function articleLd(lang: Lang, opts: { title: string; description: string
     keywords: getKeywordsForPath(opts.path, lang).join(", "),
     inLanguage: lang === "zh" ? "zh-Hans" : lang,
     dateModified: opts.updated,
-    datePublished: opts.updated,
+    datePublished: opts.published ?? opts.updated,
     mainEntityOfPage: absUrl(lang, opts.path),
     image: [opts.image || DEFAULT_OG_IMAGE],
     author: { "@type": "Organization", "@id": `${SITE.url}/#organization`, name: SITE.name, url: SITE.url },

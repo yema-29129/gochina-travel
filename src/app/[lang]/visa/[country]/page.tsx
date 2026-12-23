@@ -163,7 +163,12 @@ export default async function CountryVisaPage({ params }: P) {
         title={title}
         subtitle={tx(spec.summary, lang)}
         crumbs={[{ path: "/visa", label: t.nav.visa }, { label: tx(spec.country, lang) }]}
-      />
+      >
+        <div className="mt-3 inline-flex items-center gap-1.5 text-xs font-medium text-emerald-700">
+          <CheckCircle2 className="h-3.5 w-3.5" />
+          <span>{tx(t4("Last verified:", "政策核验：", "最終確認日：", "최종 검증일:"), lang)} {LAST_UPDATED}</span>
+        </div>
+      </PageHeader>
 
       <div className="mx-auto max-w-4xl px-4 py-10 sm:px-6">
         <PreTripJourneyBar currentStep="visa" lang={lang} />

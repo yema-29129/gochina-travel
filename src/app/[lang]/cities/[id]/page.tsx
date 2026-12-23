@@ -16,7 +16,8 @@ import {
   Wallet,
 } from "lucide-react";
 import { href, isLang, LANGS, t4, tx } from "@/lib/i18n";
-import { absUrl, buildMetadata, breadcrumbLd, faqLd } from "@/lib/seo";
+import { absUrl, articleLd, buildMetadata, breadcrumbLd, faqLd } from "@/lib/seo";
+import { LAST_UPDATED } from "@/lib/site";
 import { CITIES, getCity } from "@/data/cities";
 import { getCityMetro, TRAIN_ROUTES } from "@/data/programmatic";
 import { UI } from "@/data/ui";
@@ -105,6 +106,14 @@ export default async function CityDetailPage({ params }: P) {
       <JsonLd
         data={[
           destinationLd,
+          articleLd(lang, {
+            title: `${cityName} Travel Guide (2026)`,
+            description: tx(city.summary, lang),
+            path: `/cities/${city.id}`,
+            updated: LAST_UPDATED,
+            published: "2026-01-15",
+            image: city.image,
+          }),
           breadcrumbLd(lang, [
             { name: t.home, path: "/" },
             { name: t.nav.cities, path: "/cities" },
@@ -141,6 +150,12 @@ export default async function CityDetailPage({ params }: P) {
             {lang === "en" && <span className="font-normal text-white/80">{city.zh}</span>}
           </h1>
           <p className="mt-3 max-w-3xl text-base text-slate-200 sm:text-lg">{tx(city.summary, lang)}</p>
+          <div className="mt-4 inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 text-xs font-medium text-emerald-300 backdrop-blur-xs">
+            <ShieldCheck className="h-3.5 w-3.5" />
+            <span>
+              {tx(t4("Last verified:", "政策与信息核验：", "最終確認日：", "최종 검증일:"), lang)} {LAST_UPDATED}
+            </span>
+          </div>
         </div>
       </div>
 

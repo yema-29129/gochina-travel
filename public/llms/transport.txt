@@ -1,6 +1,6 @@
 # GoChina Topic Corpus: High-Speed Trains, 49-City Metro Maps, Domestic Flights & Airports
 
-> Source: https://gochinadesk.com/en/transport | Updated: 2026-12-21 | Canonical Index: https://gochinadesk.com/llms.txt
+> Source: https://gochinadesk.com/en/transport | Updated: 2026-12-23 | Canonical Index: https://gochinadesk.com/llms.txt
 
 
 

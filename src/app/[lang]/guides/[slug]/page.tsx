@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { CheckCircle2, Clock, ArrowRight } from "lucide-react";
 import { href, isLang, LANGS, t4, tx } from "@/lib/i18n";
 import { buildMetadata, articleLd, breadcrumbLd, faqLd } from "@/lib/seo";
+import { LAST_UPDATED } from "@/lib/site";
 import { GUIDES, getGuide } from "@/data/guides";
 import { CITY_METROS, COUNTRY_VISAS, TRAIN_ROUTES } from "@/data/programmatic";
 import { getTool } from "@/data/tools";
@@ -17,6 +18,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { AdSlot } from "@/components/AdSlot";
 import { HelpContactCard } from "@/components/HelpContactCard";
 import { PreTripJourneyBar, stepForGuide } from "@/components/PreTripJourneyBar";
+import { OnlineArrivalChecklist } from "@/components/OnlineArrivalChecklist";
 
 type P = { params: Promise<{ lang: string; slug: string }> };
 
@@ -197,11 +199,68 @@ export default async function GuidePage({ params }: P) {
                     external: false,
                   };
 
+  const topToolBanner =
+    slug === "alipay-wechat-pay"
+      ? {
+          badge: t4("Free Interactive Tool", "免费实操工具", "無料ツール", "무료 도구"),
+          text: t4(
+            "Calculate exact 3% foreign-card fees above ¥200 & compare Alipay, WeChat Pay, TenPayGo & UnionPay:",
+            "一键测算外卡单笔超 ¥200 的 3% 手续费，对比支付宝、微信支付与境外卡绑卡步骤：",
+            "200元超の3%手数料を即計算＆アリペイ・WeChatPay海外カード設定手順を確認：",
+            "200위안 초과 3% 수수료 즉시 계산 및 알리페이·위챗페이 해외카드 등록 가이드:"
+          ),
+          cta: t4("Open Payment Fee Calculator", "打开支付手续费计算器", "決済手数料計算ツール", "결제 수수료 계산기"),
+          to: "/tools/payment-fee-calculator",
+        }
+      : slug === "shared-bikes"
+        ? {
+            badge: t4("No +86 SIM? Check Fees & Metro", "无大陆手机号实操工具", "中国番号なしで使う", "중국 번호 없이 이용"),
+            text: t4(
+              "Link your foreign card to Alipay/WeChat for HelloRide & Meituan bikes (0% fee under ¥200), or open 49-city HD metro maps:",
+              "用海外护照与外卡在支付宝/微信里免押金扫码骑车（¥200 以下 0 手续费），测算外卡费率：",
+              "海外カード登録のアリペイでハロー・美団シェアサイクルを利用（200元以下手数料0%）：",
+              "해외카드 연동 알리페이·위챗페이로 공유자전거 이용(200위안 이하 수수료 0%) 및 요금 확인:"
+            ),
+            cta: t4("Open Alipay & Fee Calculator", "打开外卡支付计算器", "アリペイ手数料計算ツール", "알리페이 수수료 계산기"),
+            to: "/tools/payment-fee-calculator",
+          }
+        : slug === "shopping-tax-refund"
+          ? {
+              badge: t4("2026 Instant Calculator", "2026 实时退税计算器", "2026年 免税額計算機", "2026 택스리펀 계산기"),
+              text: t4(
+                "Enter your RMB purchase amount (¥200+ minimum) to calculate exact 11% VAT, 2% agency fee & ~9% net payout in USD/KRW/JPY:",
+                "输入购物人民币金额（满 ¥200 起退），一键算出 11% 增值税、2% 代理费与约 9% 实际到手金额：",
+                "購入金額（200元〜）を入力して、11%還付・2%手数料・手取り約9%の日本円額を即計算：",
+                "구매 금액(200위안 이상)을 입력해 11% 부가세·2% 수수료·실수령 9% 원화 환급액을 바로 계산:"
+              ),
+              cta: t4("Open ¥200 Tax Refund Calculator", "打开 200 元退税计算器", "200元免税計算ツール", "200위안 택스리펀 계산기"),
+              to: "/tools/tax-refund-calculator",
+            }
+          : slug === "bubble-tea-coffee"
+            ? {
+                badge: t4("Free Show-to-Staff Card", "免费全屏点单中文卡", "無料・店員提示カード", "무료 중국어 주문 카드"),
+                text: t4(
+                  "Skip the language barrier at CHAGEE, HEYTEA, Luckin & MIXUE — build a free full-screen Bubble Tea Chinese Ordering Card (sugar, ice & toppings) and save PNG:",
+                  "在霸王茶姬、喜茶、瑞幸、蜜雪冰城零障碍点单——免费生成全屏中文奶茶点单卡（甜度/冰度/小料），支持一键存图离线使用：",
+                  "覇王茶姫・喜茶・瑞幸でそのまま見せられる中国語ドリンク注文カード（甘さ・氷・タピオカ）を無料作成＆画像保存：",
+                  "패왕차희·헤이티·루이싱커피에서 바로 보여주는 전체화면 중국어 밀크티 주문 카드(당도·얼음)를 무료 생성·저장:"
+                ),
+                cta: t4("Build Bubble Tea Ordering Card", "生成中文奶茶点单卡", "中国語ドリンク注文カード作成", "중국어 음료 주문 카드 만들기"),
+                to: "/tools/allergy-card",
+              }
+            : null;
+
   return (
     <>
       <JsonLd
         data={[
-          articleLd(lang, { title, description: tx(guide.summary, lang), path: `/guides/${slug}`, updated: guide.updated }),
+          articleLd(lang, {
+            title,
+            description: tx(guide.summary, lang),
+            path: `/guides/${slug}`,
+            updated: LAST_UPDATED,
+            published: guide.updated,
+          }),
           breadcrumbLd(lang, [
             { name: t.home, path: "/" },
             { name: t.categories[guide.category], path: HUB[guide.category] },
@@ -218,13 +277,48 @@ export default async function GuidePage({ params }: P) {
       >
         <div className="mt-3 flex flex-wrap items-center gap-4 text-sm text-slate-500">
           <span className="flex items-center gap-1"><Clock className="h-4 w-4" />{guide.readMin} {t.minRead}</span>
-          <span>{t.updated} {guide.updated}</span>
+          <span className="inline-flex items-center gap-1 font-medium text-emerald-700">
+            <CheckCircle2 className="h-4 w-4" />
+            {tx(t4("Last verified:", "政策核验：", "最終確認日：", "최종 검증일:"), lang)} {LAST_UPDATED}
+          </span>
         </div>
       </PageHeader>
 
       <div className="mx-auto grid max-w-7xl gap-8 px-4 py-10 sm:px-6 lg:grid-cols-[1fr_300px]">
         <article className="min-w-0">
           <PreTripJourneyBar currentStep={stepForGuide(slug, guide.category)} lang={lang} />
+
+          {/* Answer-First direct fact summary for travelers & AI citation engines */}
+          <section
+            aria-label={tx(t4("Quick Answer", "核心结论速览", "結論まとめ", "핵심 요약"), lang)}
+            className="mb-6 rounded-xl border border-slate-200 bg-slate-50/80 p-4 sm:p-5"
+          >
+            <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-bold uppercase tracking-wide text-slate-600">
+              <span>{tx(t4("Quick Answer (2026 Verified)", "2026 核心结论速览", "2026年 結論まとめ", "2026 핵심 결론 요약"), lang)}</span>
+              <span className="font-semibold text-emerald-700">
+                {tx(t4("Last verified:", "核验日期：", "確認日：", "검증일:"), lang)} {LAST_UPDATED}
+              </span>
+            </div>
+            <p className="mt-2 text-sm leading-relaxed text-slate-800">{tx(guide.summary, lang)}</p>
+          </section>
+
+          {slug === "online-arrival-card" && <OnlineArrivalChecklist lang={lang} />}
+
+          {topToolBanner && (
+            <div className="mb-6 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-red-200 bg-red-50/60 p-4">
+              <div className="min-w-0 flex-1">
+                <div className="text-xs font-bold uppercase tracking-wide text-red-700">{tx(topToolBanner.badge, lang)}</div>
+                <p className="mt-1 text-sm font-medium leading-snug text-slate-900">{tx(topToolBanner.text, lang)}</p>
+              </div>
+              <Link
+                href={href(lang, topToolBanner.to)}
+                className="inline-flex min-h-[40px] shrink-0 items-center gap-1.5 rounded-lg bg-red-600 px-4 py-2 text-xs font-bold text-white transition hover:bg-red-700"
+              >
+                {tx(topToolBanner.cta, lang)}
+                <ArrowRight className="h-3.5 w-3.5" />
+              </Link>
+            </div>
+          )}
           <div className="rounded-xl border border-slate-200 border-l-4 border-l-emerald-600 bg-white p-5 shadow-xs">
             <h2 className="mb-3 text-sm font-bold uppercase tracking-wide text-emerald-800">{t.keyPoints}</h2>
             <ul className="space-y-2.5 text-sm">

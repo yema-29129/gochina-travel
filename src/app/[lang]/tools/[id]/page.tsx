@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, CheckCircle2, ExternalLink } from "lucide-react";
 import { href, isLang, LANGS, t4, tx } from "@/lib/i18n";
-import { absUrl, buildMetadata, breadcrumbLd, faqLd } from "@/lib/seo";
+import { absUrl, buildMetadata, breadcrumbLd, DEFAULT_OG_IMAGE, faqLd } from "@/lib/seo";
 import { LAST_UPDATED, SITE } from "@/lib/site";
 import { TOOLS, getTool } from "@/data/tools";
 import { TOOL_GEO } from "@/data/tool-geo";
@@ -53,12 +53,19 @@ export default async function ToolPage({ params }: P) {
             description: tx(tool.desc, lang),
             url: absUrl(lang, `/tools/${id}`),
             applicationCategory: "TravelApplication",
-            operatingSystem: "Any (web browser)",
+            operatingSystem: "Web",
             isAccessibleForFree: true,
             inLanguage: lang === "zh" ? "zh-Hans" : lang,
             dateModified: LAST_UPDATED,
-            author: { "@type": "Organization", name: SITE.name, url: SITE.url },
-            publisher: { "@type": "Organization", name: SITE.name, url: SITE.url },
+            image: DEFAULT_OG_IMAGE,
+            author: { "@type": "Organization", "@id": `${SITE.url}/#organization`, name: SITE.name, url: SITE.url },
+            publisher: {
+              "@type": "Organization",
+              "@id": `${SITE.url}/#organization`,
+              name: SITE.name,
+              url: SITE.url,
+              logo: { "@type": "ImageObject", url: `${SITE.url}/icon.svg` },
+            },
             offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
           },
           breadcrumbLd(lang, [

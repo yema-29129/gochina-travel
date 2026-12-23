@@ -4,7 +4,7 @@
 
 > Source: GoChina (https://gochinadesk.com)
 
-> Updated: 2026-12-21
+> Updated: 2026-12-23
 
 > Languages: English (/en), Chinese (/zh), Japanese (/ja), Korean (/ko)
 
@@ -91,7 +91,7 @@
 
 
 
-## 2. Core Visa & Entry Matrices (2026-12-21)
+## 2. Core Visa & Entry Matrices (2026-12-23)
 
 - **30-Day Unilateral Visa-Free (50 countries)**: 49 trial countries officially extended through 24:00 on December 31, 2028 per MFA notice (https://cs.mfa.gov.cn/zyxx/202612/t20261201_12070696.html), plus Brunei's standing unilateral 30-day policy.
 

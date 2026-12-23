@@ -1,6 +1,6 @@
 # GoChina Topic Corpus: 12 City Guides, Food, Shopping & Business Expat Playbooks
 
-> Source: https://gochinadesk.com/en/cities | Updated: 2026-12-21 | Canonical Index: https://gochinadesk.com/llms.txt
+> Source: https://gochinadesk.com/en/cities | Updated: 2026-12-23 | Canonical Index: https://gochinadesk.com/llms.txt
 
 
 
