@@ -243,7 +243,7 @@ export function MapDeviceSwitcher({ lang }: { lang: Lang }) {
                 <ExternalLink className="h-3.5 w-3.5" />
               </a>
               <a
-                href="https://apps.apple.com/app/id461703208"
+                href="https://apps.apple.com/us/app/id461703208"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-xs font-semibold text-slate-700 transition hover:bg-slate-50"
@@ -556,7 +556,7 @@ export function DidiTimelineMockup({ lang }: { lang: Lang }) {
 
         <div className="mt-4 flex flex-wrap items-center gap-2">
           <a
-            href="https://apps.apple.com/app/id333206289"
+            href="https://apps.apple.com/us/app/alipay-simplify-your-life/id333206289"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 rounded-lg bg-[#1677FF] px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-[#0958D9]"

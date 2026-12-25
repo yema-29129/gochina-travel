@@ -167,15 +167,19 @@ export default async function PolicyUpdateDetailPage({ params }: P) {
             <span className="font-semibold text-slate-700">
               {tx(t4("Official Source:", "官方原文来源：", "公式発表ソース：", "공식 발표 출처:"), lang)}
             </span>
-            <a
-              href={update.sourceUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 font-semibold text-red-700 underline underline-offset-2 hover:text-red-800"
-            >
-              <span>{tx(update.sourceName, lang)}</span>
-              <span>↗</span>
-            </a>
+            {update.sourceUrl ? (
+              <a
+                href={update.sourceUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 font-semibold text-red-700 underline underline-offset-2 hover:text-red-800"
+              >
+                <span>{tx(update.sourceName, lang)}</span>
+                <span>↗</span>
+              </a>
+            ) : (
+              <span className="font-semibold text-slate-800">{tx(update.sourceName, lang)}</span>
+            )}
           </div>
         </section>
 

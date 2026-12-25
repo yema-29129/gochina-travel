@@ -296,10 +296,10 @@ const guide: Guide = {
               "2단계 · 아포스티유 발급: 섭외공증서를 중국 외교부 또는 지정 지방 외사판공실(기관 명단: cs.mfa.gov.cn/sljg/202609/t20260916_12023732.html)에 신청합니다. 헤이그 협약국 제출용은 여기서 완료되며, 비협약국 제출용은 주중 해당국 대사관 인증을 추가합니다."
             ),
             t4(
-              "Step 3 — Use Official Online Portals (e-Apostille & Verification): Apply online for eligible Chinese electronic Apostilles at https://consular.mfa.gov.cn/APOSTILLE/ , and verify any Chinese Apostille or consular legalisation sticker anytime at https://consular.mfa.gov.cn/VERIFY/#/hcRzYyAdSgcx .",
-              "第 3 步 · 善用官方电子平台与在线核验：符合条件的中国电子附加证明书可直接登录外交部在线申办平台（https://consular.mfa.gov.cn/APOSTILLE/）；拿到证书后，收文方或本人可随时在官方核查系统（https://consular.mfa.gov.cn/VERIFY/#/hcRzYyAdSgcx）扫码/输号验证真伪。",
-              "ステップ3・公式オンライン申請＆真偽照会：電子アポスティーユ（e-Apostille）オンライン申請は https://consular.mfa.gov.cn/APOSTILLE/ 、中国発行アポスティーユ・領事認証の真偽照会は https://consular.mfa.gov.cn/VERIFY/#/hcRzYyAdSgcx でいつでも確認できます。",
-              "3단계 · 공식 온라인 신청 및 진위 검증: 전자 아포스티유(e-Apostille) 온라인 신청은 https://consular.mfa.gov.cn/APOSTILLE/ 에서, 발급된 증명서의 온라인 진위 확인은 https://consular.mfa.gov.cn/VERIFY/#/hcRzYyAdSgcx 에서 바로 가능합니다."
+              "Step 3 — Use Official Online Portals (e-Apostille & Verification): Apply online for eligible Chinese electronic Apostilles at consular.mfa.gov.cn/APOSTILLE/ , and verify any Chinese Apostille or consular legalisation sticker anytime at consular.mfa.gov.cn/VERIFY/ .",
+              "第 3 步 · 善用官方电子平台与在线核验：符合条件的中国电子附加证明书可直接登录外交部在线申办平台（consular.mfa.gov.cn/APOSTILLE/）；拿到证书后，收文方或本人可随时在官方核查系统（consular.mfa.gov.cn/VERIFY/）扫码/输号验证真伪。",
+              "ステップ3・公式オンライン申請＆真偽照会：電子アポスティーユ（e-Apostille）オンライン申請は consular.mfa.gov.cn/APOSTILLE/ 、中国発行アポスティーユ・領事認証の真偽照会は consular.mfa.gov.cn/VERIFY/ でいつでも確認できます。",
+              "3단계 · 공식 온라인 신청 및 진위 검증: 전자 아포스티유(e-Apostille) 온라인 신청은 consular.mfa.gov.cn/APOSTILLE/ 에서, 발급된 증명서의 온라인 진위 확인은 consular.mfa.gov.cn/VERIFY/ 에서 바로 가능합니다."
             ),
           ],
         },
@@ -394,10 +394,10 @@ const guide: Guide = {
         "중국이 발급한 아포스티유·영사확인서의 진위는 어떻게 확인하나요?"
       ),
       a: t4(
-        "Use China MFA's official Legalization/Apostille Verification System at https://consular.mfa.gov.cn/VERIFY/#/hcRzYyAdSgcx (or scan the QR code on the certificate). Enter the Apostille/legalisation number and issue date to verify instantly.",
-        "打开中国外交部官方「领事认证/附加证明书在线核查系统」（https://consular.mfa.gov.cn/VERIFY/#/hcRzYyAdSgcx），或直接扫描证书上的防伪二维码，输入编号和签发日期即可即时核验。",
-        "中国外交部の公式オンライン照会システム（https://consular.mfa.gov.cn/VERIFY/#/hcRzYyAdSgcx）にアクセスするか、証明書上のQRコードをスキャンして番号と発行日を入力すれば即座に確認できます。",
-        "중국 외교부 공식 온라인 진위 확인 시스템(https://consular.mfa.gov.cn/VERIFY/#/hcRzYyAdSgcx)에 접속하거나 증명서의 QR코드를 스캔해 번호와 발급일을 입력하면 즉시 확인할 수 있습니다."
+        "Use China MFA's official Legalization/Apostille Verification System at consular.mfa.gov.cn/VERIFY/ (or scan the QR code on the certificate). Enter the Apostille/legalisation number and issue date to verify instantly.",
+        "打开中国外交部官方「领事认证/附加证明书在线核查系统」（consular.mfa.gov.cn/VERIFY/），或直接扫描证书上的防伪二维码，输入编号和签发日期即可即时核验。",
+        "中国外交部の公式オンライン照会システム（consular.mfa.gov.cn/VERIFY/）にアクセスするか、証明書上のQRコードをスキャンして番号と発行日を入力すれば即座に確認できます。",
+        "중국 외교부 공식 온라인 진위 확인 시스템(consular.mfa.gov.cn/VERIFY/)에 접속하거나 증명서의 QR코드를 스캔해 번호와 발급일을 입력하면 즉시 확인할 수 있습니다."
       ),
     },
     {
@@ -422,10 +422,10 @@ const guide: Guide = {
         "중국에서도 전자 아포스티유(e-Apostille) 온라인 신청이 가능한가요?"
       ),
       a: t4(
-        "Yes! China MFA operates the official e-Apostille Online Application Platform at https://consular.mfa.gov.cn/APOSTILLE/ for eligible electronic public documents issued in China (such as CCPIT commercial certificates and participating notary e-certificates).",
-        "支持！中国外交部已上线官方「电子附加证明书在线申办平台」（https://consular.mfa.gov.cn/APOSTILLE/），支持符合条件的中国电子公文书（如贸促会电子商事证明、联网公证电子书等）全程线上办理。",
-        "はい！中国外交部の公式プラットフォーム（https://consular.mfa.gov.cn/APOSTILLE/）から、対象となる中国の電子公文書（CCPIT商業証明や対応公証所の電子証明書等）をオンラインで申請できます。",
-        "네! 중국 외교부 공식 전자 아포스티유 신청 플랫폼(https://consular.mfa.gov.cn/APOSTILLE/)에서 지원 대상 중국 전자 공문서(CCPIT 상업증명서·연계 공증 전자서류 등)를 온라인으로 신청할 수 있습니다."
+        "Yes! China MFA operates the official e-Apostille Online Application Platform at consular.mfa.gov.cn/APOSTILLE/ for eligible electronic public documents issued in China (such as CCPIT commercial certificates and participating notary e-certificates).",
+        "支持！中国外交部已上线官方「电子附加证明书在线申办平台」（consular.mfa.gov.cn/APOSTILLE/），支持符合条件的中国电子公文书（如贸促会电子商事证明、联网公证电子书等）全程线上办理。",
+        "はい！中国外交部の公式プラットフォーム（consular.mfa.gov.cn/APOSTILLE/）から、対象となる中国の電子公文書（CCPIT商業証明や対応公証所の電子証明書等）をオンラインで申請できます。",
+        "네! 중국 외교부 공식 전자 아포스티유 신청 플랫폼(consular.mfa.gov.cn/APOSTILLE/)에서 지원 대상 중국 전자 공문서(CCPIT 상업증명서·연계 공증 전자서류 등)를 온라인으로 신청할 수 있습니다."
       ),
     },
   ],

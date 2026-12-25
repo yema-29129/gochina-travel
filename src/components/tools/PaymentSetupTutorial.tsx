@@ -64,7 +64,7 @@ const APPS: AppGuide[] = [
     ),
     badge: t4("#1 Must-Have", "首选必装", "最優先・必携", "1순위 필수"),
     badgeCls: "bg-blue-100 text-blue-700",
-    iosUrl: "https://apps.apple.com/app/alipay-simplify-your-life/id333206289",
+    iosUrl: "https://apps.apple.com/us/app/alipay-simplify-your-life/id333206289",
     androidUrl: "https://play.google.com/store/apps/details?id=com.eg.android.AlipayGphone",
     developer: "Alipay (Hangzhou) Information Technology Co., Ltd.",
     pros: [
@@ -188,7 +188,7 @@ const APPS: AppGuide[] = [
     ),
     badge: t4("Essential Backup", "必备 + 点餐", "必須サブ・注文用", "필수 보조 + 주문"),
     badgeCls: "bg-emerald-100 text-emerald-700",
-    iosUrl: "https://apps.apple.com/app/wechat/id414478124",
+    iosUrl: "https://apps.apple.com/us/app/wechat/id414478124",
     androidUrl: "https://play.google.com/store/apps/details?id=com.tencent.mm",
     developer: "WeChat International Pte. Ltd.",
     pros: [

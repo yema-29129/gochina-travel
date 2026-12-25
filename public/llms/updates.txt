@@ -27,7 +27,7 @@
 ## 2026-12-15 — CAAC 2027 Power Bank Rule Upgrade (Dec 2026 Update): International Outbound Flights, Total In-Flight Ban & GB 47372-2026
 - Canonical URL: https://gochinadesk.com/en/updates/china-domestic-flight-ccc-powerbank-rule
 - Languages: https://gochinadesk.com/en/updates/china-domestic-flight-ccc-powerbank-rule | https://gochinadesk.com/zh/updates/china-domestic-flight-ccc-powerbank-rule | https://gochinadesk.com/ja/updates/china-domestic-flight-ccc-powerbank-rule | https://gochinadesk.com/ko/updates/china-domestic-flight-ccc-powerbank-rule
-- Official Source: Civil Aviation Administration of China (CAAC) — Dec 2026 Draft & Active Rules (https://www.caac.gov.cn/)
+- Official Source: Civil Aviation Administration of China (CAAC) — Dec 2026 Draft & Active Rules (undefined)
 - Bottom Line: BREAKING (Dec 2026 CAAC Draft): Strict 3C checks proposed to expand to ALL international flights departing China + total in-flight ban + 2027 GB 47372-2026 standard. Current domestic CCC ban & 100Wh/2-unit limit remain strictly enforced.
 - Key Changes:
   - Dec 11, 2026 CAAC Draft Upgrade (Public Comment through Dec 24, 2026): China's Civil Aviation Administration released a comprehensive draft revision to passenger power bank rules. While social-media rumors circulate a 'Jan 1, 2027' effective date, the draft leaves the exact 2027 enforcement date ('2027-XX-XX') to the final official notice—yet travelers flying in early 2027 should prepare for stricter airport checks immediately.
@@ -167,4 +167,4 @@
   3. Review China's Entry & Exit Laws Guide (24h police registration, ¥500/day overstay rule, carrying your passport) and Business Expat First-30-Day Playbook before arrival.
 - FAQs:
   - **Q: Do tourists entering China visa-free need an Apostille?** — No. Apostilles and consular legalisation are only for submitting official civil, academic, criminal-record, or legal documents (e.g., work permits, marriage registration, property POAs) to authorities in China.
-  - **Q: Where is China's official online verification system for Apostilles?** — Use the official MFA Legalization/Apostille Verification System at https://consular.mfa.gov.cn/VERIFY/#/hcRzYyAdSgcx (and apply for Chinese e-Apostilles at https://consular.mfa.gov.cn/APOSTILLE/).
+  - **Q: Where is China's official online verification system for Apostilles?** — Use the official MFA Legalization/Apostille Verification System at consular.mfa.gov.cn/VERIFY/ (and apply for Chinese e-Apostilles at consular.mfa.gov.cn/APOSTILLE/).

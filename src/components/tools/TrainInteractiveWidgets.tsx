@@ -313,7 +313,7 @@ export function Railway12306Tutorial({ lang }: { lang: Lang }) {
         </div>
         <div className="flex shrink-0 flex-wrap gap-2">
           <a
-            href="https://apps.apple.com/app/railway-12306/id564818797"
+            href="https://apps.apple.com/us/app/railway-12306/id564818797"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 rounded-lg bg-slate-900 px-3.5 py-2 text-xs font-semibold text-white hover:bg-slate-700"

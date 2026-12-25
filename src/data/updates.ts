@@ -16,7 +16,7 @@ export interface PolicyUpdate {
   tag: L;
   tagTone: "red" | "blue" | "emerald" | "amber" | "violet" | "sky";
   sourceName: L;
-  sourceUrl: string;
+  sourceUrl?: string;
   journeyStep: JourneyStep;
   title: L;
   seoTitle: L;
@@ -885,7 +885,6 @@ export const POLICY_UPDATES: PolicyUpdate[] = [
       "中国民用航空局（CAAC）2026年12月最新改正案＆現行ルール",
       "중국 민용항공국(CAAC) 2026년 12월 최신 개정안 및 현행 규정"
     ),
-    sourceUrl: "https://www.caac.gov.cn/",
     journeyStep: "transport",
     title: t4(
       "CAAC 2027 Power Bank Rule Upgrade (Dec 2026 Update): International Outbound Flights, Total In-Flight Ban & GB 47372-2026",
@@ -1150,10 +1149,10 @@ export const POLICY_UPDATES: PolicyUpdate[] = [
           "중국 발급 아포스티유·영사확인서 온라인 진위 확인 사이트는 어디인가요?"
         ),
         a: t4(
-          "Use the official MFA Legalization/Apostille Verification System at https://consular.mfa.gov.cn/VERIFY/#/hcRzYyAdSgcx (and apply for Chinese e-Apostilles at https://consular.mfa.gov.cn/APOSTILLE/).",
-          "请访问中国外交部官方「领事认证/附加证明书在线核查系统」：https://consular.mfa.gov.cn/VERIFY/#/hcRzYyAdSgcx（电子附加证明书在线申办入口：https://consular.mfa.gov.cn/APOSTILLE/）。",
-          "中国外交部公式オンライン照会システム（https://consular.mfa.gov.cn/VERIFY/#/hcRzYyAdSgcx）から確認できます（電子申請は https://consular.mfa.gov.cn/APOSTILLE/）。",
-          "중국 외교부 공식 진위 확인 시스템(https://consular.mfa.gov.cn/VERIFY/#/hcRzYyAdSgcx)에서 확인하실 수 있습니다(전자 신청은 https://consular.mfa.gov.cn/APOSTILLE/)."
+          "Use the official MFA Legalization/Apostille Verification System at consular.mfa.gov.cn/VERIFY/ (and apply for Chinese e-Apostilles at consular.mfa.gov.cn/APOSTILLE/).",
+          "请访问中国外交部官方「领事认证/附加证明书在线核查系统」：consular.mfa.gov.cn/VERIFY/（电子附加证明书在线申办入口：consular.mfa.gov.cn/APOSTILLE/）。",
+          "中国外交部公式オンライン照会システム（consular.mfa.gov.cn/VERIFY/）から確認できます（電子申請は consular.mfa.gov.cn/APOSTILLE/）。",
+          "중국 외교부 공식 진위 확인 시스템(consular.mfa.gov.cn/VERIFY/)에서 확인하실 수 있습니다(전자 신청은 consular.mfa.gov.cn/APOSTILLE/)."
         ),
       },
     ],

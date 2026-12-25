@@ -332,7 +332,6 @@ export const TOOL_GEO: Record<ToolId, ToolGeoMeta> = {
       "중국 국내선 항공 보안검색에서는 타원형 중국 CCC 인증 마크와 100Wh 이하(3.7V 기준 약 27,000mAh) 표기가 필수이며 기내 수하물로만 반입 가능합니다. 한국 KC 인증만 있는 보조배터리는 국제선 입국 및 고속철도는 가능하지만 중국 국내선에서는 압수됩니다."
     ),
     sourceLabel: t4("Civil Aviation Administration of China (CAAC)", "中国民用航空局 (CAAC)", "中国民用航空局 (CAAC)", "중국 민용항공국 (CAAC)"),
-    sourceUrl: "https://www.caac.gov.cn/",
     faq: [
       {
         q: t4(

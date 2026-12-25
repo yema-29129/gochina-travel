@@ -142,13 +142,13 @@ export default async function PrivacyPage({ params }: P) {
             </li>
             <li>
               <a
-                href="https://adssettings.google.com"
+                href="https://policies.google.com/technologies/ads"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-medium text-red-700 underline underline-offset-2 hover:text-red-800"
               >
                 {tx(
-                  t4("Google Ads Settings (Opt out of personalized ads)", "Google 广告设置（管理或退出个性化广告）", "Google 広告設定（パーソナライズ広告の管理・無効化）", "Google 광고 설정 (맞춤형 광고 관리 및 해제)"),
+                  t4("Google Advertising Privacy & Opt-Out Controls", "Google 广告隐私政策与个性化广告退出指南", "Google 広告プライバシー・パーソナライズ広告の管理", "Google 광고 개인정보 보호 및 맞춤형 광고 관리"),
                   lang
                 )}
               </a>

@@ -17,7 +17,7 @@ export interface SerializedUpdate {
   summary: string;
   impact: string;
   sourceName: string;
-  sourceUrl: string;
+  sourceUrl?: string;
 }
 
 const TAG_STYLES: Record<PolicyUpdate["tagTone"], string> = {
@@ -166,17 +166,23 @@ export function UpdatesFeedClient({ lang, items }: { lang: Lang; items: Serializ
                 </h2>
                 <p className="mt-1 line-clamp-2 text-sm text-slate-600">{item.impact}</p>
                 <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs">
-                  <a
-                    href={item.sourceUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1 font-medium text-slate-500 hover:text-slate-900 hover:underline"
-                  >
-                    <span>
+                  {item.sourceUrl ? (
+                    <a
+                      href={item.sourceUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 font-medium text-slate-500 hover:text-slate-900 hover:underline"
+                    >
+                      <span>
+                        {sourceLabel}: {item.sourceName}
+                      </span>
+                      <ExternalLink className="h-3 w-3" />
+                    </a>
+                  ) : (
+                    <span className="font-medium text-slate-500">
                       {sourceLabel}: {item.sourceName}
                     </span>
-                    <ExternalLink className="h-3 w-3" />
-                  </a>
+                  )}
                 </div>
               </div>
 
