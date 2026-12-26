@@ -400,7 +400,7 @@
   - Q: Can foreigners book China trains online? -> Yes. Use the Railway 12306 English app or Trip.com with your passport. Enter your name exactly as in your passport. Tickets open 15 days ahead.
 
 ### Getting Around Chinese Cities: Maps, Subways & DiDi Without Speaking Mandarin
-- URL: https://gochinadesk.com/en/guides/metro-didi-maps (Updated 2026-12-20, Category: transport)
+- URL: https://gochinadesk.com/en/guides/metro-didi-maps (Updated 2026-12-26, Category: transport)
 - Summary: Why Google Maps fails in China and what works instead: Apple Maps & AMap Global in English, DiDi China inside Alipay, and contactless subway tap.
   - Forget Google Maps: Due to China's coordinate offset (GCJ-02), Google pins shift by 100–500 m (0.1–0.3 miles) and miss new subway lines. Use Apple Maps on iPhone or AMap Global on Android.
   - Skip Uber — Use DiDi inside Alipay: Open DiDi Travel right inside Alipay for 100% English search, upfront pricing (~$2.50–$8.00 / ¥18–58), and auto-translated driver chat — no +86 number required.
@@ -420,14 +420,14 @@
   - Q: Where can I buy a CCC power bank in China and how much is it? -> Any Xiaomi Store (小米之家) in major malls or JD convenience stores, for ¥79–¥129 (~$11–$18 USD).
 
 ### Where to Land in China: Top 12 International Airports & Layover Trap Guide
-- URL: https://gochinadesk.com/en/guides/airports (Updated 2026-12-01, Category: transport)
+- URL: https://gochinadesk.com/en/guides/airports (Updated 2026-12-26, Category: transport)
 - Summary: Deciding where to land in China? Compare China's 12 main arrival airports (Shanghai PVG, Beijing PEK/PKX, Guangzhou CAN, Chengdu TFU, Hong Kong HKG): exact CNY/USD downtown transit, 24/7 foreigner desks & dual-airport layover minimums.
   - Tap Foreign Visa/Mastercard at Airport Trains: Shanghai Maglev (¥40 / ~$5.50), Beijing Capital Express (¥25 / ~$3.50) & Daxing Express (¥35 / ~$4.90) accept contactless cards directly at the gate.
   - 24/7 Foreigner Service Desks: PVG (T1/T2), PEK (T2/T3) and CAN (T2) have One-Stop Visitor Desks right opposite international arrivals to help set up Alipay, SIMs & transit cards.
   - Dual-Airport Layover Traps: Shanghai PVG↔SHA (60 km / 37 mi) needs ≥4.5–5h, Chengdu TFU↔CTU (70 km / 43 mi) needs ≥5–5.5h, and Beijing PKX↔PEK (85 km / 53 mi) needs ≥6h.
   - Hong Kong (HKG) Money-Saving Shortcut: Fly into HKG → take the 30-min airside ferry to Shenzhen Shekou or the 14-min West Kowloon bullet train to Futian — both support 30-day visa-free & 240h transit!
+  - Q: Does Priority Pass work at Chinese domestic and international airport terminals? -> Yes — Priority Pass covers dozens of both domestic and international lounges across Shanghai (PVG/SHA), Beijing (PEK/PKX), Guangzhou (CAN), Shenzhen (SZX), Chengdu (TFU/CTU), Chongqing (CKG), and Wuhan (WUH). Always double-check your exact terminal and domestic vs. international zone in the Priority Pass app.
   - Q: Can I tap my foreign Visa or Mastercard on airport trains in China? -> Yes — Shanghai's Maglev, Beijing Capital Airport Express (PEK), Daxing Airport Express (PKX) and Chengdu Airport Express all accept contactless foreign Visa/Mastercard directly at the turnstiles.
-  - Q: How long do I need to transfer between Shanghai Pudong (PVG) and Hongqiao (SHA)? -> Leave at least 4.5–5 hours (they are 60 km / 37 miles apart). Under 3.5 hours is a red-zone missed flight risk once you include immigration, baggage, the 40-min Airport Link Line, and counter check-in cutoffs.
 
 ### How to Rent Shared Bikes in China (HelloRide, Meituan & Qingju)
 - URL: https://gochinadesk.com/en/guides/shared-bikes (Updated 2026-12-15, Category: transport)
@@ -480,7 +480,7 @@
   - Q: Does '去冰' (No Ice) mean the drink is warm? -> No. 去冰 means no ice cubes in the cup, but the drink is still served chilled. If you want unchilled room temperature, choose 常温.
 
 ### Food Delivery Without a +86 Number & Luggage Shipping in China
-- URL: https://gochinadesk.com/en/guides/food-delivery-luggage (Updated 2026-12-01, Category: food)
+- URL: https://gochinadesk.com/en/guides/food-delivery-luggage (Updated 2026-12-26, Category: food)
 - Summary: 3 ways foreigners can order late-night food delivery without a +86 phone number, plus same-city and ¥50–90 inter-city SF Express luggage delivery.
   - For quick late-night food, 24-hour 7-Eleven, FamilyMart (全家) and Lawson (罗森) sell hot oden, heated bento boxes and snacks on almost every block.
   - No +86 number? Use Sherpa's (English app in Shanghai/Beijing/Suzhou/Hangzhou), ask your hotel front desk to order on Meituan, or use Ele.me inside Alipay with a Chinese no-call note.

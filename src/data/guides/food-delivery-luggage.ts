@@ -23,7 +23,7 @@ const guide: Guide = {
     "中国の+86携帯番号がなくても夜食デリバリーを頼める3つの方法と、市内2〜4時間配送・都市間50〜90元の順豊（SF Express）手荷物配送の裏ワザを紹介。",
     "+86 중국 전화번호 없이도 야식 배달을 시킬 수 있는 3가지 방법과 시내 2~4시간 당일 짐 배송, 50~90위안 순펑 타도시 캐리어 택배 꿀팁을 정리했습니다."
   ),
-  updated: "2026-12-01",
+  updated: "2026-12-26",
   readMin: 6,
   keyPoints: [
     t4(
@@ -106,6 +106,23 @@ const guide: Guide = {
             "메이퇀은 +86 문자 인증과 해외 IP 보안 검증이 까다로워 결제 직전에 막히기 일쑤입니다. 반면 알리페이 내 '어러머(Ele.me)' 미니프로그램은 인증된 알리페이 계정과 해외 카드로 바로 결제할 수 있으며, 호텔 프런트에서도 30초면 메이퇀 대리 주문을 도와줍니다."
           ),
         },
+        {
+          type: "callout",
+          tone: "tip",
+          title: t4(
+            "Bucket-List Experience: Get Food Delivered to Your Room by a Hotel Robot!",
+            "超受欢迎的中国体验：点外卖让酒店机器人自动送到你房门口！",
+            "中国旅行の人気体験：外卖（出前）をホテルの給仕ロボットに部屋まで運んでもらう方法",
+            "중국 여행 필수 체험: 배달 음식을 호텔 로봇으로 객실 앞까지 받아보기!"
+          ),
+          text: t4(
+            "Most mid-range and upscale Chinese hotels (Atour 亚朵, Ji Hotel 全季, Courtyard/Marriott/Westin/Le Méridien, Holiday Inn) deploy autonomous delivery robots. Just include your room number (e.g. '1208房') when ordering via Alipay Ele.me, Sherpa's, or reception — staff place your bag inside the robot, it takes the elevator alone, and rings your room phone when it's waiting outside your door. Tap 'Open' on its screen and grab your hot meal!",
+            "中国绝大多数中高端连锁酒店（亚朵、全季、万怡/万豪/威斯汀/艾美、假日酒店等）都配备了自动送餐机器人。用支付宝饿了么、食派士或前台代点时写清房号（如 1208 房），外卖到前台后工作人员会放进机器人，它自己坐电梯上楼并自动拨打房间座机，开门点屏幕「开盖」即可拿取热乎外卖！",
+            "中国の多くの中・高級ホテル（アトゥール亜朵、全季、コートヤード／マリオット／ウェスティン／ルメリディアン等）には自動給仕ロボットが導入されています。Alipay内「餓了麼」やフロント代理注文で部屋番号（例：1208房）を伝えるだけで、ロボットがエレベーターに乗って部屋前まで運び、客室電話で到着を知らせてくれます。",
+            "중국 대부분의 중·고급 호텔(아투어·지호텔·코트야드/메리어트/웨스틴 등)에는 자율주행 배달 로봇이 있습니다. 알리페이 어러머나 프런트 대리 주문 시 객실 번호(예: 1208房)만 남기면 로봇이 혼자 엘리베이터를 타고 올라와 객실 전화로 도착을 알려주니 문 앞 화면에서 '열기'를 눌러 꺼내면 됩니다!"
+          ),
+        },
+        { type: "affiliate", id: "tripHotels" },
         {
           type: "steps",
           items: [
@@ -278,6 +295,20 @@ const guide: Guide = {
         "不能——快递员会开箱验视，空运严禁充电宝、喷雾和易燃物（陆运也有严格限制）。电子设备和充电宝请一律随身背走。",
         "いいえ。集荷時に中身確認があり、モバイルバッテリー・スプレー缶・可燃物は航空便厳禁（陸送でも厳しく制限）です。電子機器とモバイルバッテリーは必ず手持ちのリュックに入れてください。",
         "아니요. 택배 기사가 수거 시 내용물을 확인하며 보조배터리·스프레이·인화성 물질은 항공 배송이 전면 금지되고 육로 배송도 엄격히 제한됩니다. 전자기기와 보조배터리는 반드시 직접 챙기세요."
+      ),
+    },
+    {
+      q: t4(
+        "How do China's hotel delivery robots bring food delivery straight to my room?",
+        "中国酒店的送餐机器人是怎么把外卖送到我房门口的？",
+        "中国ホテルの配膳ロボット（デリバリーロボット）で部屋まで出前を届けてもらう方法は？",
+        "중국 호텔의 배달 로봇이 객실 문 앞까지 음식을 가져다주는 과정이 어떻게 되나요?"
+      ),
+      a: t4(
+        "Write your exact hotel name + room number in the delivery address (e.g. 'Room 1208 / 1208房') and add a note to leave it at reception. When the rider drops the bag at the front desk, staff load it into the autonomous robot, which rides the elevator to your floor and automatically rings your in-room landline phone when it arrives outside your door!",
+        "下单时在地址里写清酒店名称和房号（如「1208房」），备注放前台。骑手送达后，酒店前台会把外卖放进送物机器人肚子里，机器人自己坐电梯上楼并在到达门外时自动拨打你房间座机提醒开门取餐！",
+        "注文時の住所欄にホテル名と部屋番号（例：1208房）を明記し、フロント預けを希望するだけ。配達員がフロントに届けるとスタッフがロボットに料理を入れ、ロボットが自動でエレベーターに乗って部屋前まで到着し、客室電話を鳴らして知らせてくれます！",
+        "주문 시 주소에 호텔명과 객실 번호(예: 1208房)를 적고 프런트에 맡겨 달라고 요청하면 됩니다. 배달 기사가 프런트에 음식을 두면 직원이 로봇에 넣고, 로봇이 스스로 엘리베이터를 타고 올라와 객실 문 앞에 도착하면 객실 전화로 알림을 줍니다!"
       ),
     },
   ],

@@ -42,6 +42,15 @@
 | Backup strategy | Best as a quick backup when your main card hits a bank alert | Primary daily payment + WeChat Pay + ¥300–¥500 cash for personal QR stalls |
 
 
+#### Alipay NFC 'Tap!' (碰一下) & 5-Second Payment Error Troubleshooting
+| Error / Symptom | Root Cause | 5-Second Fix |
+| --- | --- | --- |
+| 'Payment environment not secure' / Transaction blocked | VPN is active or suspicious proxy IP | Turn OFF VPN completely (use roaming eSIM) and retry |
+| 'Foreign card not supported at this merchant' | Small vendor is using a personal transfer QR code | Pay with ¥300–¥500 backup cash or ask if they have a business QR |
+| Sudden 30-minute account freeze / ID check | Passport + facial verification wasn't completed before flying | Switch to your backup app (WeChat Pay) while completing passport photo check |
+| Card declined by your home bank (3DS / fraud) | Home bank flagged China spend or couldn't deliver 2FA SMS | Switch to your 2nd linked card (Mastercard ↔ Visa) and keep home SIM SMS ON |
+
+
 #### Nihao China (你好中国) & Alipay TourCard: Do You Still Need Prepaid Cards?
 | Option | Fees & Top-up | When to Choose It |
 | --- | --- | --- |

@@ -145,7 +145,7 @@
 ### Getting Around Chinese Cities: Maps, Subways & DiDi Without Speaking Mandarin (中国城市出行：地图、地铁、滴滴与出租车)
 - Canonical URL (EN): https://gochinadesk.com/en/guides/metro-didi-maps
 - Languages: https://gochinadesk.com/en/guides/metro-didi-maps | https://gochinadesk.com/zh/guides/metro-didi-maps | https://gochinadesk.com/ja/guides/metro-didi-maps | https://gochinadesk.com/ko/guides/metro-didi-maps
-- Category: transport | Updated: 2026-12-20
+- Category: transport | Updated: 2026-12-26
 - Summary: Why Google Maps fails in China and what works instead: Apple Maps & AMap Global in English, DiDi China inside Alipay, and contactless subway tap.
 - Key Facts:
   - Forget Google Maps: Due to China's coordinate offset (GCJ-02), Google pins shift by 100–500 m (0.1–0.3 miles) and miss new subway lines. Use Apple Maps on iPhone or AMap Global on Android.
@@ -185,18 +185,27 @@
 ### Where to Land in China: Top 12 International Airports & Layover Trap Guide (去中国飞哪个机场？中国 12 大入境国际机场进城交通与跨场转机陷阱)
 - Canonical URL (EN): https://gochinadesk.com/en/guides/airports
 - Languages: https://gochinadesk.com/en/guides/airports | https://gochinadesk.com/zh/guides/airports | https://gochinadesk.com/ja/guides/airports | https://gochinadesk.com/ko/guides/airports
-- Category: transport | Updated: 2026-12-01
+- Category: transport | Updated: 2026-12-26
 - Summary: Deciding where to land in China? Compare China's 12 main arrival airports (Shanghai PVG, Beijing PEK/PKX, Guangzhou CAN, Chengdu TFU, Hong Kong HKG): exact CNY/USD downtown transit, 24/7 foreigner desks & dual-airport layover minimums.
 - Key Facts:
   - Tap Foreign Visa/Mastercard at Airport Trains: Shanghai Maglev (¥40 / ~$5.50), Beijing Capital Express (¥25 / ~$3.50) & Daxing Express (¥35 / ~$4.90) accept contactless cards directly at the gate.
   - 24/7 Foreigner Service Desks: PVG (T1/T2), PEK (T2/T3) and CAN (T2) have One-Stop Visitor Desks right opposite international arrivals to help set up Alipay, SIMs & transit cards.
   - Dual-Airport Layover Traps: Shanghai PVG↔SHA (60 km / 37 mi) needs ≥4.5–5h, Chengdu TFU↔CTU (70 km / 43 mi) needs ≥5–5.5h, and Beijing PKX↔PEK (85 km / 53 mi) needs ≥6h.
   - Hong Kong (HKG) Money-Saving Shortcut: Fly into HKG → take the 30-min airside ferry to Shenzhen Shekou or the 14-min West Kowloon bullet train to Futian — both support 30-day visa-free & 240h transit!
+
+#### Priority Pass China Lounges, Shanghai Airport Link & Chinese Airline Seat Selection
+| Airport | Popular Priority Pass Lounges (Domestic & Intl) | Insider Note |
+| --- | --- | --- |
+| Shanghai Hongqiao (SHA) | T1 China Eastern V01 (Intl) · T2 China Southern Sky Pearl V26 / Juneyao V6 (Domestic) | Fresh cooked Shanghai noodles & spacious seating; show PP QR + boarding pass |
+| Shanghai Pudong (PVG) | T1 No.37 / No.39 VIP · T2 No.69 / No.77 China Eastern Plaza Premium | Verify your exact terminal & satellite concourse (S1/S2) before walking |
+| Beijing (PEK / PKX) | PEK T3 BGS Premier / Air China · PKX China Eastern / Library Lounge | Hot buffet meals & shower rooms available on long-haul international departures |
+| Chongqing (CKG) & Wuhan (WUH) | CKG T3 China Southern / Plaza Premium · WUH T3 China Eastern V1/V4 & No.8 | China's regional T3 hubs offer surprisingly strong hot noodles & quiet workspaces |
+
 - Top FAQs:
+  - **Q: Does Priority Pass work at Chinese domestic and international airport terminals?** — Yes — Priority Pass covers dozens of both domestic and international lounges across Shanghai (PVG/SHA), Beijing (PEK/PKX), Guangzhou (CAN), Shenzhen (SZX), Chengdu (TFU/CTU), Chongqing (CKG), and Wuhan (WUH). Always double-check your exact terminal and domestic vs. international zone in the Priority Pass app.
   - **Q: Can I tap my foreign Visa or Mastercard on airport trains in China?** — Yes — Shanghai's Maglev, Beijing Capital Airport Express (PEK), Daxing Airport Express (PKX) and Chengdu Airport Express all accept contactless foreign Visa/Mastercard directly at the turnstiles.
   - **Q: How long do I need to transfer between Shanghai Pudong (PVG) and Hongqiao (SHA)?** — Leave at least 4.5–5 hours (they are 60 km / 37 miles apart). Under 3.5 hours is a red-zone missed flight risk once you include immigration, baggage, the 40-min Airport Link Line, and counter check-in cutoffs.
   - **Q: Which Chengdu airport do international flights arrive at?** — All international and HK/Macau/Taiwan flights arrive at Chengdu Tianfu (TFU), 60 km (37 miles) from downtown. Shuangliu (CTU) serves domestic routes only.
-  - **Q: Should I book a pre-arranged airport pickup if I land after 11:00 PM?** — Yes — especially at far-out airports like Beijing Daxing (PKX), Shanghai Pudong (PVG), and Chengdu Tianfu (TFU), where metros close around 22:30–23:00 and late-night taxi queues can be long.
 
 ### How to Rent Shared Bikes in China (HelloRide, Meituan & Qingju) (2026 中国共享单车扫码骑车教程：哈啰、美团、滴滴青桔 3 步免押金解锁)
 - Canonical URL (EN): https://gochinadesk.com/en/guides/shared-bikes

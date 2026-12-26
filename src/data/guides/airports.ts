@@ -23,7 +23,7 @@ const guide: Guide = {
     "初めての中国旅行でどの空港を選ぶべきか徹底比較。上海浦東(PVG)・北京(PEK/PKX)・広州(CAN)・成都(TFU)・香港(HKG)の市内移動料金と24時間案内カウンターを網羅。",
     "중국 여행 입국 공항 선택 가이드: 상하이 푸동(PVG)·베이징(PEK/PKX)·광저우(CAN)·청두(TFU)·홍콩(HKG) 시내 교통비, 외국인 서비스 데스크, 공항 간 최소 환승 시간 총정리."
   ),
-  updated: "2026-12-01",
+  updated: "2026-12-26",
   readMin: 8,
   keyPoints: [
     t4(
@@ -112,8 +112,95 @@ const guide: Guide = {
         },
       ],
     },
+    {
+      id: "priority-pass-and-airlines",
+      heading: t4(
+        "Priority Pass China Lounges, Shanghai Airport Link & Chinese Airline Seat Selection",
+        "中国机场 Priority Pass（PP 卡）贵宾厅、上海机场联络线与三大航选座技巧",
+        "中国空港のプライオリティ・パス対応ラウンジ＆中国系航空会社の座席指定ガイド",
+        "중국 공항 프라이어리티 패스(PP카드) 라운지 & 중국 항공사 좌석 지정 팁"
+      ),
+      blocks: [
+        {
+          type: "callout",
+          tone: "tip",
+          title: t4(
+            "Shanghai Airport Link Line (PVG ↔ SHA in 40 Minutes, ¥26)",
+            "上海机场联络线（浦东 PVG ↔ 虹桥 SHA 40 分钟直达，¥26）",
+            "上海空港連絡線（エアポート・リンク・ライン）で浦東↔虹橋が40分・26元！",
+            "상하이 공항연결선 개통: 푸둥(PVG) ↔ 훙차오(SHA) 40분 직통 (¥26)"
+          ),
+          text: t4(
+            "Skip the 90-minute Metro Line 2 slog or rush-hour taxi gridlock: Shanghai's high-speed Airport Link Line connects Pudong (PVG) and Hongqiao (SHA) in ~40 minutes for ¥26 (~$3.60) with luggage racks and Alipay/foreign-card entry. Still allow ≥4.5 hours total for international-to-domestic transfers.",
+            "告别 90 分钟的地铁 2 号线或早晚高峰堵车：上海全新市域机场联络线直连浦东（PVG）与虹桥（SHA），车程仅约 40 分钟、票价 ¥26，配大件行李架并支持支付宝/外卡进站（跨场转机总时间仍建议留足 4.5 小时以上）。",
+            "従来の地下鉄2号線（約90分）や渋滞タクシーは不要！新開通の「市域機場連絡線」なら浦東空港と虹橋空港を約40分・26元（約550円）で直結し、スーツケース置場も完備。Alipayやクレカタッチで乗車できます。",
+            "기존 지하철 2호선(약 90분)이나 교통체증 택시 대신 신설 '공항연결선'을 타면 푸둥(PVG)과 훙차오(SHA)를 약 40분·26위안(약 5,000원)에 주파합니다. 캐리어 보관대와 알리페이/해외카드 탑승을 지원합니다."
+          ),
+        },
+        {
+          type: "table",
+          head: [
+            t4("Airport", "机场", "空港", "공항"),
+            t4("Popular Priority Pass Lounges (Domestic & Intl)", "热门 Priority Pass / 龙腾贵宾厅", "主なプライオリティ・パス対応ラウンジ", "주요 PP카드 제휴 라운지"),
+            t4("Insider Note", "实测贴士", "実測ポイント", "이용 팁"),
+          ],
+          rows: [
+            [
+              t4("Shanghai Hongqiao (SHA)", "上海虹桥（SHA）", "上海虹橋空港（SHA）", "상하이 훙차오 (SHA)"),
+              t4("T1 China Eastern V01 (Intl) · T2 China Southern Sky Pearl V26 / Juneyao V6 (Domestic)", "T1 东航 V01（国际）· T2 南航明珠 V26 / 吉祥 V6（国内）", "T1 中国東方V01（国際線）・T2 南方航空Sky Pearl V26／吉祥航空V6（国内線）", "T1 동방항공 V01(국제) · T2 남방항공 V26 / 준야오 V6(국내)"),
+              t4("Fresh cooked Shanghai noodles & spacious seating; show PP QR + boarding pass", "提供现煮面档与充足座位，出示 PP 卡二维码与登机牌即可", "出来立ての麺類や軽食が充実。PPアプリと搭乗券を提示", "즉석 국수 코너와 쾌적한 좌석 제공; PP 앱 QR과 탑승권 제시"),
+            ],
+            [
+              t4("Shanghai Pudong (PVG)", "上海浦东（PVG）", "上海浦東空港（PVG）", "상하이 푸둥 (PVG)"),
+              t4("T1 No.37 / No.39 VIP · T2 No.69 / No.77 China Eastern Plaza Premium", "T1 37/39 号贵宾厅 · T2 69/77 号东航环亚贵宾厅", "T1 No.37/39 VIP・T2 No.69/77 プラザ・プレミアム系ラウンジ", "T1 37/39번 VIP · T2 69/77번 플라자 프리미엄"),
+              t4("Verify your exact terminal & satellite concourse (S1/S2) before walking", "浦东分主楼与 S1/S2 卫星厅，务必先核对登机口所在航站楼", "S1/S2サテライト側か本館側かを搭乗ゲートで必ず事前確認", "본관과 S1/S2 위성터미널이 분리되어 있으므로 탑승 게이트 먼저 확인"),
+            ],
+            [
+              t4("Beijing (PEK / PKX)", "北京首都 / 大兴", "北京首都（PEK）／大興（PKX）", "베이징 수도 / 다싱"),
+              t4("PEK T3 BGS Premier / Air China · PKX China Eastern / Library Lounge", "首都 T3 BGS 贵宾厅 · 大兴东航/图书馆贵宾厅", "PEK T3 BGSプレミア・PKX 東方航空／ライブラリラウンジ", "PEK T3 BGS 프리미어 · PKX 동방항공/라이브러리 라운지"),
+              t4("Hot buffet meals & shower rooms available on long-haul international departures", "国际出发厅提供热餐与淋浴间，适合深夜红眼航班", "国際線出発エリアは温かい食事やシャワー室完備で深夜便に最適", "국제선 출발 구역은 따뜻한 뷔페와 샤워실이 있어 심야편에 유용"),
+            ],
+            [
+              t4("Chongqing (CKG) & Wuhan (WUH)", "重庆江北（CKG）& 武汉天河（WUH）", "重慶江北（CKG）・武漢天河（WUH）", "충칭(CKG) · 우한(WUH)"),
+              t4("CKG T3 China Southern / Plaza Premium · WUH T3 China Eastern V1/V4 & No.8", "重庆 T3 南航/环亚 · 武汉 T3 东航 V1/V4 及 8 号头等舱休息室", "重慶T3 南方航空・プラザプレミアム／武漢T3 東方V1・V4・No.8ラウンジ", "충칭 T3 남방항공·플라자프리미엄 / 우한 T3 동방 V1·V4"),
+              t4("China's regional T3 hubs offer surprisingly strong hot noodles & quiet workspaces", "二线枢纽 T3 贵宾厅餐食与安静度常超预期", "中国地方ハブ空港のT3ラウンジは温かい麺類や静かな席が豊富で高コスパ", "중국 지방 거점 T3 라운지도 즉석 국수와 조용한 좌석 컨디션이 우수함"),
+            ],
+          ],
+        },
+        {
+          type: "callout",
+          tone: "info",
+          title: t4(
+            "Air China (CA), China Eastern (MU) & China Southern (CZ) Seat Selection Tip",
+            "国航（CA）/ 东航（MU）/ 南航（CZ）外籍乘客在线选座与取消值机贴士",
+            "中国国際航空（CA）・東方航空（MU）・南方航空（CZ）座席指定＆チェックイン取消のコツ",
+            "중국국제항공(CA)·동방항공(MU)·남방항공(CZ) 좌석 지정 및 체크인 취소 팁"
+          ),
+          text: t4(
+            "Booked a Chinese airline via Trip.com or Expedia and the airline's English website rejects your 6-letter PNR? Enter the 13-digit e-ticket number (e.g., 999-xxx for Air China, 781-xxx for China Eastern, 784-xxx for China Southern) instead of the PNR — or select your seat directly inside the Trip.com booking page. Need to cancel online check-in to change seats or flights? Do it at least 2 hours before departure on the airline's international portal or at the airport counter.",
+            "通过 Trip.com 等海外平台买国航/东航/南航机票后，官网用 6 位订座码查不到？请改输入 13 位电子客票号（国航 999 开头、东航 781 开头、南航 784 开头），或直接在 Trip.com 订单页一键免费选座。如需取消已办理的在线值机（改座或退改签），请至少在起飞前 2 小时于航司国际官网或机场人工柜台取消。",
+            "Trip.com等で予約後に中国系航空会社のサイトで6桁予約番号がエラーになる場合、13桁の航空券番号（CAは999〜、MUは781〜、CZは784〜）を入力するか、Trip.comアプリ上から直接座席指定しましょう。オンラインチェックインの取消・変更は出発2時間前までに公式サイトまたは空港カウンターで行えます。",
+            "Trip.com 등에서 예매 후 중국 항공사 사이트에서 6자리 예약번호 조회가 안 될 때는 13자리 전자항공권 번호(에어차이나 999, 동방항공 781, 남방항공 784 시작)를 입력하거나 Trip.com 예약 내역에서 바로 좌석을 선택하세요. 온라인 체크인 취소는 출발 2시간 전까지 공식 사이트나 공항 카운터에서 가능합니다."
+          ),
+        },
+      ],
+    },
   ],
   faq: [
+    {
+      q: t4(
+        "Does Priority Pass work at Chinese domestic and international airport terminals?",
+        "Priority Pass（PP 卡）在中国国内航班和国际航班航站楼都能用吗？",
+        "プライオリティ・パス（Priority Pass）は中国国内線・国際線の両方で使えますか？",
+        "프라이어리티 패스(PP카드)는 중국 국내선과 국제선 터미널 모두에서 사용할 수 있나요?"
+      ),
+      a: t4(
+        "Yes — Priority Pass covers dozens of both domestic and international lounges across Shanghai (PVG/SHA), Beijing (PEK/PKX), Guangzhou (CAN), Shenzhen (SZX), Chengdu (TFU/CTU), Chongqing (CKG), and Wuhan (WUH). Always double-check your exact terminal and domestic vs. international zone in the Priority Pass app.",
+        "可以——上海（PVG/SHA）、北京（PEK/PKX）、广州（CAN）、深圳（SZX）、成都（TFU/CTU）、重庆（CKG）、武汉（WUH）等机场的国内和国际出发区均有大量 PP 卡合作贵宾厅，出发前在 Priority Pass App 核对好航站楼与国内/国际区即可。",
+        "はい。上海（PVG/SHA）・北京（PEK/PKX）・広州（CAN）・深圳（SZX）・成都（TFU）・重慶（CKG）・武漢（WUH）などの国内線・国際線どちらにも多数の提携ラウンジがあります。利用前にアプリでターミナルと国内/国際エリアを確認しましょう。",
+        "네. 상하이(PVG/SHA), 베이징(PEK/PKX), 광저우(CAN), 선전(SZX), 청두(TFU), 충칭(CKG), 우한(WUH) 등 주요 공항의 국내선·국제선 구역 모두 제휴 라운지가 많습니다. 이용 전 앱에서 정확한 터미널과 국내/국제 구역을 확인하세요."
+      ),
+    },
     {
       q: t4(
         "Can I tap my foreign Visa or Mastercard on airport trains in China?",

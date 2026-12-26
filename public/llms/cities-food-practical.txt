@@ -110,7 +110,7 @@
 ### Food Delivery Without a +86 Number & Luggage Shipping in China (没 +86 手机号点外卖与行李同城/跨城寄送指南)
 - Canonical URL (EN): https://gochinadesk.com/en/guides/food-delivery-luggage
 - Languages: https://gochinadesk.com/en/guides/food-delivery-luggage | https://gochinadesk.com/zh/guides/food-delivery-luggage | https://gochinadesk.com/ja/guides/food-delivery-luggage | https://gochinadesk.com/ko/guides/food-delivery-luggage
-- Category: food | Updated: 2026-12-01
+- Category: food | Updated: 2026-12-26
 - Summary: 3 ways foreigners can order late-night food delivery without a +86 phone number, plus same-city and ¥50–90 inter-city SF Express luggage delivery.
 - Key Facts:
   - For quick late-night food, 24-hour 7-Eleven, FamilyMart (全家) and Lawson (罗森) sell hot oden, heated bento boxes and snacks on almost every block.

@@ -208,6 +208,63 @@ const guide: Guide = {
       ],
     },
     {
+      id: "nfc-tap-and-errors",
+      heading: t4(
+        "Alipay NFC 'Tap!' (碰一下) & 5-Second Payment Error Troubleshooting",
+        "支付宝「碰一下（NFC）」外卡实测与常见支付报错 5 秒排查表",
+        "Alipay NFCタッチ決済（碰一下）の使い方＆QR決済エラー5秒対処法",
+        "알리페이 NFC '터치 결제(碰一下)' 사용법 & 결제 오류 5초 해결표"
+      ),
+      blocks: [
+        {
+          type: "callout",
+          tone: "tip",
+          title: t4(
+            "What is the Blue Ring on Chinese Counters? Alipay NFC 'Tap!' (碰一下)",
+            "收银台那个蓝色小圆环是什么？支付宝「碰一下（NFC）」外卡也能用吗？",
+            "レジ横の青い丸い端末は何？Alipay「碰一下（NFCタッチ決済）」の仕組み",
+            "계산대 옆 파란색 원형 단말기는? 알리페이 NFC '터치 결제(碰一下)' 안내"
+          ),
+          text: t4(
+            "Across China's convenience stores, cafes, and malls, cashiers now have a small blue Alipay NFC ring ('碰一下'). Unlock your phone (with NFC turned on) and tap the top of your phone to the blue ring — Alipay pops open automatically to confirm payment without hunting for the QR code! If your overseas phone or linked foreign card does not trigger NFC Tap smoothly, simply fall back to showing your standard Alipay Pay QR code.",
+            "现在中国各地便利店、咖啡店和商场收银台都摆了一个蓝色圆形小设备（支付宝「碰一下」）。只要手机解锁且开启 NFC，把手机顶部轻碰蓝色圆环，支付宝会自动弹出付款确认页，连打开 App 找付款码都省了！如果个别海外机型或外卡偶发碰一下无反应，直接切回常规出示「付款码」即可 100% 顺利买单。",
+            "中国のコンビニ・カフェ・モールのレジにある青い丸い端末がAlipayのNFC決済「碰一下」です。スマホのロックを解除（NFCオン）して端末にかざすだけでAlipayの支払い画面が自動起動します。海外端末や一部外貨カードで反応しない場合は、通常のQRコード提示（Pay）に切り替えれば問題なく決済できます。",
+            "중국 편의점·카페·쇼핑몰 계산대에 놓인 파란색 원형 단말기가 알리페이 NFC 결제(碰一下)입니다. 스마트폰 잠금을 풀고(NFC 켜짐) 단말기에 살짝 대면 QR을 찾을 필요 없이 결제창이 바로 뜹니다. 해외 기기·카드로 인식이 안 될 때는 일반 결제 QR(Pay)을 보여주면 100% 정상 결제됩니다."
+          ),
+        },
+        {
+          type: "table",
+          head: [
+            t4("Error / Symptom", "常见报错与症状", "よくあるエラー・症状", "자주 발생하는 결제 오류"),
+            t4("Root Cause", "真实原因", "原因", "원인"),
+            t4("5-Second Fix", "5 秒解决方法", "5秒でできる対処法", "5초 해결 방법"),
+          ],
+          rows: [
+            [
+              t4("'Payment environment not secure' / Transaction blocked", "提示「支付环境不安全」或交易被拦截", "「決済環境が不安全」／取引ブロック", "'결제 환경 불안전' 또는 거래 차단"),
+              t4("VPN is active or suspicious proxy IP", "手机开着 VPN 或使用了异常代理 IP", "VPNをONにしたまま決済している", "VPN이 켜져 있거나 프록시 IP 감지"),
+              t4("Turn OFF VPN completely (use roaming eSIM) and retry", "立刻彻底关闭 VPN（用漫游 eSIM 直连）后重试", "VPNを完全にOFFにして再試行（ローミングeSIM推奨）", "VPN을 완전히 끄고 로밍 eSIM 데이터로 재시도"),
+            ],
+            [
+              t4("'Foreign card not supported at this merchant'", "提示「当前商户不支持外卡支付」", "「この店舗では海外カード非対応」", "'해외 카드 결제를 지원하지 않는 가맹점'"),
+              t4("Small vendor is using a personal transfer QR code", "路边摊/小店摆的是个人收款码而非商户码", "屋台・個人店が「個人用送金QR」を使用している", "노점·소규모 매장이 개인 송금용 QR을 사용 중"),
+              t4("Pay with ¥300–¥500 backup cash or ask if they have a business QR", "用随身 ¥300–¥500 备用现金支付，或询问有无商户码", "予備の現金（300〜500元）で支払う", "비상용 현금(300~500위안)으로 결제"),
+            ],
+            [
+              t4("Sudden 30-minute account freeze / ID check", "付款中途突然提示身份核验冻结 30 分钟", "突然の本人確認要求・30分間ロック", "갑작스러운 본인 인증 요구 / 30분 결제 정지"),
+              t4("Passport + facial verification wasn't completed before flying", "出发前未完成护照 + 人脸实名认证", "出発前にパスポート＋顔認証を完了していない", "출국 전 여권 + 얼굴 실명 인증 미완료"),
+              t4("Switch to your backup app (WeChat Pay) while completing passport photo check", "先切用备用 App（微信支付）买单，同时补传护照认证", "サブアプリ（WeChatPay）で決済しつつ本人確認を完了", "백업 앱(위챗페이)으로 먼저 결제하고 여권 인증 완료"),
+            ],
+            [
+              t4("Card declined by your home bank (3DS / fraud)", "银行卡扣款失败 / 触发发卡行风控", "カード会社側の不正検知・3DSエラー", "카드사 해외 부정 사용 차단 / 3DS 실패"),
+              t4("Home bank flagged China spend or couldn't deliver 2FA SMS", "发卡行误判异地盗刷或主号没收到验证短信", "カード会社のセキュリティロックまたはSMS未着", "카드사 보안 차단 또는 해외 문자(SMS) 미수신"),
+              t4("Switch to your 2nd linked card (Mastercard ↔ Visa) and keep home SIM SMS ON", "秒切绑定的第 2 张卡（Visa ↔ Mastercard），并保持主号可收短信", "登録済みの2枚目カードへ切替＋主回線SMS受信ON確認", "미리 등록한 2번째 카드로 즉시 전환 + 한국 유심 SMS 수신 확인"),
+            ],
+          ],
+        },
+      ],
+    },
+    {
       id: "nihao-china-tourcard",
       heading: t4(
         "Nihao China (你好中国) & Alipay TourCard: Do You Still Need Prepaid Cards?",
