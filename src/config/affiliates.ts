@@ -46,11 +46,11 @@ export const FORM_ENDPOINTS = {
   newsletter: (
     process.env.NEXT_PUBLIC_NEWSLETTER_ENDPOINT ||
     process.env.PUBLIC_NEWSLETTER_ENDPOINT ||
-    ""
+    "https://travel-site-order-notify.longfei-fang.workers.dev/subscribe"
   ).trim(),
   leadForm: (
     process.env.NEXT_PUBLIC_LEAD_FORM_ENDPOINT ||
     process.env.PUBLIC_LEAD_FORM_ENDPOINT ||
-    ""
+    "https://travel-site-order-notify.longfei-fang.workers.dev/lead"
   ).trim(),
 };
