@@ -19,6 +19,13 @@ export function EmailChecklistCard({ lang, source = "site" }: { lang: Lang; sour
   const [travelMonth, setTravelMonth] = useState("");
   const [status, setStatus] = useState<"idle" | "submitting" | "success" | "unconfigured" | "error">("idle");
 
+  const pdfHref =
+    lang === "ja"
+      ? "/downloads/china-preflight-checklist-ja.pdf"
+      : lang === "ko"
+        ? "/downloads/china-preflight-checklist-ko.pdf"
+        : "/downloads/china-preflight-checklist.pdf";
+
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
     const cleaned = email.trim();
@@ -108,7 +115,7 @@ export function EmailChecklistCard({ lang, source = "site" }: { lang: Lang; sour
               </div>
               <div className="mt-2 flex flex-wrap gap-3">
                 <a
-                  href="/downloads/china-preflight-checklist.pdf"
+                  href={pdfHref}
                   download
                   className="inline-flex min-h-[36px] items-center gap-1 font-bold text-emerald-800 underline underline-offset-2"
                 >
@@ -139,12 +146,12 @@ export function EmailChecklistCard({ lang, source = "site" }: { lang: Lang; sour
               </p>
               <div className="mt-2.5 flex flex-wrap gap-3">
                 <a
-                  href="/downloads/china-preflight-checklist.pdf"
+                  href={pdfHref}
                   download
                   className="inline-flex min-h-[38px] items-center gap-1.5 rounded-lg bg-slate-900 px-3.5 py-2 text-xs font-bold text-white transition hover:bg-red-600"
                 >
                   <FileDown className="h-3.5 w-3.5" />
-                  {tx(t4("Download Free PDF (4 Pages)", "免费下载 4 页完整 PDF", "無料PDFをダウンロード（4ページ）", "무료 PDF 다운로드 (4페이지)"), lang)}
+                  {tx(t4("Download Free PDF Checklist", "免费下载完整 PDF 清单", "無料PDFをダウンロード（日本語版）", "무료 PDF 다운로드 (한국어판)"), lang)}
                 </a>
                 <Link
                   href={href(lang, "/tools/packing-checklist")}
