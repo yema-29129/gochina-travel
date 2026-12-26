@@ -482,6 +482,9 @@ export function PlannerClient({ lang }: { lang: Lang }) {
         </div>
       </section>
 
+      {/* High-Visibility Free Pre-Flight PDF Checklist right above Day-by-Day Schedule */}
+      <EmailChecklistCard lang={lang} source="planner-top" />
+
       {/* Day-by-day Schedule */}
       <section className="space-y-4">
         {plan.days.map((d) => (
@@ -538,9 +541,6 @@ export function PlannerClient({ lang }: { lang: Lang }) {
           {T(U.ticketAlarm)} <ArrowRight className="h-4 w-4" />
         </Link>
       </div>
-
-      {/* Inline Free Pre-Flight Checklist Hook */}
-      <EmailChecklistCard lang={lang} source="planner" />
 
       {/* Private Driver / Custom Itinerary Quote Inquiry */}
       <LeadInquiryForm lang={lang} variant="private-tour" />

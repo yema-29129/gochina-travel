@@ -19,6 +19,7 @@ import { Faq } from "@/components/Faq";
 import { JsonLd } from "@/components/JsonLd";
 import { JaText } from "@/components/JaText";
 import { HomeToolsTabs } from "@/components/HomeToolsTabs";
+import { EmailChecklistCard } from "@/components/EmailChecklistCard";
 
 type P = { params: Promise<{ lang: string }> };
 
@@ -310,6 +311,12 @@ export default async function HomePage({ params }: P) {
             >
               {tx(t4("I've just landed →", "刚落地·通关进城 →", "到着直後ガイド →", "막 도착했어요 →"), lang)}
             </Link>
+            <a
+              href="#free-pdf-checklist"
+              className="inline-flex min-h-[36px] items-center rounded-full border border-amber-300/60 bg-amber-400/20 px-4 py-1.5 text-xs font-bold text-amber-200 backdrop-blur transition hover:bg-amber-300 hover:text-slate-950 sm:text-sm"
+            >
+              {tx(t4("Free 30-Day PDF Checklist ↓", "免费领 30 天行前 PDF ↓", "無料30日前PDFチェックリスト ↓", "무료 30일 전 PDF 체크리스트 ↓"), lang)}
+            </a>
             <Link
               href={href(lang, "/tools/rescue-cards")}
               className="inline-flex min-h-[36px] items-center rounded-full bg-red-600 px-4 py-1.5 text-xs font-semibold text-white shadow-sm transition hover:bg-red-500 sm:text-sm"
@@ -321,6 +328,9 @@ export default async function HomePage({ params }: P) {
       </section>
 
       <div className="mx-auto max-w-7xl space-y-8 px-4 py-8 sm:px-6">
+        {/* High-Visibility Free 30-Day PDF Survival Checklist Banner */}
+        <EmailChecklistCard lang={lang} source="home-top" />
+
         {/* Featured Breaking Policy Alert (CAAC Power Bank Update) */}
         {(() => {
           const featuredUpdate = POLICY_UPDATES_SORTED.find((u) => u.featured) ?? POLICY_UPDATES_SORTED[0];

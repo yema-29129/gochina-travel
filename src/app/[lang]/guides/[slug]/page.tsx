@@ -525,7 +525,8 @@ export default async function GuidePage({ params }: P) {
           </div>
         </article>
 
-        <aside className="space-y-4 lg:self-start">
+        <aside className="space-y-4 lg:sticky lg:top-32 lg:self-start">
+          <EmailChecklistCard lang={lang} source={`sidebar-guide-${slug}`} variant="compact" />
           <nav className="rounded-xl border border-slate-200 bg-white p-4">
             <h3 className="mb-2 px-2 text-xs font-bold uppercase tracking-wider text-slate-500">{t.onThisPage}</h3>
             <ul className="space-y-0.5 text-sm">

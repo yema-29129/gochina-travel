@@ -14,7 +14,15 @@ const MONTHS = [
   { value: "Oct-Dec", label: t4("Oct – Dec", "10–12 月", "10月〜12月", "10월~12월") },
 ];
 
-export function EmailChecklistCard({ lang, source = "site" }: { lang: Lang; source?: string }) {
+export function EmailChecklistCard({
+  lang,
+  source = "site",
+  variant = "default",
+}: {
+  lang: Lang;
+  source?: string;
+  variant?: "default" | "compact";
+}) {
   const [email, setEmail] = useState("");
   const [travelMonth, setTravelMonth] = useState("");
   const [status, setStatus] = useState<"idle" | "submitting" | "success" | "unconfigured" | "error">("idle");
@@ -58,40 +66,118 @@ export function EmailChecklistCard({ lang, source = "site" }: { lang: Lang; sour
     }
   };
 
+  if (variant === "compact") {
+    return (
+      <div className="no-print embed-hide rounded-xl border border-slate-800 bg-gradient-to-br from-slate-900 via-slate-900 to-red-950 p-4 text-white shadow-sm">
+        <span className="inline-flex items-center gap-1 rounded-full bg-red-600 px-2.5 py-0.5 text-[11px] font-bold text-white">
+          <FileDown className="h-3 w-3" />
+          {tx(t4("Free 4-Page PDF", "免费 4 页 PDF 清单", "無料4ページPDF", "무료 PDF 체크리스트"), lang)}
+        </span>
+        <h3 className="mt-2 text-sm font-bold leading-snug text-white">
+          {tx(
+            t4(
+              "China Pre-Flight 30-Day Survival Checklist",
+              "《中国自由行出发前 30 天自检清单》",
+              "中国旅行 出発前30日準備チェックリスト",
+              "중국 자유여행 출국 30일 전 체크리스트"
+            ),
+            lang
+          )}
+        </h3>
+        <p className="mt-1 text-[11px] leading-relaxed text-slate-300">
+          {tx(
+            t4(
+              "Visas, Alipay both QR modes, metro, 3C power banks & ¥200 tax refund — emailed instantly.",
+              "签证、支付宝两种扫码、地铁、3C 充电宝与 200 元退税，填邮箱秒发 PDF。",
+              "ビザ、Alipay2種のQR、地下鉄、3Cバッテリー、200元免税を1冊に。メールで即配信。",
+              "무비자, 알리페이 2종 QR, 지하철, 3C 배터리, 200위안 환급까지 이메일로 즉시 발송."
+            ),
+            lang
+          )}
+        </p>
+
+        {status === "success" ? (
+          <div className="mt-3 rounded-lg bg-emerald-950/80 p-2.5 text-xs text-emerald-200 ring-1 ring-emerald-500/40">
+            <div className="flex items-center gap-1.5 font-bold text-emerald-300">
+              <CheckCircle2 className="h-3.5 w-3.5 shrink-0" />
+              {tx(t4("Sent! Check your inbox.", "已发往您的邮箱！", "送信完了！", "전송 완료!"), lang)}
+            </div>
+            <a
+              href={pdfHref}
+              download
+              className="mt-1.5 inline-flex items-center gap-1 font-bold text-white underline underline-offset-2"
+            >
+              <FileDown className="h-3.5 w-3.5" />
+              {tx(t4("Download PDF now", "立即下载 PDF", "今すぐPDF保存", "PDF 바로 다운로드"), lang)}
+            </a>
+          </div>
+        ) : (
+          <form onSubmit={handleSubmit} className="mt-3 space-y-2">
+            <input
+              type="email"
+              required
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
+              placeholder={tx(t4("Your email address", "输入您的邮箱", "メールアドレス", "이메일 주소 입력"), lang)}
+              className="min-h-[40px] w-full rounded-lg border border-slate-700 bg-white px-3 text-xs text-slate-900 placeholder:text-slate-400 focus:border-red-500 focus:outline-none"
+            />
+            <button
+              type="submit"
+              disabled={status === "submitting"}
+              className="inline-flex min-h-[40px] w-full items-center justify-center gap-1.5 rounded-lg bg-red-600 px-3 py-2 text-xs font-bold text-white transition hover:bg-red-500 disabled:opacity-60"
+            >
+              {status === "submitting"
+                ? tx(t4("Sending...", "发送中...", "送信中...", "전송 중..."), lang)
+                : tx(t4("Send Me the Free PDF", "免费发 PDF 到邮箱", "無料PDFを受け取る", "무료 PDF 이메일로 받기"), lang)}
+            </button>
+            {status === "error" && (
+              <p className="text-[11px] text-red-300">
+                {tx(t4("Failed — please try again.", "提交失败，请重试。", "送信に失敗しました。", "오류가 발생했습니다."), lang)}
+              </p>
+            )}
+          </form>
+        )}
+      </div>
+    );
+  }
+
   return (
-    <section className="no-print embed-hide mt-8 rounded-2xl border border-slate-200 bg-gradient-to-br from-slate-50 via-white to-red-50/40 p-5 shadow-xs sm:p-6">
+    <section
+      id="free-pdf-checklist"
+      className="no-print embed-hide scroll-mt-24 rounded-2xl border border-slate-800 bg-gradient-to-br from-slate-900 via-slate-900 to-red-950 p-5 text-white shadow-md sm:p-6"
+    >
       <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
         <div className="max-w-xl">
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-red-100/80 px-2.5 py-0.5 text-[11px] font-bold text-red-800">
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-red-600 px-3 py-0.5 text-[11px] font-bold text-white">
             <FileDown className="h-3.5 w-3.5" />
             {tx(
               t4(
-                "Free Pre-Flight PDF Checklist",
-                "免费行前 PDF 清单",
-                "無料・中国出発前PDFチェックリスト",
-                "무료 출국 전 PDF 체크리스트"
+                "Free Printable 4-Page PDF",
+                "免费 4 页离线打印版 PDF 清单",
+                "無料・中国出発前PDFチェックリスト（全4ページ）",
+                "무료 출국 전 PDF 체크리스트 (저장·인쇄용)"
               ),
               lang
             )}
           </span>
-          <h3 className="mt-2 text-lg font-bold text-slate-900">
+          <h3 className="mt-2 text-lg font-extrabold text-white sm:text-xl">
             {tx(
               t4(
-                "Free China Pre-Flight 30-Day Checklist (PDF)",
+                "Free China Pre-Flight 30-Day Survival Checklist (PDF)",
                 "免费领取《中国自由行出发前 30 天自检清单》（PDF）",
                 "中国旅行 出発前30日パーフェクト準備チェックリスト（PDF無料）",
-                "중국 자유여행 출국 30일 전 필수 체크리스트 (무료 PDF)"
+                "중국 자유여행 출국 30일 전 완벽 준비 체크리스트 (무료 PDF)"
               ),
               lang
             )}
           </h3>
-          <p className="mt-1 text-xs leading-relaxed text-slate-600 sm:text-sm">
+          <p className="mt-1.5 text-xs leading-relaxed text-slate-300 sm:text-sm">
             {tx(
               t4(
-                "Covers 240-hour transit & visa checks, Alipay/WeChat anti-lock card setup, 3C power bank rules, and ¥200 instant tax refund steps. Zero spam.",
-                "一站汇总 240h 过境/免签核对、支付宝/微信防锁卡设置、3C 充电宝自查与满 ¥200 即买即退流程，拒绝垃圾邮件。",
-                "30日免除・240時間トランジット確認、Alipay/WeChatカード凍結対策、3Cバッテリー規定、200元即時免税手順を1枚に集約。",
-                "30일·240시간 무비자 확인, 알리페이·위챗페이 카드 잠금 방지, 3C 보조배터리 규정, 200위안 즉시 환급 절차를 한 장에 정리했습니다."
+                "Covers 240h transit & 30-day visa-free, Alipay/WeChat anti-lock + both QR modes, metro & HSR rules, 3C power banks, North/South weather, and ¥200 instant tax refund. Instant delivery, zero spam.",
+                "一站汇总 30 天免签与 240h 过境、支付宝/微信防锁卡与两种扫码、地铁换乘与客服、南北天气穿衣、3C 充电宝及满 ¥200 即买即退，填邮箱秒发，拒绝垃圾邮件。",
+                "日本人30日ビザ免除、Alipay・WeChat凍結対策と2つのQR決済、地下鉄・新幹線・DiDi、3Cバッテリー規定、南北気候、200元即時免税まで1冊に集約。",
+                "한국인 30일 무비자, 알리페이·위챗페이 잠금 방지 및 2가지 QR 스캔, 지하철·고속철도, 3C 보조배터리, 남북 날씨, 200위안 즉시 환급까지 이메일로 바로 받아보세요."
               ),
               lang
             )}
@@ -100,9 +186,9 @@ export function EmailChecklistCard({ lang, source = "site" }: { lang: Lang; sour
 
         <div className="w-full max-w-md shrink-0">
           {status === "success" ? (
-            <div className="rounded-xl border border-emerald-200 bg-emerald-50 p-4 text-xs text-emerald-900">
-              <div className="flex items-center gap-2 font-bold">
-                <CheckCircle2 className="h-4 w-4 text-emerald-600" />
+            <div className="rounded-xl border border-emerald-500/40 bg-emerald-950/70 p-4 text-xs text-emerald-100">
+              <div className="flex items-center gap-2 font-bold text-emerald-300">
+                <CheckCircle2 className="h-4 w-4 text-emerald-400" />
                 {tx(
                   t4(
                     "Sent! Check your inbox for the checklist.",
@@ -113,18 +199,18 @@ export function EmailChecklistCard({ lang, source = "site" }: { lang: Lang; sour
                   lang
                 )}
               </div>
-              <div className="mt-2 flex flex-wrap gap-3">
+              <div className="mt-2.5 flex flex-wrap gap-3">
                 <a
                   href={pdfHref}
                   download
-                  className="inline-flex min-h-[36px] items-center gap-1 font-bold text-emerald-800 underline underline-offset-2"
+                  className="inline-flex min-h-[38px] items-center gap-1.5 rounded-lg bg-red-600 px-3.5 py-2 text-xs font-bold text-white transition hover:bg-red-500"
                 >
                   <FileDown className="h-3.5 w-3.5" />
                   {tx(t4("Download PDF now", "立即下载 PDF", "今すぐPDFをダウンロード", "지금 바로 PDF 다운로드"), lang)}
                 </a>
                 <Link
                   href={href(lang, "/tools/packing-checklist")}
-                  className="inline-flex min-h-[36px] items-center gap-1 font-semibold text-emerald-800 underline underline-offset-2"
+                  className="inline-flex min-h-[38px] items-center gap-1 font-semibold text-emerald-200 underline underline-offset-2"
                 >
                   {tx(t4("Interactive checklist", "在线自检清单", "オンライン版を開く", "온라인 체크리스트"), lang)}
                   <ArrowRight className="h-3.5 w-3.5" />
@@ -132,7 +218,7 @@ export function EmailChecklistCard({ lang, source = "site" }: { lang: Lang; sour
               </div>
             </div>
           ) : status === "unconfigured" ? (
-            <div className="rounded-xl border border-amber-200 bg-amber-50 p-4 text-xs text-amber-950">
+            <div className="rounded-xl border border-amber-400/40 bg-amber-950/60 p-4 text-xs text-amber-100">
               <p className="font-semibold">
                 {tx(
                   t4(
@@ -148,14 +234,14 @@ export function EmailChecklistCard({ lang, source = "site" }: { lang: Lang; sour
                 <a
                   href={pdfHref}
                   download
-                  className="inline-flex min-h-[38px] items-center gap-1.5 rounded-lg bg-slate-900 px-3.5 py-2 text-xs font-bold text-white transition hover:bg-red-600"
+                  className="inline-flex min-h-[38px] items-center gap-1.5 rounded-lg bg-red-600 px-3.5 py-2 text-xs font-bold text-white transition hover:bg-red-500"
                 >
                   <FileDown className="h-3.5 w-3.5" />
                   {tx(t4("Download Free PDF Checklist", "免费下载完整 PDF 清单", "無料PDFをダウンロード（日本語版）", "무료 PDF 다운로드 (한국어판)"), lang)}
                 </a>
                 <Link
                   href={href(lang, "/tools/packing-checklist")}
-                  className="inline-flex min-h-[38px] items-center gap-1 font-bold text-amber-900 underline underline-offset-2"
+                  className="inline-flex min-h-[38px] items-center gap-1 font-bold text-amber-200 underline underline-offset-2"
                 >
                   {tx(t4("Online checklist", "在线清单", "オンライン版", "온라인 버전"), lang)}
                   <ArrowRight className="h-3.5 w-3.5" />
@@ -173,14 +259,14 @@ export function EmailChecklistCard({ lang, source = "site" }: { lang: Lang; sour
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder={tx(t4("Your email address", "输入您的邮箱", "メールアドレスを入力", "이메일 주소 입력"), lang)}
-                    className="min-h-[44px] w-full rounded-lg border border-slate-300 bg-white pl-9 pr-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-red-500 focus:outline-none"
+                    className="min-h-[44px] w-full rounded-lg border border-slate-700 bg-white pl-9 pr-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-red-500 focus:outline-none"
                   />
                 </div>
                 <select
                   value={travelMonth}
                   onChange={(e) => setTravelMonth(e.target.value)}
                   aria-label="Travel month"
-                  className="min-h-[44px] w-full rounded-lg border border-slate-300 bg-white px-2.5 text-xs font-medium text-slate-700 focus:border-red-500 focus:outline-none"
+                  className="min-h-[44px] w-full rounded-lg border border-slate-700 bg-white px-2.5 text-xs font-medium text-slate-800 focus:border-red-500 focus:outline-none"
                 >
                   {MONTHS.map((m) => (
                     <option key={m.value} value={m.value}>
@@ -192,22 +278,22 @@ export function EmailChecklistCard({ lang, source = "site" }: { lang: Lang; sour
               <button
                 type="submit"
                 disabled={status === "submitting"}
-                className="inline-flex min-h-[44px] w-full items-center justify-center gap-1.5 rounded-lg bg-slate-900 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-red-600 disabled:opacity-60"
+                className="inline-flex min-h-[44px] w-full items-center justify-center gap-1.5 rounded-lg bg-red-600 px-4 py-2.5 text-sm font-bold text-white shadow-sm transition hover:bg-red-500 disabled:opacity-60"
               >
                 {status === "submitting"
                   ? tx(t4("Sending...", "发送中...", "送信中...", "전송 중..."), lang)
                   : tx(
                       t4(
-                        "Email Me the Free Checklist",
-                        "免费发送清单到我邮箱",
-                        "無料チェックリストを受け取る",
-                        "무료 체크리스트 이메일로 받기"
+                        "Email Me the Free PDF Checklist",
+                        "免费发送 PDF 清单到我邮箱",
+                        "無料PDFチェックリストを受け取る",
+                        "무료 PDF 체크리스트 이메일로 받기"
                       ),
                       lang
                     )}
               </button>
               {status === "error" && (
-                <p className="text-xs font-medium text-red-600">
+                <p className="text-xs font-medium text-red-300">
                   {tx(
                     t4(
                       "Could not submit right now. Please try again or use our online packing checklist.",
