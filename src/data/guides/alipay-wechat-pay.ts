@@ -154,6 +154,22 @@ const guide: Guide = {
         },
         {
           type: "callout",
+          tone: "warn",
+          title: t4(
+            "Both QR Scan Modes (Be Scanned vs. Scan Counter QR) & Turn OFF VPN When Paying",
+            "必须分清两种扫码方式（被扫 vs 主动扫）+ 付款时务必关闭 VPN",
+            "2つのQR決済方式（提示 vs 読み取り）＆決済時は必ずVPNをOFFに！",
+            "2가지 QR 결제 방식 (제시 vs 스캔) & 결제 시 반드시 VPN 끄기"
+          ),
+          text: t4(
+            "Mode 1 — Merchant Scans You (被扫): Open your Pay QR code for the cashier's scanner gun (7-Eleven, FamilyMart, malls, supermarkets & chain restaurants) — nearly 100% foreign-card success. Mode 2 — You Scan a Printed QR (主动扫): Tap Scan on a counter standee and type the amount; official business QRs accept foreign cards, but street stalls using personal QRs block foreign cards (keep ¥300–¥500 cash as backup). CRITICAL: Always turn OFF your VPN before scanning to pay — active VPNs frequently trigger 'payment environment not secure' blocks!",
+            "场景 1（被扫）：打开支付宝/微信「付款码」给店员扫码枪扫，适用于 7-Eleven/全家/罗森、大型商超与大部分正规餐饮，外卡成功率接近 100%。场景 2（主动扫）：柜台没有扫码枪、只立着二维码牌子时，点「扫一扫」输金额付款——正规商户码支持外卡，但路边摊/菜场的个人收款码会拦截外卡（建议随身备 ¥300–¥500 现金兜底）。重要提醒：付款时务必先关掉 VPN，开着 VPN 极易触发「支付环境不安全」风控拦截！",
+            "方式1（被掃・提示型）：自分の支払いQR（Pay）をレジのスキャナーで読み取ってもらう方式（コンビニ・スーパー・大手飲食店など、日本のカード成功率ほぼ100%）。方式2（主動掃・読み取り型）：レジのQR立札をScanして金額入力する方式（正規店舗QRはOKだが屋台等の個人QRは外貨カード不可のため現金300〜500元を予備携帯）。※超重要：決済時は必ずVPNをOFFに！VPN接続中だとセキュリティブロックが発生しやすくなります。",
+            "방식 1 (피소·제시형): 내 결제 QR(Pay)을 직원 스캐너에 보여주는 방식(편의점·대형마트·프랜차이즈 식당 등, 해외카드 승인율 거의 100%). 방식 2 (주동소·스캔형): 카운터 QR 표지판을 Scan해 금액을 직접 입력하는 방식(사업자 QR은 가능하나 노점 개인 송금 QR은 해외카드 차단 → 현금 300~500위안 비상 지참). ※필수: 결제 전 반드시 VPN을 끄세요! VPN을 켜 두면 보안 차단이 자주 발생합니다."
+          ),
+        },
+        {
+          type: "callout",
           tone: "tip",
           title: t4("Set up both apps", "两个 App 都要开通", "2つのアプリを両方登録しておこう", "두 앱 모두 미리 등록해 두세요"),
           text: t4(

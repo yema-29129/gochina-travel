@@ -23,7 +23,7 @@ const guide: Guide = {
     "中国の地下鉄の乗り方と毎回必須の荷物検査（X線・液体チェック）、高徳地図(AMap)・Appleマップの使い方、アリペイ内DiDiの配車方法まで2026年最新ルールを解説。",
     "중국 지하철 노선도와 알리페이 지하철 QR·해외카드 태그 방법, 매번 필수인 지하철 보안검색, 고덕지도(AMap)·애플지도 및 알리페이 디디 호출법까지 한 번에 정리."
   ),
-  updated: "2026-12-20",
+  updated: "2026-12-26",
   readMin: 6,
   keyPoints: [
     t4(
@@ -115,6 +115,22 @@ const guide: Guide = {
             "中国所有城市每次进地铁站都必须将所有包袋过 X 光安检机，水杯/饮料可能被要求喝一口或放液体检测仪。切勿携带瑞士军刀、大容量喷雾（超过 120ml）或易燃品；日常逛城强烈建议背轻便斜挎小包，每天上下四五次地铁会轻松很多。",
             "中国ではすべての地下鉄駅で入場するたびにX線による荷物検査と液体チェックがあります（飲み物は一口飲むか検査機に載せるよう求められることも）。果物ナイフや大容量スプレー缶は持ち込み不可。1日に何度も乗降するため、大きなリュックより軽量のショルダーバッグ・サコッシュで動くと圧倒的に快適です。",
             "중국 모든 지하철역은 입장할 때마다 X-ray 가방 검색과 액체 검사를 거칩니다(물병은 한 모금 마시거나 검사기에 올려야 할 수 있음). 휴대용 칼·대용량 스프레이는 반입 금지이며, 하루 여러 번 환승하므로 큰 배낭보다 가벼운 크로스백을 추천합니다."
+          ),
+        },
+        {
+          type: "callout",
+          tone: "tip",
+          title: t4(
+            "4 Metro & Transfer Traps Foreigners Always Hit (City Switch, Gates, Exits & Service Center)",
+            "外国游客坐中国地铁最常踩的 4 个坑（换城切码、换乘误出站、找出口与找客服）",
+            "中国地下鉄で外国人がつまずく4大ポイント（都市切替・乗換ミス・出口・有人窓口）",
+            "중국 지하철에서 외국인이 자주 겪는 4가지 실수 (도시 전환·환승·출구·고객센터)"
+          ),
+          text: t4(
+            "1) Switch City QR in Alipay: Each Chinese city has its own metro pass under Alipay → Transport. When moving from Beijing to Shanghai, tap the city name at top-left to activate the new city's QR (5 seconds). 2) Don't scan out while transferring: Follow overhead bilingual 'Transfer / 换乘' signs — accidentally exiting the gates means paying again AND repeating X-ray bag security. 3) Check Exit Letters/Numbers first: Major hubs have 10+ exits; check your exact exit (e.g., Exit 4 / B) on AMap or Apple Maps before leaving the gate. 4) Gate error or dead phone → Service Center (客服中心): First turn off VPN and raise screen brightness; if still stuck, walk to the glass Service Center booth with your passport — staff fix missed scans or issue cash tickets in 30 seconds.",
+            "1）换城市必切 Alipay 乘车码：每座城市的地铁码在支付宝「出行」里独立开通，从北京飞到上海后务必点左上角切换城市重新点一下开通；2）站内换乘别误刷出闸机：顺头顶中英双语「换乘 / Transfer」牌走，误刷出站不仅多扣起步价，还得重新排一次 X 光安检；3）提前看清出口编号：大站常有 10+ 个出口，出闸前先用高德或 Apple Maps 看准出口号（如 B 口/4 号口）；4）闸机报错/漏刷/没电 → 找「客服中心（Service Center）」：先关 VPN、调高屏幕亮度，仍刷不开直接找闸机旁玻璃亭客服中心出示护照，30 秒就能人工补票解锁。",
+            "1）都市移動時はAlipay「出行（Transport）」左上で都市を切り替えて新しい地下鉄QRを有効化しましょう。2）乗換時は頭上の「换乘 / Transfer」表示に従い、誤って改札を出ないこと（再入場には運賃再払い＋X線検査やり直しが必要）。3）大型駅は出口が10個以上あるため、高徳地図やAppleマップで出口番号（A/Bや1/2等）を事前確認。4）QRエラー・充電切れ時はVPNオフ＆輝度最大を確認し、解決しなければ改札横のガラス張り「客服中心（Service Center）」でパスポートを見せれば30秒で現金精算・解除してもらえます。",
+            "1) 도시 이동 시 알리페이 '出行(Transport)' 좌측 상단에서 도시를 전환해 새 지하철 QR을 활성화하세요. 2) 환승 시 천장의 '换乘 / Transfer' 표지를 따라가야 하며, 실수로 개찰구 밖으로 나가면 요금 재결제와 X-ray 재검사를 거쳐야 합니다. 3) 대형역은 출구가 10개 이상이므로 고덕지도·애플지도에서 정확한 출구 번호를 먼저 확인하세요. 4) QR 오류·배터리 방전 시 VPN 끄기 및 화면 밝기 최대 확인 후, 개찰구 옆 '고객센터(客服中心)' 부스에서 여권을 보여주면 30초 만에 해결됩니다."
           ),
         },
         {

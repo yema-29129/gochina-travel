@@ -1,20 +1,5 @@
-const CACHE_NAME = "gochina-v3";
-const PRECACHE = [
-  "/en",
-  "/en/tools/rescue-cards",
-  "/en/tools/taxi-card",
-  "/en/tools/allergy-card",
-  "/en/tools/phrasebook",
-  "/en/tools/payment-fee-calculator",
-  "/en/guides/arrival-immigration",
-  "/en/guides/alipay-wechat-pay",
-  "/en/guides/internet-esim",
-  "/en/guides/high-speed-trains",
-  "/en/guides/safety-health",
-  "/en/guides/visa-free-countries",
-  "/en/guides/hotels-in-china",
-  "/en/guides/medications-customs-lost-phone",
-];
+const CACHE_NAME = "gochina-v4";
+const PRECACHE = ["/en/tools/rescue-cards", "/en/tools/taxi-card"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
