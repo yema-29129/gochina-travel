@@ -98,6 +98,20 @@ export default async function CityMetroPage({ params }: P) {
     },
     {
       q: t4(
+        "What if my phone loses internet or battery dies at a Chinese subway exit gate?",
+        "地铁出站闸机万一断网或手机没电出不去怎么办？",
+        "地下鉄の改札でスマホが圏外・充電切れになって出られない時はどうすればいいですか？",
+        "지하철 개찰구에서 인터넷이 끊기거나 배터리가 방전돼 못 나가면 어떡하나요?"
+      ),
+      a: t4(
+        "Walk straight to the staffed Service Center booth (客服中心) next to the gates, show your physical passport and tell staff which station you boarded at (or show our offline Rescue Card). Staff will settle the exact fare manually in cash or QR and open the gate.",
+        "直接走向闸机旁的「人工客服中心（服务中心）」，出示护照并告知进站站点（或展示本站离线急救大字卡），工作人员会为您人工补票开闸。",
+        "改札横の有人窓口「客服中心（サービスセンター）」へ行き、パスポートと乗車駅（またはオフラインSOSカード）を提示すれば、現金またはQRで精算してすぐ改札を開けてくれます。",
+        "개찰구 옆 유인 안내소(客服中心)로 가서 여권과 승차역(또는 오프라인 긴급 카드)을 보여주면 직원이 현금이나 QR로 정산 후 바로 게이트를 열어줍니다."
+      ),
+    },
+    {
+      q: t4(
         "Are large suitcases allowed on the subway?",
         "可以把大号行李箱带进地铁吗？",
         "大きなスーツケースを持って地下鉄に乗れますか？",
@@ -145,6 +159,27 @@ export default async function CityMetroPage({ params }: P) {
 
       <div className="mx-auto max-w-4xl px-4 py-10 sm:px-6">
         <PreTripJourneyBar currentStep="transport" lang={lang} />
+
+        {/* Japanese High-Value Pitfall Rescue Cards (Apple Maps + Offline Gate Exit) */}
+        {lang === "ja" && (
+          <section className="mb-8 grid gap-3 sm:grid-cols-2">
+            <div className="rounded-xl border border-sky-200 bg-sky-50/70 p-4 text-xs leading-relaxed text-sky-950 sm:text-sm">
+              <div className="font-bold text-sky-950">🗺️ iPhone標準「Appleマップ」が中国で最強！</div>
+              <p className="mt-1">
+                iPhoneユーザーは中国に入国すると、標準の<strong>Appleマップ</strong>が自動的に高徳地図（Amap）の高精度データ（日本語・中国語対応）へ切り替わります。GPSが大きくずれるGoogleマップを我慢する必要はありません！
+              </p>
+            </div>
+            <div className="rounded-xl border border-amber-200 bg-amber-50/70 p-4 text-xs leading-relaxed text-amber-950 sm:text-sm">
+              <div className="font-bold text-amber-950">🔋 改札で圏外・充電切れで出られない時は？</div>
+              <p className="mt-1">
+                慌てず改札横の<strong>有人窓口（客服中心）</strong>へ行き、パスポートと乗車履歴（または乗った駅名）を見せて現金・QRで精算すればすぐ出られます。{" "}
+                <Link href={href(lang, "/tools/rescue-cards")} className="font-bold text-red-700 underline">
+                  中国語SOS大文字カードを開く →
+                </Link>
+              </p>
+            </div>
+          </section>
+        )}
 
         <div className="mb-8 grid gap-3 sm:grid-cols-4">
           <div className="rounded-xl border border-slate-200 bg-white p-4">

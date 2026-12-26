@@ -332,6 +332,70 @@ export default async function CitiesPage({ params }: P) {
       </nav>
 
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6">
+        {/* Korean Blue-Ocean Spotlight: Hainan Sanya 30-Day Visa-Free */}
+        {lang === "ko" && (
+          <section className="mb-12 rounded-2xl border-2 border-sky-200 bg-gradient-to-br from-sky-50 via-white to-emerald-50/50 p-6 shadow-xs sm:p-8">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="rounded-full bg-sky-600 px-3 py-1 text-xs font-bold text-white">
+                🇰🇷 한국인 인기 휴양지 특집
+              </span>
+              <span className="rounded-full bg-emerald-100 px-3 py-1 text-xs font-bold text-emerald-800">
+                30일 무비자 · 인천/부산 약 4시간 직항
+              </span>
+            </div>
+            <h2 className="mt-3 text-2xl font-extrabold text-slate-900 sm:text-3xl">
+              하이난 싼야(三亚) 30일 무비자 자유여행 핵심 정리 (2026)
+            </h2>
+            <p className="mt-2 max-w-3xl text-sm leading-relaxed text-slate-700 sm:text-base">
+              &ldquo;동양의 하와이&rdquo; 하이난 싼야는 한국 여권 <strong>30일 무비자</strong>로 비자 준비 없이 4시간 직항으로 떠날 수 있는 가성비 최고 5성급 리조트 휴양지입니다.
+            </p>
+            <div className="mt-5 grid gap-3 text-xs leading-relaxed sm:grid-cols-3 sm:text-sm">
+              <div className="rounded-xl border border-slate-200 bg-white p-4">
+                <div className="font-bold text-slate-900">🏖️ 야롱베이 vs 하이탕베이</div>
+                <p className="mt-1 text-slate-600">
+                  잔잔한 에메랄드 해변과 가성비 리조트는 <strong>야롱베이(亚龙湾)</strong>, 아틀란티스 워터파크·초대형 면세점·신축 럭셔리 호캉스는 <strong>하이탕베이(海棠湾)</strong>가 정석입니다.
+                </p>
+              </div>
+              <div className="rounded-xl border border-slate-200 bg-white p-4">
+                <div className="font-bold text-slate-900">✈️ 공항 픽업 &amp; 이동 팁</div>
+                <p className="mt-1 text-slate-600">
+                  싼야 펑황공항(SYX)에서 하이탕베이까지는 차로 45~55분 소요됩니다. 심야 도착·가족 여행은 사전 공항 픽업이나 알리페이 내 디디(DiDi) 6인승 호출이 안전합니다.
+                </p>
+              </div>
+              <div className="rounded-xl border border-slate-200 bg-white p-4">
+                <div className="font-bold text-slate-900">💳 싼야 결제 실전 팁</div>
+                <p className="mt-1 text-slate-600">
+                  5성급 리조트는 Visa/Mastercard 결제가 잘 되지만, 야시장·해산물 식당·택시는 <strong>알리페이·위챗페이(트래블월렛·트래블로그 연동)</strong>가 필수입니다.
+                </p>
+              </div>
+            </div>
+            <div className="mt-5 flex flex-wrap gap-3">
+              <a
+                href="https://www.trip.com/hotels/sanya-hotels-list-43/"
+                target="_blank"
+                rel="sponsored noopener noreferrer"
+                className="inline-flex min-h-[44px] items-center gap-1.5 rounded-xl bg-sky-700 px-5 py-2.5 text-sm font-bold text-white transition hover:bg-sky-800"
+              >
+                트립닷컴 싼야 리조트 특가 보기 <ArrowRight className="h-4 w-4" />
+              </a>
+              <a
+                href={AFFILIATES.airportTransfer.url}
+                target="_blank"
+                rel="sponsored noopener noreferrer"
+                className="inline-flex min-h-[44px] items-center gap-1.5 rounded-xl border border-sky-300 bg-white px-5 py-2.5 text-sm font-bold text-sky-900 transition hover:bg-sky-50"
+              >
+                싼야 공항 픽업 예약하기 <ArrowRight className="h-4 w-4" />
+              </a>
+              <Link
+                href={href(lang, "/guides/visa-free-countries")}
+                className="inline-flex min-h-[44px] items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 transition hover:border-slate-400"
+              >
+                하이난 30일 무비자 규정 자세히 보기 →
+              </Link>
+            </div>
+          </section>
+        )}
+
         {/* 2. FEATURED TRIPS FOR CHINA (Intrepid-style 4-column route cards) */}
         <section id="featured-trips" className="scroll-mt-24">
           <div className="flex flex-wrap items-end justify-between gap-4">

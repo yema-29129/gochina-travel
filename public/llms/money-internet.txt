@@ -34,6 +34,14 @@
   - Foreign-card accounts can only pay registered merchant QR codes — NOT personal QR codes, peer transfers or red packets. Carry ¥300–500 in backup cash.
   - Payment failed at checkout? Switch between Alipay & WeChat Pay, check if it's a personal QR code, keep your home SIM on for 3D Secure SMS, or pay with backup cash/physical card.
 
+#### How to set up Alipay and WeChat Pay with a foreign card
+| Comparison (KR / Global) | KakaoPay (Alipay+ QR) | Alipay + Zero-FX Card (Travel Wallet / Wise) |
+| --- | --- | --- |
+| Merchant coverage | Alipay+ partner chains, malls & major shops (~60–70%; fails at many small eateries/taxis) | 99% of Chinese merchants, metro QR, DiDi taxis & table QR ordering |
+| Fees & FX rate | Convenient KRW wallet deduction, but FX spread applies & daily/per-tx caps exist | 0% platform fee ≤ ¥200 (3% > ¥200) + 0% FX with Travel Wallet / Travelog / Wise |
+| Backup strategy | Best as a quick backup when your main card hits a bank alert | Primary daily payment + WeChat Pay + ¥300–¥500 cash for personal QR stalls |
+
+
 #### Nihao China (你好中国) & Alipay TourCard: Do You Still Need Prepaid Cards?
 | Option | Fees & Top-up | When to Choose It |
 | --- | --- | --- |

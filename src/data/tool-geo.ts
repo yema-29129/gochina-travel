@@ -222,6 +222,20 @@ export const TOOL_GEO: Record<ToolId, ToolGeoMeta> = {
       },
       {
         q: t4(
+          "Which map app works best on iPhone in China, and what if my phone dies at a subway exit gate?",
+          "iPhone 在中国用什么地图最准？地铁出站没网/没电出不去怎么办？",
+          "中国のiPhoneナビはAppleマップが正確ですか？改札で圏外・充電切れの対処法は？",
+          "중국 아이폰 지도는 애플 지도가 정확한가요? 지하철 개찰구에서 배터리 방전 시 대처법은?"
+        ),
+        a: t4(
+          "Inside Mainland China, iPhone's built-in Apple Maps automatically switches to Amap (AutoNavi) high-precision data with zero GPS offset (unlike Google Maps). If your phone loses signal or battery at a subway exit gate, walk to the staffed Service Booth (客服中心), show your passport and boarding station, and pay the fare manually to exit.",
+          "iPhone 在中国境内打开自带 Apple Maps 会自动切换为高德地图精准数据（零坐标偏移，远胜 Google Maps）。若出地铁闸机时断网或没电，直接去旁边的「人工客服中心」出示护照说明进站站名补票即可出站。",
+          "中国本土ではiPhone標準のAppleマップが自動で高徳地図（Amap）の高精度データ（日本語・中国語対応）に切り替わるため、ずれるGoogleマップより圧倒的に正確です。改札で圏外・充電切れ時は有人窓口（客服中心）でパスポートと乗車駅を伝えればすぐ精算・出場できます。",
+          "중국 본토에서는 아이폰 기본 Apple 지도가 자동으로 고덕지도(Amap) 고정밀 데이터로 전환되어 구글 지도처럼 GPS가 어긋나지 않습니다. 개찰구에서 인터넷이 끊기거나 배터리가 방전되면 옆 유인 안내소(客服中心)에서 여권과 탑승역을 보여주고 정산 후 나가면 됩니다."
+        ),
+      },
+      {
+        q: t4(
           "Do all Chinese subways have security X-ray checks?",
           "坐中国地铁都要过安检吗？",
           "中国の地下鉄は毎回荷物検査がありますか？",
@@ -387,6 +401,20 @@ export const TOOL_GEO: Record<ToolId, ToolGeoMeta> = {
           "公式为 Wh =（mAh × 标称电压 V）÷ 1000。常规锂电池按 3.7V 计算：10,000 mAh = 37 Wh，20,000 mAh = 74 Wh，均安全低于 100 Wh 上限。",
           "計算式は「Wh ＝ mAh × 電圧（通常3.7V） ÷ 1000」です。10,000mAh＝37Wh、20,000mAh＝74Whとなり100Wh上限以内です（ただし国内線はCCCロゴ必須）。",
           "공식은 Wh = (mAh × 전압 3.7V) ÷ 1000입니다. 10,000mAh는 37Wh, 20,000mAh는 74Wh로 100Wh 이하입니다(단, 중국 국내선은 CCC 마크 필수)."
+        ),
+      },
+      {
+        q: t4(
+          "Does China high-speed rail check for the CCC power bank logo, and what if airport security stops mine?",
+          "中国高铁查充电宝 3C（CCC）标志吗？机场安检被拦怎么寄走？",
+          "中国新幹線はモバイルバッテリーのCCCマークを審査しますか？空港で止められた時の対処は？",
+          "중국 고속철도도 보조배터리 CCC 마크를 검사하나요? 공항에서 걸렸을 때 해결법은?"
+        ),
+        a: t4(
+          "No—China high-speed trains (HSR) do NOT check for the CCC logo (any clearly labeled power bank ≤ 100 Wh passes). If stopped at a China domestic airport security checkpoint, use the paid courier desk beside security (~¥20 RMB) to mail it to your Chinese hotel, or rent shared power banks via Alipay everywhere in China.",
+          "不查！中国高铁只看容量 ≤ 100 Wh 且标识清晰，不查 CCC 标志。若在国内航班机场安检被拦，可在安检旁付费快递柜台（约 ¥20）寄往中国酒店或朋友地址，落地后随时用支付宝租共享充电宝或买带 CCC 标的国产电源。",
+          "いいえ、中国高速鉄道（新幹線）ではCCCマークは審査されません（100Wh以下・表記鮮明ならOK）。中国国内線の空港保安検査で止められた場合は、横の宅配カウンター（約20元）で中国のホテルへ郵送するか、現地でAlipayシェアバッテリーを利用しましょう。",
+          "아니요! 중국 고속철도(HSR)는 CCC 마크를 검사하지 않으며 100Wh 이하·선명한 표기면 통과합니다. 중국 국내선 공항 보안검색에서 걸렸다면 옆 유료 택배 카운터(약 20위안)로 중국 호텔에 보내거나 현지에서 알리페이 공유 보조배터리를 대여하세요."
         ),
       },
       {

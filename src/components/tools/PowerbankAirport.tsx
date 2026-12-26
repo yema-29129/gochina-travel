@@ -5,7 +5,7 @@ import { AlertTriangle, BatteryCharging, CheckCircle2, Plane, ShieldX, Clock } f
 import { Lang, L, t4, tx } from "@/lib/i18n";
 import { AffiliateBox } from "@/components/AffiliateBox";
 
-type TransportType = "intl_only" | "domestic" | "hsr_only";
+type TransportType = "intl_only" | "domestic" | "hsr_only" | "hk_macau";
 type CccStatus = "yes" | "no" | "unreadable";
 type AirportPairId = "shanghai" | "chengdu" | "beijing";
 
@@ -147,22 +147,34 @@ const U = {
     "1단계 — 중국에서 어떤 교통수단을 이용하나요?",
   ),
   tIntl: t4(
-    "International Flight ONLY (e.g. NYC → Shanghai → Tokyo)",
-    "仅国际/港澳台航班（例如纽约 → 上海 → 东京，不含国内段）",
-    "国際線のみ（例：東京 → 上海 → バンコクなど中国国内線なし）",
-    "국제선만 이용 (예: 인천 → 상하이 → 방콕, 중국 국내선 없음)",
+    "International Flight Entering China (No domestic leg)",
+    "国际航班入境中国（不含境内国内段）",
+    "国際線で中国入国（中国国内線なし）",
+    "국제선 중국 입국 (중국 국내선 미이용)",
   ),
   tDom: t4(
-    "Includes China Domestic Flights (e.g. Shanghai → Xi'an / Chengdu)",
-    "包含中国境内国内航班（例如上海 → 西安 / 成都）",
-    "中国国内線を利用する（例：上海 → 西安・成都など）",
-    "중국 국내선 포함 (예: 상하이 → 시안 / 청두)",
+    "China Domestic Flight / Domestic Transit",
+    "中国国内航班 / 境内转机",
+    "中国国内線 / 国内線乗り継ぎ",
+    "중국 국내선 / 국내선 환승",
   ),
   tHsr: t4(
-    "High-Speed Bullet Trains & Subways ONLY",
-    "只坐高铁和地铁（不坐国内飞机）",
-    "高速鉄道・地下鉄のみ（中国国内線には乗らない）",
-    "고속철도·지하철만 이용 (중국 국내선 미이용)",
+    "China High-Speed Rail (HSR) Only",
+    "中国高铁 / 动车（不坐国内飞机）",
+    "中国高速鉄道（新幹線）のみ",
+    "중국 고속철도(HSR)만 이용",
+  ),
+  tHkMacau: t4(
+    "Hong Kong / Macau Transit",
+    "香港 / 澳门机场中转",
+    "香港・マカオ空港での乗り継ぎ",
+    "홍콩 / 마카오 공항 경유",
+  ),
+  rescueTitle: t4(
+    "Stopped at Security? 3-Step Rescue Plan",
+    "安检被拦 3 步救援方案（别白白扔掉！）",
+    "保安検査で止められた時の3ステップ対処法",
+    "보안검색에서 걸렸을 때 3단계 대처 방법",
   ),
   step2: t4(
     "Step 2 — Does your power bank have a clear oval CCC logo?",
@@ -337,32 +349,48 @@ export default function PowerbankAirport({ lang }: { lang: Lang }) {
         "압수 주의 — CCC 마크 없는 보조배터리는 국내선 반입 금지!",
       ),
       body: t4(
-        "Under mandatory CAAC rules, power banks without China's CCC certification mark are strictly banned on China domestic flights. Even though your overseas power bank is under 100 Wh and flies into China's international arrival hall without issue, it WILL be intercepted at security when you transfer to a domestic flight (e.g. Shanghai → Xi'an or Chengdu).",
-        "根据中国民航局强制新规，乘坐中国境内国内航班严禁携带无 CCC 认证标志的充电宝！您在海外购买的充电宝虽然容量合格、也能飞进中国国际到达厅，但在转乘上海飞西安/成都等国内航班安检时将被强制拦截不可带上飞机！",
-        "中国民用航空局（CAAC）の義務化規定により、CCC認証マークのないモバイルバッテリーは中国国内線への持ち込みが厳禁です。100Wh以下で国際線で中国へ入国できても、上海→西安・成都などの国内線へ乗り継ぐ際の保安検査で確実に止められます。",
-        "중국 민용항공국(CAAC) 의무 규정에 따라 CCC 인증 마크가 없는 보조배터리는 중국 국내선 기내 반입이 엄격히 금지됩니다. 100Wh 이하라 국제선으로 중국에 입국할 때는 문제없어도, 상하이→시안·청두 같은 국내선 환승 보안검색에서 반드시 압수됩니다.",
+        "Under mandatory CAAC rules, China domestic flights require ≤ 100 Wh in carry-on PLUS a clear oval CCC logo (and non-recalled batch). Even overseas Anker or Apple MagSafe battery packs WILL be confiscated at domestic security when flying e.g. Shanghai → Xi'an or Chengdu.",
+        "根据中国民航局强制规定，中国国内航班/国内中转除需 ≤ 100 Wh 且随身携带外，外壳必须清晰印有椭圆形 CCC 标志且非召回批次！哪怕是海外版 Anker 或 MagSafe 磁吸充电宝，在国内段安检也会被当场没收。",
+        "中国民用航空局（CAAC）の規定により、中国国内線では100Wh以下・機内持ち込みに加え、本体に鮮明な楕円形CCCマーク（リコール対象外）が必須です。日本・海外版のAnkerやMagSafeバッテリーでも国内線保安検査でその場で没収されます。",
+        "중국 민용항공국(CAAC) 규정에 따라 중국 국내선은 100Wh 이하·기내 반입 조건 외에 선명한 타원형 CCC 마크(리콜 대상 제외)가 필수입니다. 해외판 Anker나 맥세이프(MagSafe) 보조배터리도 국내선 보안검색에서 현장 압수됩니다.",
       ),
       tip: t4(
-        "Money-saving fix: Leave your expensive overseas power bank at home. On Day 1 in China, walk into any Xiaomi Store (小米之家) and buy a brand-new fast-charging power bank with a clear CCC logo for ¥79–¥129 (about $12–$18).",
-        "省钱解法：把海外充电宝留在家里，落地中国第一天在任意小米之家（Xiaomi Store）花 ¥79–¥129（约 $12–$18）买一块全新带 CCC 标志的快充充电宝！",
-        "賢い対策：高価な日本・海外製バッテリーは自宅に置いていきましょう。中国到着初日に街のXiaomi Store（小米之家）で、CCCマーク入りの新品急速充電バッテリーを79〜129元（約1,700〜2,800円）で買うのが一番安心です。",
-        "현명한 해결책: 비싼 한국·해외 보조배터리는 집에 두고 오세요. 중국 도착 첫날 가까운 샤오미 스토어(小米之家)에서 CCC 마크가 선명한 새 고속충전 보조배터리를 79~129위안(약 1.5만~2.5만 원)에 구매하는 것이 가장 안전합니다.",
+        "Smart fix: Leave pricey non-CCC power banks at home. Rent shared power banks everywhere in China via Alipay, or buy a CCC-marked backup at Xiaomi Store / convenience store (~¥79–¥129).",
+        "省钱解法：贵重无 CCC 充电宝留在家中！落地中国随处可用支付宝租借共享充电宝，或在小米之家/便利店花 ¥79–¥129 买一块带 CCC 标的国产快充电源。",
+        "賢い対策：高価なCCCなしバッテリーは自宅に置いていきましょう。中国では街中のシェアバッテリーをAlipayで気軽に借りられ、Xiaomi StoreやコンビニでCCC認証品（79〜129元）もすぐ買えます。",
+        "현명한 해결책: 비싼 무CCC 보조배터리는 집에 두고 오세요. 중국에서는 알리페이로 공유 보조배터리를 어디서나 대여하거나 샤오미 스토어·편의점에서 CCC 인증 제품(79~129위안)을 쉽게 살 수 있습니다.",
       ),
     };
   } else if (transport === "hsr_only") {
     verdict = {
       tone: "green",
       title: t4(
-        `ALLOWED ON HIGH-SPEED TRAINS (${wh.toFixed(1)} Wh ≤ 100 Wh)`,
-        `可带上高铁与地铁（${wh.toFixed(1)} Wh ≤ 100 Wh）`,
-        `高速鉄道・地下鉄に持ち込みOK（${wh.toFixed(1)} Wh ≤ 100 Wh）`,
-        `고속철도·지하철 반입 가능 (${wh.toFixed(1)} Wh ≤ 100 Wh)`,
+        `ALLOWED ON HIGH-SPEED TRAINS (${wh.toFixed(1)} Wh ≤ 100 Wh — NO CCC CHECK)`,
+        `可放心带上中国高铁（${wh.toFixed(1)} Wh ≤ 100 Wh · 高铁不查 CCC）`,
+        `中国高速鉄道に持ち込みOK（${wh.toFixed(1)} Wh ≤ 100 Wh・CCC確認なし）`,
+        `중국 고속철도 반입 가능 (${wh.toFixed(1)} Wh ≤ 100 Wh · CCC 미단속)`,
       ),
       body: t4(
-        "Your power bank is within the 100 Wh limit and has clear markings. High-speed train security does not currently enforce the CCC logo rule on overseas power banks.",
-        "你的充电宝不超过 100 Wh 且标志清晰。高铁安检目前不卡欧美版无 CCC 标问题，可以放心携带。",
-        "100Wh以内で表記も鮮明なため問題ありません。現在のところ、高速鉄道の保安検査では海外製バッテリーのCCCマーク有無は問われません。",
-        "100Wh 이하이며 표기가 선명해 문제없습니다. 현재 중국 고속철도 보안검색에서는 해외 구매 보조배터리의 CCC 마크 유무를 단속하지 않습니다.",
+        "Do NOT throw your overseas power bank away! Chinese high-speed trains (HSR) do NOT check for the CCC logo—any clearly labeled power bank ≤ 100 Wh passes railway station security smoothly.",
+        "千万别白扔！中国高铁不查 CCC 标志，只要参数清晰且不超过 100 Wh，海外版充电宝可以顺利通过火车站安检。",
+        "絶対に捨てないでください！中国の高速鉄道（新幹線）はCCCマークの有無を審査しません。印字が鮮明で100Wh以下なら海外製バッテリーもそのまま通過できます。",
+        "절대 버리지 마세요! 중국 고속철도(HSR)는 CCC 마크를 검사하지 않습니다. 용량 표기가 선명하고 100Wh 이하라면 해외 보조배터리도 그대로 통과합니다.",
+      ),
+    };
+  } else if (transport === "hk_macau") {
+    verdict = {
+      tone: "green",
+      title: t4(
+        `ALLOWED IN HONG KONG / MACAU TRANSIT (${wh.toFixed(1)} Wh ≤ 100 Wh)`,
+        `香港 / 澳门中转可随身携带（${wh.toFixed(1)} Wh ≤ 100 Wh）`,
+        `香港・マカオ乗り継ぎOK（${wh.toFixed(1)} Wh ≤ 100 Wh）`,
+        `홍콩 / 마카오 경유 기내 반입 가능 (${wh.toFixed(1)} Wh ≤ 100 Wh)`,
+      ),
+      body: t4(
+        "Hong Kong (HKG) and Macau (MFM) airports follow standard ICAO international aviation rules: ≤ 100 Wh in carry-on luggage only, with no Mainland CCC logo check. (Note: if you later fly a Mainland domestic flight, CCC rules apply there.)",
+        "香港与澳门机场遵循国际民航（ICAO）通用规则：≤ 100 Wh 随身携带即可，不查内地 CCC 标志。（注意：若后续在内地转乘国内航班，仍须符合 CCC 规定。）",
+        "香港（HKG）・マカオ（MFM）空港は国際民間航空（ICAO）基準が適用されるため、100Wh以下の機内持ち込みでOK（中国本土のCCCマーク不要）。ただし中国本土の国内線に乗る場合はCCCが必要です。",
+        "홍콩(HKG)·마카오(MFM) 공항은 국제민간항공(ICAO) 규정을 따르므로 100Wh 이하 기내 반입이 가능하며 중국 본토 CCC 마크를 요구하지 않습니다. (단, 이후 중국 본토 국내선을 타면 CCC 규정 적용)"
       ),
     };
   } else if (transport === "intl_only") {
@@ -454,15 +482,16 @@ export default function PowerbankAirport({ lang }: { lang: Lang }) {
         {/* Step 1 */}
         <div className="mt-5">
           <label className="mb-2 block text-sm font-bold text-slate-800">{T(U.step1)}</label>
-          <div className="grid gap-2 sm:grid-cols-3">
+          <div className="grid gap-2 sm:grid-cols-2">
             {(
               [
                 ["intl_only", U.tIntl],
                 ["domestic", U.tDom],
                 ["hsr_only", U.tHsr],
+                ["hk_macau", U.tHkMacau],
               ] as const
             ).map(([val, lbl]) => (
-              <button key={val} type="button" onClick={() => setTransport(val)} className={radioBtn(transport === val)}>
+              <button key={val} type="button" onClick={() => setTransport(val)} className={`min-h-[44px] ${radioBtn(transport === val)}`}>
                 {T(lbl)}
               </button>
             ))}
@@ -564,6 +593,46 @@ export default function PowerbankAirport({ lang }: { lang: Lang }) {
               )}
             </div>
           </div>
+        </div>
+
+        {/* 3-Step Airport Security Rescue Plan */}
+        <div className="mt-5 rounded-xl border border-amber-200 bg-amber-50/70 p-4 sm:p-5 text-sm text-amber-950">
+          <h3 className="font-bold text-amber-950">🛟 {T(U.rescueTitle)}</h3>
+          <ol className="mt-2.5 list-decimal space-y-1.5 pl-5 text-xs leading-relaxed sm:text-sm">
+            <li>
+              {tx(
+                t4(
+                  "Mail it via the airport courier desk (~¥20 RMB): Most major Chinese airports (PEK, PKX, PVG, SHA, CAN, CTU, TFU) have a paid SF Express / courier counter right next to security—you can mail a non-CCC power bank to your next Chinese hotel or a friend's address instead of surrendering it.",
+                  "机场安检旁付费寄走（约 ¥20）：北上广蓉等大机场安检区旁通常设有顺丰/快递柜台，可花约 ¥20 寄往中国酒店或朋友地址，不必直接丢弃。",
+                  "空港保安検査横の宅配カウンターで郵送（約20元）：北京・上海・広州・成都などの主要空港では検査場横に宅配カウンターがあり、約20元で中国のホテルや知人宅へ郵送できます。",
+                  "공항 보안검색 옆 택배 카운터로 발송(약 20위안): 베이징·상하이·광저우·청두 등 대형 공항 검색대 옆 유료 택배(SF Express 등)에서 약 20위안으로 중국 호텔이나 지인 주소로 보낼 수 있습니다.",
+                ),
+                lang,
+              )}
+            </li>
+            <li>
+              {tx(
+                t4(
+                  "Leave pricey overseas Anker/MagSafe banks at home: If your itinerary includes any China domestic flight, don't risk bringing an expensive non-CCC battery.",
+                  "贵重无 CCC 充电宝留在家中：只要行程包含中国国内航班，千万别带昂贵的海外版 Anker / MagSafe 充电宝冒险。",
+                  "高価な日本・海外製バッテリーは自宅に置いていく：中国国内線に乗る予定があるなら、AnkerやMagSafeなどの高額品は持参しないのが一番安全です。",
+                  "비싼 해외판 Anker·맥세이프 배터리는 집에 보관: 중국 국내선 일정이 포함되어 있다면 고가의 무CCC 보조배터리는 가져오지 마세요.",
+                ),
+                lang,
+              )}
+            </li>
+            <li>
+              {tx(
+                t4(
+                  "Rent shared power banks via Alipay or buy CCC locally: Almost every restaurant, mall, and cafe in China has shared power bank kiosks (~¥2–¥4/hr via Alipay scan), or buy a CCC-marked backup at Xiaomi Store / convenience stores / Meituan delivery.",
+                  "落地随手租借或买带 CCC 标国产电源：中国餐厅、商场、便利店随处可用支付宝扫码租共享充电宝（约 ¥2–¥4/小时），或在小米之家/便利店/外卖买一块带 CCC 标的备用电源。",
+                  "現地でAlipayレンタルまたはCCC認証品を購入：中国の飲食店・モール・カフェの至る所でAlipayスキャンによるシェアバッテリー（1時間2〜4元）が借りられるほか、コンビニ・Xiaomi Store・デリバリーでCCC認証品を安く購入できます。",
+                  "현지 알리페이 대여 또는 CCC 인증품 구매: 중국 식당·쇼핑몰·카페 어디서나 알리페이 스캔으로 공유 보조배터리(시간당 2~4위안)를 빌릴 수 있고, 샤오미 스토어·편의점·배달 앱으로 CCC 인증 제품을 저렴하게 살 수 있습니다.",
+                ),
+                lang,
+              )}
+            </li>
+          </ol>
         </div>
       </section>
 

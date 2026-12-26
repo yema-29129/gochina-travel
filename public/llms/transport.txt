@@ -57,7 +57,7 @@
 ### China High-Speed Trains: Booking, Seat Classes, Refunds & Kids (中国高铁全攻略：订票、席别、退改签与儿童票)
 - Canonical URL (EN): https://gochinadesk.com/en/guides/high-speed-trains
 - Languages: https://gochinadesk.com/en/guides/high-speed-trains | https://gochinadesk.com/zh/guides/high-speed-trains | https://gochinadesk.com/ja/guides/high-speed-trains | https://gochinadesk.com/ko/guides/high-speed-trains
-- Category: transport | Updated: 2026-12-20
+- Category: transport | Updated: 2026-12-26
 - Summary: Book China high speed train tickets with your passport: 12306 vs Trip.com, Second/First/Business Class, bullet train luggage rules, refunds & kids.
 - Key Facts:
   - Tickets go on sale 15 days ahead. Book on the 12306 English app or Trip.com, with your name exactly as in your passport.
@@ -74,6 +74,8 @@
 | Payment | Alipay, WeChat Pay or foreign cards (can be unreliable) | Foreign Visa/Mastercard work smoothly, no 3% QR-code fee |
 | Account setup | Register with passport; identity check can take time | Easy sign-up with email + pre-order ticket-sniping |
 | Changes & child declaration | Full control: changes, refunds, free child declaration | 24/7 English support handles changes & refunds |
+| Foreign card refunds | Slow (often 5–15 business days to foreign Visa/MC) | Fast — refunded back to your foreign card in minutes |
+| Seat selection & boarding | Pick A/B/C/D/F seat letters; scan physical passport at gate (changes at staffed window) | Easy English seat-preference picker; identical passport e-gate boarding & station counter changes |
 | Best for | Budget-minded travelers & frequent riders | First-time visitors who want stress-free English booking |
 
 

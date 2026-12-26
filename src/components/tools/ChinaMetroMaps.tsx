@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import Link from "next/link";
 import {
   CreditCard,
   ExternalLink,
@@ -14,7 +15,7 @@ import {
   ZoomIn,
   ZoomOut,
 } from "lucide-react";
-import { Lang, L, t4, tx } from "@/lib/i18n";
+import { Lang, L, href, t4, tx } from "@/lib/i18n";
 
 interface MetroCity {
   id: string;
@@ -582,6 +583,38 @@ export default function ChinaMetroMaps({ lang }: { lang: Lang }) {
 
   return (
     <div className="space-y-6">
+      {lang === "ja" && (
+        <div className="rounded-xl border border-amber-200 bg-amber-50/70 p-4 sm:p-5">
+          <p className="text-xs font-bold tracking-wide text-amber-800">
+            日本人旅行者必読｜中国地下鉄・移動の2大トラブル対策
+          </p>
+          <div className="mt-3 grid gap-3 sm:grid-cols-2">
+            <div className="rounded-lg border border-amber-200/80 bg-white p-3.5 text-xs leading-relaxed text-slate-700">
+              <p className="font-bold text-slate-900">
+                1. iPhone標準「Appleマップ」が中国で自動高精度化
+              </p>
+              <p className="mt-1">
+                中国本土に入ると、iPhone標準のAppleマップは自動的に高徳地図（Amap）の精密データへ切り替わり、日本語・中国語表示で地下鉄出口や乗換ルートを正確に案内します。位置ズレするGoogleマップを我慢して使う必要はありません。
+              </p>
+            </div>
+            <div className="rounded-lg border border-amber-200/80 bg-white p-3.5 text-xs leading-relaxed text-slate-700">
+              <p className="font-bold text-slate-900">
+                2. 改札で通信切れ・充電切れになって出られない時
+              </p>
+              <p className="mt-1">
+                QRコードが開けなくても焦らず、改札横の「有人窓口（客服中心）」へ行き、パスポートと乗車駅を伝えれば現金や代替決済で精算してもらえます。
+              </p>
+              <Link
+                href={href(lang, "/tools/rescue-cards")}
+                className="mt-2 inline-flex min-h-[36px] items-center font-semibold text-amber-800 underline underline-offset-2 hover:text-amber-950"
+              >
+                有人窓口で見せる中国語SOSカードを開く →
+              </Link>
+            </div>
+          </div>
+        </div>
+      )}
+
       {/* Search + Region Filter + City Selector */}
       <div className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">

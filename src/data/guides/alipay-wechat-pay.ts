@@ -163,6 +163,31 @@ const guide: Guide = {
             "일부 소규모 매장이나 식당은 둘 중 하나의 QR코드만 지원하는 경우가 있습니다. 알리페이와 위챗페이를 모두 준비해 두면 현장에서 당황할 일이 없습니다."
           ),
         },
+        {
+          type: "table",
+          head: [
+            t4("Comparison (KR / Global)", "对比项（含韩国游客常用方案）", "比較項目（韓国KakaoPay等との違い）", "카카오페이(KakaoPay) vs 알리페이(Alipay) 중국 결제 비교"),
+            t4("KakaoPay (Alipay+ QR)", "KakaoPay 直接扫码（Alipay+）", "KakaoPay（Alipay+連携）", "카카오페이 (Alipay+ 현장 QR)"),
+            t4("Alipay + Zero-FX Card (Travel Wallet / Wise)", "支付宝直绑零货转外卡（推荐主力）", "Alipay＋低手数料カード（主力推奨）", "알리페이 + 트래블월렛/트래블로그 (메인 추천)"),
+          ],
+          rows: [
+            [
+              t4("Merchant coverage", "适用商户范围", "使える店舗の範囲", "결제 가능 가맹점 범위"),
+              t4("Alipay+ partner chains, malls & major shops (~60–70%; fails at many small eateries/taxis)", "支持 Alipay+ 标识的连锁店与商场（部分小店、个人码、出租车不支持）", "Alipay+対応チェーン・モール中心（小規模店やタクシーは非対応あり）", "Alipay+ 로고가 있는 대형 매장·체인점 중심 (소규모 로컬 식당·택시·미니프로그램 제한)"),
+              t4("99% of Chinese merchants, metro QR, DiDi taxis & table QR ordering", "覆盖 99% 中国商户、地铁码、滴滴打车与餐厅桌码点单", "中国の99%の店舗・地下鉄QR・DiDi配車・テーブル注文に対応", "중국 가맹점 99% 커버 + 지하철 QR·디디 택시·식당 테이블 주문까지 완벽 지원"),
+            ],
+            [
+              t4("Fees & FX rate", "汇率与单笔限制", "為替レート・上限", "수수료 및 환율·한도"),
+              t4("Convenient KRW wallet deduction, but FX spread applies & daily/per-tx caps exist", "直接扣韩元省事，但含平台汇率加点且有单笔/日限额", "ウォン直結で手軽だが為替スプレッド・利用上限あり", "원화 바로 차감으로 간편하나 환전 수수료(스프레드) 및 1회·일일 한도 존재"),
+              t4("0% platform fee ≤ ¥200 (3% > ¥200) + 0% FX with Travel Wallet / Travelog / Wise", "单笔 ≤ ¥200 免 3% 平台费，配零货转卡享最优汇率", "200元以下手数料0%＋低為替手数料カードで最安", "건당 200위안 이하 수수료 0% + 트래블월렛·트래블로그 연동 시 환율 최강"),
+            ],
+            [
+              t4("Backup strategy", "防失败备用方案", "失敗時のバックアップ", "결제 실패 대비 추천 전략"),
+              t4("Best as a quick backup when your main card hits a bank alert", "适合作为主卡临时风控时的快捷备用支付通道", "メインカード一時ロック時のサブ決済として有効", "알리페이 카드 오류 시 1초 만에 꺼내 쓰는 '비상 백업 수단'으로 최고"),
+              t4("Primary daily payment + WeChat Pay + ¥300–¥500 cash for personal QR stalls", "日常主力支付 + 微信支付 + ¥300–¥500 现金兜底", "メイン決済＋WeChatPay＋現金300〜500元で完璧", "일상 메인 결제(알리페이) + 위챗페이 + 노점용 비상 현금 300~500위안 조합"),
+            ],
+          ],
+        },
         { type: "tool", tool: "payment-fee-calculator" },
       ],
     },

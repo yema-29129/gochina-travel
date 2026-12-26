@@ -23,7 +23,7 @@ const guide: Guide = {
     "2026年にビザなしで中国入国できる全対象国（日本・韓国・英・加など50カ国30日免除、相互免除29カ国、240時間トランジット57カ国）と、ビザラン注意点・24時間宿泊登録・空港提示カードを解説。",
     "2026년 중국 무비자 입국 전체 정리: 한국, 일본, 영국 등 50개국 30일 무비자, 29개국 상호면제, 57개국 240시간 경유 및 구여권 10년 비자, 24시간 숙박 등록 주의사항."
   ),
-  updated: "2026-12-20",
+  updated: "2026-12-26",
   readMin: 10,
   keyPoints: [
     t4(
@@ -330,6 +330,24 @@ const guide: Guide = {
             ],
           ],
         },
+        {
+          type: "callout",
+          tone: "tip",
+          title: t4(
+            "Hainan & Sanya 30-Day Visa-Free Resort Quick Guide (2026)",
+            "海南三亚 30 天免签自由行实操速查（2026）",
+            "海南島・三亜 30日間ビザ免除リゾート実用ガイド（2026）",
+            "하이난 싼야(三亚) 30일 무비자 자유여행 핵심 정리 (2026)"
+          ),
+          text: t4(
+            "Hainan's 79-country 30-day visa-free entry covers direct international flights and transit arrivals into Sanya (SYX) and Haikou (HAK). Stay in Yalong Bay for calm resort beaches or Haitang Bay for luxury family hotels & Atlantis waterpark; book SYX airport pickup in advance (35–55 min to bays) and link a zero-FX card to Alipay/WeChat for DiDi, resort dining, and duty-free shopping.",
+            "海南 79 国 30 天免签覆盖直飞及中转抵达三亚凤凰（SYX）与海口美兰（HAK）的旅客。度假首选亚龙湾（细腻沙滩与成熟度假村）或海棠湾（高端亲子酒店与亚特兰蒂斯水世界）；建议提前预订三亚机场接机（至各大海湾约 35–55 分钟），并在出发前绑好支付宝/微信外卡，打车、餐饮与免税购物无缝通行。",
+            "海南79カ国30日ビザ免除は、三亜（SYX）・海口（HAK）への直行便・乗継便に対応。静かなビーチなら亜龍湾、大型高級リゾート・アトランティスなら海棠湾が定番。SYX空港から各湾まで車で35〜55分かかるため事前送迎予約が安心で、Alipay・WeChat Payに外貨手数料無料カードを連携しておけばDiDiや免税店もスムーズです。",
+            "인천·부산 등에서 직항 약 4시간이면 도착하는 하이난 싼야(SYX)는 한국 여권 30일 무비자(전국 30일 무비자 + 하이난 79개국 특화 정책 모두 해당)로 별도 비자 없이 입국할 수 있습니다. 해변 휴양은 야롱베이(亚龙湾), 아틀란티스·신축 특급 리조트와 면세점은 하이탕베이(海棠湾)가 인기이며, 싼야 공항에서 리조트까지 차로 35~55분 걸리므로 한국에서 미리 공항 픽업과 리조트를 예약하고 알리페이/위챗페이에 트래블로그·트래블월렛 카드를 연동해 두면 디디 택시와 리조트 주변 결제까지 막힘없이 해결됩니다."
+          ),
+        },
+        { type: "affiliate", id: "tripHotels" },
+        { type: "affiliate", id: "airportTransfer" },
       ],
     },
     {
@@ -640,6 +658,20 @@ const guide: Guide = {
         "有。单次可停留不超过 30 天，但每 180 天内累计停留不得超过 90 天。",
         "はい。1回の滞在は最長30日間ですが、直近180日間での通算滞在日数は90日以内という上限があります。",
         "네, 있습니다. 1회 입국 시 최대 30일까지 체류할 수 있지만, 임의의 180일 기간 중 누적 체류 일수가 90일을 초과할 수 없습니다."
+      ),
+    },
+    {
+      q: t4(
+        "Can I visit Hainan (Sanya / Haikou) visa-free for 30 days in 2026?",
+        "2026 年去海南（三亚/海口）可以 30 天免签吗？",
+        "2026年に海南島（三亜・海口）へ30日間ビザなしで旅行できますか？",
+        "2026년에 한국인은 하이난 싼야(三亚)에 30일 무비자로 갈 수 있나요?"
+      ),
+      a: t4(
+        "Yes. Citizens of 79 eligible countries (including South Korea, Japan, USA, UK, Canada, Australia and EU states) can stay in Hainan Province visa-free for up to 30 days. Nationals of the 50 nationwide 30-day visa-free countries can also combine Hainan with other Mainland Chinese cities on the same trip.",
+        "可以。79 个指定国家公民（含韩、日、美、英、加、澳及欧盟等）可免签入境海南省停留最长 30 天；同时属于 50 国全国 30 天免签名单的游客，还可以把海南与北京、上海等内地城市串联在同一趟行程中。",
+        "はい。日本・韓国・米国・英国・豪州など79カ国の国民は海南省に最長30日間ビザなしで滞在できます。さらに全国30日間ビザ免除対象国（日本・韓国など50カ国）であれば、海南島と上海・北京など中国本土の他都市を1回の旅行で自由に周遊できます。",
+        "네, 가능합니다. 한국 여권은 중국 전역 30일 무비자와 하이난 79개국 30일 무비자 대상에 모두 포함되므로, 인천·부산발 싼야(SYX) 직항편으로 별도 비자 없이 최대 30일간 체류할 수 있으며 상하이·베이징 등 중국 내 다른 도시와 연계 여행도 자유롭게 가능합니다."
       ),
     },
   ],

@@ -23,7 +23,7 @@ const guide: Guide = {
     "パスポートだけで乗れる中国新幹線（高鉄）の乗り方。公式12306とTrip.comの比較、二等席・一等席・商務席の違い、大型スーツケースと順豊エクスプレス配送、払戻手数料や子供チケットまで徹底解説。",
     "여권만으로 타는 중국 고속철도 총정리: 공식 12306 vs 트립닷컴 비교, 2등석·1등석·비즈니스석 차이, 28인치 캐리어·순풍택배 배송, 환불 수수료, 어린이 표 및 역 이용 팁."
   ),
-  updated: "2026-12-20",
+  updated: "2026-12-26",
   readMin: 12,
   keyPoints: [
     t4(
@@ -109,11 +109,37 @@ const guide: Guide = {
               t4("24/7 English support handles changes & refunds", "24/7 英文客服协助改签退票", "24時間対応サポートが変更・払戻を代行フォロー", "24시간 한국어/영어 고객센터가 변경·환불 지원"),
             ],
             [
+              t4("Foreign card refunds", "外卡退票速度", "海外クレカ返金速度", "해외카드 환불 속도"),
+              t4("Slow (often 5–15 business days to foreign Visa/MC)", "较慢（外卡原路退回通常需 5–15 个工作日）", "遅め（海外カードへの返金に5〜15営業日かかる場合あり）", "느림 (해외카드 환불까지 보통 5~15영업일 소요)"),
+              t4("Fast — refunded back to your foreign card in minutes", "极快——退票后几分钟内原路退回境外信用卡", "非常に速い — キャンセル後数分でクレカへ返金", "매우 빠름 — 취소 후 몇 분 내 해외 신용카드로 즉시 환불"),
+            ],
+            [
+              t4("Seat selection & boarding", "选座与进站方式", "座席指定＆改札通過", "좌석 선택 및 탑승"),
+              t4("Pick A/B/C/D/F seat letters; scan physical passport at gate (changes at staffed window)", "可选 A/B/C/D/F 座位；刷护照原件过闸机，人工窗口均可改签", "A/B/C/D/F座席指定可；パスポート原本で改札通過（窓口変更OK）", "A/B/C/D/F 좌석 선택; 여권 원본 스캔 탑승 (유인 창구 변경 가능)"),
+              t4("Easy English seat-preference picker; identical passport e-gate boarding & station counter changes", "全英文选座偏好；与 12306 完全一致刷护照原件过闸机，人工窗口均可改签", "日本語・英語で座席希望指定可；同じくパスポート原本で改札通過＆窓口変更OK", "한국어/영어 좌석 선호 선택; 동일하게 여권 원본 스캔 탑승 및 역 창구 변경 가능"),
+            ],
+            [
               t4("Best for", "适合", "おすすめな人", "추천 대상"),
               t4("Budget-minded travelers & frequent riders", "精打细算、多程乘车的游客", "手数料を抑えたい方・何度も乗る周遊派", "수수료를 아끼고 싶은 분·여러 구간을 타는 여행자"),
               t4("First-time visitors who want stress-free English booking", "想要省心英文下单与客服兜底的首次来华游客", "初めての中国旅行で日本語/英語サポート重視の方", "첫 중국 여행에서 한국어 지원과 간편 결제를 원하는 분"),
             ],
           ],
+        },
+        {
+          type: "callout",
+          tone: "warn",
+          title: t4(
+            "12306 Foreign Passport Verification Failed? 3 Root Causes & MRZ Name Format",
+            "12306 外籍护照核验失败？3 大主因与护照 MRZ 姓名格式指南",
+            "12306の外国人パスポート認証エラー3大原因＆MRZ氏名入力ルール",
+            "12306 외국인 여권 실명 인증 실패 3대 원인 & 여권 MRZ 성명 형식"
+          ),
+          text: t4(
+            "1) ID Type left on Chinese Resident ID: you MUST manually switch ID Type to 'Passport (Foreign)'. 2) Name doesn't match the Passport MRZ line: enter your name letter-for-letter matching the two machine-readable lines at the very bottom of your passport (e.g. SMITH JOHN MICHAEL — ALL CAPS, spaces only, no hyphens). 3) Web version fails to send Gmail verification codes: switch to the Railway 12306 mobile App to upload your passport bio page + selfie holding your passport. Note: booking with minors frequently triggers mandatory in-person 'station counter verification'.",
+            "1）证件类型未手动切换为「外国护照 (Passport)」；2）姓名未按护照最底部两行机读区（MRZ）一字不差填写（必须全大写、无连字符、按姓+名顺序如 SMITH JOHN MICHAEL）；3）网页版常收不到 Gmail 验证邮件——请改用 12306 手机 App 上传护照资料页 + 手持护照自拍完成核验（注意：带未成年人同行尤易触发“车站人工窗口核验”）。",
+            "①書類種別を必ず手動で「Passport（外国パスポート）」に変更すること。②氏名はパスポート最下部の機械読取領域（MRZ）通りに一字一句一致させること（例：YAMADA TARO、ハイフン不可・全大文字）。③Web版ではGmail認証メールが届かないことが多いため、12306公式スマホアプリからパスポート顔写真面＋パスポートを持った自撮り写真をアップロードしてください（未成年同伴時は「駅窓口での本人確認」を求められやすい点に注意）。",
+            "1) 신분증 유형을 반드시 수동으로 'Passport(외국 여권)'로 변경하세요. 2) 이름은 여권 맨 아래 기계판독영역(MRZ) 표기와 한 글자도 틀리지 않게 입력해야 합니다(예: KIM MINSU, 대문자·하이픈 금지). 3) 웹 버전은 Gmail 인증 메일이 안 오는 경우가 많으므로 12306 모바일 앱에서 여권 사진면 + 여권 들고 찍은 셀카를 업로드하세요(미성년자 동반 시 '역 창구 대면 확인'이 뜨기 쉽습니다)."
+          ),
         },
         {
           type: "callout",

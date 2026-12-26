@@ -213,6 +213,55 @@ export default async function TrainRoutePage({ params }: P) {
           </ol>
         </section>
 
+        {/* 12306 vs Trip.com + MRZ Passport Name Quick Card */}
+        <section className="mb-8 rounded-xl border border-amber-200 bg-amber-50/60 p-5 sm:p-6">
+          <h2 className="text-lg font-bold text-slate-900">
+            {tx(
+              t4(
+                "12306 vs. Trip.com + Passport MRZ Name Tip (2026)",
+                "12306 vs Trip.com 实测对比 + 护照 MRZ 姓名格式提醒",
+                "12306 vs Trip.com 比較＆パスポートMRZ氏名入力の注意点",
+                "12306 vs 트립닷컴 비교 & 여권 MRZ 성명 입력 팁"
+              ),
+              lang
+            )}
+          </h2>
+          <div className="mt-3 grid gap-3 text-xs leading-relaxed sm:grid-cols-2 sm:text-sm">
+            <div className="rounded-lg border border-slate-200 bg-white p-3.5 text-slate-700">
+              <div className="font-bold text-slate-900">
+                🛂 {tx(t4("12306 MRZ Verification Pitfalls", "12306 核验失败 3 大原因", "12306本人確認エラー3大原因", "12306 여권 인증 실패 3대 원인"), lang)}
+              </div>
+              <p className="mt-1">
+                {tx(
+                  t4(
+                    "Switch ID type to Passport, type your name matching the bottom MRZ line (e.g. SMITH JOHN, no hyphens), and use the 12306 mobile App (passport + selfie) if Gmail fails on web. Minors often trigger in-person station checks.",
+                    "务必将证件类型改为 Passport、按护照底部 MRZ 机读区一字不差填全大写姓名、网页版收不到 Gmail 时改用 12306 手机 App 上传护照页+手持自拍（带未成年人常触发车站核验）。",
+                    "書類種別をPassportへ変更し、パスポート最下部MRZ通りに全大文字入力（ハイフン不可）。Gmailが届かない場合は12306アプリでパスポート＋自撮り提出（未成年同伴時は駅窓口確認になりやすい）。",
+                    "신분증 유형을 Passport로 바꾸고 여권 하단 MRZ대로 대문자 입력(하이픈 금지). 웹에서 Gmail이 안 오면 12306 앱에서 여권+셀카 인증을 진행하세요(미성년자 동반 시 역 창구 확인 주의)."
+                  ),
+                  lang
+                )}
+              </p>
+            </div>
+            <div className="rounded-lg border border-slate-200 bg-white p-3.5 text-slate-700">
+              <div className="font-bold text-slate-900">
+                ⚡ {tx(t4("Why Many Foreigners Pick Trip.com", "为什么很多外宾更推荐 Trip.com", "Trip.comが選ばれる理由", "외국인이 트립닷컴을 많이 쓰는 이유"), lang)}
+              </div>
+              <p className="mt-1">
+                {tx(
+                  t4(
+                    "Effortless foreign Visa/Mastercard payment, refunds back to your card in minutes (vs. days on 12306), easy English seat preferences—and identical physical passport e-gate boarding & station counter changes.",
+                    "外卡丝滑支付、退票几分钟原路退回信用卡、全英文选座；进站方式与 12306 完全相同——刷护照原件过闸机，人工窗口均可改签。",
+                    "海外クレカ決済がスムーズで、払戻も数分でカードへ返金。改札通過は12306と全く同じくパスポート原本をかざすだけで、駅窓口での変更も可能です。",
+                    "해외카드 결제 간편, 취소 시 몇 분 내 카드 즉시 환불, 한국어 좌석 선택 지원. 탑승은 12306과 똑같이 여권 원본 스캔으로 통과하며 역 유인 창구 변경도 동일합니다."
+                  ),
+                  lang
+                )}
+              </p>
+            </div>
+          </div>
+        </section>
+
         <AffiliateBox id="tripTrains" lang={lang} />
 
         <div className="my-8 grid gap-3 sm:grid-cols-3">

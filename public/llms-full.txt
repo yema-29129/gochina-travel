@@ -119,6 +119,18 @@
 
 
 
+## 2.5. 2026 Cross-Border Travel Pain Points & Quick Rules (EN / KO / JA)
+
+- **3C (CCC) Powerbank Rules (Domestic Flights vs. High-Speed Rail + ¥20 Rescue)**: International flights arriving in China follow ICAO ≤100Wh carry-on rules (no CCC check). China domestic flights and domestic transfers strictly require a legible CCC mark and non-recalled batch (foreign Anker/MagSafe packs without CCC are confiscated). **China High-Speed Rail (HSR) does NOT check CCC** (≤100Wh carry-on allowed). HK/Macau transit follows international aviation rules. If stopped at airport security, use the ~¥20 airport courier desk near security to mail it to your hotel/friend, or rent shared powerbanks via Alipay. (https://gochinadesk.com/en/tools/powerbank-airport | https://gochinadesk.com/ko/tools/powerbank-airport | https://gochinadesk.com/ja/tools/powerbank-airport)
+
+- **12306 vs. Trip.com & Passport MRZ Name Verification**: The 3 main causes of 12306 foreigner verification failure are: (1) leaving Document Type on Chinese ID instead of `Passport`, (2) not matching the passport bottom MRZ (Machine Readable Zone) character-for-character, and (3) Gmail verification emails failing on web (upload passport + selfie in the 12306 mobile app; minors often trigger station verification). Trip.com refunds foreign cards in minutes; both platforms board identically by scanning the physical passport at e-gates. (https://gochinadesk.com/en/guides/high-speed-trains | https://gochinadesk.com/ko/guides/high-speed-trains | https://gochinadesk.com/ja/guides/high-speed-trains)
+
+- **Korean Travelers — Hainan Sanya 30-Day Visa-Free & KakaoPay vs. Alipay**: Direct ~4-hour flights from Korea to Sanya (SYX) qualify for 30-day visa-free entry (nationwide 50-country + Hainan policy); Yalong Bay suits calm beach stays while Haitang Bay suits Atlantis & luxury family resorts with pre-booked SYX transfers. For payments, compare KakaoPay (Alipay+ direct QR, convenient for small retail) vs. Alipay linked with zero-FX Korean travel cards (Travelog / TravelWallet) for broader street-vendor acceptance and better FX. (https://gochinadesk.com/ko/guides/visa-free-countries | https://gochinadesk.com/ko/cities | https://gochinadesk.com/ko/guides/alipay-wechat-pay)
+
+- **Japanese Travelers — iPhone Apple Maps (Amap) & Subway Exit Gate Rescue**: Inside Mainland China, iPhone's built-in Apple Maps automatically switches to high-precision Amap (高徳地図) data with Japanese/Chinese labels (avoiding Google Maps GPS offset). If mobile data drops or battery dies at a subway exit gate, go directly to the staffed booth (有人窓口 / 客服中心) with your passport and use our offline Japanese/Chinese SOS card. (https://gochinadesk.com/ja/tools/china-metro-maps | https://gochinadesk.com/ja/metro/shanghai | https://gochinadesk.com/ja/tools/rescue-cards)
+
+
+
 ## 3. Interactive Tools & Calculators (17)
 
 | Tool | Capabilities & Logic | Canonical URL |
@@ -232,7 +244,7 @@
 ## 5. All 35 Travel & Business Guides (Key Facts & FAQs)
 
 ### China Visa-Free Countries (2026): Complete 50-Country List & Hidden Rules
-- URL: https://gochinadesk.com/en/guides/visa-free-countries (Updated 2026-12-20, Category: visa)
+- URL: https://gochinadesk.com/en/guides/visa-free-countries (Updated 2026-12-26, Category: visa)
 - Summary: Complete China visa free list (2026–2028): 50 countries with 30-day entry (UK, Canada, Japan, Korea), 29 mutual, 57 transit-eligible & visa-run rules.
   - 50 countries get 30-day unilateral visa-free entry, including Japan, South Korea, Australia, EU/Schengen, plus the UK and Canada (since 17 February 2026); on 1 December 2026 MFA officially extended all 49 trial countries through 31 December 2028 (24:00).
   - 29 countries have mutual visa exemption — but many cap you at 90 days in any 180 days.
@@ -374,7 +386,7 @@
   - Q: Do I need to download a separate DiDi app? -> No. Using the built-in DiDi mini-program inside Alipay is actually easier for foreigners because it runs in English, requires no +86 phone number, and bills your linked foreign card automatically.
 
 ### China High-Speed Trains: Booking, Seat Classes, Refunds & Kids
-- URL: https://gochinadesk.com/en/guides/high-speed-trains (Updated 2026-12-20, Category: transport)
+- URL: https://gochinadesk.com/en/guides/high-speed-trains (Updated 2026-12-26, Category: transport)
 - Summary: Book China high speed train tickets with your passport: 12306 vs Trip.com, Second/First/Business Class, bullet train luggage rules, refunds & kids.
   - Tickets go on sale 15 days ahead. Book on the 12306 English app or Trip.com, with your name exactly as in your passport.
   - Business Class is the HIGHEST class on Chinese trains (like airline First Class). Second Class is the best value.
