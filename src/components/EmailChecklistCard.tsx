@@ -106,34 +106,54 @@ export function EmailChecklistCard({ lang, source = "site" }: { lang: Lang; sour
                   lang
                 )}
               </div>
-              <Link
-                href={href(lang, "/tools/packing-checklist")}
-                className="mt-2 inline-flex items-center gap-1 font-semibold text-emerald-800 underline underline-offset-2"
-              >
-                {tx(t4("Open interactive checklist now", "立即打开在线自检清单", "オンラインチェックリストを今すぐ開く", "온라인 체크리스트 바로 열기"), lang)}
-                <ArrowRight className="h-3.5 w-3.5" />
-              </Link>
+              <div className="mt-2 flex flex-wrap gap-3">
+                <a
+                  href="/downloads/china-preflight-checklist.pdf"
+                  download
+                  className="inline-flex min-h-[36px] items-center gap-1 font-bold text-emerald-800 underline underline-offset-2"
+                >
+                  <FileDown className="h-3.5 w-3.5" />
+                  {tx(t4("Download PDF now", "立即下载 PDF", "今すぐPDFをダウンロード", "지금 바로 PDF 다운로드"), lang)}
+                </a>
+                <Link
+                  href={href(lang, "/tools/packing-checklist")}
+                  className="inline-flex min-h-[36px] items-center gap-1 font-semibold text-emerald-800 underline underline-offset-2"
+                >
+                  {tx(t4("Interactive checklist", "在线自检清单", "オンライン版を開く", "온라인 체크리스트"), lang)}
+                  <ArrowRight className="h-3.5 w-3.5" />
+                </Link>
+              </div>
             </div>
           ) : status === "unconfigured" ? (
             <div className="rounded-xl border border-amber-200 bg-amber-50 p-4 text-xs text-amber-950">
               <p className="font-semibold">
                 {tx(
                   t4(
-                    "Instant email delivery is being connected — you can open and print our full interactive 30-day checklist right now for free.",
-                    "邮件自动投递通道正在接入中，您现在即可直接免费打开并打印完整版在线 30 天行前清单。",
-                    "メール自動配信を準備中です。オンライン版チェックリストは今すぐ無料で閲覧・印刷いただけます。",
-                    "이메일 자동 발송 연동 준비 중입니다. 지금 바로 무료 온라인 30일 체크리스트를 열어 인쇄·저장하실 수 있습니다."
+                    "Instant email delivery is being connected — download the full 4-page 2026 PDF checklist directly right now for free!",
+                    "邮件自动投递通道正在接入中——您现在即可直接免费下载完整 4 页 PDF 行前自检清单！",
+                    "メール自動配信を準備中です。4ページ完全版PDFチェックリストは今すぐ無料で直接ダウンロードできます！",
+                    "이메일 자동 발송 연동 준비 중입니다. 4페이지 완전판 PDF 체크리스트를 지금 바로 무료로 다운로드하세요!"
                   ),
                   lang
                 )}
               </p>
-              <Link
-                href={href(lang, "/tools/packing-checklist")}
-                className="mt-2 inline-flex min-h-[36px] items-center gap-1 font-bold text-amber-900 underline underline-offset-2"
-              >
-                {tx(t4("Open Free Interactive Checklist", "打开免费在线行前清单", "無料オンラインチェックリストを開く", "무료 온라인 체크리스트 열기"), lang)}
-                <ArrowRight className="h-3.5 w-3.5" />
-              </Link>
+              <div className="mt-2.5 flex flex-wrap gap-3">
+                <a
+                  href="/downloads/china-preflight-checklist.pdf"
+                  download
+                  className="inline-flex min-h-[38px] items-center gap-1.5 rounded-lg bg-slate-900 px-3.5 py-2 text-xs font-bold text-white transition hover:bg-red-600"
+                >
+                  <FileDown className="h-3.5 w-3.5" />
+                  {tx(t4("Download Free PDF (4 Pages)", "免费下载 4 页完整 PDF", "無料PDFをダウンロード（4ページ）", "무료 PDF 다운로드 (4페이지)"), lang)}
+                </a>
+                <Link
+                  href={href(lang, "/tools/packing-checklist")}
+                  className="inline-flex min-h-[38px] items-center gap-1 font-bold text-amber-900 underline underline-offset-2"
+                >
+                  {tx(t4("Online checklist", "在线清单", "オンライン版", "온라인 버전"), lang)}
+                  <ArrowRight className="h-3.5 w-3.5" />
+                </Link>
+              </div>
             </div>
           ) : (
             <form onSubmit={handleSubmit} className="space-y-2.5">
