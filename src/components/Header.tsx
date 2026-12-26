@@ -78,7 +78,7 @@ export function Header({ lang }: { lang: Lang }) {
             <span className="line-clamp-1 break-words [word-break:normal]">{t.alert}</span>
             <Link
               href={href(lang, "/tools/visa-checker")}
-              className="inline-flex min-h-[36px] shrink-0 items-center whitespace-nowrap font-semibold underline underline-offset-2 sm:min-h-0"
+              className="inline-flex min-h-[44px] shrink-0 items-center whitespace-nowrap font-semibold underline underline-offset-2 md:min-h-0"
             >
               {t.alertCta}
               <ChevronRight className="h-4 w-4" />
@@ -87,9 +87,9 @@ export function Header({ lang }: { lang: Lang }) {
         </div>
       )}
 
-      <div className="border-b border-slate-200 bg-white/95 backdrop-blur">
+      <div className="border-b border-slate-200/70 bg-white/78 backdrop-blur-2xl backdrop-saturate-[180%] md:border-slate-200 md:bg-white/95 md:backdrop-blur md:backdrop-saturate-100">
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6">
-          <Link href={href(lang, "/")} className="flex items-center gap-2">
+          <Link href={href(lang, "/")} className="flex items-center gap-2 max-md:min-h-[44px]">
             <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-red-600 text-lg font-bold text-white">中</span>
             <span className="text-xl font-extrabold tracking-tight">
               Go<span className="text-red-600">China</span>
@@ -123,7 +123,7 @@ export function Header({ lang }: { lang: Lang }) {
                   setLangOpen(false);
                   setOpen(false);
                 }}
-                className={`flex h-10 items-center gap-1 rounded-lg border px-2.5 text-xs font-bold transition ${
+                className={`flex h-10 items-center gap-1 rounded-lg border px-2.5 text-xs font-bold transition max-md:min-h-[44px] max-md:min-w-[44px] ${
                   currOpen
                     ? "border-slate-900 bg-slate-900 text-white"
                     : "border-slate-200 bg-white text-slate-700 hover:border-slate-300 hover:bg-slate-50 hover:text-slate-900"
@@ -158,7 +158,7 @@ export function Header({ lang }: { lang: Lang }) {
                         setCurrency(c.code);
                         setCurrOpen(false);
                       }}
-                      className={`flex min-h-[36px] w-full items-center justify-between rounded-lg px-2.5 py-1.5 text-sm transition ${
+                      className={`flex min-h-[44px] w-full items-center justify-between rounded-lg px-2.5 py-1.5 text-sm transition md:min-h-[36px] ${
                         active
                           ? "bg-red-50 font-semibold text-red-700"
                           : "font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900"
@@ -186,7 +186,7 @@ export function Header({ lang }: { lang: Lang }) {
                   setCurrOpen(false);
                   setOpen(false);
                 }}
-                className={`flex h-10 w-10 items-center justify-center rounded-lg border transition ${
+                className={`flex h-11 w-11 items-center justify-center rounded-lg border transition md:h-10 md:w-10 ${
                   langOpen
                     ? "border-slate-900 bg-slate-900 text-white"
                     : "border-slate-200 bg-white text-slate-700 hover:border-slate-300 hover:bg-slate-50 hover:text-slate-900"
@@ -218,7 +218,7 @@ export function Header({ lang }: { lang: Lang }) {
                       href={switchTo(l)}
                       hrefLang={l === "zh" ? "zh-Hans" : l}
                       onClick={() => setLangOpen(false)}
-                      className={`flex items-center justify-between rounded-lg px-2.5 py-2 text-sm transition ${
+                      className={`flex items-center justify-between rounded-lg px-2.5 py-2 text-sm transition max-md:min-h-[44px] ${
                         active
                           ? "bg-red-50 font-semibold text-red-700"
                           : "font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900"
@@ -239,11 +239,13 @@ export function Header({ lang }: { lang: Lang }) {
             <button
               type="button"
               aria-label="Menu"
+              aria-expanded={open}
               onClick={() => {
                 setOpen(!open);
                 setLangOpen(false);
+                setCurrOpen(false);
               }}
-              className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-50 lg:hidden"
+              className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-50 md:h-10 md:w-10 lg:hidden"
             >
               {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
             </button>
@@ -251,19 +253,19 @@ export function Header({ lang }: { lang: Lang }) {
         </div>
 
         {open && (
-          <nav className="border-t border-slate-200 bg-white px-4 py-3 lg:hidden">
+          <nav className="border-t border-slate-200 bg-white px-4 py-3 max-md:max-h-[calc(100dvh-12rem-env(safe-area-inset-bottom,0px))] max-md:overflow-y-auto max-md:rounded-b-2xl max-md:bg-white/88 max-md:shadow-xl max-md:backdrop-blur-2xl lg:hidden">
             <div className="mb-2 grid grid-cols-2 gap-2 border-b border-slate-100 pb-3">
               <Link
                 href={href(lang, "/guides/arrival-immigration")}
                 onClick={() => setOpen(false)}
-                className="rounded-lg bg-slate-900 px-3 py-2 text-center text-xs font-semibold text-white"
+                className="rounded-lg bg-slate-900 px-3 py-2 text-center text-xs font-semibold text-white max-md:flex max-md:min-h-[44px] max-md:items-center max-md:justify-center"
               >
                 {tx(t4("Just Landed", "已落地·通关指引", "到着直後ガイド", "도착 직후 가이드"), lang)}
               </Link>
               <Link
                 href={href(lang, "/tools/rescue-cards")}
                 onClick={() => setOpen(false)}
-                className="rounded-lg bg-red-600 px-3 py-2 text-center text-xs font-semibold text-white"
+                className="rounded-lg bg-red-600 px-3 py-2 text-center text-xs font-semibold text-white max-md:flex max-md:min-h-[44px] max-md:items-center max-md:justify-center"
               >
                 {tx(t4("Need Help Now", "紧急求助卡", "緊急ヘルプカード", "긴급 도움 카드"), lang)}
               </Link>
@@ -273,7 +275,7 @@ export function Header({ lang }: { lang: Lang }) {
                 key={l.path}
                 href={href(lang, l.path)}
                 onClick={() => setOpen(false)}
-                className={`block rounded-lg px-3 py-2.5 font-medium ${isActive(l.path) ? "bg-red-50 text-red-700" : "text-slate-700"}`}
+                className={`block rounded-lg px-3 py-2.5 font-medium max-md:flex max-md:min-h-[44px] max-md:items-center ${isActive(l.path) ? "bg-red-50 text-red-700" : "text-slate-700"}`}
               >
                 {l.label}
               </Link>

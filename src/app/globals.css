@@ -15,6 +15,18 @@ body {
   color: #0f172a;
 }
 
+a, button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+@utility ios-safe-bottom {
+  margin-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+@utility ios-glass {
+  @apply backdrop-blur-2xl backdrop-saturate-[180%];
+}
+
 /* Prevent awkward syllable/word splitting in Korean and orphan line breaks in Japanese */
 :lang(ko) {
   word-break: keep-all;

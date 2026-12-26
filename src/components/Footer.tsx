@@ -72,7 +72,7 @@ export function Footer({ lang }: { lang: Lang }) {
   ];
 
   return (
-    <footer className="no-print mt-16 bg-slate-900 text-slate-300">
+    <footer className="no-print mt-16 bg-slate-900 text-slate-300 max-md:pb-[calc(6rem+env(safe-area-inset-bottom,0px))]">
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6">
         <div className="mb-6 flex flex-col gap-4 rounded-xl border border-emerald-600 bg-slate-950 p-4 sm:p-5 md:flex-row md:items-center md:justify-between">
           <div className="flex min-w-0 items-start gap-3">
