@@ -1,9 +1,9 @@
 import Link from "next/link";
-import { Phone } from "lucide-react";
+import { Mail, Phone } from "lucide-react";
 import { href, Lang, t4, tx } from "@/lib/i18n";
 import { UI } from "@/data/ui";
 import { SITE } from "@/lib/site";
-import { SafeEmail } from "@/components/SafeEmail";
+import { SafeEmail, SafeEmailButton } from "@/components/SafeEmail";
 
 type FooterLink = { path: string; label: ReturnType<typeof t4> };
 
@@ -74,6 +74,31 @@ export function Footer({ lang }: { lang: Lang }) {
   return (
     <footer className="no-print mt-16 bg-slate-900 text-slate-300">
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6">
+        <div className="mb-6 flex flex-col gap-4 rounded-xl border border-emerald-600 bg-slate-950 p-4 sm:p-5 md:flex-row md:items-center md:justify-between">
+          <div className="flex min-w-0 items-start gap-3">
+            <Mail aria-hidden="true" className="mt-0.5 h-5 w-5 shrink-0 text-emerald-400" />
+            <div>
+              <p className="font-bold text-white">{tx(t4(
+                "Built by a Local in China",
+                "由中国本地人搭建和维护",
+                "中国在住の地元の人が運営",
+                "중국에 사는 현지인이 운영"
+              ), lang)}</p>
+              <p className="mt-1 text-sm leading-relaxed text-slate-300">{tx(t4(
+                "Have a question? Email me directly for a personal reply within 24–48h.",
+                "有问题？直接发邮件给我，我会在 24–48 小时内亲自回复。",
+                "ご質問は直接メールでどうぞ。24〜48時間以内に私がお返事します。",
+                "궁금한 점이 있나요? 이메일을 보내 주시면 24~48시간 안에 제가 직접 답장드립니다."
+              ), lang)}</p>
+            </div>
+          </div>
+          <div className="flex min-w-0 flex-col gap-2 text-center md:shrink-0">
+            <SafeEmailButton className="min-h-[40px] rounded-lg bg-red-700 px-4 py-2 text-sm font-bold text-white transition hover:bg-red-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+              {tx(t4("Email Me Directly", "直接给我发邮件", "直接メールする", "이메일로 문의하기"), lang)}
+            </SafeEmailButton>
+            <SafeEmail className="select-all break-all text-sm font-medium text-slate-200" />
+          </div>
+        </div>
         <div className="mb-10 rounded-xl bg-slate-800 p-5">
           <div className="mb-3 flex items-center gap-2 font-semibold text-white">
             <Phone className="h-4 w-4 text-red-400" />

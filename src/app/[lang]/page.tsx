@@ -19,6 +19,7 @@ import { Faq } from "@/components/Faq";
 import { JsonLd } from "@/components/JsonLd";
 import { JaText } from "@/components/JaText";
 import { HomeToolsTabs } from "@/components/HomeToolsTabs";
+import { HelpContactCard } from "@/components/HelpContactCard";
 import { EmailChecklistCard } from "@/components/EmailChecklistCard";
 
 type P = { params: Promise<{ lang: string }> };
@@ -387,6 +388,8 @@ export default async function HomePage({ params }: P) {
           </div>
           <HomeToolsTabs lang={lang} allToolsLabel={t.allTools} />
         </section>
+
+        <HelpContactCard lang={lang} context="general" />
 
         {/* Top Destinations */}
         <section>
