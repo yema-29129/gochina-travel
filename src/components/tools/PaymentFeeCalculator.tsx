@@ -1,8 +1,8 @@
 "use client";
 
-import { useMemo, useState } from "react";
-import { AlertTriangle, CheckCircle2, CreditCard, Maximize2, ShieldAlert } from "lucide-react";
-import { Lang, t4, tx } from "@/lib/i18n";
+import { useEffect, useMemo, useState } from "react";
+import { AlertTriangle, CheckCircle2, ClipboardCheck, CreditCard, Maximize2, ShieldAlert } from "lucide-react";
+import { L, Lang, t4, tx } from "@/lib/i18n";
 import { formatCNY, formatCurrencyAmount, formatExchangeRate, formatJPY, formatKRW } from "@/lib/format";
 import { AffiliateBox } from "@/components/AffiliateBox";
 import { ShowCard, useShowCard } from "@/components/ShowCard";
@@ -38,6 +38,47 @@ const PRESETS = [
   { amount: 1500, label: t4("¥1,500 Hotel", "¥1,500 酒店房费", "1,500元 ホテル宿泊費", "¥1,500 호텔 숙박비") },
 ];
 
+const ANTI_LOCK_STORAGE_KEY = "gochina-payment-antilock-v1";
+
+const ANTI_LOCK_ITEMS: { id: string; text: L }[] = [
+  {
+    id: "dual_cards",
+    text: t4(
+      "Link 2 different cards (1 Visa + 1 Mastercard) to BOTH Alipay and WeChat Pay so one bank's fraud filter never strands you.",
+      "提前在支付宝和微信支付各绑定 2 张不同卡组织的卡（1 张 Visa + 1 张 Mastercard 双卡备份），防单卡风控拦截。",
+      "アリペイ・WeChatPayの両方に別ブランドのカード2枚（Visa＋Mastercard等）を事前登録し、1枚ロックされても即切替できるようにする。",
+      "알리페이·위챗페이 모두에 서로 다른 브랜드 카드 2장(Visa 1장 + Mastercard 1장)을 미리 등록해 단일 카드 보안 차단에 대비하세요."
+    ),
+  },
+  {
+    id: "passport_face",
+    text: t4(
+      "Complete passport + facial identity verification BEFORE flying to avoid a sudden 30-minute payment freeze mid-trip.",
+      "出发前完成护照 + 人脸实名认证（避免落地后刷几笔突然触发 30 分钟付款冻结审核）。",
+      "出発前にパスポート＋顔認証の本人確認を完了させておく（現地で突然30分間の決済凍結がかかるのを防ぎます）。",
+      "출국 전 여권 + 얼굴 실명 인증을 미리 완료하세요(현지 결제 도중 갑자기 30분 결제 정지가 걸리는 것을 방지합니다)."
+    ),
+  },
+  {
+    id: "airport_water",
+    text: t4(
+      "Right after landing, buy a ¥3–¥5 bottle of water at an airport vending machine to confirm your first scan succeeds.",
+      "落地机场后，先在自动售货机或便利店买一瓶水完成首次小额实测，确认通道畅通。",
+      "中国空港に到着したら、まず自販機や売店で水（3〜5元）を買って初回決済テストを済ませる。",
+      "중국 공항에 도착하자마자 자판기나 편의점에서 생수 한 병을 결제해 첫 스캔이 정상 작동하는지 바로 테스트하세요."
+    ),
+  },
+  {
+    id: "tissues_meds",
+    text: t4(
+      "Pack pocket tissues (many public restrooms lack toilet paper) and basic stomach medicine in your daypack.",
+      "随身包常备小包纸巾（部分公共卫生间不提供厕纸）与基础肠胃药，应急超实用。",
+      "ポケットティッシュ（公衆トイレに紙がない場合あり）と常備の胃腸薬をデイパックに入れておく。",
+      "휴대용 티슈(일부 공중화장실에 휴지 없음)와 기본 상비 배탈약을 데이팩에 챙겨 두세요."
+    ),
+  },
+];
+
 type FtfMode = "zero" | "standard" | "custom";
 
 function computeSplit(p: number): number[] {
@@ -64,7 +105,29 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
   const [rate, setRate] = useState<number>(defaultCurr.defaultRate);
   const [ftfMode, setFtfMode] = useState<FtfMode>(lang === "ko" ? "zero" : "standard");
   const [customFtf, setCustomFtf] = useState<number>(lang === "ja" ? 2.2 : lang === "ko" ? 1.5 : 2.5);
+  const [checkedLock, setCheckedLock] = useState<Record<string, boolean>>({});
   const showCard = useShowCard();
+
+  useEffect(() => {
+    try {
+      const raw = localStorage.getItem(ANTI_LOCK_STORAGE_KEY);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (parsed && typeof parsed === "object") setCheckedLock(parsed);
+      }
+    } catch {}
+  }, []);
+
+  const toggleAntiLock = (id: string) => {
+    setCheckedLock((prev) => {
+      const next = { ...prev, [id]: !prev[id] };
+      try {
+        localStorage.setItem(ANTI_LOCK_STORAGE_KEY, JSON.stringify(next));
+      } catch {}
+      return next;
+    });
+  };
+  const checkedCount = ANTI_LOCK_ITEMS.filter((item) => checkedLock[item.id]).length;
 
   const currency = CURRENCIES.find((c) => c.code === currencyCode) ?? CURRENCIES[0];
 
@@ -125,6 +188,52 @@ export default function PaymentFeeCalculator({ lang }: { lang: Lang }) {
 
       {/* On /ko, surface the ¥200 Fee Calculator ABOVE the fold before the long visual tutorial */}
       {lang !== "ko" && <PaymentSetupTutorial lang={lang} />}
+
+      {/* Pre-Flight 3-Minute Anti-Lock Checklist */}
+      <div className="rounded-xl border border-emerald-200 bg-emerald-50/70 p-4 sm:p-5">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex items-center gap-2 text-sm font-bold text-emerald-950 sm:text-base">
+            <ClipboardCheck className="h-4 w-4 shrink-0 text-emerald-700" />
+            <span>
+              {tx(
+                t4(
+                  "Pre-Flight 3-Minute Anti-Lock Checklist",
+                  "出发前 3 分钟防锁卡自检清单",
+                  "出発前3分・カード凍結防止チェックリスト",
+                  "출국 전 3분 결제 오류·카드 잠금 방지 체크리스트"
+                ),
+                lang
+              )}
+            </span>
+          </div>
+          <span className="rounded-full bg-emerald-100 px-2.5 py-0.5 text-xs font-bold text-emerald-800">
+            {checkedCount} / {ANTI_LOCK_ITEMS.length}
+          </span>
+        </div>
+        <div className="mt-3 space-y-2">
+          {ANTI_LOCK_ITEMS.map((item) => {
+            const on = Boolean(checkedLock[item.id]);
+            return (
+              <label
+                key={item.id}
+                className={`flex min-h-[44px] cursor-pointer items-start gap-2.5 rounded-lg border px-3 py-2.5 text-xs leading-relaxed transition sm:text-sm ${
+                  on
+                    ? "border-emerald-400 bg-white text-slate-500 line-through"
+                    : "border-emerald-200/80 bg-white/90 text-slate-800 hover:border-emerald-400"
+                }`}
+              >
+                <input
+                  type="checkbox"
+                  checked={on}
+                  onChange={() => toggleAntiLock(item.id)}
+                  className="mt-0.5 h-4 w-4 shrink-0 accent-emerald-600"
+                />
+                <span>{tx(item.text, lang)}</span>
+              </label>
+            );
+          })}
+        </div>
+      </div>
 
       {/* Locale-Specific Real-World Card & Fraud-Block Rescue Panel */}
       <div className="rounded-xl border border-amber-200 bg-amber-50/70 p-4 sm:p-5 text-sm text-amber-950">

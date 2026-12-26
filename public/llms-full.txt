@@ -4,7 +4,7 @@
 
 > Source: GoChina (https://gochinadesk.com)
 
-> Updated: 2026-12-23
+> Updated: 2026-12-26
 
 > Languages: English (/en), Chinese (/zh), Japanese (/ja), Korean (/ko)
 
@@ -91,7 +91,7 @@
 
 
 
-## 2. Core Visa & Entry Matrices (2026-12-23)
+## 2. Core Visa & Entry Matrices (2026-12-26)
 
 - **30-Day Unilateral Visa-Free (50 countries)**: 49 trial countries officially extended through 24:00 on December 31, 2028 per MFA notice (https://cs.mfa.gov.cn/zyxx/202612/t20261201_12070696.html), plus Brunei's standing unilateral 30-day policy.
 
@@ -319,7 +319,7 @@
   - Q: Is a photo of my passport on my phone enough if police ask for ID in China? -> Legally, no—Article 38 requires carrying the physical passport or residence permit (age 16+). In practice, a phone photo is useful as a backup if you lose your passport, and some small attractions accept it, but high-speed trains, Tiananmen Square, major museums, and formal police checks all require the physical document.
 
 ### Alipay & WeChat Pay for Foreigners (2026): Setup, ¥200 Fee & Fixes
-- URL: https://gochinadesk.com/en/guides/alipay-wechat-pay (Updated 2026-12-20, Category: money)
+- URL: https://gochinadesk.com/en/guides/alipay-wechat-pay (Updated 2026-12-26, Category: money)
 - Summary: How to pay in China with foreign cards (2026): set up Alipay, WeChat Pay & Apple Pay tap-to-ride, avoid the ¥200 3% fee, and fix declined payments.
   - Alipay & WeChat Pay both support foreign Visa, Mastercard, JCB, Diners Club and Discover cards — register with your home phone number (+1/+44/+81/+82) and verify your passport before flying.
   - Payments of ¥200 or less have 0% platform fee. Above ¥200, a 3% fee applies to the WHOLE amount — not just the part over ¥200.
@@ -556,7 +556,7 @@
   - Q: Do I need a voltage converter or special plug adapter for China? -> China uses 220V / 50Hz. Modern phone, laptop, and camera chargers are dual-voltage (100–240V) and need no converter. US/Canada/Japan flat 2-pin plugs fit directly into Chinese sockets; UK/EU/AU travelers should bring one small universal adapter (or ask the hotel front desk—most lend them free).
 
 ### China Attraction Tickets: Release Times, Closed Days & Booking Rules
-- URL: https://gochinadesk.com/en/guides/attraction-tickets (Updated 2026-12-01, Category: practical)
+- URL: https://gochinadesk.com/en/guides/attraction-tickets (Updated 2026-12-26, Category: practical)
 - Summary: Exact ticket release times, closed days and foreigner booking rules for China's top sights: Forbidden City, Tiananmen, Terracotta Army, Panda Base & more.
   - Major Beijing museums (Forbidden City, National Museum, Chairman Mao Memorial Hall) and Suzhou/Shaanxi History Museums sell out in seconds — set a Beijing-time alarm.
   - Most museums close on Mondays (except public holidays), but Shanghai Museum East and Shaanxi History Museum Qin-Han Branch close on TUESDAYS.

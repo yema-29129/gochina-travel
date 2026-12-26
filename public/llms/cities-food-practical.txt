@@ -1,6 +1,6 @@
 # GoChina Topic Corpus: 12 City Guides, Food, Shopping & Business Expat Playbooks
 
-> Source: https://gochinadesk.com/en/cities | Updated: 2026-12-23 | Canonical Index: https://gochinadesk.com/llms.txt
+> Source: https://gochinadesk.com/en/cities | Updated: 2026-12-26 | Canonical Index: https://gochinadesk.com/llms.txt
 
 
 
@@ -332,7 +332,7 @@
 ### China Attraction Tickets: Release Times, Closed Days & Booking Rules (中国热门景点抢票攻略：放票时间表、闭馆日与避坑指南)
 - Canonical URL (EN): https://gochinadesk.com/en/guides/attraction-tickets
 - Languages: https://gochinadesk.com/en/guides/attraction-tickets | https://gochinadesk.com/zh/guides/attraction-tickets | https://gochinadesk.com/ja/guides/attraction-tickets | https://gochinadesk.com/ko/guides/attraction-tickets
-- Category: practical | Updated: 2026-12-01
+- Category: practical | Updated: 2026-12-26
 - Summary: Exact ticket release times, closed days and foreigner booking rules for China's top sights: Forbidden City, Tiananmen, Terracotta Army, Panda Base & more.
 - Key Facts:
   - Major Beijing museums (Forbidden City, National Museum, Chairman Mao Memorial Hall) and Suzhou/Shaanxi History Museums sell out in seconds — set a Beijing-time alarm.
@@ -356,6 +356,13 @@
 | Zhangjiajie | Zhangjiajie National Forest Park & Tianmen Mountain (武陵源 & 天门山) | 3–7 days ahead (timed cable car slots) | Open daily | Tianmen Mountain splits into Line A (main cable car up, express cable car down), Line B (express up, main cable car down) and Line C. Peak-season cable car slots sell out 3+ days early — lock them in advance. |
 | Suzhou | Suzhou Museum Main (苏州博物馆本馆) | 7 days ahead at 08:00 | Monday | I.M. Pei's iconic free museum sells out fast. If full, visit the spacious Suzhou Museum West Branch (walk-in friendly). |
 | Suzhou | Humble Administrator's Garden (拙政园) | 7 days ahead (00:00 / timed entry) | Open daily | Book the earliest 07:30 entry slot to photograph the classical pavilions and lotus ponds before tour groups arrive. |
+
+
+#### Must Book Ahead vs. Walk-Up Tickets + 60+ Free Parks & Passport Name Tips
+| Category | Attractions & Transport | 2026 Field-Tested Strategy |
+| --- | --- | --- |
+| Must Book Ahead | Forbidden City (7 days ahead), Tiananmen Square (≥1 day ahead), Terracotta Army, popular high-speed train routes (15 days ahead) | Zero walk-up tickets or fast sellouts. Set a Beijing-time alarm and book with your passport number. |
+| Walk-Up / 1–2 Days Ahead | Most city parks (Temple of Heaven, Summer Palace, Beihai Park, Yu Garden) and standard scenic spots | Do NOT lock in every day weeks early—buying same-day or 1–2 days ahead protects you from losing money on rain/weather changes. |
 
 - Top FAQs:
   - **Q: How do I book Tiananmen Rostrum (天安门城楼), and is it included with a Tiananmen Square reservation?** — No — Tiananmen Rostrum (天安门城楼) requires a separate ¥15 ticket from the free Tiananmen Square reservation. Tickets release 7 days in advance at 17:00 Beijing Time via “天安门城楼参观预约” (WeChat official account/mini-program; closed Mondays). You cannot bring backpacks or bags up the Rostrum — store them at the mandatory bag-check facility across the street first, and bring your original passport.

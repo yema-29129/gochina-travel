@@ -1,13 +1,27 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { BookmarkPlus, MapPin, Maximize2, Sparkles, Trash2 } from "lucide-react";
+import { BookmarkPlus, Car, Hash, MapPin, Maximize2, Sparkles, Trash2 } from "lucide-react";
 import { Lang, L, t4, tx } from "@/lib/i18n";
 import { ShowCard, useShowCard } from "@/components/ShowCard";
 import { SaveCardButton } from "@/components/SaveCardButton";
 
 const STORE_KEY = "gochina-taxi-address";
 const SAVED_LIST_KEY = "gochina-taxi-saved-cards";
+
+/** Mandarin phone-number digit reading (note: 1 is always pronounced "yāo" on Chinese phone numbers / DiDi verification). */
+const DIDI_DIGITS: Record<string, { zh: string; pinyin: string; katakana: string; ko: string }> = {
+  "0": { zh: "零", pinyin: "líng", katakana: "リン", ko: "링" },
+  "1": { zh: "幺", pinyin: "yāo", katakana: "ヤオ", ko: "야오" },
+  "2": { zh: "二", pinyin: "èr", katakana: "アー", ko: "얼" },
+  "3": { zh: "三", pinyin: "sān", katakana: "サン", ko: "산" },
+  "4": { zh: "四", pinyin: "sì", katakana: "スー", ko: "쓰" },
+  "5": { zh: "五", pinyin: "wǔ", katakana: "ウー", ko: "우" },
+  "6": { zh: "六", pinyin: "liù", katakana: "リウ", ko: "류" },
+  "7": { zh: "七", pinyin: "qī", katakana: "チー", ko: "치" },
+  "8": { zh: "八", pinyin: "bā", katakana: "バー", ko: "바" },
+  "9": { zh: "九", pinyin: "jiǔ", katakana: "ジウ", ko: "지우" },
+};
 
 type PlaceCategory = "hotel" | "train" | "airport" | "custom";
 
@@ -184,7 +198,47 @@ const U = {
     "タクシー＆空港送迎のコツ",
     "택시 이용 및 바가지 예방 팁"
   ),
+  didiDigitsTitle: t4(
+    "DiDi Boarding: Last 4 Phone Digits Quick Card (Optional)",
+    "滴滴上车必问：手机尾号 4 位报号速查（选填）",
+    "DiDi乗車時の確認用：電話番号の下4桁カード（任意）",
+    "디디(DiDi) 탑승 확인용: 휴대폰 번호 뒷자리 4자리 (선택)"
+  ),
+  didiDigitsSub: t4(
+    "DiDi drivers ALWAYS ask for your last 4 phone digits before starting the ride. Enter them below for giant Chinese numerals + Mandarin pronunciation (note: '1' is spoken 'yāo' in China).",
+    "中国滴滴司机接上你后一定会问“手机尾号后四位”。输入后自动生成超大号中文数字与报号拼音（注意：手机号里的 1 读作 yāo），可随打车卡一键全屏给司机看。",
+    "中国のDiDi運転手は乗車直後に必ず「電話番号の下4桁」を聞いてきます。入力すると中国語の大文字と発音（電話の1は「yāo」と読みます）を自動生成し、全画面カードにも同時表示します。",
+    "중국 디디 기사님은 탑승 직후 반드시 휴대폰 뒷자리 4자리를 물어봅니다. 숫자를 입력하면 큰 중국어 숫자와 발음(전화번호 1은 '야오 yāo'로 읽음)을 자동 생성해 전체화면 카드에 함께 띄워줍니다."
+  ),
+  didiDigitsPh: t4("e.g. 1389", "例如：1389", "例：1389", "예: 1389"),
+  didiPitfallsTitle: t4(
+    "DiDi 2026 Real-World Pitfalls (3 Field-Tested Tips)",
+    "滴滴打车 2026 实测避坑（3 条）",
+    "DiDi配車 2026年実測・失敗回避の3ポイント",
+    "디디(DiDi) 2026 실전 주의사항 3가지"
+  ),
 };
+
+const DIDI_PITFALLS: L[] = [
+  t4(
+    "No auto-charge after drop-off: DiDi does NOT automatically charge your card when you exit. Always open the app and tap 'Pay' manually—an unpaid fare blocks your next ride.",
+    "下车不会自动扣款：到达目的地后务必在滴滴/支付宝内手动点击「支付」，未支付订单会导致下次无法叫车。",
+    "降車後に自動決済されません：到着後、必ずアプリを開いて手動で「支払う（Pay）」をタップしてください。未払いが残ると次の配車ができません。",
+    "하차 시 자동 결제되지 않습니다: 목적지 도착 후 반드시 앱에서 직접 '결제하기'를 눌러야 합니다. 미납 상태면 다음 호출이 막힙니다."
+  ),
+  t4(
+    "Sensitive to smoke or odors? Choose 'Premier (专车)' instead of Express—cars are strictly smoke-free, newer, and drivers provide bottled water.",
+    "担心车内烟味或异味？选「专车（Premier）」替代快车——车辆更干净且严格禁烟。",
+    "タバコ臭や車内のにおいが気になる方は「Premier（専車）」がおすすめ。通常車より清潔で禁煙徹底、快適度が段違いです。",
+    "차량 내 담배 냄새가 걱정된다면 일반 쾌차(Express) 대신 '프리미어(专车)'를 선택하세요. 훨씬 쾌적하고 금연 관리가 철저합니다."
+  ),
+  t4(
+    "4 travelers + 4 large suitcases won't fit a standard 4-seater (especially in Zhangjiajie & scenic areas): book a 6-seater MPV upfront. For remote scenic spots where return cars are scarce, add your driver's WeChat to arrange pickup.",
+    "4 人带 4 个大行李箱打普通 4 座车装不下（尤其张家界等景区），请直接选「6 座商务车」；偏远景区担心返程难打车时，下车前可加司机微信约好返程。",
+    "4人＋大型スーツケース4個は通常の4人乗りに入りません（特に張家界などの観光地）。必ず「6人乗り（6座商务车）」を指定しましょう。郊外観光地で帰りの配車が不安な時は、行きに運転手のWeChatを交換しておくと確実です。",
+    "4인 + 대형 캐리어 4개는 일반 4인승에 절대 안 들어갑니다(특히 장가계 등 관광지). 처음부터 '6인승(6座商务车)'을 부르세요. 외곽 관광지에서 돌아올 차가 걱정되면 갈 때 기사님 위챗을 추가해 두는 것이 가장 안전합니다."
+  ),
+];
 
 const TIPS: L[] = [
   t4(
@@ -230,6 +284,7 @@ export default function TaxiCard({ lang }: { lang: Lang }) {
   const sc = useShowCard();
   const [name, setName] = useState("");
   const [address, setAddress] = useState("");
+  const [last4, setLast4] = useState("");
   const [placeCat, setPlaceCat] = useState<PlaceCategory>("hotel");
   const [savedList, setSavedList] = useState<SavedPlace[]>([]);
   const [loaded, setLoaded] = useState(false);
@@ -242,6 +297,7 @@ export default function TaxiCard({ lang }: { lang: Lang }) {
         if (parsed && typeof parsed === "object") {
           if (typeof parsed.name === "string") setName(parsed.name);
           if (typeof parsed.address === "string") setAddress(parsed.address);
+          if (typeof parsed.last4 === "string") setLast4(parsed.last4.replace(/\D/g, "").slice(0, 4));
         }
       }
       const listRaw = localStorage.getItem(SAVED_LIST_KEY);
@@ -256,9 +312,9 @@ export default function TaxiCard({ lang }: { lang: Lang }) {
   useEffect(() => {
     if (!loaded) return;
     try {
-      localStorage.setItem(STORE_KEY, JSON.stringify({ name, address }));
+      localStorage.setItem(STORE_KEY, JSON.stringify({ name, address, last4 }));
     } catch {}
-  }, [name, address, loaded]);
+  }, [name, address, last4, loaded]);
 
   useEffect(() => {
     if (!loaded) return;
@@ -268,11 +324,26 @@ export default function TaxiCard({ lang }: { lang: Lang }) {
   }, [savedList, loaded]);
 
   const lines = [name.trim(), address.trim()].filter(Boolean);
-  const hasInput = lines.length > 0;
+  const cleanLast4 = last4.replace(/\D/g, "").slice(0, 4);
+  const digitParts = Array.from(cleanLast4).map((d) => ({ d, ...DIDI_DIGITS[d] }));
+  const hasAddress = lines.length > 0;
+  const hasInput = hasAddress || cleanLast4.length > 0;
   const convertedName = convertJpToSimplifiedZh(name);
   const convertedAddr = convertJpToSimplifiedZh(address);
   const hasJpKanjiToConvert = convertedName !== name || convertedAddr !== address;
-  const cardZh = `师傅您好！请打表（按计价器收费）送我去这个地址：\n${lines.join("\n")}\n谢谢！`;
+  const didiZhLine =
+    cleanLast4.length > 0
+      ? `滴滴手机尾号：${cleanLast4}（${digitParts.map((x) => x.zh).join(" ")}）`
+      : "";
+  const didiPinyinLine =
+    cleanLast4.length > 0
+      ? digitParts
+          .map((x) => (lang === "ja" ? `${x.pinyin}(${x.katakana})` : lang === "ko" ? `${x.pinyin}(${x.ko})` : x.pinyin))
+          .join(" · ")
+      : undefined;
+  const cardZh = hasAddress
+    ? `师傅您好！请打表（按计价器收费）送我去这个地址：\n${lines.join("\n")}${didiZhLine ? `\n${didiZhLine}` : ""}\n谢谢！`
+    : `师傅您好！我的滴滴手机尾号是：\n${cleanLast4}\n（${digitParts.map((x) => x.zh).join(" · ")}）\n谢谢！`;
   const cleanEnAddr = lines
     .join(", ")
     .replace(/（/g, " (")
@@ -283,15 +354,25 @@ export default function TaxiCard({ lang }: { lang: Lang }) {
   const cardMeaning =
     lang === "zh"
       ? undefined
-      : tx(
-          t4(
-            `Hello driver! Please use the meter and take me to this address: ${cleanEnAddr}. Thank you!`,
-            "",
-            `運転手さん、こんにちは！メーターを使ってこちらの住所までお願いします：${lines.join(" / ")}。ありがとうございます！`,
-            `기사님 안녕하세요! 미터기를 켜고 이 주소로 가 주세요: ${lines.join(", ")}. 감사합니다!`
-          ),
-          lang
-        );
+      : hasAddress
+        ? tx(
+            t4(
+              `Hello driver! Please use the meter and take me to: ${cleanEnAddr}.${cleanLast4 ? ` DiDi last 4 digits: ${cleanLast4}.` : ""} Thank you!`,
+              "",
+              `運転手さん、こんにちは！メーターを使ってこちらまでお願いします：${lines.join(" / ")}。${cleanLast4 ? `DiDi下4桁：${cleanLast4}。` : ""}ありがとうございます！`,
+              `기사님 안녕하세요! 미터기를 켜고 이 주소로 가 주세요: ${lines.join(", ")}.${cleanLast4 ? ` 디디 뒷자리: ${cleanLast4}.` : ""} 감사합니다!`
+            ),
+            lang
+          )
+        : tx(
+            t4(
+              `Hello driver! My DiDi phone last 4 digits are ${cleanLast4}. Thank you!`,
+              "",
+              `運転手さん、こんにちは！DiDiの電話番号下4桁は ${cleanLast4} です。ありがとうございます！`,
+              `기사님 안녕하세요! 제 디디 휴대폰 뒷자리는 ${cleanLast4}입니다. 감사합니다!`
+            ),
+            lang
+          );
 
   const saveCurrentToList = () => {
     if (!hasInput) return;
@@ -395,6 +476,44 @@ export default function TaxiCard({ lang }: { lang: Lang }) {
               placeholder={T(U.hotelAddrPh)}
               className="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-base text-slate-900 focus:border-red-500 focus:outline-none"
             />
+          </div>
+
+          {/* DiDi Last 4 Phone Digits Helper */}
+          <div className="rounded-xl border border-amber-200 bg-amber-50/70 p-4">
+            <div className="flex items-center gap-1.5 text-sm font-bold text-amber-950">
+              <Hash className="h-4 w-4 text-amber-700" />
+              <span>{T(U.didiDigitsTitle)}</span>
+            </div>
+            <p className="mt-1 text-xs leading-relaxed text-amber-900">{T(U.didiDigitsSub)}</p>
+            <div className="mt-2.5 flex flex-wrap items-center gap-3">
+              <input
+                type="text"
+                inputMode="numeric"
+                maxLength={4}
+                value={last4}
+                onChange={(e) => setLast4(e.target.value.replace(/\D/g, "").slice(0, 4))}
+                placeholder={T(U.didiDigitsPh)}
+                aria-label={T(U.didiDigitsTitle)}
+                className="min-h-[44px] w-36 rounded-lg border border-amber-300 bg-white px-3.5 py-2 text-center font-mono text-xl font-bold tracking-[0.25em] text-slate-900 focus:border-red-500 focus:outline-none"
+              />
+              {digitParts.length > 0 && (
+                <div className="flex flex-wrap items-center gap-2">
+                  {digitParts.map((item, idx) => (
+                    <div
+                      key={`${item.d}-${idx}`}
+                      className="flex min-w-[58px] flex-col items-center rounded-lg border border-amber-300 bg-slate-900 px-2.5 py-1.5 text-center"
+                    >
+                      <span className="text-lg font-extrabold leading-none text-amber-300">
+                        {item.d} · {item.zh}
+                      </span>
+                      <span className="mt-1 text-[11px] font-semibold text-slate-200">{item.pinyin}</span>
+                      {lang === "ja" && <span className="text-[10px] text-amber-200">{item.katakana}</span>}
+                      {lang === "ko" && <span className="text-[10px] text-amber-200">{item.ko}</span>}
+                    </div>
+                  ))}
+                </div>
+              )}
+            </div>
           </div>
         </div>
 
@@ -590,15 +709,20 @@ export default function TaxiCard({ lang }: { lang: Lang }) {
         ) : (
           <>
             <div
-              onClick={() => sc.show({ zh: cardZh, meaning: cardMeaning, theme: "dark" })}
+              onClick={() => sc.show({ zh: cardZh, pinyin: didiPinyinLine, meaning: cardMeaning, theme: "dark" })}
               className="cursor-pointer whitespace-pre-line rounded-xl border-4 border-amber-400 bg-slate-900 p-6 text-2xl font-bold leading-snug text-amber-300 transition hover:bg-slate-800 sm:text-3xl"
             >
               {cardZh}
+              {didiPinyinLine && (
+                <div className="mt-3 text-sm font-semibold tracking-wide text-slate-300">
+                  🔊 {didiPinyinLine}
+                </div>
+              )}
             </div>
             <div className="mt-3 grid gap-2 sm:grid-cols-2">
               <button
                 type="button"
-                onClick={() => sc.show({ zh: cardZh, meaning: cardMeaning, theme: "dark" })}
+                onClick={() => sc.show({ zh: cardZh, pinyin: didiPinyinLine, meaning: cardMeaning, theme: "dark" })}
                 className="inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-lg bg-red-600 px-5 py-3.5 text-base font-semibold text-white hover:bg-red-700"
               >
                 <Maximize2 className="h-5 w-5" /> {T(U.showFull)}
@@ -607,6 +731,19 @@ export default function TaxiCard({ lang }: { lang: Lang }) {
             </div>
           </>
         )}
+      </section>
+
+      {/* DiDi 2026 Real-World Pitfalls */}
+      <section className="rounded-xl border border-amber-200 bg-amber-50/70 p-5 text-sm text-amber-950">
+        <h3 className="mb-2.5 flex items-center gap-2 font-bold text-amber-950">
+          <Car className="h-4 w-4 text-amber-700" />
+          <span>{T(U.didiPitfallsTitle)}</span>
+        </h3>
+        <ul className="list-disc space-y-2 pl-5 leading-relaxed">
+          {DIDI_PITFALLS.map((tip) => (
+            <li key={tip.en}>{T(tip)}</li>
+          ))}
+        </ul>
       </section>
 
       <section className="rounded-xl bg-slate-50 p-5 text-sm text-slate-700">

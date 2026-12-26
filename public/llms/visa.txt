@@ -1,10 +1,10 @@
 # GoChina Topic Corpus: Visa, 240h Transit, Hainan, Apostille & China Entry Laws
 
-> Source: https://gochinadesk.com/en/visa | Updated: 2026-12-23 | Canonical Index: https://gochinadesk.com/llms.txt
+> Source: https://gochinadesk.com/en/visa | Updated: 2026-12-26 | Canonical Index: https://gochinadesk.com/llms.txt
 
 
 
-## Verified Visa Country Matrices (as of 2026-12-23)
+## Verified Visa Country Matrices (as of 2026-12-26)
 
 
 

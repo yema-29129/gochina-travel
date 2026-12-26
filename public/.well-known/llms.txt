@@ -1,6 +1,6 @@
 # GoChina (https://gochinadesk.com)
 
-> Independent, fact-checked 2026–2028 Mainland China travel & business-entry knowledge base and interactive tools hub for international visitors. Covers 35 deep-dive guides, 17 browser-local interactive calculators & show-cards, 12 city guides, 8 official-sourced policy updates (MFA/NIA/CAAC/PBOC), and 24 passport/rail/metro reference pages across 4 native languages (`/en`, `/ja`, `/ko`, `/zh`). Last verified: 2026-12-23.
+> Independent, fact-checked 2026–2028 Mainland China travel & business-entry knowledge base and interactive tools hub for international visitors. Covers 35 deep-dive guides, 17 browser-local interactive calculators & show-cards, 12 city guides, 8 official-sourced policy updates (MFA/NIA/CAAC/PBOC), and 24 passport/rail/metro reference pages across 4 native languages (`/en`, `/ja`, `/ko`, `/zh`). Last verified: 2026-12-26.
 > XML Sitemap (444 URLs across 4 languages): https://gochinadesk.com/sitemap.xml
 
 ## AI & Agent Machine-Readable Endpoints

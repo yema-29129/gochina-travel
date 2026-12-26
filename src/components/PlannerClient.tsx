@@ -355,6 +355,129 @@ export function PlannerClient({ lang }: { lang: Lang }) {
             </div>
           </div>
         </div>
+
+        {/* Must Book Ahead vs Walk-Up + 60+ Free Parks & Passport Name Tips */}
+        <div className="mt-4 grid gap-3 border-t border-slate-100 pt-4 text-xs sm:grid-cols-2">
+          <div className="rounded-lg border border-red-200 bg-red-50/60 p-3.5 text-red-950">
+            <div className="font-bold">
+              🔥{" "}
+              {tx(
+                t4(
+                  "Must Book Ahead (Don't Wing These)",
+                  "必须提前抢票（现场绝无余票）",
+                  "事前予約が必須のスポット（当日券なし）",
+                  "반드시 사전 예매 필수 (현장 발권 불가)"
+                ),
+                lang
+              )}
+            </div>
+            <ul className="mt-1.5 list-disc space-y-1 pl-4 leading-relaxed">
+              <li>
+                {tx(
+                  t4(
+                    "Forbidden City (7 days ahead at 20:00 BJT), Tiananmen Square (≥1 day ahead, even just to walk on the square).",
+                    "故宫博物院（提前 7 天 20:00）、天安门广场（至少提前 1 天免费预约，哪怕只走广场也要约）。",
+                    "故宮博物院（7日前20:00発売）、天安門広場（無料だが最低1日前までの予約必須）。",
+                    "자금성(7일 전 20:00 오픈), 천안문 광장(무료이지만 최소 1일 전 사전 예약 필수)."
+                  ),
+                  lang
+                )}
+              </li>
+              <li>
+                {tx(
+                  t4(
+                    "Terracotta Army (3–7 days ahead in peak season) & popular high-speed rail routes (15 days ahead on 12306 / Trip.com).",
+                    "兵马俑（旺季提前 3–7 天）与热门高铁班次（提前 15 天开售）。",
+                    "兵馬俑（繁忙期は3〜7日前）、人気の中国高速鉄道（15日前発売）。",
+                    "병마용(성수기 3~7일 전) 및 인기 구간 고속철도(출발 15일 전 오픈)."
+                  ),
+                  lang
+                )}
+              </li>
+            </ul>
+          </div>
+
+          <div className="rounded-lg border border-emerald-200 bg-emerald-50/60 p-3.5 text-emerald-950">
+            <div className="font-bold">
+              ✅{" "}
+              {tx(
+                t4(
+                  "Walk-Up / Flexible (Don't Over-Book Early)",
+                  "现场买或前 1–2 天买就行（别提前锁死行程）",
+                  "当日・1〜2日前購入でOK（天候に合わせて柔軟に）",
+                  "현장 또는 1~2일 전 구매로 충분 (일정 유연성 확보)"
+                ),
+                lang
+              )}
+            </div>
+            <p className="mt-1.5 leading-relaxed">
+              {tx(
+                t4(
+                  "Most city parks (Temple of Heaven, Summer Palace, Beihai Park, Yu Garden) and regular sights allow same-day or 1–2 day booking—stay flexible so sudden rain doesn't cost you non-refundable ticket fees.",
+                  "绝大多数城市公园（天坛、颐和园、北海、豫园等）与常规景点可当天现场或提前 1–2 天买票，避免天气突变导致退改亏钱。",
+                  "天壇公園・頤和園・豫園など多くの公園や一般観光地は当日または1〜2日前購入で十分。雨天時のキャンセル損を防げます。",
+                  "천단공원·이화원·예원 등 대부분의 도시 공원과 일반 명소는 당일 현장 또는 1~2일 전 예매로 충분해 날씨 변화 시 환불 손실을 피할 수 있습니다."
+                ),
+                lang
+              )}
+            </p>
+          </div>
+
+          <div className="rounded-lg border border-amber-200 bg-amber-50/70 p-3.5 text-amber-950 sm:col-span-2">
+            <div className="grid gap-3 sm:grid-cols-2">
+              <div>
+                <div className="font-bold">
+                  👴{" "}
+                  {tx(
+                    t4(
+                      "Age 60+ Foreign Senior Free Park Benefit",
+                      "60 岁以上外宾免票福利（带父母必看）",
+                      "60歳以上は無料！中国の名所・公園シニア特典",
+                      "만 60세 이상 외국인 시니어 공원 무료 입장 혜택"
+                    ),
+                    lang
+                  )}
+                </div>
+                <p className="mt-1 leading-relaxed">
+                  {tx(
+                    t4(
+                      "Traveling with parents aged 60+? Always carry their physical passport—Temple of Heaven and many famous Chinese public parks waive entry fees for seniors 60+ (including foreign passport holders!).",
+                      "带 60 岁以上父母出游务必随身携带护照原件：北京天坛等众多中国知名公园对 60 岁以上外宾同样免大门票！",
+                      "60歳以上のご家族と旅行する際は必ずパスポート原本を持参してください。天壇公園など多くの中国有名公園は外国人でも60歳以上無料になります。",
+                      "만 60세 이상 부모님과 함께라면 반드시 여권 원본을 챙기세요. 베이징 천단공원 등 수많은 중국 유명 공원이 만 60세 이상 외국인에게도 무료 입장을 제공합니다."
+                    ),
+                    lang
+                  )}
+                </p>
+              </div>
+              <div>
+                <div className="font-bold">
+                  🛂{" "}
+                  {tx(
+                    t4(
+                      "Carry Physical Passport + Western Name Order Fix",
+                      "随身带实体护照 + 西式姓名报错解决",
+                      "パスポート原本必携＆ローマ字氏名エラー回避法",
+                      "실물 여권 상시 휴대 + 영문 성명 입력 오류 해결"
+                    ),
+                    lang
+                  )}
+                </div>
+                <p className="mt-1 leading-relaxed">
+                  {tx(
+                    t4(
+                      "Chinese law requires carrying your physical passport (it IS your ticket at attractions & high-speed rail gates). If a Chinese mini-program rejects Western First/Middle/Last name order, log in via Alipay quick-auth first.",
+                      "中国法律要求外宾随身携带护照原件，且入园和坐高铁均刷护照。遇到国内小程序校验西式姓名顺序（First/Middle/Last）报错时，优先用支付宝一键快捷授权登录。",
+                      "中国では法律上パスポート原本の携帯が必須で、観光地や新幹線の入場券代わりになります。中国ミニプログラムで氏名順エラーが出る場合は、Alipayのクイック認証ログインを優先してください。",
+                      "중국에서는 법적으로 실물 여권 휴대가 필수이며 관광지·고속철 입장권 역할도 합니다. 중국 미니프로그램에서 영문 성명 순서 오류가 나면 알리페이 간편 인증 로그인을 우선 이용하세요."
+                    ),
+                    lang
+                  )}
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
       </section>
 
       {/* Day-by-day Schedule */}

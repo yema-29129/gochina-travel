@@ -1243,10 +1243,10 @@ export default function EsimCalculator({ lang }: { lang: Lang }) {
                 {/* App Availability Bar */}
                 <div className="mt-2.5 flex flex-wrap gap-1.5 text-[11px] font-medium">
                   <span className="rounded bg-emerald-50 px-2 py-0.5 text-emerald-800">
-                    ✅ {tx(t4("Google / WhatsApp / IG", "Google / WhatsApp / IG", "Google / LINE / Instagram", "구글 / 카카오톡 / 인스타"), lang)}
+                    ✅ {tx(t4("Google / IG / YouTube / WhatsApp", "Google / IG / YouTube / WhatsApp", "Google / LINE / IG / YouTube", "구글 / 카카오톡 / 인스타 / 유튜브"), lang)}
                   </span>
                   <span className="rounded bg-emerald-50 px-2 py-0.5 text-emerald-800">
-                    ✅ {tx(t4("TikTok & ChatGPT (Singapore IP)", "TikTok & ChatGPT (新加坡路由)", "TikTok・ChatGPT対応（シンガポール経由）", "틱톡 & ChatGPT 지원 (싱가포르 라우팅)"), lang)}
+                    ✅ {tx(t4("No VPN Needed (Singapore IP)", "免翻墙直连 (新加坡路由)", "VPN不要（シンガポール経由）", "VPN 불필요 (싱가포르 라우팅)"), lang)}
                   </span>
                   <span className="rounded bg-emerald-50 px-2 py-0.5 text-emerald-800">
                     ✅ {tx(t4("Hotspot", "个人热点", "テザリング対応", "핫스팟 공유"), lang)}
@@ -1276,8 +1276,8 @@ export default function EsimCalculator({ lang }: { lang: Lang }) {
               <a
                 href="https://www.trip.com/things-to-do/list?keyword=China+eSIM"
                 target="_blank"
-                rel="sponsored nofollow noopener noreferrer"
-                className="mt-4 inline-flex w-full items-center justify-center gap-1.5 rounded-lg bg-red-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-red-700"
+                rel="sponsored noopener noreferrer"
+                className="mt-4 inline-flex min-h-[44px] w-full items-center justify-center gap-1.5 rounded-lg bg-red-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-red-700"
               >
                 {tx(
                   t4(
@@ -1726,6 +1726,74 @@ export default function EsimCalculator({ lang }: { lang: Lang }) {
             )}
           </span>
         </div>
+      </div>
+
+      {/* 2026 Real-World China Internet Pitfalls (4 Field-Tested Rules) */}
+      <div className="rounded-2xl border border-amber-200 bg-amber-50/70 p-5">
+        <div className="flex items-center gap-2 text-sm font-bold text-amber-950 sm:text-base">
+          <AlertTriangle className="h-4 w-4 shrink-0 text-amber-700" />
+          <h3>
+            {tx(
+              t4(
+                "2026 Real-World China Internet Pitfalls (4 Field-Tested Warnings)",
+                "2026 中国真实联网避坑清单（4 条实测提醒）",
+                "2026年中国ネット接続の落とし穴（実測4つの注意点）",
+                "2026 중국 인터넷·eSIM 실전 주의사항 4가지",
+              ),
+              lang,
+            )}
+          </h3>
+        </div>
+        <ul className="mt-3 list-disc space-y-2 pl-5 text-xs leading-relaxed text-amber-950 sm:text-sm">
+          <li>
+            <strong>{tx(t4("Hotel Wi-Fi blocks Google/IG/LINE/KakaoTalk:", "酒店 Wi-Fi 默认无法直连海外 App：", "ホテルのWi-Fiは海外アプリが遮断されます：", "호텔 Wi-Fi 연결 시 카톡·구글·인스타가 끊깁니다:"), lang)}</strong>{" "}
+            {tx(
+              t4(
+                "Connecting to hotel or cafe Wi-Fi puts you back behind the firewall—Google, Instagram, YouTube, LINE, and KakaoTalk will immediately stop loading. Switch Wi-Fi OFF and stay on your roaming eSIM whenever using overseas apps.",
+                "中国酒店和咖啡馆 Wi-Fi 默认无翻墙能力，一旦连上 Wi-Fi，Google、Instagram、YouTube、LINE、KakaoTalk 会立刻断连。用海外 App 时直接关掉 Wi-Fi 走漫游 eSIM 即可。",
+                "中国のホテルWi-Fiに接続するとLINE・Google・Instagram・YouTubeが即座に繋がらなくなります。海外アプリを使う時はWi-FiをオフにしてローミングeSIM通信のまま使ってください。",
+                "중국 호텔·카페 Wi-Fi에 연결되면 카카오톡·구글·인스타·유튜브가 즉시 차단됩니다. 해외 앱을 쓸 때는 Wi-Fi를 끄고 로밍 eSIM 데이터를 유지하세요.",
+              ),
+              lang,
+            )}
+          </li>
+          <li>
+            <strong>{tx(t4("Skip unreliable consumer VPNs (e.g. NordVPN):", "别指望常见欧美 VPN（如 NordVPN）：", "一般的なVPN（NordVPN等）は中国で不安定：", "NordVPN 등 일반 VPN은 중국에서 자주 끊깁니다:"), lang)}</strong>{" "}
+            {tx(
+              t4(
+                "Popular Western VPNs frequently fail to connect in China and can even freeze or drop hotel Wi-Fi connections. A no-VPN international roaming eSIM (such as Trip.com China eSIM) is vastly more reliable.",
+                "常见欧美 VPN 在中国频繁连不上甚至会导致酒店 Wi-Fi 断线。30 天以内行程强烈优先选免翻墙的国际漫游 eSIM（如 Trip.com 中国 eSIM）。",
+                "欧米系VPNは中国現地で繋がらないケースが多く、ホテルWi-Fi自体が不安定になることもあります。短期旅行はVPN不要の国際ローミングeSIM（Trip.com中国eSIM等）が圧倒的に確実です。",
+                "유명 해외 VPN은 중국 현지에서 접속이 막히거나 호텔 Wi-Fi까지 먹통이 되는 경우가 많습니다. 단기 여행은 VPN이 필요 없는 트립닷컴 중국 eSIM 같은 로밍 eSIM을 1순위로 쓰세요.",
+              ),
+              lang,
+            )}
+          </li>
+          <li>
+            <strong>{tx(t4("Many eSIMs cannot top up mid-trip:", "部分 eSIM 用完不支持中途续费：", "一部eSIMは使い切りで途中チャージ不可：", "일부 eSIM은 소진 후 중도 충전이 불가합니다:"), lang)}</strong>{" "}
+            {tx(
+              t4(
+                "Several budget China eSIMs cannot be topped up once your data runs out—you'd have to buy and install a brand-new QR code. Always buy one tier above your estimate so you have a comfortable buffer.",
+                "不少高性价比中国 eSIM 用完流量后不支持原卡续充，只能重新下单装新卡。建议出发前按测算结果向上买足一档余量。",
+                "格安の中国eSIMはデータを使い切ると追加チャージできず新規購入・再設定が必要な場合があります。出発前に少し余裕のある容量（1ランク上）を選んでおくと安心です。",
+                "가성비 중국 eSIM 중에는 데이터 소진 시 충전이 안 되어 새 eSIM을 다시 설치해야 하는 상품이 많습니다. 출국 전 예상량보다 넉넉하게 한 단계 높은 용량을 구매하세요.",
+              ),
+              lang,
+            )}
+          </li>
+          <li>
+            <strong>{tx(t4("Bank 2FA SMS rule (Home SIM ON + Data Roaming OFF):", "收本国银行 2FA 短信验证码设置：", "銀行SMS認証の必須設定（主回線ON・データローミングOFF）：", "한국 은행·카드 SMS 인증 문자 수신 설정:"), lang)}</strong>{" "}
+            {tx(
+              t4(
+                "Keep your home SIM line switched ON with international SMS enabled so bank 2FA codes arrive for free, while keeping Data Roaming strictly OFF on your home SIM to avoid $12/day roaming charges.",
+                "务必保持本国主号开启以接收免费国际短信（用于银行 2FA 与支付宝/微信刷卡校验），同时严格关闭主号的「数据漫游」防止触发天价漫游费。",
+                "日本の主回線はONのまま（海外SMS受信は原則無料）にして、主回線の「データローミング」だけを必ずOFFにすれば、高額請求を防ぎつつ銀行・クレカの3DセキュアSMSを受信できます。",
+                "한국 유심 회선은 켜두어 무료 해외 SMS(은행·카드 2FA 인증 문자)를 받되, 한국 유심의 '데이터 로밍'은 반드시 OFF로 꺼두어 요금 폭탄을 방지하세요.",
+              ),
+              lang,
+            )}
+          </li>
+        </ul>
       </div>
     </div>
   );

@@ -78,6 +78,20 @@ export const TOOL_GEO: Record<ToolId, ToolGeoMeta> = {
       },
       {
         q: t4(
+          "How do I prevent an Alipay identity verification freeze or foreign card decline in China?",
+          "如何避免支付宝 30 分钟身份核验冻结或外卡拒付？",
+          "中国滞在中にアリペイの本人確認（パスポート認証）凍結やカードエラーを防ぐには？",
+          "중국에서 알리페이 해외카드 결제 오류나 30분 본인인증 정지를 막으려면?"
+        ),
+        a: t4(
+          "Before flying, link 2 different cards (1 Visa + 1 Mastercard) to both Alipay and WeChat Pay, complete full passport + facial verification in-app, and test your first ¥3–¥5 scan at an airport vending machine right after landing.",
+          "出发前在支付宝和微信各绑定 1 张 Visa + 1 张 Mastercard 双卡备份，提前完成护照 + 人脸实名认证，并在落地机场后先去自动售货机买瓶水完成首次实测。",
+          "出発前にアリペイ・WeChatPay双方にVisaとMastercardの2枚を登録し、パスポート＋顔認証の本人確認を完了させ、到着空港の自販機で水を買って初回決済テストをしておきましょう。",
+          "출국 전 알리페이·위챗페이에 Visa 1장 + Mastercard 1장을 모두 등록하고 여권 + 얼굴 실명 인증을 완료하세요. 도착 직후 공항 자판기에서 생수를 결제해 첫 정상 작동을 확인하면 현지 결제 오류를 막을 수 있습니다."
+        ),
+      },
+      {
+        q: t4(
           "Why did my foreign card fail at a Chinese street stall QR code?",
           "为什么在街边小摊扫微信/支付宝二维码时提示不支持外卡？",
           "屋台のQRコードで海外カード決済がエラーになるのはなぜですか？",
@@ -134,12 +148,26 @@ export const TOOL_GEO: Record<ToolId, ToolGeoMeta> = {
   },
   "esim-calculator": {
     answerSummary: t4(
-      "International roaming eSIMs routed via Singapore (or your home carrier roaming such as Japanese ahamo 30GB free or Korean SKT/KT/LG U+ roaming) let you access Google, WhatsApp, LINE, KakaoTalk, Instagram, and ChatGPT inside China with zero VPN setup. Avoid Hong Kong IP eSIMs if you rely on TikTok or ChatGPT. Keep your home SIM active (Data Roaming OFF) to receive bank 2FA SMS.",
-      "出发前安装新加坡路由国际漫游 eSIM（或开通本国运营商国际漫游），落地中国即可零配置直连 Google、WhatsApp、LINE、Instagram 与 ChatGPT，无需折腾不稳定 VPN。若需使用 TikTok 或 ChatGPT 请避开香港 IP 路由；同时保持主号开机并关闭主号数据漫游，以便免费接收银行 2FA 短信验证码。",
-      "シンガポール経由の国際ローミングeSIM（またはahamoの追加料金不要30GB海外ローミング等）を使えば、VPNなしでLINE・Google・Instagram・ChatGPTが中国でもそのまま繋がります。TikTokやChatGPTを使う場合は香港IPを避けてください。",
-      "싱가포르 라우팅 해외 로밍 eSIM이나 한국 통신사 로밍(SKT baro·KT·LG U+)을 쓰면 VPN 없이 카카오톡·구글·인스타그램·챗GPT를 바로 이용할 수 있습니다. 틱톡·챗GPT를 쓰려면 홍콩 IP를 피하고, 한국 유심은 데이터 로밍만 끈 채 켜두면 은행 SMS 인증 문자를 무료로 받을 수 있습니다."
+      "Trip.com China eSIM (2026) and Singapore-routed international roaming eSIMs let you use Google, Instagram, YouTube, WhatsApp, LINE, and KakaoTalk in China with zero VPN—far more reliable than hotel Wi-Fi (which blocks overseas apps) or consumer VPNs like NordVPN. Buy enough data upfront (many eSIMs cannot top up mid-trip) and keep your home SIM ON with Data Roaming OFF for free bank 2FA SMS.",
+      "推荐 Trip.com 中国 eSIM 等新加坡路由国际漫游 eSIM，落地免翻墙直连 Google、Instagram、YouTube、LINE、KakaoTalk，远比酒店 Wi-Fi（默认屏蔽海外 App）或不稳定欧美 VPN 可靠；部分 eSIM 不支持中途续费请一次买足余量，并保持主号开启国际短信（关闭数据漫游）收银行 2FA 验证码。",
+      "Trip.com 中国 eSIM などのシンガポール経由ローミングeSIM（またはahamo 30GB無料）なら、VPN不要でLINE・Google・Instagram・YouTubeがそのまま繋がります。ホテルWi-Fiは海外アプリが遮断され、NordVPN等も不安定なためeSIMを主軸にし、主回線はデータローミングOFFで銀行SMS認証だけ受信しましょう。",
+      "트립닷컴 중국 eSIM 등 싱가포르 라우팅 로밍 eSIM을 쓰면 VPN 없이 카카오톡·구글·인스타·유튜브가 바로 연결됩니다. 호텔 Wi-Fi는 해외 앱을 차단하고 NordVPN 등 일반 VPN은 자주 끊기므로, 넉넉한 용량의 로밍 eSIM을 메인으로 쓰고 한국 유심은 데이터 로밍 OFF로 은행 SMS 인증만 받으세요."
     ),
     faq: [
+      {
+        q: t4(
+          "Is Trip.com China eSIM reliable in 2026, and why does hotel Wi-Fi break Google & Instagram?",
+          "2026 年 Trip.com 中国 eSIM 好用吗？为什么连上酒店 Wi-Fi 海外 App 就打不开？",
+          "2026年のTrip.com 中国 eSIMは安定していますか？ホテルWi-Fiに繋ぐとLINEが止まる理由は？",
+          "2026년 트립닷컴 중국 eSIM은 잘 터지나요? 호텔 Wi-Fi 연결 시 카톡·인스타가 끊기는 이유는?"
+        ),
+        a: t4(
+          "Yes—Trip.com China eSIM routes traffic through Singapore/overseas gateways so Google, Instagram, YouTube, WhatsApp, LINE, and KakaoTalk work natively without a VPN. Chinese hotel Wi-Fi sits behind the local firewall, so connecting immediately drops those apps; switch Wi-Fi OFF when using overseas apps, and buy a generous data tier since many travel eSIMs cannot be topped up mid-trip.",
+          "非常好用！Trip.com 中国 eSIM 走新加坡等境外漫游路由，免翻墙直连 Google、Instagram、YouTube、LINE 和 KakaoTalk。中国酒店 Wi-Fi 无翻墙能力，连上就会断掉海外 App；用海外 App 时直接关闭 Wi-Fi 走 eSIM，并建议一次买足流量余量（部分 eSIM 不支持中途续充）。",
+          "はい。Trip.com 中国 eSIMはシンガポール等の海外ゲートウェイ経由で通信するため、VPNなしでLINE・Google・Instagram・YouTubeが使えます。一方ホテルWi-Fiは中国国内回線のため接続すると即座に遮断されます。海外アプリ利用時はWi-Fiを切り、途中チャージ不可に備えて余裕ある容量を選びましょう。",
+          "네, 트립닷컴 중국 eSIM은 싱가포르 등 해외 라우팅을 통해 VPN 없이 카카오톡·구글·인스타·유튜브가 바로 작동합니다. 반면 중국 호텔 Wi-Fi는 현지 방화벽이 적용되어 연결 즉시 해외 앱이 차단되므로, Wi-Fi를 끄고 eSIM을 유지하며 중도 충전 불가에 대비해 넉넉한 용량을 구매하세요."
+        ),
+      },
       {
         q: t4(
           "Should I buy a China roaming eSIM or a VPN for a short trip?",
@@ -248,12 +276,26 @@ export const TOOL_GEO: Record<ToolId, ToolGeoMeta> = {
   },
   "allergy-card": {
     answerSummary: t4(
-      "Create an offline full-screen Chinese food allergy, dietary restriction, spice-level, and bubble tea order card—and save it as a high-resolution PNG to your phone photo library. Clearly warns Chinese chefs about peanut, tree nut, shellfish, gluten, dairy, cilantro, or hidden meat broth cross-contamination even with zero mobile signal.",
-      "一键生成离线全屏中文食物过敏、饮食忌口（花生/坚果/海鲜/麸质/乳糖/素食/不要香菜/完全不辣）与奶茶咖啡点单大字卡，支持直接保存高清 PNG 到手机相册，在餐厅没信号也能直接展示给厨师和服务员看。",
-      "ピーナッツ・そば・甲殻類などの食物アレルギー、パクチー抜き・完全辛味なし・氷水希望、さらにタピオカミルクティー注文用の中国語大文字カードを作成し、高画質PNGでスマホ保存できます。オフラインでも現地店員にそのまま見せられます。",
-      "땅콩·갑각류·메밀 등 음식 알레르기, 고수·향신료 제외, 완전 안 맵게, 얼음물 요청 및 버블티·아이스 아메리카노 주문용 중국어 전체화면 카드를 생성해 고화질 PNG로 저장할 수 있습니다. 오프라인 식당에서도 바로 보여주세요."
+      "Create an offline full-screen Chinese food allergy & dietary card (including no chicken feet/offal/organs, less oil & mild spice, peanut, nut, shellfish, gluten, dairy, and cilantro) plus a bubble tea order builder—saved as high-res PNG for zero-signal restaurants. Tip: most Chinese cafes & restaurants use table QR ordering via Alipay/WeChat rather than counter ordering.",
+      "一键生成离线全屏中文食物过敏与饮食忌口大字卡（含不要鸡爪/内脏/动物器官、少油微辣、花生/坚果/海鲜/麸质/乳糖/素食/不要香菜）及奶茶点单卡，支持 PNG 存图。提醒：中国咖啡店与餐厅大多扫码桌角二维码点单，别在柜台干等。",
+      "ピーナッツ・そば・甲殻類アレルギーに加え、「鶏の足・内臓（モツ）抜き」「油少なめ・辛さ控えめ」「パクチー抜き」やドリンク注文用の中国語大文字カードを作成しPNG保存できます。中国のカフェ・食堂はレジではなくテーブルQR注文が基本です。",
+      "땅콩·갑각류·메밀 알레르기부터 '닭발·내장 제외', '기름 적게·안 맵게', 고수 빼기 및 밀크티 주문용 중국어 전체화면 카드를 생성해 PNG로 저장하세요. 중국 식당·카페 대부분은 카운터가 아닌 테이블 모서리 QR 코드로 주문합니다."
     ),
     faq: [
+      {
+        q: t4(
+          "How do I ask for no chicken feet, offal, or organs on a China allergy card, and how does QR ordering work?",
+          "怎么用中文卡片告诉餐厅不要鸡爪/内脏？中国餐厅怎么扫码点单？",
+          "中国で鶏の足・内臓抜きを伝える方法と、テーブルQR注文のコツは？",
+          "중국 식당에서 닭발·내장 제외를 알리는 방법과 중국 식당 QR 주문 방법은?"
+        ),
+        a: t4(
+          "Tick 'No chicken feet, offal or organs' above to generate bold Chinese text ('请不要放鸡爪、内脏或动物器官，谢谢！') with Pinyin. Also remember most Chinese cafes and restaurants do NOT take counter orders—sit down and scan the table corner QR code with Alipay or WeChat (built-in translate) to order.",
+          "在上方勾选「不要鸡爪、内脏或动物器官」即可生成超大号中文警示卡与拼音。另外中国咖啡店和餐厅大多无柜台点单，别在柜台干等，落座后用支付宝/微信扫桌角二维码即可点餐付款。",
+          "上で「鶏の足・内臓（モツ）抜き」を選ぶと中国語大文字カードが生成されます。また多くのカフェ・食堂はレジ対面注文がないため、着席してテーブル角のQRコードをAlipay/WeChatでスキャンして注文しましょう。",
+          "위에서 '닭발·내장 제외'를 선택하면 큰 글씨 중국어 카드가 즉시 생성됩니다. 또한 중국 식당·카페는 카운터 대면 주문을 받지 않는 곳이 많으므로 자리에 앉아 테이블 모서리 QR 코드를 알리페이·위챗으로 스캔해 주문하세요."
+        ),
+      },
       {
         q: t4(
           "Why is a written Chinese allergy card critical in China?",
@@ -443,12 +485,26 @@ export const TOOL_GEO: Record<ToolId, ToolGeoMeta> = {
   },
   "taxi-card": {
     answerSummary: t4(
-      "Generate a high-contrast dark-navy and yellow full-screen Chinese taxi address card with built-in '请打表' (please use the meter) wording, 1-click airport/landmark presets, Japanese-to-Simplified-Chinese Kanji conversion, multi-address offline storage, and 1-click PNG download so Chinese taxi drivers can read your exact destination instantly without internet.",
-      "一键生成高对比度深底黄字全屏中文打车地址卡，内置「请打表」防绕路提示、热门机场与地标一键填入、日文汉字转简体中文、多张常用地址本地离线保存与 PNG 存图，落地无网直接给中国出租车司机看。",
-      "「请打表（メーター使用）」明記の高視認性・中国語タクシー住所カードを作成。主要空港・観光地のワンタップ入力、日本の漢字から簡体字への自動変換、複数住所のオフライン保存＆PNG画像保存に対応し、電波がない場所でも運転手へ確実に伝わります。",
-      "'请打表(미터기 사용)' 문구가 포함된 고대비 전체화면 중국어 택시 주소 카드를 생성합니다. 주요 공항·명소 원탭 입력, 여러 주소 오프라인 저장 및 PNG 이미지 저장을 지원해 인터넷 없이도 기사님께 정확한 목적지를 전달할 수 있습니다."
+      "Generate an offline high-contrast Chinese taxi address card ('请打表') PLUS a giant DiDi last 4 phone digits card (with Mandarin phone pronunciation where 1 = yāo) to show drivers when boarding. Remember: DiDi requires manual in-app payment after drop-off, choose Premier for smoke-free rides, and book a 6-seater MPV for 4 travelers with 4 large suitcases.",
+      "一键生成高对比度全屏中文打车地址卡（含「请打表」）与滴滴上车「手机尾号 4 位」超大号报号卡（准确标注 1 读作 yāo），支持 PNG 离线保存。附 2026 滴滴实测避坑：下车须手动点支付、怕烟味选专车、4 人 4 大箱直接叫 6 座商务车。",
+      "「请打表（メーター使用）」明記の中国語タクシー住所カードと、DiDi乗車時に必ず聞かれる「電話番号の下4桁」大文字・発音カード（1はyāo）を同時作成＆PNG保存。DiDi降車後の手動決済、禁煙の専車（Premier）、スーツケース4個時の6人乗り指定も解説。",
+      "'请打表(미터기 사용)' 중국어 택시 주소 카드와 디디(DiDi) 탑승 시 기사님이 묻는 '휴대폰 뒷자리 4자리' 큰 글씨·발음 카드(1=야오 yāo)를 한 번에 생성하고 PNG로 저장하세요. 하차 후 수동 결제, 금연 프리미어 차량, 대형 캐리어 4개 시 6인승 호출 팁도 함께 제공합니다."
     ),
     faq: [
+      {
+        q: t4(
+          "Why do DiDi drivers ask for the last 4 digits of my phone number in China, and how do I say them?",
+          "中国滴滴司机上车为什么问手机尾号 4 位？数字 1 怎么读？",
+          "中国のDiDi乗車時に電話番号の下4桁を聞かれる理由と中国語での読み方は？",
+          "중국 디디 택시 탑승 시 휴대폰 전화번호 뒷자리 4자리를 묻는 이유와 발음은?"
+        ),
+        a: t4(
+          "Drivers confirm the last 4 digits of your registered phone number to ensure they picked up the right passenger. In Chinese phone numbers, '1' is pronounced 'yāo' (not yī): 0=líng, 1=yāo, 2=èr, 3=sān, 4=sì, 5=wǔ, 6=liù, 7=qī, 8=bā, 9=jiǔ. Enter your 4 digits in the box above to flash them full-screen to your driver.",
+          "滴滴司机核对手机尾号 4 位是为了确认没接错乘客。中国报手机号时数字 1 读作 yāo（幺）：0=líng, 1=yāo, 2=èr, 3=sān, 4=sì, 5=wǔ, 6=liù, 7=qī, 8=bā, 9=jiǔ。在上方输入尾号 4 位即可一键全屏给司机看。",
+          "乗客間違いを防ぐための本人確認です。中国の電話番号では「1」を「yāo（ヤオ）」と読みます（0=líng, 1=yāo, 2=èr, 3=sān, 4=sì, 5=wǔ, 6=liù, 7=qī, 8=bā, 9=jiǔ）。上の入力欄に下4桁を入れれば全画面で運転手に見せられます。",
+          "탑승객 본인 확인을 위해 디디 기사님이 반드시 뒷자리 4자리를 물어봅니다. 중국 전화번호에서 숫자 1은 '야오(yāo)'로 읽습니다(0=링, 1=야오, 2=얼, 3=산, 4=쓰, 5=우, 6=류, 7=치, 8=바, 9=지우). 위 입력창에 4자리를 넣으면 전체화면 카드로 바로 보여줄 수 있습니다."
+        ),
+      },
       {
         q: t4(
           "Can Chinese taxi drivers read English hotel names or Google Maps pins?",

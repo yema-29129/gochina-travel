@@ -23,7 +23,7 @@ const guide: Guide = {
     "故宮博物院・天安門広場・兵馬俑・成都パンダ基地・陝西歴史博物館・張家界・蘇州庭園まで、中国の主要観光スポットのチケット販売開始時刻・休館日・パスポート予約ルールを完全網羅。",
     "자금성·천안문·병마용·청두 판다 기지·산시역사박물관·장가계·쑤저우 정원 등 중국 대표 명소의 정확한 티켓 오픈 시간, 휴관일, 외국인 여권 예매 규칙을 한눈에 정리했습니다."
   ),
-  updated: "2026-12-01",
+  updated: "2026-12-26",
   readMin: 9,
   keyPoints: [
     t4(
@@ -346,6 +346,73 @@ const guide: Guide = {
         { type: "affiliate", id: "tripTours" },
       ],
     },
+    {
+      id: "book-ahead-vs-walkup",
+      heading: t4(
+        "Must Book Ahead vs. Walk-Up Tickets + 60+ Free Parks & Passport Name Tips",
+        "必须提前抢票 vs 现场买就行 + 60 岁免票与护照姓名防坑",
+        "事前予約必須 vs 当日券OK ＋ 60歳以上無料公園＆パスポート氏名ガイド",
+        "사전 예매 필수 vs 현장 구매 비교 + 만 60세 무료 공원 & 여권 성명 팁"
+      ),
+      blocks: [
+        {
+          type: "table",
+          head: [
+            t4("Category", "分类", "区分", "구분"),
+            t4("Attractions & Transport", "对应景点与交通", "対象スポット・交通", "해당 명소 및 교통"),
+            t4("2026 Field-Tested Strategy", "2026 实测策略", "2026年実測アドバイス", "2026 실전 전략"),
+          ],
+          rows: [
+            [
+              t4("Must Book Ahead", "必须提前抢票", "事前予約が必須", "사전 예매 필수"),
+              t4(
+                "Forbidden City (7 days ahead), Tiananmen Square (≥1 day ahead), Terracotta Army, popular high-speed train routes (15 days ahead)",
+                "故宫（提前 7 天）、天安门广场（至少提前 1 天）、兵马俑、热门高铁班次（提前 15 天）",
+                "故宮博物院（7日前）、天安門広場（最低1日前）、兵馬俑、人気新幹線（15日前）",
+                "자금성(7일 전), 천안문 광장(최소 1일 전), 병마용, 인기 고속철도(15일 전)"
+              ),
+              t4(
+                "Zero walk-up tickets or fast sellouts. Set a Beijing-time alarm and book with your passport number.",
+                "现场绝无余票或极快售罄，务必按北京时间定闹钟凭护照提前锁票。",
+                "当日券なし・即完売のため、北京時間に合わせてパスポート番号で事前確保。",
+                "현장 발권 불가 또는 조기 매진이므로 베이징 시간 알람으로 여권 예매를 끝내세요."
+              ),
+            ],
+            [
+              t4("Walk-Up / 1–2 Days Ahead", "现场买或前 1–2 天买就行", "当日・1〜2日前でOK", "당일·1~2일 전 구매 OK"),
+              t4(
+                "Most city parks (Temple of Heaven, Summer Palace, Beihai Park, Yu Garden) and standard scenic spots",
+                "大多数城市公园（天坛、颐和园、北海公园、豫园）与常规景点",
+                "多くの都市公園（天壇公園・頤和園・北海公園・豫園など）と一般観光地",
+                "대부분 도시 공원(천단공원·이화원·베이하이 공원·예원) 및 일반 명소"
+              ),
+              t4(
+                "Do NOT lock in every day weeks early—buying same-day or 1–2 days ahead protects you from losing money on rain/weather changes.",
+                "不要把每天行程提前几周锁死——当天现场或前 1–2 天买票可避免天气变化退改亏钱。",
+                "天候変化によるキャンセル損を防ぐため、事前固定せず当日または1〜2日前の購入がおすすめです。",
+                "날씨 변화에 따른 취소 수수료를 피하려면 미리 다 묶어두지 말고 당일 또는 1~2일 전에 구매하세요."
+              ),
+            ],
+          ],
+        },
+        {
+          type: "callout",
+          tone: "tip",
+          title: t4(
+            "Age 60+ Foreign Senior Free Park Entry & Physical Passport / Western Name Order",
+            "60 岁以上外宾免票福利 + 随身带护照与西式姓名顺序提醒",
+            "60歳以上は中国公園が無料！パスポート携帯＆氏名入力エラー対策",
+            "만 60세 이상 외국인 공원 무료 입장 & 실물 여권·영문 성명 팁"
+          ),
+          text: t4(
+            "1) Age 60+ Free Admission: When traveling with parents aged 60+, ALWAYS bring their physical passport—Temple of Heaven and many famous Chinese parks waive entry tickets for seniors 60+ (including foreign visitors). 2) Physical Passport & Western Name Order: Chinese law requires carrying your original passport everywhere (it scans directly at gates & rail stations). If a Chinese mini-program rejects Western First/Middle/Last name order, log in via Alipay quick-auth first to auto-fill verified passport data.",
+            "1）60 岁以上免票福利：带 60+ 岁父母出游务必随身携带护照原件，天坛等众多中国知名公园对 60 岁以上外宾同样免大门票！2）实体护照随身带 + 西式姓名顺序：中国法律要求随身携带护照原件，且景区入园和高铁进站均直接刷护照；若国内小程序校验西式姓名（First/Middle/Last）报错，优先使用支付宝快捷授权登录自动代入已认证护照信息。",
+            "1）60歳以上無料特典：60歳以上のご家族と一緒なら必ずパスポート原本を持参。天壇公園など多くの中国有名公園で外国人でも60歳以上は無料です。2）パスポート原本携帯＆氏名順エラー対策：中国では法律上パスポート携帯が必須で、入場ゲート・新幹線改札のチケット代わりになります。中国ミニプログラムで欧米式/ローマ字氏名順エラーが出る場合は、まずAlipayクイック認証でログインするとスムーズです。",
+            "1) 만 60세 이상 무료 혜택: 60세 이상 부모님과 여행 시 여권 원본을 꼭 챙기세요. 천단공원 등 수많은 중국 유명 공원이 만 60세 이상 외국인에게도 무료 입장을 제공합니다. 2) 실물 여권 휴대 + 영문 성명 순서: 중국 법상 여권 원본 상시 휴대가 필수이며 게이트·고속철 입장권 역할을 합니다. 중국 미니프로그램에서 영문 이름 순서 오류가 나면 알리페이 간편 인증 로그인을 우선 사용하세요."
+          ),
+        },
+      ],
+    },
   ],
   faq: [
     {
@@ -402,6 +469,34 @@ const guide: Guide = {
         "绝大多数主流博物馆（故宫、国博、毛主席纪念堂、陕历博本馆、苏博本馆、上博人民广场馆）每周一闭馆（法定节假日除外）。特别注意周二闭馆的两个馆：上海博物馆东馆和陕历博秦汉馆。",
         "主要な博物館（故宮、中国国家博物館、毛主席記念堂、陝西歴史博物館本館、蘇州博物館本館、上海博物館人民広場館など）は原則月曜休館（祝日除く）です。例外として火曜休館の「上海博物館東館」と「陝西歴史博物館・秦漢館」にご注意ください。",
         "대부분의 주요 박물관(자금성, 국가박물관, 모주석기념당, 산시역사박물관 본관, 쑤저우 박물관 본관, 상하이 박물관 인민광장관)은 매주 월요일 휴관(공휴일 제외)입니다. 예외적으로 '상하이 박물관 동관'과 '산시역사박물관 진한관'은 화요일 휴관이니 일정 계획 시 주의하세요."
+      ),
+    },
+    {
+      q: t4(
+        "Do foreign seniors aged 60+ get free admission to Chinese parks like Temple of Heaven?",
+        "60 岁以上外宾去北京天坛等公园可以免门票吗？",
+        "中国で60歳以上の外国人旅行者は天壇公園などの公園に無料で入れますか？",
+        "만 60세 이상 외국인도 베이징 천단공원 등 중국 유명 공원에 무료로 입장할 수 있나요?"
+      ),
+      a: t4(
+        "Yes! Many famous Chinese public parks—including Temple of Heaven in Beijing—offer free main-gate admission to seniors aged 60 and older, including foreign passport holders. Always bring your physical original passport to verify age at the ticket window or gate.",
+        "可以！北京天坛等众多中国知名公园均对 60 岁以上游客（含外籍护照）免收大门票。入园时请务必随身携带护照原件核验年龄。",
+        "はい。北京の天壇公園をはじめ多くの中国有名公園では、外国人であっても60歳以上であればパスポート原本の提示で入園無料になります。",
+        "네! 베이징 천단공원을 비롯한 다수의 중국 유명 공원은 외국인이라도 만 60세 이상이면 여권 원본 제시 시 무료로 입장할 수 있습니다."
+      ),
+    },
+    {
+      q: t4(
+        "What if a Chinese booking mini-program rejects my Western First/Middle/Last passport name?",
+        "中国景点预约小程序校验西式姓名顺序报错怎么办？",
+        "中国の予約ミニプログラムでローマ字氏名の入力エラーが出たらどうすればいいですか？",
+        "중국 관광지 예약 미니프로그램에서 영문 성명 순서 오류가 나면 어떻게 해결하나요?"
+      ),
+      a: t4(
+        "Log in via Alipay quick-authorization first so your verified passport profile auto-fills cleanly, or enter your name exactly as printed in the MRZ machine-readable zone at the bottom of your passport (LASTNAME FIRSTNAME without hyphens).",
+        "优先选择支付宝快捷授权登录自动同步已实名认证的护照信息；若需手动填写，请严格按护照底部机读码（MRZ）的「姓 名」顺序输入（不加连字符）。",
+        "まずAlipay（アリペイ）のクイック認証ログインを使って本人確認済みパスポート情報を自動連携させるのが最も確実です。手入力の場合はパスポート下部のMRZ（機械読取領域）通りに「姓 名」の順で入力してください。",
+        "먼저 알리페이 간편 인증 로그인으로 실명 인증된 여권 정보를 자동 연동하는 것이 가장 확실합니다. 직접 입력해야 한다면 여권 하단 MRZ 영역 표기대로 '성(LAST) 이름(FIRST)' 순서로 입력하세요."
       ),
     },
     {

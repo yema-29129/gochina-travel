@@ -1,6 +1,6 @@
 # GoChina Topic Corpus: Payments, Cash, Tax Refund, Remittances & eSIM Internet
 
-> Source: https://gochinadesk.com/en/money | Updated: 2026-12-23 | Canonical Index: https://gochinadesk.com/llms.txt
+> Source: https://gochinadesk.com/en/money | Updated: 2026-12-26 | Canonical Index: https://gochinadesk.com/llms.txt
 
 
 
@@ -25,7 +25,7 @@
 ### Alipay & WeChat Pay for Foreigners (2026): Setup, ¥200 Fee & Fixes (外国人使用支付宝和微信支付（2026）：外卡绑定、200 元手续费与拒付解决)
 - Canonical URL (EN): https://gochinadesk.com/en/guides/alipay-wechat-pay
 - Languages: https://gochinadesk.com/en/guides/alipay-wechat-pay | https://gochinadesk.com/zh/guides/alipay-wechat-pay | https://gochinadesk.com/ja/guides/alipay-wechat-pay | https://gochinadesk.com/ko/guides/alipay-wechat-pay
-- Category: money | Updated: 2026-12-20
+- Category: money | Updated: 2026-12-26
 - Summary: How to pay in China with foreign cards (2026): set up Alipay, WeChat Pay & Apple Pay tap-to-ride, avoid the ¥200 3% fee, and fix declined payments.
 - Key Facts:
   - Alipay & WeChat Pay both support foreign Visa, Mastercard, JCB, Diners Club and Discover cards — register with your home phone number (+1/+44/+81/+82) and verify your passport before flying.

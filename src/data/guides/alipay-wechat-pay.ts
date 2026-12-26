@@ -23,7 +23,7 @@ const guide: Guide = {
     "日本人旅行者向け中国アリペイ・WeChatPay登録手順。Visa/Mastercard/JCB紐付け、Nihao China・TourCard比較、200元以下無料・200元超3%手数料の仕組み、決済失敗時の対処法を解説。",
     "한국인 중국 여행 알리페이 및 위챗페이 해외카드 등록 완벽 정리: Visa/Mastercard 연동, 니하오차이나와 TourCard 비교, 200위안 분할결제 팁, 결제 오류 30초 해결법."
   ),
-  updated: "2026-12-20",
+  updated: "2026-12-26",
   readMin: 12,
   keyPoints: [
     t4(
@@ -135,6 +135,22 @@ const guide: Guide = {
               "해외 부정 사용 차단을 막기 위해 카드사에 중국 여행 일정을 알리고, 등록된 휴대폰 번호로 해외 문자(SMS) 수신이 가능한지 확인하세요."
             ),
           ],
+        },
+        {
+          type: "callout",
+          tone: "tip",
+          title: t4(
+            "Pre-Flight 3-Minute Anti-Lock Checklist (2026 Field-Tested)",
+            "出发前 3 分钟防锁卡自检清单（2026 实测）",
+            "出発前3分・アリペイ＆カード凍結防止チェックリスト（2026実測）",
+            "출국 전 3분 알리페이 해외카드 결제 오류·잠금 방지 체크리스트 (2026)"
+          ),
+          text: t4(
+            "1) Link TWO cards (1 Visa + 1 Mastercard) in BOTH Alipay and WeChat Pay as backup. 2) Complete passport + facial identity verification BEFORE flying to prevent sudden 30-minute Alipay identity verification freezes mid-trip. 3) Buy a ¥3–¥5 water bottle from an airport vending machine on arrival to test your first scan. 4) Carry pocket tissues and basic stomach medicine in your daypack.",
+            "1）提前在支付宝和微信各绑定 2 张卡（1 张 Visa + 1 张 Mastercard 双卡备份），防单卡风控拦截；2）出发前完成护照 + 人脸实名认证，避免落地后中途突然触发 30 分钟付款冻结；3）落地机场先在自动售货机买一瓶水完成首次实测；4）随身备少量纸巾和常备肠胃药。",
+            "1）アリペイ・WeChatPayの両方にVisaとMastercardの2枚を事前登録してロック対策。2）出発前にパスポート＋顔認証の本人確認を完了させ、現地での突然の30分間決済凍結を防止。3）到着直後に空港の自販機で水を買い初回テスト。4）ポケットティッシュと常備の胃腸薬も携行を。",
+            "1) 알리페이·위챗페이 모두에 Visa 1장 + Mastercard 1장(2장 백업)을 미리 등록하세요. 2) 현지에서 갑자기 30분 결제 정지가 걸리지 않도록 출국 전 여권 + 얼굴 실명 인증을 끝내세요. 3) 공항 도착 후 자판기에서 생수 한 병을 사며 첫 결제를 테스트하세요. 4) 휴대용 티슈와 상비 배탈약도 챙기면 든든합니다."
+          ),
         },
         {
           type: "callout",
@@ -858,6 +874,20 @@ const guide: Guide = {
         "外卡无法扫个人码。用现金支付，或者把现金交给酒店前台或中国朋友，请他们转钱到你的微信零钱；之后你就能用这笔余额付任何收款码。",
         "海外カード紐付けでは個人QRへ支払えません。現金で支払うか、ホテルのフロントや中国の友人に現金を渡してWeChat残高へ送金してもらえば、その残高から個人QRにも支払えるようになります。",
         "해외카드로는 개인 QR 결제가 불가합니다. 현금으로 결제하거나, 호텔 프런트나 중국 지인에게 현금을 주고 본인 위챗 잔액으로 송금받으면 그 잔액으로 모든 개인 QR을 결제할 수 있습니다."
+      ),
+    },
+    {
+      q: t4(
+        "How do I avoid a sudden 30-minute Alipay identity verification freeze in China?",
+        "如何避免在华消费时突然触发支付宝 30 分钟身份核验冻结？",
+        "中国滞在中にアリペイの本人確認（パスポート認証）で30分間決済凍結されるのを防ぐには？",
+        "중국 여행 중 알리페이 해외카드 결제 오류나 30분 본인인증 잠금을 피하려면?"
+      ),
+      a: t4(
+        "Complete full passport + facial identity verification in Alipay BEFORE flying, link 2 different cards (1 Visa + 1 Mastercard) across both Alipay and WeChat Pay, and test your first small scan (e.g. a ¥3–¥5 bottle of water at an airport vending machine) right after landing.",
+        "务必在出发前于支付宝内完成完整的护照 + 人脸实名认证，同时在支付宝和微信各绑定 1 张 Visa + 1 张 Mastercard 双卡备份，并在落地机场后先去自动售货机买瓶水完成首次小额实测。",
+        "出発前にアリペイ内でパスポート＋顔認証による本人確認を必ず完了させ、VisaとMastercardの2枚をアリペイ・WeChatPay双方に事前登録しておきましょう。到着直後に空港の自販機で水を買い初回決済を確認しておくと安心です。",
+        "출국 전 알리페이에서 여권 + 얼굴 실명 인증을 미리 완료하고, 알리페이·위챗페이 모두에 Visa 1장 + Mastercard 1장을 백업 등록하세요. 공항 도착 직후 자판기에서 생수 한 병을 결제하며 첫 정상 작동을 확인하면 현지 결제 오류를 크게 줄일 수 있습니다."
       ),
     },
     {

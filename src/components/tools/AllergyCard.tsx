@@ -338,6 +338,44 @@ const OPTIONS: Option[] = [
       "마늘, 다진 마늘, 파를 넣지 말아 주세요!"
     ),
   },
+  {
+    id: "taste_no_offal",
+    group: "taste",
+    label: t4(
+      "No chicken feet, offal or organs",
+      "不要鸡爪、内脏或动物器官",
+      "鶏の足・内臓（モツ）抜き",
+      "닭발·내장 제외"
+    ),
+    zh: "🚫 请不要放鸡爪、内脏或动物器官，谢谢！",
+    pinyin: "Qǐng bùyào fàng jīzhuǎ, nèizàng huò dòngwù qìguān, xièxie!",
+    katakana: "チン ブーヤオ ファン ジージュア、ネイザン、シェシェ！",
+    meaning: t4(
+      "Please do not include chicken feet, offal, tripe, liver, or any animal organs, thank you!",
+      "",
+      "鶏の足（もみじ）やレバー・ハチノスなどの内臓（モツ）・器官類は入れないでください！",
+      "닭발, 간·천엽 등 동물 내장이나 부속 부위는 넣지 말아 주세요!"
+    ),
+  },
+  {
+    id: "taste_less_oil_mild",
+    group: "taste",
+    label: t4(
+      "Less oil & non-spicy (mild)",
+      "少油 / 不辣或微辣",
+      "油少なめ・辛さ控えめ",
+      "기름 적게 · 안 맵게"
+    ),
+    zh: "🥗 请少放油，不要辣（或微辣），谢谢！",
+    pinyin: "Qǐng shǎo fàng yóu, bùyào là (huò wēilà), xièxie!",
+    katakana: "チン シャオ ファンヨウ、ブーヤオラー（フオ ウェイラー）、シェシェ！",
+    meaning: t4(
+      "Please use less oil and make it non-spicy (or very mild), thank you!",
+      "",
+      "油は少なめで、辛くない味（またはごく控えめの微辛）にしてください！",
+      "기름은 적게 넣고, 맵지 않게(또는 아주 순한 맛으로) 조리해 주세요!"
+    ),
+  },
 ];
 
 const GROUPS: { id: Group; title: L; tone: string }[] = [
@@ -897,6 +935,32 @@ export default function AllergyCard({ lang }: { lang: Lang }) {
           </button>
           <SaveCardButton lang={lang} onSave={saveTeaImage} />
         </div>
+      </section>
+
+      <section className="rounded-xl border border-sky-200 bg-sky-50/70 p-4 text-sm text-sky-950 sm:p-5">
+        <div className="font-bold">
+          📱{" "}
+          {tx(
+            t4(
+              "QR Table Ordering Tip (Don't Wait at the Counter!)",
+              "扫码点单防社死提醒：别在柜台干等！",
+              "中国カフェ・食堂のQR注文ルール（レジで待たないで！）",
+              "중국 식당·카페 QR 주문 꿀팁 (카운터에서 기다리지 마세요!)"
+            ),
+            lang
+          )}
+        </div>
+        <p className="mt-1 text-xs leading-relaxed text-sky-900 sm:text-sm">
+          {tx(
+            t4(
+              "Most Chinese cafes (Luckin, CHAGEE, HEYTEA) and restaurants do NOT take orders at the counter. Don't stand waiting at the register—sit down and scan the QR code on the table corner with Alipay or WeChat (both have built-in translation) to order and pay directly.",
+              "中国绝大多数咖啡茶饮店（瑞幸/霸王茶姬/喜茶）和餐厅都不提供柜台人工点单。别在柜台干等，直接落座并用支付宝或微信扫描桌角二维码即可浏览菜单（支持内置翻译）并下单付款。",
+              "中国の多くのカフェ（瑞幸・覇王茶姫・喜茶など）や飲食店はレジでの対面注文に対応していません。カウンターで待ち続けず、席に座ってテーブル角のQRコードをAlipayまたはWeChatでスキャンすれば、アプリ内翻訳付きでそのまま注文・決済できます。",
+              "중국의 대부분 카페(루이싱·패왕차희·헤이티)와 식당은 카운터 대면 주문을 받지 않습니다. 카운터 앞에서 기다리지 말고 자리에 앉아 테이블 모서리의 QR 코드를 알리페이나 위챗으로 스캔해(내장 번역 지원) 바로 주문·결제하세요."
+            ),
+            lang
+          )}
+        </p>
       </section>
 
       <section className="rounded-xl bg-slate-50 p-4 text-sm text-slate-700 sm:p-5">
