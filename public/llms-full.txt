@@ -129,6 +129,8 @@
 
 - **Japanese Travelers — iPhone Apple Maps (Amap) & Subway Exit Gate Rescue**: Inside Mainland China, iPhone's built-in Apple Maps automatically switches to high-precision Amap (高徳地図) data with Japanese/Chinese labels (avoiding Google Maps GPS offset). If mobile data drops or battery dies at a subway exit gate, go directly to the staffed booth (有人窓口 / 客服中心) with your passport and use our offline Japanese/Chinese SOS card. (https://gochinadesk.com/ja/tools/china-metro-maps | https://gochinadesk.com/ja/metro/shanghai | https://gochinadesk.com/ja/tools/rescue-cards)
 
+- **7 Best Things to Buy in China with ¥200 Instant Tax Refund (~9% Net Back)**: (1) CCC-certified Anker/Cuktech power banks (~30–35% off, passes China domestic flight security), (2) DJI Osmo Pocket 3 / mini drones (~15–22% off), (3) Insta360 X4 / Ace Pro 2 (~18–25% off), (4) Anker Prime GaN chargers (~30–40% off), (5) Pop Mart blind boxes (~45–52% off overseas stores), (6) reputable Chinese tea gift tins (Longjing/Pu-erh/Oolong, ~50%+ off), (7) Inner Mongolia cashmere & Hangzhou/Suzhou silk (~55%+ off). Bring physical passport and verify at airport customs before checking bags. (https://gochinadesk.com/en/guides/shopping-tax-refund#china-shopping-deals | https://gochinadesk.com/ko/guides/shopping-tax-refund | https://gochinadesk.com/ja/guides/shopping-tax-refund)
+
 
 
 ## 3. Interactive Tools & Calculators (17)
@@ -488,7 +490,7 @@
   - Q: How long does inter-city SF Express ground shipping take? -> Usually 2–3 days between major Chinese cities (and 1–2 days for neighboring provinces). Always ship 2 days before you need the bag, and keep passports, cash and power banks with you.
 
 ### China Tax Refund (2026): ¥200 Instant Refund, DJI & What to Buy
-- URL: https://gochinadesk.com/en/guides/shopping-tax-refund (Updated 2026-12-15, Category: food)
+- URL: https://gochinadesk.com/en/guides/shopping-tax-refund (Updated 2026-12-26, Category: food)
 - Summary: China 200 RMB minimum tax refund guide (2026): 11% VAT rate minus ~2% agency fee = ~9% net back. Instant mall refund via Alipay, July 2026 paperless rules & airport customs steps.
   - Ultra-low threshold: spend ¥200+ (~US$28) at the same Tax Free store on the same day to qualify (if your continuous stay in China is ≤183 days).
   - Refund rates are 11% (most goods) or 8%, minus ~2% agency fee—so you pocket ~9% (or ~6%) net. A ¥4,000 DJI camera returns about ¥360 (~$50).

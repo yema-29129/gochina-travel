@@ -7,6 +7,8 @@ import { href, Lang, L, t4, tx } from "@/lib/i18n";
 import { DURATIONS, Duration, getItinerary, STYLES, TravelStyle } from "@/data/itineraries";
 import { UI } from "@/data/ui";
 import { GlobalCurrency, useCurrency } from "@/components/CurrencyContext";
+import { EmailChecklistCard } from "@/components/EmailChecklistCard";
+import { LeadInquiryForm } from "@/components/LeadInquiryForm";
 
 type PlanCurrency = GlobalCurrency;
 
@@ -536,6 +538,12 @@ export function PlannerClient({ lang }: { lang: Lang }) {
           {T(U.ticketAlarm)} <ArrowRight className="h-4 w-4" />
         </Link>
       </div>
+
+      {/* Inline Free Pre-Flight Checklist Hook */}
+      <EmailChecklistCard lang={lang} source="planner" />
+
+      {/* Private Driver / Custom Itinerary Quote Inquiry */}
+      <LeadInquiryForm lang={lang} variant="private-tour" />
     </div>
   );
 }

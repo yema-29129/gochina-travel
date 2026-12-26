@@ -8,6 +8,7 @@ import { Footer } from "@/components/Footer";
 import { CurrencyProvider } from "@/components/CurrencyContext";
 import { GoogleAnalytics } from "@/components/GoogleAnalytics";
 import { ServiceWorkerRegister } from "@/components/ServiceWorkerRegister";
+import { EmbedModeWatcher } from "@/components/EmbedModeWatcher";
 
 export function generateStaticParams() {
   return LANGS.map((lang) => ({ lang }));
@@ -126,6 +127,7 @@ gtag('js', new Date());`,
           <Header lang={lang} />
           <main className="min-h-[60vh]">{children}</main>
           <Footer lang={lang} />
+          <EmbedModeWatcher />
         </CurrencyProvider>
         <GoogleAnalytics />
         <ServiceWorkerRegister />

@@ -40,3 +40,21 @@ h1, h2 {
     display: none !important;
   }
 }
+
+/* Clean iframe embed mode (?embed=1) */
+html[data-embed="true"] header,
+html[data-embed="true"] footer,
+html[data-embed="true"] aside,
+html[data-embed="true"] .embed-hide {
+  display: none !important;
+}
+
+html[data-embed="true"] body {
+  background: #ffffff;
+}
+
+html[data-embed="true"] .embed-grid-single {
+  grid-template-columns: minmax(0, 1fr) !important;
+  padding-top: 1rem !important;
+  padding-bottom: 1rem !important;
+}

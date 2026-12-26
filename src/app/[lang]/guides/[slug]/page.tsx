@@ -3,9 +3,10 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CheckCircle2, Clock, ArrowRight } from "lucide-react";
 import { href, isLang, LANGS, t4, tx } from "@/lib/i18n";
-import { buildMetadata, articleLd, breadcrumbLd, faqLd } from "@/lib/seo";
+import { absUrl, buildMetadata, articleLd, breadcrumbLd, faqLd } from "@/lib/seo";
 import { LAST_UPDATED } from "@/lib/site";
 import { GUIDES, getGuide } from "@/data/guides";
+import { CHINA_SHOPPING_DEALS } from "@/data/chinaShoppingDeals";
 import { CITY_METROS, COUNTRY_VISAS, TRAIN_ROUTES } from "@/data/programmatic";
 import { getTool } from "@/data/tools";
 import type { ToolId } from "@/data/types";
@@ -19,6 +20,10 @@ import { AdSlot } from "@/components/AdSlot";
 import { HelpContactCard } from "@/components/HelpContactCard";
 import { PreTripJourneyBar, stepForGuide } from "@/components/PreTripJourneyBar";
 import { OnlineArrivalChecklist } from "@/components/OnlineArrivalChecklist";
+import { ShoppingDealsTable, ShoppingProductCards } from "@/components/ShoppingDealsSection";
+import { PreFlightGearCard } from "@/components/PreFlightGearCard";
+import { EmailChecklistCard } from "@/components/EmailChecklistCard";
+import { LeadInquiryForm } from "@/components/LeadInquiryForm";
 
 type P = { params: Promise<{ lang: string; slug: string }> };
 
@@ -267,6 +272,31 @@ export default async function GuidePage({ params }: P) {
             { name: title, path: `/guides/${slug}` },
           ]),
           ...(guide.faq?.length ? [faqLd(lang, guide.faq)] : []),
+          ...(slug === "shopping-tax-refund"
+            ? [
+                {
+                  "@context": "https://schema.org",
+                  "@type": "ItemList",
+                  name: tx(
+                    t4(
+                      "7 Best Things to Buy in China with ¥200 Instant Tax Refund",
+                      "来华必买 7 大高差价退税品类清单",
+                      "中国旅行で買うべき高コスパ免税7大カテゴリー",
+                      "중국 여행 200위안 즉시 환급 필수 쇼핑 7대 품목"
+                    ),
+                    lang
+                  ),
+                  url: `${absUrl(lang, "/guides/shopping-tax-refund")}#china-shopping-deals`,
+                  numberOfItems: CHINA_SHOPPING_DEALS.length,
+                  itemListElement: CHINA_SHOPPING_DEALS.map((deal, idx) => ({
+                    "@type": "ListItem",
+                    position: idx + 1,
+                    name: tx(deal.category, lang),
+                    description: `${tx(deal.representativeItem, lang)} — ${tx(deal.savingsPct, lang)}. ${tx(deal.painPoint, lang)}`,
+                  })),
+                },
+              ]
+            : []),
         ]}
       />
       <PageHeader
@@ -337,6 +367,27 @@ export default async function GuidePage({ params }: P) {
               <Blocks blocks={s.blocks} lang={lang} />
             </section>
           ))}
+
+          {slug === "shopping-tax-refund" && (
+            <div className="mt-10">
+              <ShoppingDealsTable lang={lang} />
+              <ShoppingProductCards lang={lang} />
+            </div>
+          )}
+
+          {slug === "what-to-pack-for-china" && <PreFlightGearCard lang={lang} variant="full" />}
+
+          {slug === "working-living-china-business-expats" && (
+            <LeadInquiryForm lang={lang} variant="canton-fair" />
+          )}
+
+          {(slug === "shopping-tax-refund" ||
+            slug === "what-to-pack-for-china" ||
+            slug === "visa-free-countries" ||
+            slug === "alipay-wechat-pay" ||
+            slug === "high-speed-trains") && (
+            <EmailChecklistCard lang={lang} source={`guide-${slug}`} />
+          )}
 
           {guide.faq && guide.faq.length > 0 && (
             <section id="faq" className="scroll-mt-32">

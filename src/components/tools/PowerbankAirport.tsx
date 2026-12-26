@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { AlertTriangle, BatteryCharging, CheckCircle2, Plane, ShieldX, Clock } from "lucide-react";
 import { Lang, L, t4, tx } from "@/lib/i18n";
+import { PreFlightGearCard } from "@/components/PreFlightGearCard";
 import { AffiliateBox } from "@/components/AffiliateBox";
 
 type TransportType = "intl_only" | "domestic" | "hsr_only" | "hk_macau";
@@ -594,6 +595,11 @@ export default function PowerbankAirport({ lang }: { lang: Lang }) {
             </div>
           </div>
         </div>
+
+        {/* Compliant Replacement Power Bank Card when stopped or restricted */}
+        {(verdict.tone === "red" || verdict.tone === "amber") && (
+          <PreFlightGearCard lang={lang} variant="powerbank-alert" />
+        )}
 
         {/* 3-Step Airport Security Rescue Plan */}
         <div className="mt-5 rounded-xl border border-amber-200 bg-amber-50/70 p-4 sm:p-5 text-sm text-amber-950">

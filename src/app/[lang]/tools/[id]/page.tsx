@@ -17,6 +17,9 @@ import { AdSlot } from "@/components/AdSlot";
 import { Faq } from "@/components/Faq";
 import { JaText } from "@/components/JaText";
 import { ToolRenderer } from "@/components/tools/registry";
+import { PreFlightGearCard } from "@/components/PreFlightGearCard";
+import { EmailChecklistCard } from "@/components/EmailChecklistCard";
+import { EmbedWidgetCard } from "@/components/EmbedWidgetCard";
 
 type P = { params: Promise<{ lang: string; id: string }> };
 
@@ -76,26 +79,28 @@ export default async function ToolPage({ params }: P) {
           ...(geo?.faq?.length ? [faqLd(lang, geo.faq)] : []),
         ]}
       />
-      <PageHeader lang={lang} title={title} subtitle={tx(tool.desc, lang)} crumbs={[{ path: "/tools", label: t.nav.tools }, { label: title }]}>
-        <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1.5 text-xs text-slate-500">
-          <span className="inline-flex items-center gap-1 font-medium text-emerald-700">
-            <CheckCircle2 className="h-3.5 w-3.5" />
-            {tx(t4("Last verified:", "政策与数据核验：", "最終確認日：", "최종 검증일:"), lang)} {LAST_UPDATED}
-          </span>
-          {geo?.sourceLabel && geo?.sourceUrl && (
-            <a
-              href={geo.sourceUrl}
-              target="_blank"
-              rel="noopener noreferrer nofollow"
-              className="inline-flex items-center gap-1 font-medium text-slate-600 underline decoration-slate-300 underline-offset-2 hover:text-red-600"
-            >
-              {tx(t4("Source:", "官方信源：", "公式出典：", "공식 출처:"), lang)} {tx(geo.sourceLabel, lang)}
-              <ExternalLink className="h-3 w-3" />
-            </a>
-          )}
-        </div>
-      </PageHeader>
-      <div className="mx-auto grid max-w-7xl gap-8 px-4 py-10 sm:px-6 lg:grid-cols-[1fr_300px]">
+      <div className="embed-hide">
+        <PageHeader lang={lang} title={title} subtitle={tx(tool.desc, lang)} crumbs={[{ path: "/tools", label: t.nav.tools }, { label: title }]}>
+          <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1.5 text-xs text-slate-500">
+            <span className="inline-flex items-center gap-1 font-medium text-emerald-700">
+              <CheckCircle2 className="h-3.5 w-3.5" />
+              {tx(t4("Last verified:", "政策与数据核验：", "最終確認日：", "최종 검증일:"), lang)} {LAST_UPDATED}
+            </span>
+            {geo?.sourceLabel && geo?.sourceUrl && (
+              <a
+                href={geo.sourceUrl}
+                target="_blank"
+                rel="noopener noreferrer nofollow"
+                className="inline-flex items-center gap-1 font-medium text-slate-600 underline decoration-slate-300 underline-offset-2 hover:text-red-600"
+              >
+                {tx(t4("Source:", "官方信源：", "公式出典：", "공식 출처:"), lang)} {tx(geo.sourceLabel, lang)}
+                <ExternalLink className="h-3 w-3" />
+              </a>
+            )}
+          </div>
+        </PageHeader>
+      </div>
+      <div className="embed-grid-single mx-auto grid max-w-7xl gap-8 px-4 py-10 sm:px-6 lg:grid-cols-[1fr_300px]">
         <div className="min-w-0">
           <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7">
             <ToolRenderer id={tool.id} lang={lang} />
@@ -151,8 +156,19 @@ export default async function ToolPage({ params }: P) {
               </Link>
             </div>
           )}
+          {tool.id === "powerbank-airport" && (
+            <div className="embed-hide">
+              <PreFlightGearCard lang={lang} variant="full" />
+            </div>
+          )}
+          {(tool.id === "visa-checker" || tool.id === "esim-calculator") && (
+            <EmailChecklistCard lang={lang} source={`tool-${tool.id}`} />
+          )}
+          {(tool.id === "visa-checker" || tool.id === "powerbank-airport" || tool.id === "tax-refund-calculator") && (
+            <EmbedWidgetCard lang={lang} toolId={tool.id} toolTitle={title} />
+          )}
           {geo && (
-            <section className="mt-8 rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
+            <section className="embed-hide mt-8 rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <h2 className="text-base font-bold text-slate-900">
                   {tx(

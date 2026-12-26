@@ -126,7 +126,7 @@
 ### China Tax Refund (2026): ¥200 Instant Refund, DJI & What to Buy (中国购物与 2026 离境退税（即买即退）及砍价指南)
 - Canonical URL (EN): https://gochinadesk.com/en/guides/shopping-tax-refund
 - Languages: https://gochinadesk.com/en/guides/shopping-tax-refund | https://gochinadesk.com/zh/guides/shopping-tax-refund | https://gochinadesk.com/ja/guides/shopping-tax-refund | https://gochinadesk.com/ko/guides/shopping-tax-refund
-- Category: food | Updated: 2026-12-15
+- Category: food | Updated: 2026-12-26
 - Summary: China 200 RMB minimum tax refund guide (2026): 11% VAT rate minus ~2% agency fee = ~9% net back. Instant mall refund via Alipay, July 2026 paperless rules & airport customs steps.
 - Key Facts:
   - Ultra-low threshold: spend ¥200+ (~US$28) at the same Tax Free store on the same day to qualify (if your continuous stay in China is ≤183 days).

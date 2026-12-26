@@ -23,7 +23,7 @@ const guide: Guide = {
     "中国では同一店舗・同日200元（約4,200円）以上の買い物で実質約9%の免税還付が可能。モールでのアリペイ即時還付、2026年7月ペーパーレス化、DJI・30分メガネ購入、空港税関の注意点を日本語で徹底解説。",
     "중국 동일 매장 당일 200위안 이상 구매 시 실수령 약 9% 부가세 환급! 쇼핑몰 알리페이 즉시 환급, 2026년 7월 무종이 간소화, DJI 및 안경 쇼핑 팁과 공항 세관 절차를 정리했습니다."
   ),
-  updated: "2026-12-15",
+  updated: "2026-12-26",
   readMin: 7,
   keyPoints: [
     t4(
@@ -363,6 +363,34 @@ const guide: Guide = {
         "一旦被抽中查验而拿不出实物，海关将无法核销——不仅拿不到退税，已办即买即退的信用卡预授权还会被扣款。务必先核销再托运。",
         "検査対象に選ばれて実物を提示できない場合、税関承認が下りず還付不可（即時還付済みの場合はカード仮押さえ額が引き落とし）になります。必ずチェックイン前に税関確認を済ませてください。",
         "선별 검사 대상이 되었을 때 실물을 제시하지 못하면 세관 승인이 거절되어 환급 불가(즉시 환급은 카드 보증금 청구) 처리됩니다. 반드시 수하물 위탁 전에 확인받으세요."
+      ),
+    },
+    {
+      q: t4(
+        "What are the best-value items to buy in China with the ¥200 instant tax refund?",
+        "去中国旅游有哪些高差价必买好物可以叠加 200 元即买即退？",
+        "中国で200元からの免税を活用して買うべきお得なアイテムは何ですか？",
+        "중국에서 200위안 즉시 환급을 활용해 사면 가장 이득인 쇼핑 품목은 무엇인가요?"
+      ),
+      a: t4(
+        "Top price-gap picks include CCC-certified Anker/Cuktech power banks (safe for China domestic flights), DJI Osmo Pocket 3 & mini drones, Insta360 cameras, Anker GaN chargers, Pop Mart blind boxes (30–50% below overseas retail), reputable Chinese tea gift tins, and Inner Mongolia cashmere or Hangzhou mulberry silk.",
+        "高性价比必买清单包括：带 3C 认证的 Anker/酷态科充电宝（可安心过国内航班安检）、大疆 DJI Osmo Pocket 3 与迷你无人机、Insta360 影石相机、Anker 氮化镓快充头、泡泡玛特 Pop Mart 盲盒（比海外便宜 30%–50%）、正规品牌中国茶礼盒以及内蒙古羊绒/苏杭真丝。",
+        "CCC認証付きAnker・Cuktechバッテリー、DJI Osmo Pocket 3・ミニドローン、Insta360カメラ、Anker GaN充電器、POP MARTブラインドボックス（海外より30〜50%安）、大手正規店の高級中国茶、内モンゴル産カシミヤ・杭州シルクが特に高コスパです。",
+        "중국 국내선 반입 가능한 CCC 인증 Anker·Cuktech 보조배터리, DJI Osmo Pocket 3·미니 드론, Insta360 액션캠, Anker GaN 충전기, 팝마트(Pop Mart) 블라인드 박스(해외 대비 30~50% 저렴), 정품 브랜드 중국차 선물세트, 내몽골 캐시미어·항저우 실크가 대표적입니다."
+      ),
+    },
+    {
+      q: t4(
+        "Can I buy a DJI drone, Insta360 camera, or CCC power bank in China and bring it home on my flight?",
+        "在中国买大疆无人机、Insta360 相机或 3C 充电宝可以带回国外吗？",
+        "中国で買ったDJIカメラやCCCモバイルバッテリーは日本へ飛行機で持ち帰れますか？",
+        "중국에서 산 DJI 카메라나 CCC 보조배터리를 비행기로 한국에 가져갈 수 있나요?"
+      ),
+      a: t4(
+        "Yes. Keep lithium batteries and power banks (≤100Wh) in your carry-on bag (never checked luggage), leave tax-refund boxes sealed until airport customs verification, and note that DJI hardware warranties are usually regional.",
+        "可以。锂电池与 ≤100Wh 充电宝必须随身携带登机（严禁托运），退税商品在机场海关核销前保持未拆封，并提前了解大疆等电子产品的区域保修政策。",
+        "はい。リチウム電池と100Wh以下のモバイルバッテリーは必ず機内持ち込み手荷物に入れ（預け入れ禁止）、空港の税関確認まで未開封を保ってください。なおDJIなどの保証は地域限定となる場合があります。",
+        "네, 가능합니다. 리튬 배터리와 100Wh 이하 보조배터리는 반드시 기내 수하물로 휴대(위탁 금지)하고 공항 세관 확인 전까지 미개봉 상태를 유지하세요. 전자제품은 해외 A/S 규정을 미리 확인하는 것이 좋습니다."
       ),
     },
   ],

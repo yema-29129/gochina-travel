@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import { AlertTriangle, CheckCircle2, Info, Receipt } from "lucide-react";
 import { Lang, t4, tx } from "@/lib/i18n";
 import { formatCNY, formatCurrencyAmount, formatExchangeRate } from "@/lib/format";
+import { ShoppingDealsCompactStrip } from "@/components/ShoppingDealsSection";
 
 type TaxTier = "standard_11" | "reduced_8";
 
@@ -445,6 +446,9 @@ export default function TaxRefundCalculator({ lang }: { lang: Lang }) {
           )}
         </>
       )}
+
+      {/* Popular ¥200+ Tax-Refund Buys */}
+      <ShoppingDealsCompactStrip lang={lang} />
 
       {/* Quick Reminder Card */}
       <div className="rounded-xl border border-slate-200 bg-white p-4 text-xs leading-relaxed text-slate-600">

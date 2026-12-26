@@ -14,6 +14,7 @@ import { Faq } from "@/components/Faq";
 import { IconBox } from "@/components/IconBox";
 import { JsonLd } from "@/components/JsonLd";
 import { PreTripJourneyBar } from "@/components/PreTripJourneyBar";
+import { LeadInquiryForm } from "@/components/LeadInquiryForm";
 
 type P = { params: Promise<{ lang: string; slug: string }> };
 
@@ -292,6 +293,12 @@ export default async function PolicyUpdateDetailPage({ params }: P) {
             <h2 className="mb-4 text-xl font-bold tracking-tight text-slate-900">{t.faq}</h2>
             <Faq items={update.faq} lang={lang} />
           </section>
+        )}
+
+        {update.slug.includes("canton-fair") && (
+          <div className="mb-12">
+            <LeadInquiryForm lang={lang} variant="canton-fair" />
+          </div>
         )}
 
         {/* More Policy Updates */}
