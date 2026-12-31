@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { ArrowUpRight } from "lucide-react";
 import { t4, tx, type Lang } from "@/lib/i18n";
+import { mctProvinceLists } from "@/data/mct-province-lists";
 
 const SOURCE = "https://lyfw.mct.gov.cn/site/special/home";
 type Metric = "a5" | "resorts" | "hotels";
@@ -56,6 +57,7 @@ const metrics = [
 export function MctOfficialAtlasSection({ lang }: { lang: Lang }) {
   const [metric, setMetric] = useState<Metric>("a5");
   const [showAll, setShowAll] = useState(false);
+  const [selectedProvince, setSelectedProvince] = useState<string | null>(null);
   const image = `/images/mct-map-${metric}-${lang}.jpg`;
   const ranking = [...provinces].sort((a, b) => b[metric] - a[metric] || tx(a.name, lang).localeCompare(tx(b.name, lang)));
 
@@ -110,12 +112,32 @@ export function MctOfficialAtlasSection({ lang }: { lang: Lang }) {
           <p className="mt-1 text-xs text-slate-500">{tx(t4("Rank all 31 mainland provinces by the official map's three categories.", "按官方地图的三项指标排序查看内地31个省级地区。", "公式地図の3指標で中国大陸31省級地域を並べ替えます。", "공식 지도의 세 지표로 중국 본토 31개 성급 지역을 정렬합니다."), lang)}</p>
           <ol className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3 md:grid-cols-5 lg:grid-cols-6">
             {ranking.slice(0, showAll ? 31 : 12).map((item, index) => (
-              <li key={item.name.en} className="flex items-center justify-between gap-2 rounded-lg border border-slate-200 bg-slate-50/70 px-3 py-2 text-sm">
-                <span className="min-w-0 truncate"><span className="mr-2 font-mono text-xs text-slate-400">{String(index + 1).padStart(2, "0")}</span>{tx(item.name, lang)}</span>
-                <strong className="font-mono text-slate-900">{item[metric]}</strong>
+              <li key={item.name.zh}>
+                <button type="button" aria-expanded={selectedProvince === item.name.zh} aria-controls="mct-province-list" onClick={() => setSelectedProvince((current) => current === item.name.zh ? null : item.name.zh)} className={`flex w-full items-center justify-between gap-2 rounded-lg border px-3 py-2 text-left text-sm transition ${selectedProvince === item.name.zh ? "border-red-300 bg-red-50" : "border-slate-200 bg-slate-50/70 hover:border-slate-400"}`}>
+                  <span className="min-w-0 truncate"><span className="mr-2 font-mono text-xs text-slate-400">{String(index + 1).padStart(2, "0")}</span>{tx(item.name, lang)}</span>
+                  <strong className="font-mono text-slate-900">{item[metric]}</strong>
+                </button>
               </li>
             ))}
           </ol>
+          {selectedProvince && (
+            <div id="mct-province-list" className="mt-4 rounded-2xl border border-slate-200 bg-white p-4 sm:p-5">
+              <div className="flex items-start justify-between gap-3">
+                <h4 className="font-semibold text-slate-900">
+                  {tx(provinces.find((item) => item.name.zh === selectedProvince)!.name, lang)} · {tx(metrics.find((item) => item.id === metric)!.label, lang)} ({mctProvinceLists[selectedProvince]?.[metric].length ?? 0})
+                </h4>
+                <button type="button" onClick={() => setSelectedProvince(null)} className="shrink-0 text-sm text-slate-500 hover:text-slate-900" aria-label={tx(t4("Close list", "收起名单", "一覧を閉じる", "목록 닫기"), lang)}>×</button>
+              </div>
+              <ol className="mt-4 grid gap-x-6 gap-y-3 sm:grid-cols-2">
+                {(mctProvinceLists[selectedProvince]?.[metric] ?? []).map((entry, index) => (
+                  <li key={`${entry.zh}-${index}`} className="flex gap-2 border-b border-slate-100 pb-2 text-sm leading-relaxed">
+                    <span className="shrink-0 font-mono text-xs text-slate-400">{String(index + 1).padStart(2, "0")}</span>
+                    <span><span className="text-slate-900">{tx(entry, lang)}</span>{lang !== "zh" && <span className="mt-0.5 block text-xs text-slate-500">{entry.zh}</span>}</span>
+                  </li>
+                ))}
+              </ol>
+            </div>
+          )}
           <button type="button" onClick={() => setShowAll((value) => !value)} className="mt-3 inline-flex min-h-10 items-center gap-1 text-sm font-semibold text-red-700 hover:underline" aria-expanded={showAll}>
             {showAll ? tx(t4("Show top 12", "只看前12名", "上位12件を表示", "상위 12곳만 보기"), lang) : tx(t4("Show all 31 provinces", "查看全部31个省级地区", "全31省級地域を表示", "31개 성급 지역 모두 보기"), lang)} <ArrowUpRight className="h-4 w-4" />
           </button>
