@@ -13,6 +13,7 @@ export interface EnSeoMeta {
 }
 
 export const SEO_META_EN: Record<string, EnSeoMeta> = {
+  "/food": { title: "China Regional Food: 25 Provinces & 119 Dishes", description: "Explore 119 authentic regional Chinese dishes across 25 provinces. Filter by diet, save favorites, and show Mandarin order cards. Check prices on local menus." },
   // Hubs & core static pages
   "/": {
     title: "China Travel Guide 2026: Visa-Free, Alipay & eSIM",
@@ -576,6 +577,7 @@ export const SEO_META_EN: Record<string, EnSeoMeta> = {
  */
 export const SEO_META_CJK: Partial<Record<"zh" | "ja" | "ko", Record<string, EnSeoMeta>>> = {
   zh: {
+    "/food": {title:"中国 25 省必吃美食图鉴：119 道地方菜",description:"按省份探索 119 道地道中国地方菜，按菜类与忌口筛选，收藏打卡并向服务员展示中文点菜卡。请以店内明码标价为准。"},
     "/contact": {
       title: "联系 GoChinaDesk｜纠错反馈与商务合作",
       description:
@@ -691,6 +693,7 @@ export const SEO_META_CJK: Partial<Record<"zh" | "ja" | "ko", Record<string, EnS
     },
   },
   ko: {
+    "/food": {title:"중국 25개 지역 대표 미식 119가지",description:"중국 25개 지역의 대표 음식 119가지를 식단별로 찾아 기록하고 중국어 주문 카드를 보여주세요. 가격은 매장 메뉴에서 확인하세요."},
     "/contact": {
       title: "문의하기｜GoChinaDesk 오류 제보 및 제휴 안내",
       description:
@@ -748,6 +751,7 @@ export const SEO_META_CJK: Partial<Record<"zh" | "ja" | "ko", Record<string, EnS
     },
   },
   ja: {
+    "/food": {title:"中国25地域・郷土料理119品ガイド",description:"中国25地域の郷土料理119品を食事制限で探して記録し、中国語の注文カードを表示。価格は店頭メニューで確認してください。"},
     "/contact": {
       title: "お問い合わせ｜GoChinaDesk 情報修正・提携窓口",
       description:

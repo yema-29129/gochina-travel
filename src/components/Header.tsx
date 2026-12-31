@@ -55,6 +55,7 @@ export function Header({ lang }: { lang: Lang }) {
     { path: "/visa", label: t.nav.visa },
     { path: "/money", label: t.nav.money },
     { path: "/transport", label: t.nav.transport },
+    { path: "/food", label: t.nav.food },
     { path: "/cities", label: t.nav.cities },
     { path: "/tools", label: t.nav.tools },
     { path: "/planner", label: t.nav.planner },
@@ -101,7 +102,7 @@ export function Header({ lang }: { lang: Lang }) {
               <Link
                 key={l.path}
                 href={href(lang, l.path)}
-                className={`whitespace-nowrap rounded-lg px-3 py-2 text-[15px] font-medium transition-colors ${
+                className={`whitespace-nowrap rounded-lg px-2.5 xl:px-3 py-2 text-[15px] font-medium transition-colors ${
                   isActive(l.path) ? "bg-red-50 text-red-700" : "text-slate-700 hover:bg-slate-100"
                 }`}
               >

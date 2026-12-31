@@ -54,3 +54,5 @@ export const FORM_ENDPOINTS = {
     "https://travel-site-order-notify.longfei-fang.workers.dev/lead"
   ).trim(),
 };
+
+export const FOOD_AFFILIATES_ENABLED = process.env.NEXT_PUBLIC_ENABLE_FOOD_AFFILIATES === "true";

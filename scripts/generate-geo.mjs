@@ -175,7 +175,7 @@ function buildAll() {
   const nameList = (codes) => codes.map((c) => countryByCode.get(c)?.en || c).join(", ");
 
   // Static page count matches src/app/sitemap.ts (12 static + guides + tools + cities + programmatic + updates) * 4 langs
-  const staticCount = 12; // "", visa, money, transport, guides, cities, tools, updates, planner, for-agents, about, contact
+  const staticCount = 13; // "", visa, money, transport, food, guides, cities, tools, updates, planner, for-agents, about, contact
   const totalUrls =
     (staticCount +
       GUIDES.length +
@@ -230,6 +230,7 @@ function buildAll() {
     ...guidesByCat("transport").map((g) => `- [${txEn(g.title)}](${baseUrl}/en/guides/${g.slug}): ${txEn(g.summary)}`),
     ``,
     `## Food, Shopping & Practical / Business Expat Guides`,
+    `- [China Must-Eat List & Food Survival Guide](${baseUrl}/en/food): 25 provinces and 119 authentic regional Chinese dishes, dietary filters and Mandarin waiter cards; verify prices on local menus.`,
     ...[...guidesByCat("food"), ...guidesByCat("practical")].map(
       (g) => `- [${txEn(g.title)}](${baseUrl}/en/guides/${g.slug}): ${txEn(g.summary)}`
     ),
@@ -347,6 +348,7 @@ function buildAll() {
     ),
     ``,
     `## Food, Shopping & Practical / Business Expat Guides`,
+    `### China Must-Eat List & Interactive Waiter Cards\n- Canonical URL: ${baseUrl}/en/food | Languages: ${baseUrl}/en/food | ${baseUrl}/zh/food | ${baseUrl}/ja/food | ${baseUrl}/ko/food\n- Summary: 119 authentic regional Chinese dishes across 25 provinces, with dietary filters, tasting checklists, and Mandarin waiter cards. Prices are intentionally omitted; check the in-store menu.`,
     ...[...guidesByCat("food"), ...guidesByCat("practical")].map((g) => renderGuideMarkdown(g, baseUrl)),
   ].join("\n\n");
   writeText(path.join(llmsTopicsDir, "cities-food-practical.txt"), citiesPracticalVolume);

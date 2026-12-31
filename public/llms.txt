@@ -1,7 +1,7 @@
 # GoChina (https://gochinadesk.com)
 
 > Independent, fact-checked 2026–2028 Mainland China travel & business-entry knowledge base and interactive tools hub for international visitors. Covers 35 deep-dive guides, 17 browser-local interactive calculators & show-cards, 12 city guides, 8 official-sourced policy updates (MFA/NIA/CAAC/PBOC), and 24 passport/rail/metro reference pages across 4 native languages (`/en`, `/ja`, `/ko`, `/zh`). Last verified: 2026-12-26.
-> XML Sitemap (444 URLs across 4 languages): https://gochinadesk.com/sitemap.xml
+> XML Sitemap (448 URLs across 4 languages): https://gochinadesk.com/sitemap.xml
 
 ## AI & Agent Machine-Readable Endpoints
 - [AI Agent Integration & Citation Guide](https://gochinadesk.com/en/for-agents): Recommended ingestion order, canonical URL rules, curl/fetch snippets, and attribution guidance (also at `/zh/for-agents`, `/ja/for-agents`, `/ko/for-agents`).
@@ -75,6 +75,7 @@
 - [Hong Kong to Mainland China Border Crossing & 240h Transit Guide (2026)](https://gochinadesk.com/en/guides/hong-kong-to-mainland): How to cross from Hong Kong to Mainland China in 2026: West Kowloon HSR Juxtaposed Control (now a 240h transit entry port!), Luohu/Futian/Shenzhen Bay land ports, HKG SkyPier ferry to Shekou, customs, and eSIM/Alipay handover.
 
 ## Food, Shopping & Practical / Business Expat Guides
+- [China Must-Eat List & Food Survival Guide](https://gochinadesk.com/en/food): 25 provinces and 119 authentic regional Chinese dishes, dietary filters and Mandarin waiter cards; verify prices on local menus.
 - [Ordering Food & Food Allergies in China: Chef-Proof Chinese Cards](https://gochinadesk.com/en/guides/food-ordering-allergies): Why generic translation apps fail for peanut oil and gluten in soy sauce, plus 13 chef-proof Chinese allergy and diet cards and QR table ordering tips.
 - [Ordering Bubble Tea & Coffee in China: Chains, Ice & Sugar Guide](https://gochinadesk.com/en/guides/bubble-tea-coffee): How to order at Luckin Coffee, CHAGEE, HEYTEA and MIXUE via mini-programs, with the full Chinese ice and sweetness dictionary and a tap-to-show order card.
 - [Food Delivery Without a +86 Number & Luggage Shipping in China](https://gochinadesk.com/en/guides/food-delivery-luggage): 3 ways foreigners can order late-night food delivery without a +86 phone number, plus same-city and ¥50–90 inter-city SF Express luggage delivery.

@@ -23,6 +23,7 @@ import { CITIES } from "@/data/cities";
 import { UI } from "@/data/ui";
 import { CityCard } from "@/components/CityCard";
 import { ProvinceDestinationsHub } from "@/components/ProvinceDestinationsHub";
+import { MctOfficialAtlasSection } from "@/components/MctOfficialAtlasSection";
 import { DynamicBudgetText } from "@/components/CurrencyContext";
 import { Faq } from "@/components/Faq";
 import { HelpContactCard } from "@/components/HelpContactCard";
@@ -321,6 +322,7 @@ export default async function CitiesPage({ params }: P) {
             { id: "#top-cities", label: t4("Top 8 City Guides", "8 大城市深度指南", "8大都市ガイド", "8대 도시 가이드") },
             { id: "#highlights", label: t4("China Highlights", "中国亮点", "中国の魅力", "중국 핵심 매력") },
             { id: "#at-a-glance", label: t4("China at a Glance", "中国速览", "基本情報", "한눈에 보는 중국") },
+            { id: "#official-atlas", label: t4("Official 5A Map", "文旅部官方地图", "公式5A観光地図", "공식 5A 관광지도") },
             { id: "#where-to-go", label: t4("Where You Can Go (27 Provinces)", "全国 27 省市景点大全", "全国27省市スポット", "전국 27개 성·시 명소") },
             { id: "#faq", label: t4("Travel FAQs", "常见问题", "よくある質問", "자주 묻는 질문") },
           ].map((item) => (
@@ -537,6 +539,9 @@ export default async function CitiesPage({ params }: P) {
         </section>
 
         {/* 6. WHERE YOU CAN GO — VISUAL PROVINCE & TICKET HUB */}
+        <div id="official-atlas" className="mt-16 scroll-mt-24">
+          <MctOfficialAtlasSection lang={lang} />
+        </div>
         <div id="where-to-go" className="scroll-mt-24">
           <ProvinceDestinationsHub lang={lang} />
         </div>

@@ -17,6 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/money", priority: 0.9, freq: "weekly" },
     { path: "/transport", priority: 0.9, freq: "weekly" },
     { path: "/guides", priority: 0.85, freq: "weekly" },
+    { path: "/food", priority: 0.9, freq: "weekly" },
     { path: "/cities", priority: 0.85, freq: "weekly" },
     { path: "/tools", priority: 0.9, freq: "weekly" },
     { path: "/updates", priority: 0.9, freq: "weekly" },

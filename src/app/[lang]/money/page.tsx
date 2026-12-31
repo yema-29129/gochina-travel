@@ -53,8 +53,8 @@ export default async function Page({ params }: P) {
             <Link href={href(lang, "/tools/allergy-card")} className="inline-flex min-h-[40px] items-center gap-1 rounded-lg border border-slate-300 bg-slate-50 px-3.5 py-2 text-xs font-semibold text-slate-800 hover:border-red-300 hover:text-red-700">
               {tx(t4("Allergy & Drink Card", "过敏与饮品卡", "アレルギー・飲料カード", "알레르기·음료 카드"), lang)} <ArrowRight className="h-3.5 w-3.5" />
             </Link>
-            <Link href={href(lang, "/guides")} className="inline-flex min-h-[40px] items-center gap-1 rounded-lg bg-slate-900 px-3.5 py-2 text-xs font-semibold text-white hover:bg-red-600">
-              {tx(t4("Food & Survival Guides", "餐饮与实用攻略", "グルメ・実用ガイド一覧", "전체 미식·실용 가이드"), lang)} <ArrowRight className="h-3.5 w-3.5" />
+            <Link href={href(lang, "/food")} className="inline-flex min-h-[40px] items-center gap-1 rounded-lg bg-slate-900 px-3.5 py-2 text-xs font-semibold text-white hover:bg-red-600">
+              {tx(t4("China Must-Eat List & Food Hub", "中国必吃榜与餐饮攻略", "中国必食グルメ＆注文ガイド", "중국 필수 먹킷리스트 & 미식 가이드"), lang)} <ArrowRight className="h-3.5 w-3.5" />
             </Link>
           </div>
         </div>

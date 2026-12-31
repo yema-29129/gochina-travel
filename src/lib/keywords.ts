@@ -408,6 +408,7 @@ const ROUTE_KEYWORDS: Record<string, Partial<Record<Lang, string[]>>> = {
       "상하이 베이징 10일 여행 예산",
     ],
   },
+  "/food": { en:["25 provinces 119 authentic regional Chinese dishes","China regional must eat guide","Chinese food ordering card"], zh:["中国 25 省 119 道地方美食","外国人中国点菜攻略"], ja:["中国25地域 郷土料理119品","中国料理 注文カード"], ko:["중국 25개 지역 대표 음식 119가지","중국 음식 주문 카드"] },
   "/guides/240-hour-transit": {
     en: [
       "China transit visa",

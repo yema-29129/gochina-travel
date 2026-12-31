@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { AlertTriangle, ArrowRight, CreditCard, ShieldCheck, TrainFront } from "lucide-react";
+import { AlertTriangle, ArrowRight, CreditCard, ShieldCheck, TrainFront, UtensilsCrossed } from "lucide-react";
 import { href, isLang, LANGS, t2, t4, tx } from "@/lib/i18n";
 import { absUrl, buildMetadata, faqLd, organizationLd } from "@/lib/seo";
 import { SITE } from "@/lib/site";
@@ -82,7 +82,7 @@ const U = {
     "춘절(1~2월), 노동절(5/1~5), 국경절(10/1~7) 연휴에는 기차표 매진과 호텔 가격 2~3배 급등이 발생합니다."
   ),
   blackoutCta: t4("See best months & blackout dates", "查看最佳月份与避坑日历", "ベストシーズン＆混雑カレンダーを見る", "추천 시즌 및 연휴 달력 보기"),
-  hubsTitle: t4("Core Survival Guides", "核心生存指南", "中国旅行の3大必須ガイド", "중국 여행 3대 핵심 가이드"),
+  hubsTitle: t4("Core Survival Guides", "核心生存指南", "中国旅行の4大必須ガイド", "중국 여행 4대 핵심 가이드"),
   citiesTitle: t4("Top Destinations for First-Timers", "首次赴华热门目的地", "初めての中国旅行・人気都市ガイド", "중국 첫 여행 인기 도시 가이드"),
   guidesTitle: t4("Essential Guides to Read First", "必读核心攻略", "まず読むべき重要ガイド", "필독 핵심 가이드"),
   plannerCta: t4("Need a day-by-day route? Try the Trip Planner", "需要逐日行程？试试行程规划器", "日程別のルート作成は旅程プランナーへ", "일차별 루트가 필요하신가요? 일정 플래너 쓰기"),
@@ -123,6 +123,18 @@ const HUBS = [
       "高铁购票与 12306 教程、国内航班充电宝 CCC 规定、12 大机场交通、地铁拍外卡、滴滴与高德地图。",
       "中国新幹線（12306・Trip.com）、国内線CCCバッテリー規定、12大空港アクセス、クレカタッチ地下鉄＆DiDi。",
       "중국 고속철도 12306 예매, 국내선 보조배터리 CCC 규정, 12대 국제공항 교통, 해외카드 태그 지하철 & 디디."
+    ),
+  },
+  {
+    path: "/food",
+    Icon: UtensilsCrossed,
+    cls: "bg-amber-50 text-amber-600",
+    title: t4("China Regional Must-Eat Guide", "中国 25 省必吃美食图鉴", "中国25地域・必食郷土料理図鑑", "중국 25개 지역 대표 미식 도감"),
+    desc: t4(
+      "Explore 25 provinces and 110+ authentic regional dishes with dietary filters, a tasting checklist, and Mandarin waiter cards.",
+      "探索 25 省市区、110 多道地道地方菜，按饮食忌口筛选，收藏打卡并展示中文点菜卡。",
+      "25地域・110品以上の本場郷土料理を食事制限で絞り込み、記録して中国語注文カードを表示。",
+      "25개 지역의 대표 음식 110가지 이상을 식단별로 찾고 기록하며 중국어 주문 카드를 보여주세요."
     ),
   },
 ];
@@ -421,6 +433,19 @@ export default async function HomePage({ params }: P) {
                 <CityCard key={c.id} c={c} lang={lang} />
               ))}
           </div>
+          <div className="mt-5 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-slate-200 bg-stone-50 px-5 py-4">
+            <div>
+              <p className="text-sm font-bold text-slate-900">
+                {tx(t4("Official MCT 358 National 5A Sights & 848 Five-Star Hotels Map", "文旅部官方地图：358处国家5A级景区与848家五星级旅游饭店", "文化観光部公式地図：国家5A級観光地358か所・五つ星ホテル848軒", "문화여유부 공식 지도: 국가 5A급 관광지 358곳·5성급 호텔 848곳"), lang)}
+              </p>
+              <a href="https://lyfw.mct.gov.cn/site/special/home" target="_blank" rel="noopener noreferrer" className="mt-1 inline-block text-xs text-slate-500 underline underline-offset-2 hover:text-slate-900">
+                {tx(t4("Ministry of Culture and Tourism source ↗", "文化和旅游部官方来源 ↗", "文化観光部公式出典 ↗", "문화여유부 공식 출처 ↗"), lang)}
+              </a>
+            </div>
+            <Link href={href(lang, "/cities#official-atlas")} className="inline-flex items-center gap-1 text-sm font-semibold text-red-700 hover:underline">
+              {tx(t4("View translated atlas", "查看多语言高清地图", "翻訳地図を見る", "번역 지도 보기"), lang)} <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
         </section>
 
         {/* Unified Core Survival Hubs & Essential Guides (no redundant double guide blocks) */}
@@ -436,7 +461,7 @@ export default async function HomePage({ params }: P) {
           </div>
 
           {/* 3 Compact Topic Hub Bars */}
-          <div className="grid gap-3 md:grid-cols-3">
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {HUBS.map((h) => {
               const Icon = h.Icon;
               return (
