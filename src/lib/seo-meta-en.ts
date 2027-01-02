@@ -16,12 +16,12 @@ export const SEO_META_EN: Record<string, EnSeoMeta> = {
   "/food": { title: "China Regional Food: 25 Provinces & 119 Dishes", description: "Explore 119 authentic regional Chinese dishes across 25 provinces. Filter by diet, save favorites, and show Mandarin order cards. Check prices on local menus." },
   // Hubs & core static pages
   "/": {
-    title: "China Travel Guide 2026: Visa-Free, Alipay & eSIM",
+    title: "China Travel Guide: Visa-Free Entry, Alipay & eSIM",
     description:
-      "Free 2026 China travel toolkit: 240h transit & 30-day visa checker, Alipay/WeChat Pay setup, roaming eSIM calculator, 12306 trains & 49-city metro maps.",
+      "Free China travel toolkit: 240h transit & 30-day visa checker, Alipay/WeChat Pay setup, roaming eSIM calculator, 12306 trains & 49-city metro maps.",
   },
   "/visa": {
-    title: "China Visa & Entry Guide (2026): 30-Day & 240h",
+    title: "China Visa-Free Entry & 240-Hour Transit Guide",
     description:
       "50-country 30-day visa-free list, 240-hour transit rules across 65 ports, TIMATIC check-in card, Online Arrival Card & 24-hour police registration guide.",
   },
@@ -140,9 +140,9 @@ export const SEO_META_EN: Record<string, EnSeoMeta> = {
 
   // 35 In-Depth Guides
   "/guides/240-hour-transit": {
-    title: "China 240-Hour Visa-Free Transit (2026): 65 Ports",
+    title: "China 240-Hour Visa-Free Transit: Routes & Ports",
     description:
-      "Complete 2026 China 240-hour (10-day) visa-free transit guide for US & 57-country passports: A-to-B-to-C routing, 24 provinces, 65 ports & TIMATIC card.",
+      "Complete China 240-hour (10-day) visa-free transit guide for US & 57-country passports: A-to-B-to-C routing, 24 provinces, 65 ports & TIMATIC card.",
   },
   "/guides/airports": {
     title: "Best Airport in China to Fly Into (2026 Guide)",
@@ -150,9 +150,9 @@ export const SEO_META_EN: Record<string, EnSeoMeta> = {
       "Compare China's 12 main arrival airports (PVG, PEK, PKX, CAN, TFU, HKG): exact downtown transfer times, CNY/USD fares, visa desks & layover traps.",
   },
   "/guides/alipay-wechat-pay": {
-    title: "How to Pay in China (2026): Alipay & WeChat Pay",
+    title: "Alipay & WeChat Pay in China: Foreign Card Setup",
     description:
-      "Step-by-step 2026 setup for Alipay & WeChat Pay with foreign Visa/Mastercard: ¥200 zero-fee limit, 3% fee workaround, TenPayGo & Apple Pay tips.",
+      "Step-by-step setup for Alipay & WeChat Pay with foreign Visa/Mastercard: ¥200 zero-fee limit, 3% fee workaround, TenPayGo & Apple Pay tips.",
   },
   "/guides/arrival-immigration": {
     title: "China Airport Arrival Guide: Immigration & 12367",
@@ -225,7 +225,7 @@ export const SEO_META_EN: Record<string, EnSeoMeta> = {
       "Navigate peanut, shellfish, gluten, vegan & halal dining in China safely: hidden broths, QR table ordering, spicy levels & printable allergy show-cards.",
   },
   "/guides/high-speed-trains": {
-    title: "China High-Speed Trains (2026): 12306 & Tickets",
+    title: "China High-Speed Rail: 12306 Tickets & Passport",
     description:
       "Book Chinese bullet trains with a foreign passport: Railway 12306 vs Trip.com, 15-day release rule, 2nd/1st/Business seats, e-gates & suitcase limits.",
   },
@@ -240,7 +240,7 @@ export const SEO_META_EN: Record<string, EnSeoMeta> = {
       "Avoid hotel check-in refusal in China: why Trip.com beats Booking/Agoda for foreign-guest hotels, passport police registration & power-voltage tips.",
   },
   "/guides/internet-esim": {
-    title: "Best eSIM for China vs China VPN (2026 Guide)",
+    title: "China eSIM Guide: Data, Roaming & VPN Options",
     description:
       "Keep Google, WhatsApp, Instagram & ChatGPT working in China: why Singapore-routed roaming eSIMs beat VPNs, US eSIM-only iPhone tips & data estimates.",
   },
@@ -332,7 +332,7 @@ export const SEO_META_EN: Record<string, EnSeoMeta> = {
       "Estimate your realistic 2026 China daily travel budget in USD, EUR, JPY, KRW or CNY across backpacker, mid-range & comfort tiers, cities and trains.",
   },
   "/tools/china-metro-maps": {
-    title: "China Metro Maps (2026 HD): 49 Cities in English",
+    title: "China Metro Maps: 49 Cities, Fares & Airports",
     description:
       "Zoomable bilingual HD subway maps for 49 Chinese cities (Shanghai, Beijing, Guangzhou, Shenzhen, Chengdu, Xi'an) with fares, airport lines & card tips.",
   },

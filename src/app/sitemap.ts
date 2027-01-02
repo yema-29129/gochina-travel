@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { LANGS } from "@/lib/i18n";
 import { SITE, LAST_UPDATED } from "@/lib/site";
-import { isPathIndexableForLang } from "@/lib/seo";
+import { absUrl, isPathIndexableForLang } from "@/lib/seo";
 import { GUIDES } from "@/data/guides";
 import { TOOLS } from "@/data/tools";
 import { CITIES } from "@/data/cities";
@@ -42,19 +42,23 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const allPaths = [...staticPaths, ...dynamicPaths];
   const entries: MetadataRoute.Sitemap = [];
+  const seen = new Set<string>();
 
   for (const item of allPaths) {
-    const normalizedPath = item.path === "" ? "/" : item.path;
+    const normalizedPath = item.path === "" ? "/" : item.path.replace(/\/+$/, "");
     const indexableLangs = LANGS.filter((l) => isPathIndexableForLang(l, normalizedPath));
     const languages: Record<string, string> = {};
     for (const l of indexableLangs) {
-      languages[l === "zh" ? "zh-Hans" : l] = `${SITE.url}/${l}${item.path}`;
+      languages[l === "zh" ? "zh-Hans" : l] = absUrl(l, normalizedPath);
     }
-    languages["x-default"] = `${SITE.url}/en${item.path}`;
+    languages["x-default"] = absUrl("en", normalizedPath);
 
     for (const lang of indexableLangs) {
+      const url = absUrl(lang, normalizedPath);
+      if (seen.has(url)) continue;
+      seen.add(url);
       entries.push({
-        url: `${SITE.url}/${lang}${item.path}`,
+        url,
         lastModified: LAST_UPDATED,
         changeFrequency: item.freq,
         priority: item.priority,
