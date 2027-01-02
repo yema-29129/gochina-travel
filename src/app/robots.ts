@@ -52,7 +52,7 @@ export default function robots(): MetadataRoute.Robots {
     rules: aiAndSearchAgents.map((userAgent) => ({
       userAgent,
       allow: "/",
-      disallow: ["/api/"],
+      disallow: ["/api/", "/cdn-cgi/"],
     })),
     sitemap: `${SITE.url}/sitemap.xml`,
     host: SITE.url,
